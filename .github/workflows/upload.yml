@@ -1,4 +1,4 @@
-name: Upload changed recipes to the PPA
+name: Check changed recipes (manual run uploads)
 
 on:
   push:
@@ -29,7 +29,8 @@ jobs:
           sudo apt-get install -y -qq --no-install-recommends devscripts dpkg-dev dput lintian debhelper gnupg
       - name: Build and upload
         env:
-          LP_SIGNING_KEY: ${{ secrets.LP_SIGNING_KEY }}
+          # A push is uploaded by the webhook service; Actions only checks it. A manual run uploads.
+          LP_SIGNING_KEY: ${{ github.event_name == 'workflow_dispatch' && secrets.LP_SIGNING_KEY || '' }}
           BEFORE: ${{ github.event.before }}
           PACKAGE: ${{ inputs.package }}
         run: |

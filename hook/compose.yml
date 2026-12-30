@@ -1,0 +1,10 @@
+services:
+  hook:
+    build: .
+    image: recipes-hook
+    restart: unless-stopped
+    ports: ["127.0.0.1:8924:8924"]
+    env_file: hook.env
+    volumes:
+      - ./data:/data
+      - ./key:/key:ro

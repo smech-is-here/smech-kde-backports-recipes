@@ -15,17 +15,15 @@ Each package keeps its own license; see its `debian/copyright`.
 
 - **PPA to here:** a workflow runs every six hours and updates packages whose PPA version changed.
 - **Here to the PPA:** edit `debian/`, add a changelog entry with a new version, and push to `main`.
-  The workflow builds the source package, runs lintian and uploads it, and Launchpad rebuilds it.
+  GitHub calls a webhook service (`hook/`), which builds the source package, runs lintian and uploads it at once.
+  Launchpad then rebuilds it. GitHub Actions builds the same push as a check; a manual run there also uploads.
 
-A new upstream release also needs new tarball URLs in `source.txt`.
+A new upstream version works the same way: its tarball is fetched with `uscan`, following `debian/watch`.
 
 ## Turning on uploads
 
-Without a key the workflow only builds, and attaches the unsigned source package to the run.
-To upload, the repository owner:
-
-1. Creates a key used for nothing else.
-2. Adds its public half to the Launchpad account that owns the PPA.
-3. Saves the private half as the Actions secret `LP_SIGNING_KEY`. It must have no passphrase.
+Uploads need a key used for nothing else, added to the Launchpad account that owns the PPA:
+on the webhook server as `key/lp.asc`, and optionally as the Actions secret `LP_SIGNING_KEY`.
+It must have no passphrase. Without it, both only build.
 
 Anyone holding that key can upload to every PPA of that account. Revoke it on Launchpad if in doubt.
