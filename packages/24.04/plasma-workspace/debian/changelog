@@ -1,3 +1,10 @@
+plasma-workspace (4:6.6.7-0ubuntu0.1~bpo24.04.4) noble; urgency=medium
+
+  * Use Qt6::WaylandClientPrivate in the appmenu configure check, which
+    fails with CMake 3.28.
+
+ -- Smech <smech@smech.xyz>  Wed, 30 Dec 2026 22:18:32 +0200
+
 plasma-workspace (4:6.6.7-0ubuntu0.1~bpo24.04.3) noble; urgency=medium
 
   * Wayland only: drop plasma-session-x11.

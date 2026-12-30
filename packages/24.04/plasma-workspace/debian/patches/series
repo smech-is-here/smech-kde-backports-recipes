@@ -1,2 +1,3 @@
 relax-plasma-internal-build-deps.patch
 kubuntu_fix-kconf-update-crash.patch
+backport-appmenu-qt6-target.patch

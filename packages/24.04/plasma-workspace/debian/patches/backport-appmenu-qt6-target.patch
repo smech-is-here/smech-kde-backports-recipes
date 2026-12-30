@@ -1,0 +1,16 @@
+Description: use the versioned Qt target in the appmenu configure check
+ CMake 3.28 cannot pass the versionless Qt::WaylandClientPrivate into try_compile.
+Author: Smech <smech@smech.xyz>
+Forwarded: not-needed
+---
+--- a/appmenu/CMakeLists.txt
++++ b/appmenu/CMakeLists.txt
+@@ -1,7 +1,7 @@
+ include(CheckCXXSourceCompiles)
+ 
+ set(_appmenu_saved_required_libraries "${CMAKE_REQUIRED_LIBRARIES}")
+-list(APPEND CMAKE_REQUIRED_LIBRARIES Qt::WaylandClientPrivate Qt::GuiPrivate)
++list(APPEND CMAKE_REQUIRED_LIBRARIES Qt6::WaylandClientPrivate Qt6::GuiPrivate)
+ check_cxx_source_compiles("
+     #include <QtWaylandClient/private/qwaylanddisplay_p.h>
+     #include <QtWaylandClient/private/qwaylandwindow_p.h>
