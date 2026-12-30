@@ -250,22 +250,6 @@ Description: Plasma Workspace for KF6
  .
  This package contains the Wayland session files.
 
-Package: plasma-session-x11
-Architecture: any
-Depends: plasma-workspace (= ${binary:Version}),
-         xorg,
-         ${misc:Depends},
-         ${shlibs:Depends},
-Recommends: kwin-x11 (>= 4:6.4.0~),
-Breaks: plasma-workspace (<< 4:6.4.3),
-Replaces: plasma-workspace (<< 4:6.4.3),
-Description: Plasma Workspace for KF6
- Plasma Workspace for KF6. Workspaces provide
- support for KDE Plasma Widgets, integrated search,
- hardware management and a high degree of customizability.
- .
- This package contains the X11 session files.
-
 Package: plasma-workspace
 Architecture: any
 Depends: default-dbus-session-bus | dbus-session-bus,
@@ -342,7 +326,8 @@ Recommends: appmenu-gtk3-module,
             plasma-session-wayland,
             powerdevil (>= 4:6.2.90~),
             systemsettings,
-Breaks: breeze (<< 4:5.23.90~),
+Breaks: plasma-session-x11 (<< 4:6.6.7~),
+        breeze (<< 4:5.23.90~),
         plasma-desktop (<< 4:6.3.90~),
         plasma-desktop-data (<< 4:5.22.90~),
         plasma-workspace-data (<< 4:6.6.3~),
