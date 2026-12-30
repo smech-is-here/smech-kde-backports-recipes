@@ -1,0 +1,3 @@
+relax-plasma-internal-build-deps.patch
+fix-drm-open-fallback-to-logind-fd.patch
+noble-pipewire-1.0.5

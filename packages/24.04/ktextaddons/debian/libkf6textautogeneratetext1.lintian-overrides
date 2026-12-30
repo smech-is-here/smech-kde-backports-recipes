@@ -1,0 +1,8 @@
+# libtextautogenerategenericnetwork and libtextautogenerateollama are internal libraries.
+# They have no .so link, yet they are versioned and export symbols.
+libkf6textautogeneratetext1: ships-undeclared-shared-library libtextautogenerategenericnetwork 1 for usr/lib/*/libtextautogenerategenericnetwork.so.*
+libkf6textautogeneratetext1: ships-undeclared-shared-library libtextautogenerateollama 1 for usr/lib/*/libtextautogenerateollama.so.*
+libkf6textautogeneratetext1: lacks-unversioned-link-to-shared-library example: usr/lib/*/libtextautogenerategenericnetwork.so [usr/lib/*/libtextautogenerategenericnetwork.so.*]
+libkf6textautogeneratetext1: lacks-unversioned-link-to-shared-library example: usr/lib/*/libtextautogenerateollama.so [usr/lib/*/libtextautogenerateollama.so.*]
+libkf6textautogeneratetext1: shared-library-symbols-not-tracked libtextautogenerategenericnetwork 1 for usr/lib/*/libtextautogenerategenericnetwork.so.*
+libkf6textautogeneratetext1: shared-library-symbols-not-tracked libtextautogenerateollama 1 for usr/lib/*/libtextautogenerateollama.so.*

@@ -1,0 +1,3 @@
+usr/include/KPim6/MailTransport/
+usr/lib/*/cmake/KPim6MailTransport/
+usr/lib/*/libKPim6MailTransport.so

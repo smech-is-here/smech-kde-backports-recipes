@@ -1,0 +1,19 @@
+# SymbolsHelper-Confirmed: 1.1.0 amd64
+liblastfm_fingerprint5.so.1 liblastfm-fingerprint5-1 #MINVER#
+* Build-Depends-Package: liblastfm5-dev
+ _ZN6lastfm11Fingerprint6decodeEP13QNetworkReplyPb@Base 1.0.0
+ _ZN6lastfm11Fingerprint8generateEPNS_21FingerprintableSourceE@Base 1.0.0
+ _ZN6lastfm11FingerprintC1ERKNS_5TrackE@Base 1.0.0
+ _ZN6lastfm11FingerprintC2ERKNS_5TrackE@Base 1.0.0
+ _ZN6lastfm11FingerprintD1Ev@Base 1.0.0
+ _ZN6lastfm11FingerprintD2Ev@Base 1.0.0
+ _ZN6lastfm19CompleteFingerprintC1ERKNS_5TrackE@Base 1.0.0
+ _ZN6lastfm19CompleteFingerprintC2ERKNS_5TrackE@Base 1.0.0
+ _ZN6lastfm19CompleteFingerprintD1Ev@Base 1.0.0
+ _ZN6lastfm19CompleteFingerprintD2Ev@Base 1.0.0
+ _ZNK6lastfm11Fingerprint2idEv@Base 1.0.0
+ _ZNK6lastfm11Fingerprint4dataEv@Base 1.0.0
+ _ZNK6lastfm11Fingerprint6submitEv@Base 1.0.0
+ _ZTIN6lastfm11Fingerprint5ErrorE@Base 1.0.0
+ _ZTSN6lastfm11Fingerprint5ErrorE@Base 1.0.0
+ _Zls6QDebugN6lastfm11Fingerprint5ErrorE@Base 1.0.2

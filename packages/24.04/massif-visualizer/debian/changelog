@@ -1,0 +1,235 @@
+massif-visualizer (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:34 +0000
+
+massif-visualizer (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 14:01:38 +0000
+
+massif-visualizer (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:31:59 +0000
+
+massif-visualizer (25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 22:51:08 +0000
+
+massif-visualizer (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:17:49 +0000
+
+massif-visualizer (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:37:08 +0000
+
+massif-visualizer (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:17:01 +0000
+
+massif-visualizer (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:57:41 +0000
+
+massif-visualizer (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:20:19 +0000
+
+massif-visualizer (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:57:36 +0100
+
+massif-visualizer (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:59:21 +0100
+
+massif-visualizer (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:34:49 +0100
+
+massif-visualizer (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 18:01:21 +0100
+
+massif-visualizer (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:26:38 +0100
+
+massif-visualizer (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:56:24 +0100
+
+massif-visualizer (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 12:01:36 +0100
+
+massif-visualizer (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:18:22 +0100
+
+massif-visualizer (25.04.0-2) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Drop kgraphviewer (build-)dependencies, not available in trixie.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 03 May 2025 19:37:29 +0200
+
+massif-visualizer (25.04.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Recommend kgraphvisualizer for the kpart until we split it into its
+    own package.
+  * New upstream release (25.04.0).
+  * Switch to declarative KF6 debhelper build sequence.
+  * Update Vcs-* fields to the new location in the team’s Salsa group.
+  * Update project homepage.
+  * Build with hardening=+all build flag.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 30 Apr 2025 14:20:39 +0200
+
+massif-visualizer (25.03.90-2) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Switch maintainer to the main Qt/KDE Team now that the package is
+    part of Gear.
+  * Add kgraphviewer-dev build dependency for dot graphs visualization.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 11 Apr 2025 21:49:05 +0200
+
+massif-visualizer (25.03.90-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Adapt watch file to massif-visualizer now being part of KDE Gear
+    releases.
+  * Add/update Heiko Becker’s key in upstream keyring.
+  * Add/update Albert Astals Cid’s master key’s key in upstream keyring.
+  * New upstream release (25.03.90).
+  * Bump Standards-Version to 4.7.2, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 11 Apr 2025 08:48:06 +0200
+
+massif-visualizer (0.8.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (0.8.0).
+  * Build against Qt6, update build-deps and deps with the info from cmake.
+  * Mark xauth and xvfb build dependencies as test-only.
+  * Bump Standards-Version to 4.7.0, no change required.
+  * Update project homepage.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 06 Jan 2025 01:14:34 +0100
+
+massif-visualizer (0.7.0-4) unstable; urgency=medium
+
+  * QA upload.
+
+  [ Debian Janitor ]
+  * Update standards version to 4.6.1, no changes needed.
+  * Avoid explicitly specifying -Wl,--as-needed linker flag.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Wed, 02 Nov 2022 22:21:17 +0000
+
+massif-visualizer (0.7.0-3) unstable; urgency=medium
+
+  * QA upload.
+
+  [ Debian Janitor ]
+  * Remove constraints unnecessary since buster:
+    + Build-Depends: Drop versioned constraint on qtbase5-dev.
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Wed, 25 May 2022 11:21:58 +0100
+
+massif-visualizer (0.7.0-2) unstable; urgency=medium
+
+  * QA upload.
+  * debian/rules: Disable fixfilepath feature, as it triggers build
+    failures when enabled. (Closes: #972299)
+  * debian/control: Update Vcs headers.
+  * Update to debhelper-compat 13.
+  * debian/control: Set Rules-Requires-Root to "no".
+  * debian/control: Update to Standards-Version 4.5.1.
+
+ -- Vagrant Cascadian <vagrant@reproducible-builds.org>  Tue, 22 Dec 2020 19:13:06 -0800
+
+massif-visualizer (0.7.0-1) unstable; urgency=medium
+
+  * QA upload.
+  * New upstream release.
+  * Remove the get-orig-source target in rules, and all the associated
+    variables: they are obsolete now, as we track a proper release.
+  * Switch the dh usage from the kde buildsystem only to use the kf5 addon,
+    which will bring more Frameworks-related stuff.
+  * Switch the python-docutils build dependency to python3-docutils, to use
+    the Python 3 version of rst2man if available.
+  * Set maintainer to Debian QA Group. (See #873645)
+  * Use https for the Format in copyright.
+  * Simplify watch file, and switch it to https.
+  * Bump Standards-Version to 4.1.3, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 25 Jan 2018 08:19:07 +0100
+
+massif-visualizer (0.6~git20161031-1) unstable; urgency=medium
+
+  * Initial upload to Debian. (Closes: #602690)
+  * Initial packaging based on 0.3.90-0ubuntu3 available from Ubuntu.
+  * New upstream snapshot.
+
+ -- Sebastian Ramacher <sramacher@debian.org>  Wed, 14 Dec 2016 21:41:56 +0100
+
+massif-visualizer (0.3.90-0ubuntu3) utopic; urgency=medium
+
+  * Update patch kubuntu_qreal.diff to fix build failure on armhf
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 27 Jun 2014 17:13:22 +0200
+
+massif-visualizer (0.3.90-0ubuntu2) utopic; urgency=medium
+
+  * Add patch kubuntu_qreal.diff to fix build failure on armhf
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 27 Jun 2014 16:52:06 +0200
+
+massif-visualizer (0.3.90-0ubuntu1) utopic; urgency=medium
+
+  * New Release LP: #1244261
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Thu, 26 Jun 2014 13:38:50 -0700
+
+massif-visualizer (0.3-0ubuntu1) precise; urgency=low
+
+  * Initial release (LP: #893569)
+
+ -- Aurélien Gâteau <aurelien.gateau@ubuntu.com>  Thu, 08 Dec 2011 18:07:17 +0100

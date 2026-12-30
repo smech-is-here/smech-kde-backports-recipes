@@ -1,0 +1,2 @@
+-qrcFiles src/qml/qml.qrc
+-qmlFiles src/qml/*qml

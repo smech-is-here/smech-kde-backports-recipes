@@ -1,0 +1,10 @@
+etc/xdg/calligrawordsrc
+usr/share/calligrawords
+usr/share/icons/hicolor/*/apps/calligrawords.png
+usr/share/icons/hicolor/scalable/apps/calligrawords.svgz
+usr/share/icons/hicolor/scalable/apps/org.kde.calligra.words.svg
+usr/share/kxmlgui5/calligrawords/calligrawords.rc
+usr/share/kxmlgui5/calligrawords/calligrawords_readonly.rc
+usr/share/locale/*/LC_MESSAGES/calligrawords.mo
+usr/share/templates/.source/TextDocument.odt
+usr/share/templates/TextDocument.desktop

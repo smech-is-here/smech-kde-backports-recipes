@@ -1,0 +1,6 @@
+Source: calligraplan
+Version: 1:4.0.1+dfsg-1build1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/calligraplan/1:4.0.1+dfsg-1build1~bpo24.04.2/calligraplan_4.0.1+dfsg-1build1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/calligraplan/1:4.0.1+dfsg-1build1~bpo24.04.2/calligraplan_4.0.1+dfsg-1build1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/calligraplan/1:4.0.1+dfsg-1build1~bpo24.04.2/calligraplan_4.0.1+dfsg.orig.tar.xz

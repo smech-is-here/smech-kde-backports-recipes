@@ -1,0 +1,3 @@
+usr/include/cantor/
+usr/lib/*/cmake/
+usr/lib/*/libcantorlibs.so

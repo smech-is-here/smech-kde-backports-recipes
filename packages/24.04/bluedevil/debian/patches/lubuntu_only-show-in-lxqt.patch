@@ -1,0 +1,24 @@
+Description: Show wizard and sendfie in LXQt menus.
+Author: Walter Lapchynski <wxl@ubuntu.com>
+--- a/src/sendfile/org.kde.bluedevilsendfile.desktop
++++ b/src/sendfile/org.kde.bluedevilsendfile.desktop
+@@ -139,7 +139,7 @@
+ Exec=bluedevil-sendfile -k %u
+ Icon=preferences-system-bluetooth
+ Terminal=false
+-NoDisplay=true
++OnlyShowIn=LXQt;
+ Categories=Qt;KDE;X-Bluetooth;Network;
+ X-DBUS-ServiceName=org.kde.bluedevilsendfile
+ MimeType=application/vnd.kde.bluedevil-sendfile
+--- a/src/wizard/org.kde.bluedevilwizard.desktop
++++ b/src/wizard/org.kde.bluedevilwizard.desktop
+@@ -146,7 +146,7 @@
+ Exec=bluedevil-wizard %U
+ Icon=preferences-system-bluetooth
+ Terminal=false
+-NoDisplay=true
++OnlyShowIn=LXQt;
+ Categories=Qt;KDE;X-Bluetooth;Network;
+ X-DBUS-StartupType=Unique
+ X-DBUS-ServiceName=org.kde.bluedevilwizard

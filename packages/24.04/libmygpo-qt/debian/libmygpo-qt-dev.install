@@ -1,0 +1,4 @@
+usr/include/mygpo-qt5/
+usr/lib/*/cmake/mygpo-qt5/
+usr/lib/*/libmygpo-qt5.so
+usr/lib/*/pkgconfig/libmygpo-qt5.pc

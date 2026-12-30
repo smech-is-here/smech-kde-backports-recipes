@@ -1,0 +1,6 @@
+rm_conffile /etc/xdg/kdenlive.categories 19.08.0-1.1~
+rm_conffile /etc/xdg/kdenlive.categories 20.12.0-2~
+rm_conffile /etc/xdg/kdenlive_keyboardschemes.knsrc 20.12.0-2~
+rm_conffile /etc/xdg/kdenlive_renderprofiles.knsrc 20.12.0-2~
+rm_conffile /etc/xdg/kdenlive_titles.knsrc 20.12.0-2~
+rm_conffile /etc/xdg/kdenlive_wipes.knsrc 20.12.0-2~

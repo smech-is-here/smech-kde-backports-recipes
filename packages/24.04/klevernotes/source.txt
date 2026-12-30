@@ -1,0 +1,7 @@
+Source: klevernotes
+Version: 1.2.5-1build2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/klevernotes/1.2.5-1build2~bpo24.04.2/klevernotes_1.2.5-1build2~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/klevernotes/1.2.5-1build2~bpo24.04.2/klevernotes_1.2.5-1build2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/klevernotes/1.2.5-1build2~bpo24.04.2/klevernotes_1.2.5.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/klevernotes/1.2.5-1build2~bpo24.04.2/klevernotes_1.2.5.orig.tar.xz.asc

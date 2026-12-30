@@ -1,0 +1,3 @@
+Their update-git-submodules.sh is only used to repack the original
+tarball with the necessary git submodules as upstream does not yet
+release a correct tarball.

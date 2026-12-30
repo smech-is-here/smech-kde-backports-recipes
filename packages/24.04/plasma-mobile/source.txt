@@ -1,0 +1,6 @@
+Source: plasma-mobile
+Version: 6.6.5-0ubuntu0.1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-mobile/6.6.5-0ubuntu0.1~bpo24.04.2/plasma-mobile_6.6.5-0ubuntu0.1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-mobile/6.6.5-0ubuntu0.1~bpo24.04.2/plasma-mobile_6.6.5-0ubuntu0.1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-mobile/6.6.5-0ubuntu0.1~bpo24.04.2/plasma-mobile_6.6.5.orig.tar.xz

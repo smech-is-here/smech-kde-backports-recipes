@@ -1,0 +1,3 @@
+Tests: build-examples
+Depends: build-essential, cmake, libimmer-dev
+Restrictions: allow-stderr

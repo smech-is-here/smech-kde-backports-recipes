@@ -1,0 +1,19 @@
+Author: Pino Toscano <pino@debian.org>
+Description: Define PATH_MAX if not already available
+ Helps building on GNU/Hurd, which does not provide PATH_MAX
+Last-Update: 2025-12-12
+Forwarded: not-needed
+
+--- a/src/lib/corelib/tools/fileinfo.cpp
++++ b/src/lib/corelib/tools/fileinfo.cpp
+@@ -58,6 +58,10 @@
+ #include <QtCore/qt_windows.h>
+ #endif
+ 
++#ifndef PATH_MAX
++#define PATH_MAX 4096
++#endif
++
+ namespace qbs {
+ namespace Internal {
+ 

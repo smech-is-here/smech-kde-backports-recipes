@@ -1,0 +1,4 @@
+# private library
+akregator: package-name-doesnt-match-sonames
+# private library
+akregator: no-symbols-control-file

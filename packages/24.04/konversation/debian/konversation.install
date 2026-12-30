@@ -1,0 +1,4 @@
+usr/bin/
+usr/share/applications/
+usr/share/dbus-1/services/org.kde.konversation.service
+usr/share/metainfo/

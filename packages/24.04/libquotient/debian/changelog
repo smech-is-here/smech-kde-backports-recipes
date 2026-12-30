@@ -1,0 +1,233 @@
+libquotient (0.9.6.1-1ubuntu1~bpo24.04.4) noble; urgency=medium
+
+  * No-change rebuild against Qt 6.10.2: the previous build depends on
+    t64 Qt library names that the backported qt6-base replaces, so it
+    cannot be installed.
+
+ -- Smech <smech@smech.xyz>  Mon, 28 Dec 2026 16:54:37 +0200
+
+libquotient (0.9.6.1-1ubuntu1~bpo24.04.3) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; build changes: the symbols-file check is disabled
+    (the symbols list was written for a newer toolchain than the target
+    release has).
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 17:03:04 +0000
+
+libquotient (0.9.6.1-1ubuntu1) resolute; urgency=medium
+
+  * Update symbols from Ubuntu build logs.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 25 Feb 2026 14:18:32 +0000
+
+libquotient (0.9.6.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Bump Standards-Version to 4.7.3, no changes required.
+  * Drop Priority: optional, no more needed since dpkg 1.22.13.
+  * Add qt6-base-private-dev as dependency of libquotient-dev, as the CMake
+    config file will require CorePrivate when built with Qt 6.10+.
+  * Pass -DQuotient_INSTALL_TESTS=OFF to cmake to stop installing the quotest
+    test executable
+    - drop its removal after dh_auto_install
+  * Update symbols files from the logs of buildds.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 22 Feb 2026 08:27:40 +0100
+
+libquotient (0.9.5-2) unstable; urgency=medium
+
+  * Team upload.
+  * Update symbols files from the logs of buildds.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 11 Oct 2025 08:38:55 +0200
+
+libquotient (0.9.5-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Bump the debhelper compatibility to 13:
+    - switch the debhelper-compat build dependency to 13
+    - stop creating an empty directory as $HOME when running dh_auto_test, as
+      debhelper does it automatically
+  * Add the configuration for the CI on salsa.
+  * Drop the .dirs files, as all the needed directories are automatically
+    created by dh_install.
+  * Drop debian/gbp.conf, not actually needed.
+  * Use execute_after_dh_auto_install to avoid invoking dh_auto_install
+    manually.
+  * Update the build dependencies according to the upstream build system:
+    - drop qt6-multimedia-dev, not used
+  * Drop -DQuotient_ENABLE_E2EE=1 -DBUILD_WITH_QT6=1 from the cmake arguments,
+    as they are no more needed.
+  * Update symbols file. (Closes: #1114181)
+  * Avoid shipping /usr/share/ndk-modules/Android.mk by removing it from
+    debian/tmp, as done for other bits
+    - drop debian/not-installed, no more needed now
+  * Improve the install files to be more specific.
+  * Mark libquotientqt6-0.9 as Multi-Arch: same.
+  * Add a simple debian/upstream/metadata file.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 11 Oct 2025 06:59:55 +0200
+
+libquotient (0.9.3-4) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Update symbols from buildds for 0.9.3.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 13 Aug 2025 11:33:29 +0200
+
+libquotient (0.9.3-3) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Release to unstable.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 12 Aug 2025 07:55:22 +0200
+
+libquotient (0.9.3-2) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Update symbols from buildds for 0.9.3.
+  * Use dh-sequence-pkgkde-symbolshelper for symbols handling.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 12 Apr 2025 23:42:00 +0200
+
+libquotient (0.9.3-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (0.9.3).
+  * Update build-deps and deps with the info from cmake.
+  * Disable __FILE__ mangling to unbreak tests.
+  * Bump library soname to libquotientqt6-0.9.
+  * Build with hardening=+all build hardening flag.
+  * Adopt the library under the Qt/KDE Team’s maintainership after
+    discussing with Hubert Chathi.
+  * Bump Standards-Version to 4.7.2, no change required.
+  * Remove dh_make template from watch file comments.
+  * Add lintian overrides for LGPLv2.1 text using the old FSF address.
+  * Add ABI symbols tracking file.
+  * Improve package descriptions.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 07 Apr 2025 08:00:25 +0200
+
+libquotient (0.8.2-1.3) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Fix erroneous change of maintainer in last upload. Apologies.
+
+ -- Simon Quigley <tsimonq2@debian.org>  Thu, 27 Feb 2025 15:41:18 -0600
+
+libquotient (0.8.2-1.2) unstable; urgency=medium
+
+  [ Rik Mills ]
+  * debian/rules: Don't fail on removing debian/tmp/usr/bin/quotest if
+    this was not produced by the build (i.e. on riscv64 in Ubuntu).
+
+  [ Simon Quigley ]
+  * Non-maintainer upload (Closes: #1095595).
+
+ -- Simon Quigley <tsimonq2@debian.org>  Thu, 27 Feb 2025 14:12:22 -0600
+
+libquotient (0.8.2-1.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Upload to unstable. (Closes: #1074110, #1089827)
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 21 Dec 2024 09:50:39 +0100
+
+libquotient (0.8.2-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Build with Qt6.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Thu, 15 Aug 2024 20:25:43 -0400
+
+libquotient (0.8.1.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Mon, 13 May 2024 21:59:33 -0400
+
+libquotient (0.8.1.2-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Tue, 19 Mar 2024 17:16:07 -0400
+
+libquotient (0.7.1-2) experimental; urgency=medium
+
+  * debian/control: add dependency on libolm-dev libssl-dev for dev package
+  * debian/rules: don't let test write in home directory
+
+ -- Hubert Chathi <uhoreg@debian.org>  Wed, 11 Jan 2023 18:10:43 -0500
+
+libquotient (0.7.1-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Enable end-to-end encryption support.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Mon, 09 Jan 2023 17:31:27 -0500
+
+libquotient (0.6.11-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Sat, 16 Oct 2021 12:21:18 -0400
+
+libquotient (0.6.6-1) unstable; urgency=high
+
+  * New upstream release. This fixes a remotely-triggered crash (see
+    https://github.com/quotient-im/libQuotient/issues/456).
+
+ -- Andres Salomon <dilinger@debian.org>  Sat, 27 Mar 2021 23:51:17 -0400
+
+libquotient (0.6.4-2) unstable; urgency=medium
+
+  * Remove libqmatrixclient-dev dummy package; Hubert pointed out that
+    we may want both dev packages installable, and they don't actually
+    conflict.
+
+ -- Andres Salomon <dilinger@debian.org>  Tue, 19 Jan 2021 17:21:30 -0500
+
+libquotient (0.6.4-1) unstable; urgency=medium
+
+  * New upstream release (closes: #980067).
+  * Add myself as an uploader.
+  * Upstream renamed the library from libqmatrixclient to libQuotient;
+    rename the packages accordingly, with a dummy -dev package.
+
+ -- Andres Salomon <dilinger@debian.org>  Mon, 18 Jan 2021 04:16:19 -0500
+
+libqmatrixclient (0.5.3.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Set packaging team as maintainer.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Fri, 17 Apr 2020 16:32:17 -0400
+
+libqmatrixclient (0.5.2-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Tue, 25 Jun 2019 16:35:11 -0400
+
+libqmatrixclient (0.4.2.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Mon, 14 Jan 2019 11:21:36 -0500
+
+libqmatrixclient (0.4.1-1) unstable; urgency=medium
+
+  * Initial release of splitting the library out from quaternion.
+
+ -- Hubert Chathi <uhoreg@debian.org>  Mon, 24 Dec 2018 15:11:03 -0500

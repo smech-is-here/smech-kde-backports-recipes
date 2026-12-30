@@ -1,0 +1,50 @@
+#!/usr/bin/make -f
+# -*- makefile -*-
+# Sample debian/rules that uses debhelper.
+# This file was originally written by Joey Hess and Craig Small.
+# As a special exception, when this file is copied by dh-make into a
+# dh-make output file, you may use that output file without restriction.
+# This special exception was added by Craig Small in version 0.37 of dh-make.
+
+# Uncomment this to turn on verbose mode.
+#export DH_VERBOSE=1
+
+export DEB_BUILD_HARDENING=1
+CPPFLAGS:=$(shell dpkg-buildflags --get CPPFLAGS)
+CFLAGS:=$(shell dpkg-buildflags --get CFLAGS) $(CPPFLAGS)
+CXXFLAGS:=$(shell dpkg-buildflags --get CXXFLAGS) $(CPPFLAGS)
+LDFLAGS:=$(shell dpkg-buildflags --get LDFLAGS)
+
+export CPPFLAGS
+export CFLAGS
+export CXXFLAGS
+export LDFLAGS
+
+%:
+	dh $@
+
+override_dh_auto_test:
+	# Disable dh_auto_test at build time
+	:
+
+override_dh_auto_configure:
+	dh_auto_configure
+	# create jquery.js and jquery-ui.js as symlinks rather than
+	# uglified files
+	ln -s jquery-1.12.4.js src/lib/data/html/jquery.js
+	ln -s jquery-ui-1.12.1.js src/lib/data/html/jquery-ui.js
+
+override_dh_auto_clean:
+	# remove eventually previously created symlinks
+	rm -f src/lib/data/html/jquery.js src/lib/data/html/jquery-ui.js
+	dh_auto_clean
+
+override_dh_auto_build:
+	# False positive from blhc. See #994422.
+	@echo 'blhc: ignore-line-regexp: /usr/(bin|lib)/(ccache/)?c\+\+ -dM -E -c /usr/share/cmake-[0-9.]+/Modules/CMakeCXXCompilerABI.cpp .*'
+	dh_auto_build
+
+override_dh_install:
+	mkdir -p debian/falkon/etc/apparmor.d
+	cp debian/falkon-apparmor debian/falkon/etc/apparmor.d/usr.bin.falkon
+	dh_apparmor --profile-name=usr.bin.falkon -pfalkon

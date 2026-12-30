@@ -1,0 +1,53 @@
+Source: kclock
+Homepage: https://apps.kde.org/kclock/
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Yifei Zhan <debian@zhan.science>
+Section: kde
+Priority: optional
+Standards-Version: 4.6.2
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.8.0~),
+               gettext,
+               kirigami-addons-dev (>= 0.6~),
+               kirigami2-dev,
+               libkf6config-dev (>= 6.8.0~),
+               libkf6coreaddons-dev (>= 6.8.0~),
+               libkf6crash-dev (>= 6.8.0~),
+               libkf6dbusaddons-dev (>= 6.8.0~),
+               libkf6i18n-dev (>= 6.8.0~),
+               libkf6iconthemes-dev,
+               libkf6jobwidgets-dev (>= 6.8.0~),
+               libkf6kio-dev (>= 6.8.0~),
+               libkf6notifications-dev (>= 6.8.0~),
+               libkf6statusnotifieritem-dev (>= 6.8.0~),
+               libkf6svg-dev (>= 6.8.0~),
+               libkirigami-dev (>= 6.8.0~),
+               libplasma-dev (>= 6.6.1),
+               libqt6svg6-dev,
+               qml6-module-org-kde-breeze,
+               qml6-module-org-kde-kirigami,
+               qml6-module-org-kde-kirigamiaddons-components,
+               qml6-module-org-kde-kirigamiaddons-datetime,
+               qml6-module-org-kde-kirigamiaddons-delegates,
+               qml6-module-org-kde-quickcharts,
+               qt6-base-dev (>= 6.5.0~),
+               qt6-declarative-dev (>= 6.5.0~),
+               qt6-multimedia-dev (>= 6.5.0~),
+               qt6-svg-dev (>= 6.5.0~),
+               qt6-wayland-dev (>= 6.5.0~),
+               qt6-wayland-private-dev,
+               qtquickcontrols2-5-dev,
+               wayland-protocols (>= 1.21~),
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kclock
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kclock
+
+Package: kclock
+Architecture: any
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: Clock for KDE Plasma Mobile
+ A universal clock application for desktop and mobile. It contains alarm,
+ timer, stopwatch and timezone functionalities. Alarms and timers are able to
+ wake the device from suspend on Plasma.

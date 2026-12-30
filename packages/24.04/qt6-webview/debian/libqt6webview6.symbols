@@ -1,0 +1,8 @@
+# SymbolsHelper-Confirmed: 6.10.2 amd64
+libQt6WebView.so.6 libqt6webview6 #MINVER#
+* Build-Depends-Package: qt6-webview-dev
+ NonQt@NonQt 6.7.2
+ Qt_6@Qt_6 6.6.1
+ (symver)Qt_6_PRIVATE_API 0
+ _ZN15QWebViewFactory18loadedPluginHasKeyE7QString@Qt_6 6.10.2
+ _ZN9QtWebView10initializeEv@Qt_6 6.6.1

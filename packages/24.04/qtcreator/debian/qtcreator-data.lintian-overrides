@@ -1,0 +1,2 @@
+# shipped by upstream, can be viewed via the Help menu
+qtcreator-data: package-contains-documentation-outside-usr-share-doc [usr/share/qtcreator/changelog/changes-*.md]

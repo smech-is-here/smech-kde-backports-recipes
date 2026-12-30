@@ -1,0 +1,2 @@
+# We cannot build the documentation right now due to a missing package in Debian
+libktextaddons-doc: empty-binary-package

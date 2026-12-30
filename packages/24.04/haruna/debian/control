@@ -1,0 +1,63 @@
+Source: haruna
+Section: video
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian KDE Extras Team <pkg-kde-extras@alioth-lists.debian.net>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               cmake (>= 3.16~),
+               extra-cmake-modules (>= 6.0.0~),
+               libavcodec-dev,
+               libavformat-dev,
+               libavutil-dev,
+               libkdsingleapplication-qt6-dev,
+               libkf6colorscheme-dev (>= 6.0.0~),
+               libkf6config-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6filemetadata-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6iconthemes-dev (>= 6.0.0~),
+               libkf6kio-dev (>= 6.0.0~),
+               libkf6windowsystem-dev (>= 6.0.0~),
+               libkirigami-dev (>= 6.0.0~),
+               libmpvqt-dev,
+               pkg-kde-tools (>= 0.18.10~),
+               pkgconf,
+               qml6-module-org-kde-config,
+               qml6-module-org-kde-kquickcontrols,
+               qml6-module-org-kde-kitemmodels,
+               qml6-module-qt-labs-platform,
+               qml6-module-qt5compat-graphicaleffects,
+               qml6-module-qtcore,
+               qml6-module-qtquick,
+               qml6-module-qtquick-controls,
+               qml6-module-qtquick-dialogs,
+               qml6-module-qtquick-layouts,
+               qml6-module-qtquick-shapes,
+               qml6-module-qtquick-window,
+               qt6-5compat-dev (>= 6.6.0~),
+               qt6-base-dev (>= 6.6.0~),
+               qt6-declarative-dev (>= 6.6.0~),
+               qt6-declarative-private-dev,
+Standards-Version: 4.7.3
+Homepage: https://haruna.kde.org/
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/haruna
+Vcs-Browser: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/haruna
+
+Package: haruna
+Architecture: any
+Depends: ${misc:Depends}, ${qml6:Depends}, ${shlibs:Depends},
+Recommends: yt-dlp,
+Description: Video player built with Qt/QML on top of libmpv
+ Haruna is an open source video player built with Qt/QML on top of
+ libmpv.
+ .
+ Compared with other video player frontends, it provides some special
+ features, such as:
+   * play online videos, through youtube-dl
+   * toggle playlist with mouse-over, playlist overlays the video
+   * auto skip chapter containing certain words
+   * configurable shortcuts and mouse buttons
+   * quick jump to next chapter by middle click on progress bar

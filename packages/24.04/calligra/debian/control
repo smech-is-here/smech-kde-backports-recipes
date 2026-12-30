@@ -1,0 +1,267 @@
+Source: calligra
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Pino Toscano <pino@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-exec,
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libboost-dev,
+               libeigen3-dev,
+               libetonyek-dev,
+               libfontconfig-dev,
+               libfreetype-dev,
+               libgsl-dev,
+               libkchart-dev (>= 3.0.0~),
+               libkf6archive-dev (>= 6.0.0~),
+               libkf6completion-dev (>= 6.0.0~),
+               libkf6config-dev (>= 6.0.0~),
+               libkf6configwidgets-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6dbusaddons-dev (>= 6.0.0~),
+               libkf6doctools-dev (>= 6.0.0~),
+               libkf6guiaddons-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6iconthemes-dev (>= 6.0.0~),
+               libkf6itemviews-dev (>= 6.0.0~),
+               libkf6jobwidgets-dev (>= 6.0.0~),
+               libkf6kcmutils-dev (>= 6.0.0~),
+               libkf6kio-dev (>= 6.0.0~),
+               libkf6notifications-dev (>= 6.0.0~),
+               libkf6notifyconfig-dev (>= 6.0.0~),
+               libkf6sonnet-dev (>= 6.0.0~),
+               libkf6textwidgets-dev (>= 6.0.0~),
+               libkf6widgetsaddons-dev (>= 6.0.0~),
+               libkf6windowsystem-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               liblcms2-dev (>= 2.4),
+               libodfgen-dev,
+               libopenexr-dev,
+               libphonon4qt6-dev,
+               libphonon4qt6experimental-dev,
+               libpoppler-private-dev (>= 22.02.0~),
+               libpoppler-qt6-dev (>= 22.02.0~) [!i386],
+               libqca-qt6-dev (>= 2.1.0~),
+               librevenge-dev,
+               libssl-dev,
+               libvisio-dev (>= 0.1),
+               libwpd-dev (>= 0.10),
+               libwpg-dev (>= 0.3),
+               libwps-dev (>= 0.4),
+               okular-dev (>= 4:25.12.3~),
+               pkg-kde-tools (>= 0.15.16),
+               pkgconf,
+               pstoedit,
+               qt6-base-dev (>= 6.5.0~),
+               qt6-declarative-dev (>= 6.5.0~),
+               qtkeychain-qt6-dev,
+               shared-mime-info,
+               vc-dev (>= 1.1.0~) [any-amd64 any-i386 arm64 armel armhf],
+               zlib1g-dev,
+Standards-Version: 4.7.2
+Homepage: https://www.calligra.org/
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/calligra
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/calligra
+Rules-Requires-Root: no
+
+Package: calligra
+Architecture: any
+Depends: calligrasheets (= ${binary:Version}),
+         calligrastage (= ${binary:Version}),
+         calligrawords (= ${binary:Version}),
+         karbon (= ${binary:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Breaks: calligra-libs (<< 1:24.12.2+dfsg-2~),
+Replaces: calligra-libs (<< 1:24.12.2+dfsg-2~),
+Description: extensive productivity and creative suite
+ Calligra Suite is a set of applications written to help you to accomplish
+ your work. It includes office applications such as a word processor,
+ a spreadsheet, a presentation program, a database application, etc., and
+ raster and vector graphics tools.
+ .
+ This metapackage provides all the components of the Calligra Suite.
+
+Package: karbon
+Architecture: any
+Section: graphics
+Depends: ${misc:Depends},
+         ${shlibs:Depends}
+Recommends: pstoedit
+Homepage: https://www.calligra.org/karbon/
+Description: vector graphics application for the Calligra Suite
+ Karbon is a vector drawing application with an user interface that is easy to
+ use, highly customizable and extensible. That makes Karbon a great application
+ for users starting to explore the world of vector graphics as well as for
+ artists wanting to create breathtaking vector art. Features include:
+ .
+  * Loading support for ODG, SVG, WMF, WPG, EPS/PS
+  * Writing support for ODG, SVG, WMF, PNG, PDF
+  * Customizable user interface with freely placeable toolbars and dockers
+  * Layer docker for easy handling of complex documents including preview
+    thumbnails, support for grouping shapes via drag and drop,
+    controlling visibility of shapes or locking
+  * Advanced path editing tool with great on-canvas editing capabilities
+  * Various drawing tools for creating path shapes including a draw path
+    tool and a pencil tool, as well as a calligraphy drawing tool
+  * Gradient and pattern tools for easy on-canvas editing of gradient and
+    pattern styles
+  * Top notch snapping facilities for guided drawing and editing (e.g.
+    snapping to grid, guide lines, path nodes, bounding boxes, orthogonal
+    positions, intersections of path shapes or extensions of lines and
+    paths)
+  * Many predefined basic shapes included, such as circle/ellipse, star or
+    rectangle
+  * Artistic text shape with support for following path outlines
+    (i.e. text on path)
+  * Complex path operations and effects like Boolean set operations,
+    path flattening, rounding and refining as well as whirl/pinch effects
+  * Extensible by writing plugins for new tools, shapes and dockers
+ .
+ This package is part of the Calligra Suite.
+
+Package: calligrasheets
+Architecture: any
+Section: math
+Depends: calligrasheets-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends}
+Suggests: khelpcenter,
+Homepage: https://www.calligra.org/sheets/
+Description: spreadsheet for the Calligra Suite
+ Tables is a powerful spreadsheet application.  It is scriptable and
+ provides both table-oriented sheets and support for complex mathematical
+ formulae and statistics. It is the successor of KSpread.
+ .
+ This package is part of the Calligra Suite.
+
+Package: calligrasheets-data
+Architecture: all
+Section: math
+Depends: ${misc:Depends}
+Homepage: https://www.calligra.org/sheets/
+Description: data files for Sheets spreadsheet
+ This package contains architecture-independent data files for Sheets,
+ the spreadsheet shipped with the Calligra Suite.
+ .
+ See the calligrasheets package for further information.
+ .
+ This package is part of the Calligra Suite.
+
+Package: calligrawords
+Architecture: any
+Section: text
+Depends: calligrawords-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends}
+Homepage: https://www.calligra.org/words/
+Description: word processor for the Calligra Suite
+ Words is a FrameMaker-like word processing and desktop publishing
+ application. It is capable of creating polished and professional
+ looking documents. It can be used for desktop publishing, but also for
+ "normal" word processing, like writing letters, reports and so on.
+ .
+ This package is part of the Calligra Suite.
+
+Package: calligrawords-data
+Architecture: all
+Section: text
+Depends: ${misc:Depends}
+Homepage: https://www.calligra.org/words/
+Description: data files for Words word processor
+ This package contains architecture-independent data files for Words,
+ the word processor shipped with the Calligra Suite.
+ .
+ See the calligrawords package for further information.
+ .
+ This package is part of the Calligra Suite.
+
+Package: calligrastage
+Architecture: any
+Depends: calligrastage-data (>=${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends}
+Suggests: khelpcenter
+Homepage: https://www.calligra.org/stage/
+Description: presentation program for the Calligra Suite
+ Stage is an easy to use yet still flexible presentation application. You can
+ easily create presentations containing a rich variety of elements, from
+ graphics to text, from charts to images. Stage is extensible through a
+ plugin system, so it is easy to add new effects, new content elements or even
+ new ways of managing your presentation.
+ .
+ Stage natively uses the OpenDocument file format standard, for easy
+ interchange with all ODF supporting applications, which includes Microsoft
+ Office. Examples of its easy-to-use features are support for layouts, a
+ special slide overview view during presentations for the presenter, support
+ for many different master sliders in one presentation, cool transitions and
+ a useful notes feature.
+ .
+ This package is part of the Calligra Suite.
+
+Package: calligrastage-data
+Architecture: all
+Depends: ${misc:Depends}
+Homepage: https://www.calligra.org/stage/
+Description: data files for Calligra Stage
+ This package contains architecture-independent data files for Stage,
+ the presentation program shipped with the Calligra Suite.
+ .
+ See the calligrastage package for further information.
+ .
+ This package is part of the Calligra Suite.
+
+Package: calligra-libs
+Section: libs
+Architecture: any
+Depends: calligra-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends}
+Recommends: fonts-lyx, libqca-qt6-plugins
+Suggests: texlive, wordnet
+Description: common libraries and binaries for the Calligra Suite
+ This package provides the libraries and binaries that are shared amongst
+ the various components of Calligra.
+ .
+ This package is part of the Calligra Suite.
+
+Package: calligra-data
+Section: libs
+Architecture: all
+Depends: ${misc:Depends}
+Suggests: khelpcenter
+Description: common shared data for the Calligra Suite
+ This package provides the architecture-independent data that is shared
+ amongst the various components of Calligra.
+ .
+ This package is part of the Calligra Suite.
+
+Package: okular-backend-odp
+Architecture: any
+Section: graphics
+Depends: ${misc:Depends},
+         ${shlibs:Depends}
+Recommends: okular
+Enhances: okular
+Description: Okular backend for ODP documents
+ This package provides a backend for Okular to view OpenDocument Presentation
+ (ODP) documents, but also PowerPoint and PPTX documents.
+ .
+ This package is part of the Calligra Suite.
+
+Package: okular-backend-odt
+Architecture: any
+Section: graphics
+Depends: ${misc:Depends},
+         ${shlibs:Depends}
+Recommends: okular
+Enhances: okular
+Description: Okular backend for ODT documents
+ This package provides a backend for Okular to view OpenDocument Text
+ (ODT) documents, but also DOC, DOCX, RTF and WPD documents.
+ .
+ This package is part of the Calligra Suite.

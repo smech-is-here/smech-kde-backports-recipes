@@ -1,0 +1,251 @@
+ktrip (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:19 +0000
+
+ktrip (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:48:43 +0000
+
+ktrip (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:42:57 +0000
+
+ktrip (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Bump Gear build deps to current version.
+    - Disable build time tests.
+    - Add debian/.gitattributes for changelog merge driver.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 17 Jan 2026 11:23:40 +0000
+
+ktrip (25.12.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Drop Rules-Requires-Root: no, not needed anymore since trixie.
+  * Setup xvfb now required for running tests.
+  * Refresh copyright information.
+  * Switch to debian/watch format version 5.
+  * Add/update Heiko Becker’s key in upstream keyring.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 15 Jan 2026 23:14:05 +0100
+
+ktrip (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:14:25 +0000
+
+ktrip (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:32:32 +0000
+
+ktrip (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:13:29 +0000
+
+ktrip (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 08:01:14 +0000
+
+ktrip (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:27:50 +0000
+
+ktrip (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:54:01 +0100
+
+ktrip (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:12:06 +0100
+
+ktrip (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:57:57 +0100
+
+ktrip (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:56:55 +0100
+
+ktrip (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+  * Disable tests at build time.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:44:11 +0100
+
+ktrip (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:52:51 +0100
+
+ktrip (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:56:59 +0100
+
+ktrip (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:15:08 +0100
+
+ktrip (25.04.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.2, no change required.
+  * Update project homepage.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 22:28:55 +0200
+
+ktrip (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:59:33 +0100
+
+ktrip (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 15 Mar 2025 14:15:31 -0500
+
+ktrip (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 23 Feb 2025 22:57:58 +0000
+
+ktrip (24.12.0-2) unstable; urgency=medium
+
+  * Release to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 19 Dec 2024 00:13:41 +0100
+
+ktrip (24.12.0-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+  * Temporarily add qt6-declarative-private-dev to workaround #1087385.
+  * dev packages install qml modules, no need to name them in B-D
+    anymore.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 19 Dec 2024 00:13:00 +0100
+
+ktrip (24.08.2-3) experimental; urgency=medium
+
+  * Add qmldeps.overrides for included qml modules in binary.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 14 Oct 2024 00:30:41 +0200
+
+ktrip (24.08.2-2) experimental; urgency=medium
+
+  * tight libkpublictransport-dev dependency for experimental build.
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 13 Oct 2024 22:25:46 +0200
+
+ktrip (24.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (24.08.2).
+  * Switch to dh_qmldeps.
+  * Remove QML dependencies that are shipped via dev packages.
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 13 Oct 2024 00:18:57 +0200
+
+ktrip (24.08.1-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.7.0 (No changes needed).
+  * d/watch: ktrip is now part of KDE Gear.
+  * New upstream release (24.08.1).
+  * Update build-deps and deps with the info from cmake.
+  * switch to Qt6 build.
+  * update copyright.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 04 Oct 2024 00:16:26 +0200
+
+ktrip (23.01.0-1) unstable; urgency=medium
+
+  * New upstream release
+  * Added new upstream signing key
+  * Bump Standards-Version to 4.6.2 (no changes needed)
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Sun, 05 Feb 2023 14:30:22 +0100
+
+ktrip (22.11-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update the build dependencies according to the upstream build system:
+    - explicitly add gettext
+    - remove unused: libkf5contacts-dev, libqt5svg5-dev, libssl-dev,
+      qml-module-org-kde-kirigami-addons-datetime, and
+      qml-module-org-kde-kitemmodels
+
+ -- Pino Toscano <pino@debian.org>  Fri, 16 Dec 2022 22:53:51 +0100
+
+ktrip (22.09-2) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Fix Maintainer to be the canonical one.
+  * Add myself to Uploaders.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 15 Nov 2022 22:47:32 +0100
+
+ktrip (22.09-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (22.09).
+  * Update build-deps and deps with the info from cmake.
+  * update copyright for 22.09.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 22 Oct 2022 03:05:22 +0200
+
+ktrip (22.06-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Matthias Geiger ]
+  * Initial release (Closes: #1012085)
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 29 Jun 2022 18:42:29 +0200

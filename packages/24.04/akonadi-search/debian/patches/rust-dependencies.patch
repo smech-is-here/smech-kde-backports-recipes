@@ -1,0 +1,18 @@
+Description: Adjust Rust-dependencies
+ We want to use the Rust crates available in Debian when we build
+ the package. However, the version of those crates do not match the
+ versions specified by upstream in Cargo.toml.
+ This patch adjust those dependencies to the versions available in
+ Debian.
+Author: Patrick Franz <deltaone@debian.org>
+Forwarded: not-needed
+Last-Update: 2025-02-24
+
+--- a/agent/rs/htmlparser/Cargo.toml
++++ b/agent/rs/htmlparser/Cargo.toml
+@@ -12,4 +12,4 @@
+ 
+ [dependencies]
+ cxx = "1.0.106"
+-html2text = "0.6"
++html2text = "0.12"

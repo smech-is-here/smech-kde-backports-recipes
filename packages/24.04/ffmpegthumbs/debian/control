@@ -1,0 +1,35 @@
+Source: ffmpegthumbs
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Pino Toscano <pino@debian.org>,
+           Scarlett Moore <sgmoore@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.0.0~),
+               libavcodec-dev,
+               libavfilter-dev,
+               libavformat-dev,
+               libavutil-dev,
+               libkf6config-dev (>= 6.0.0~),
+               libkf6kio-dev (>= 6.0.0~),
+               libswscale-dev,
+               pkgconf,
+               qt6-base-dev (>= 6.5.0+dfsg~),
+Standards-Version: 4.7.2
+Homepage: https://apps.kde.org/ffmpegthumbs/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/ffmpegthumbs
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/ffmpegthumbs
+
+Package: ffmpegthumbs
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: video thumbnail generator using ffmpeg
+ FFMpegThumbs is a video thumbnail generator for KDE file managers
+ like Dolphin and Konqueror.  It enables them to show preview images
+ of video files using FFMpeg.
+ .
+ This package is part of the KDE multimedia module.

@@ -1,0 +1,7 @@
+Source: kdiagram
+Version: 3.0.1-4ubuntu2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kdiagram/3.0.1-4ubuntu2~bpo24.04.1/kdiagram_3.0.1-4ubuntu2~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kdiagram/3.0.1-4ubuntu2~bpo24.04.1/kdiagram_3.0.1-4ubuntu2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kdiagram/3.0.1-4ubuntu2~bpo24.04.1/kdiagram_3.0.1.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kdiagram/3.0.1-4ubuntu2~bpo24.04.1/kdiagram_3.0.1.orig.tar.xz.asc

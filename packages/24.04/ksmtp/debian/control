@@ -1,0 +1,58 @@
+Source: ksmtp
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               libkf6coreaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libsasl2-dev,
+               qt6-base-dev (>= 6.7.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/ksmtp
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/ksmtp
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/ksmtp
+Rules-Requires-Root: no
+
+Package: libksmtp-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: library for handling SMTP data - arch independent files
+ This library provides an API for handling data received from IMAP services.
+ IMAP (Internet Message Access Protocol) is one of the two most prevalent
+ Internet standard protocols for e-mail retrieval.
+ .
+ This package contains the arch independent data for KPimSMTP.
+
+Package: libksmtp-dev
+Section: libdevel
+Architecture: any
+Depends: libkf6coreaddons-dev (>= 6.6.0~),
+         libkpim6smtp6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.7.0~),
+         ${misc:Depends},
+Multi-Arch: same
+Description: library for handling SMTP data - devel files
+ This library provides an API for handling SMTP services.
+ SMTP (Simple Mail Transfer Protocol) is the most prevalent
+ Internet standard protocols for e-mail transmission.
+ .
+ This package contains the development files.
+
+Package: libkpim6smtp6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libksmtp-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library for handling SMTP data
+ This library provides an API for handling SMTP services.
+ SMTP (Simple Mail Transfer Protocol) is the most prevalent
+ Internet standard protocols for e-mail transmission.

@@ -1,0 +1,7 @@
+Version: 5
+
+Source: https://download.qt.io/archive/qt/([\d\.]*)/([\d\.]*)/submodules/
+Matching-Pattern: qtwebengine-everywhere-src-(.*)\.tar\.xz
+Dversionmangle: auto
+Repacksuffix: +dfsg
+Uversionmangle: s/-/~/

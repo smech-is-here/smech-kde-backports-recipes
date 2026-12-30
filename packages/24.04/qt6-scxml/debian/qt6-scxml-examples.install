@@ -1,0 +1,14 @@
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/calculator/calculatorscxml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/ftpclient/ftpclient
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/invoke/invoke
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/mediaplayer/mediaplayerscxml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/sudoku/sudoku
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/trafficlight-qml-dynamic/trafficlight-qml-dynamic
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/trafficlight-qml-simple/trafficlight-qml-simple
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/trafficlight-qml-static/trafficlight-qml-static
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/trafficlight-widgets-dynamic/trafficlight-widgets-dynamic
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/scxml/trafficlight-widgets-static/trafficlight-widgets-static
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/statemachine/moveblocks/moveblocks
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/statemachine/pingpong/pingpong
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/statemachine/rogue/rogue
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/statemachine/trafficlight/trafficlight

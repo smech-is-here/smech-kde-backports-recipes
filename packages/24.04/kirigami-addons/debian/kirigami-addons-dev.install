@@ -1,0 +1,5 @@
+usr/lib/*/cmake/KF6KirigamiAddons/
+usr/include/KirigamiAddonsStatefulApp/
+usr/lib/*/libKirigamiAddonsStatefulApp.so
+usr/lib/*/libKirigamiApp.so
+usr/include/KirigamiAddons/App/*

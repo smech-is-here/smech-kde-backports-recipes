@@ -1,0 +1,36 @@
+opentimelineio (0.18.1-1fakesync1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:44:42 +0200
+
+opentimelineio (0.18.1-1fakesync1) resolute; urgency=medium
+
+  * Fake sync due to mismatching orig tarball.
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Thu, 27 Nov 2025 12:25:49 -0500
+
+opentimelineio (0.18.1-1) unstable; urgency=medium
+
+  * New upstream release.
+    - Refresh patch 02-cmake-fixes.
+  * Add missing files.
+  * Adjust lintian overrides.
+
+ -- Patrick Matthäi <pmatthaei@debian.org>  Thu, 27 Nov 2025 10:36:59 +0100
+
+opentimelineio (0.17.0-2) unstable; urgency=medium
+
+  * Remove useless space from long description.
+  * Remove GPL-2 from debian/copyright.
+  * Remove currently not used Python stuff.
+
+ -- Patrick Matthäi <pmatthaei@debian.org>  Mon, 03 Nov 2025 18:09:09 +0100
+
+opentimelineio (0.17.0-1) unstable; urgency=medium
+
+  * Initial release.
+    Closes: #1114957
+
+ -- Patrick Matthäi <pmatthaei@debian.org>  Tue, 21 Oct 2025 09:47:22 +0200

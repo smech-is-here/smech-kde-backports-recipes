@@ -1,0 +1,6 @@
+Source: snapd-glib
+Version: 1.72-0ubuntu3~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/snapd-glib/1.72-0ubuntu3~bpo24.04.1/snapd-glib_1.72-0ubuntu3~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/snapd-glib/1.72-0ubuntu3~bpo24.04.1/snapd-glib_1.72-0ubuntu3~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/snapd-glib/1.72-0ubuntu3~bpo24.04.1/snapd-glib_1.72.orig.tar.gz

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<descriptor>
+
+<version>
+    14.12.50
+</version>
+
+<headers>
+    /usr/include/KompareDiff2
+</headers>
+
+<libs>
+    /usr/lib/@@DEB_HOST_MULTIARCH@@/libkomparediff2.so
+</libs>
+
+<gcc_options>
+    -fPIC
+    -std=c++17
+</gcc_options>
+
+</descriptor>

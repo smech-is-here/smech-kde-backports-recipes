@@ -1,0 +1,265 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: akonadi-calendar
+Source: https://invent.kde.org/pim/akonadi-calendar
+Upstream-Contact: kde-devel@kde.org
+
+Files: *
+Copyright: 2009, Allen Winter <winter@kde.org>
+           1998, Barry D Benowitz <b.benowitz@telesciences.com>
+           2010, Bertjan Broeksema <broeksema@kde.org>
+           2008, Bruno Virlet <bvirlet@kdemail.net>
+           2010, Casey Link <unnamedrambler@gmail.com>
+           2009, Constantin Berzan <exit3219@gmail.com>
+           2001-2004, Cornelius Schumacher <schumacher@kde.org>
+           2023, Daniel Vrátil <dvratil@kde.org>
+           2011, Grégory Oestreicher <greg@kamago.net>
+           2002-2011, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.com>
+           2015-2024, Laurent Montel <montel@kde.org>
+           2004, Reinhold Kainhofer <reinhold@kainhofer.com>
+           2014, Sandro Knauß <knauss@kolabsys.com>
+           2010-2013, Sérgio Martins <iamsergio@gmail.com>
+           2011, Sérgio Martins <sergio.martins@kdab.com>
+           2009-2010, Tobias Koenig <tokoe@kde.org>
+           2007-2022, Volker Krause <vkrause@kde.org>
+License: LGPL-2+
+
+Files: reminder-daemon/kalendaracmain.cpp
+       reminder-daemon/kalendaralarmclient.cpp
+       reminder-daemon/kalendaralarmclient.h
+       reminder-daemon/org.kde.calendar.Calendar.xml
+       src/kcolumnfilterproxymodel.cpp
+       src/kcolumnfilterproxymodel_p.h
+Copyright: 2021, Claudio Cambra <claudio.cambra@gmail.com>
+           2010, Klarälvdalens Datakonsult AB
+           2021, Volker Krause <vkrause@kde.org>
+License: LGPL-2.1+
+
+Files: po/ca/*
+       po/ca@valencia/*
+       po/uk/*
+Copyright: 2014-2017, This_file_is_part_of_KDE
+License: LGPL-2.1+3+KDEeV
+
+Files: reminder-daemon/tests/notification_gui.cpp
+       reminder-daemon/tests/notificationobject.cpp
+       reminder-daemon/tests/notificationobject.h
+Copyright: 2023-2024, Laurent Montel <montel.org>
+License: GPL-2+
+
+Files: reminder-daemon/suspenddialog.cpp
+       reminder-daemon/suspenddialog.h
+       src/incidencetreemodel.cpp
+       src/incidencetreemodel.h
+       src/incidencetreemodel_p.h
+       src/searchcollectionhelper.cpp
+       src/searchcollectionhelper.h
+       src/todomodel.cpp
+       src/todomodel.h
+Copyright: 2008-2020, Allen Winter <winter@kde.org>
+           2000-2003, Cornelius Schumacher <schumacher@kde.org>
+           2024, David Faure <faure@kde.org>
+           2009-2010, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.net>
+           2015, Sandro Knauß <knauss@kolabsys.com>
+           2012, Sérgio Martins <iamsergio@gmail.com>
+           2008, Thomas Thrainer <tom_t@gmx.at>
+License: GPL-2+_WITH_Qt-Commercial-exception-1.0
+
+Files: reminder-daemon/alarmnotification.cpp
+       reminder-daemon/alarmnotification.h
+Copyright: 2019 Dimitris Kardarakos <dimkard@posteo.net>
+License: GPL-3+
+
+Files: calendar-plugin/CMakeLists.txt
+       reminder-daemon/CMakeLists.txt
+       reminder-daemon/tests/CMakeLists.txt
+Copyright: 2021, Claudio Cambra <claudio.cambra@gmail.com>
+           2023-2024, Laurent Montel <montel.org>
+           2022, Volker Krause <vkrause@kde.org>
+License: BSD-2-clause
+
+Files: .git-blame-ignore-revs
+       .gitignore
+       .gitlab-ci.yml
+       .kde-ci.yml
+       metainfo.yaml
+       README.md
+       reminder-daemon/kalendarac.notifyrc
+       reminder-daemon/Messages.sh
+       reminder-daemon/org.kde.kalendarac.desktop
+       reminder-daemon/org.kde.kalendarac.service.in
+       sanitizers.supp
+       src/Messages.sh
+Copyright: 2021, Claudio Cambra <claudio.cambra@gmail.com>
+           2016, Daniel Vrátil <dvratil@kde.org>
+           2020-2024, Laurent Montel <montel@kde.org>
+           None
+           2020, Tobias Fella <fella@posteo.de>
+License: CC0-1.0
+
+Files: autotests/CMakeLists.txt
+       CMakeLists.txt
+       cmake/modules/kdepim_add_gpg_crypto_test.cmake
+       cmake/modules/kdepim_generate_crypto_test_wrapper.cmake
+       CMakePresets.json
+       KPimAkonadiCalendarConfig.cmake.in
+       serializers/CMakeLists.txt
+       src/CMakeLists.txt
+Copyright: 2006, Alexander Neundorf <neundorf@kde.org>
+           2021-2024, Laurent Montel <montel@kde.org>
+           none
+           2013, Sandro Knauß <mail@sandroknauss.de>
+License: BSD-3-clause
+
+Files: debian/*
+Copyright: 2015 Harald Sitter <sitter@kde.org>
+           2022-2024 Patrick Franz <deltaone@debian.org>
+License: LGPL-2+
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ You should have received a copy of the GNU Library General Public License
+ along with this library; see the file COPYING.LIB.  If not, write to
+ the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ Boston, MA 02110-1301, USA.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in "/usr/share/common-licenses/LGPL-2".
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ The complete text of the GNU Lesser General Public License version 2.1
+ can be found in `/usr/share/common-licenses/LGPL-2.1'.
+
+License: LGPL-2.1+3+KDEeV
+ This file is distributed under the license LGPL version 2.1 or
+ version 3 or later versions approved by the membership of KDE e.V.
+ .
+ The complete text of the GNU Lesser General Public License version 2.1 can be
+ found in `/usr/share/common-licenses/LGPL-2.1', likewise, the complete text
+ of the GNU Lesser General Public License version 3 can be found in
+ `/usr/share/common-licenses/LGPL-3'.
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the full text of the GNU General Public License
+ version 3 can be found in /usr/share/common-licenses/GPL-3.
+
+License: BSD-2-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY APPLE, INC. ``AS IS'' AND ANY
+ EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+ PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL APPLE, INC. OR
+ CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+ EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+ PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+ OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-3-clause
+ You may use this file under the terms of the BSD license as follows:
+ .
+ "Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+   * Redistributions of source code must retain the above copyright
+     notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in
+     the documentation and/or other materials provided with the
+     distribution.
+   * Neither the name of The Qt Company Ltd nor the names of its
+     contributors may be used to endorse or promote products derived
+     from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+
+License: GPL-2+
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+_WITH_Qt-Commercial-exception-1.0
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2'.
+ .
+ As a special exception, the copyright holder(s) give permission to link
+ this program with the Qt Library (commercial or non-commercial edition),
+ and distribute the resulting executable, without including the source
+ code for the Qt library in the source distribution.
+
+License: CC0-1.0
+ CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL
+ SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT
+ RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS.
+ CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR
+ THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR
+ DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+ PROVIDED HEREUNDER.
+ .
+ Statement of Purpose
+ .
+ The laws of most jurisdictions throughout the world automatically confer
+ exclusive Copyright and Related Rights (defined below) upon the creator and
+ subsequent owner(s) (each and all, an "owner") of an original work of
+ authorship and/or a database (each, a "Work").
+ .
+ On Debian systems, the complete text of the Creative Commons Zero v1.0 Universal
+ license can be found in "/usr/share/common-licenses/CC0-1.0".

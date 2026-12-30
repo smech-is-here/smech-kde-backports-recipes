@@ -1,0 +1,6 @@
+# private library
+okular-backend-odt: package-name-doesnt-match-sonames libkookularGenerator-odt*
+# private library
+okular-backend-odt: no-symbols-control-file
+# okular is recommended already
+okular-backend-odt: desktop-command-not-in-package okular [usr/share/applications/okularApplication_*_calligra.desktop]

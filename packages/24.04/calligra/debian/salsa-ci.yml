@@ -1,0 +1,17 @@
+include:
+  - https://salsa.debian.org/salsa-ci-team/pipeline/raw/master/salsa-ci.yml
+  - https://salsa.debian.org/salsa-ci-team/pipeline/raw/master/pipeline-jobs.yml
+variables:
+  SALSA_CI_DISABLE_MISSING_BREAKS: 'no'
+  SALSA_CI_DISABLE_RC_BUGS: 'no'
+  # not working with terse output
+  SALSA_CI_DISABLE_BLHC: 1
+  # takes too long in CI
+  SALSA_CI_DISABLE_REPROTEST: 1
+  # cross-build never working:
+  # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=918864
+  SALSA_CI_DISABLE_CROSSBUILD_ARM64: 1
+  # disable the verbose output so that the whole build log is available
+  DEB_BUILD_OPTIONS: 'terse'
+  # poppler-qt6 is not available on i386 (sigh)
+  SALSA_CI_DISABLE_BUILD_PACKAGE_I386: 1

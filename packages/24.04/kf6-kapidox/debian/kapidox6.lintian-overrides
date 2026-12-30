@@ -1,0 +1,11 @@
+# The base.html is a template to generate web site. We cannot be
+# sure that the generated html documentation is shown/served on
+# a Debian system, so it is up to those using kapidox to replace
+# the links when actually installed.
+kapidox6: privacy-breach-uses-embedded-file You may use the libjs-bootstrap package. (https://cdn.kde.org/aether-devel/bootstrap.js) [usr/lib/python3/dist-packages/kapidox/data/templates/base.html]
+kapidox6: privacy-breach-generic [<link href="https://cdn.kde.org/aether-devel/aether-docsy.css" rel="stylesheet">] (https://cdn.kde.org/aether-devel/aether-docsy.css) [usr/lib/python3/dist-packages/kapidox/data/templates/base.html]
+kapidox6: privacy-breach-generic [<link href="https://cdn.kde.org/breeze-icons/icons.css" rel="stylesheet">] (https://cdn.kde.org/breeze-icons/icons.css) [usr/lib/python3/dist-packages/kapidox/data/templates/base.html]
+kapidox6: privacy-breach-generic [<link rel="meta" href="https://www.kde.org/labels.rdf" type="application/rdf+xml" title="icra labels" />] (https://www.kde.org/labels.rdf) [usr/lib/python3/dist-packages/kapidox/data/templates/base.html]
+
+kapidox6: no-manual-page [usr/bin/depdiagram_generate_all]
+kapidox6: no-manual-page [usr/bin/kapidox-*]

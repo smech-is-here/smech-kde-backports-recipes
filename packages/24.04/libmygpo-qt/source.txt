@@ -1,0 +1,6 @@
+Source: libmygpo-qt
+Version: 1.2.0-4~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libmygpo-qt/1.2.0-4~bpo24.04.1/libmygpo-qt_1.2.0-4~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libmygpo-qt/1.2.0-4~bpo24.04.1/libmygpo-qt_1.2.0-4~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libmygpo-qt/1.2.0-4~bpo24.04.1/libmygpo-qt_1.2.0.orig.tar.gz

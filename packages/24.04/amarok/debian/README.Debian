@@ -1,0 +1,7 @@
+General notes
+-------------
+
+* If you want amarok to be able to play CDs, you need to install the
+  kio-audiocd package.
+* Amarok 2 stores local collection in the internal MySQL/MariaDB Embedded (MySQLe)
+  database by default. You may also use an external MySQL/MariaDB server.

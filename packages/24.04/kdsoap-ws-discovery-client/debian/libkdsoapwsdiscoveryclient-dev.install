@@ -1,0 +1,3 @@
+usr/include/KDSoapWSDiscoveryClient/
+usr/lib/*/cmake/KDSoapWSDiscoveryClient/
+usr/lib/*/libKDSoapWSDiscoveryClient.so

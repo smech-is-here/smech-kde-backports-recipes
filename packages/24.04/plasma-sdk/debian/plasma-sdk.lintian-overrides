@@ -1,0 +1,4 @@
+plasma-sdk: script-not-executable [usr/share/kpackage/genericqml/org.kde.plasma.themeexplorer/contents/code/openInEditor.sh]
+plasma-sdk: no-manual-page [usr/bin/iconexplorer]
+plasma-sdk: no-manual-page [usr/bin/lookandfeelexplorer]
+plasma-sdk: no-manual-page [usr/bin/plasmathemeexplorer]

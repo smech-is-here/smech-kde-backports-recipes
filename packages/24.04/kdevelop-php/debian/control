@@ -1,0 +1,48 @@
+Source: kdevelop-php
+Section: devel
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Pino Toscano <pino@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               kdevelop-dev (>= 4:25.12.3~),
+               kdevelop-pg-qt (>= 2.3~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6kcmutils-dev (>= 6.0.0~),
+               libkf6texteditor-dev (>= 6.0.0~),
+               libkf6threadweaver-dev (>= 6.0.0~),
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://www.kdevelop.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdev-php
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdev-php
+
+Package: kdevelop-php
+Architecture: amd64 amd64v3 arm64 armhf
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Recommends: kdevelop,
+Suggests: kdevelop-php-l10n,
+Enhances: kdevelop,
+Description: PHP plugin for KDevelop
+ KDevelop is an easy to use integrated development environment for KDE.
+ It supports a wide range of programming languages and features project
+ management, an advanced editor, a class browser and an integrated debugger.
+ .
+ This package contains the PHP language support plugin.
+
+Package: kdevelop-php-l10n
+Section: localization
+Architecture: all
+Depends: ${misc:Depends},
+Description: localization files for KDevelop PHP plugin
+ The KDevelop-PHP plugin is the language plugin for the PHP language
+ for the KDevelop integrated development environment for KDE.
+ .
+ This  package contains the localizations for the KDevelop PHP plugin.

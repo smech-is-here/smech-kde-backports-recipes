@@ -1,0 +1,7 @@
+Source: appstream
+Version: 1.1.2-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/appstream/1.1.2-1~bpo24.04.1/appstream_1.1.2-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/appstream/1.1.2-1~bpo24.04.1/appstream_1.1.2-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/appstream/1.1.2-1~bpo24.04.1/appstream_1.1.2.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/appstream/1.1.2-1~bpo24.04.1/appstream_1.1.2.orig.tar.xz.asc

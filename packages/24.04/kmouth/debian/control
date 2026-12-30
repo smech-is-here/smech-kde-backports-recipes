@@ -1,0 +1,41 @@
+Source: kmouth
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.3.0~),
+               gettext,
+               libkf6completion-dev (>= 6.3.0~),
+               libkf6config-dev (>= 6.3.0~),
+               libkf6configwidgets-dev (>= 6.3.0~),
+               libkf6coreaddons-dev (>= 6.3.0~),
+               libkf6crash-dev (>= 6.3.0~),
+               libkf6doctools-dev (>= 6.3.0~),
+               libkf6i18n-dev (>= 6.3.0~),
+               libkf6kio-dev (>= 6.3.0~),
+               libkf6widgetsaddons-dev (>= 6.3.0~),
+               libkf6xmlgui-dev (>= 6.3.0~),
+               qt6-base-dev (>= 6.6.0~),
+               qt6-speech-dev (>= 6.6.0~),
+Standards-Version: 4.7.0
+Homepage: https://apps.kde.org/en/kmouth
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kmouth
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kmouth
+Rules-Requires-Root: no
+
+Package: kmouth
+Architecture: any
+Section: utils
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: type-and-say frontend for speech synthesizers
+ KDE's type-and-say frontend for speech synthesizers.
+ .
+ It includes a history of spoken sentences from which the user can select
+ sentences to be re-spoken.
+ .
+ This package is part of the KDE accessibility module.

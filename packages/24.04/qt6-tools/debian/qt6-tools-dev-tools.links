@@ -1,0 +1,8 @@
+# qtdiag and qtdiag6 are identical files
+usr/lib/qt6/bin/qtdiag6 usr/lib/qt6/bin/qtdiag
+
+usr/lib/qt6/bin/pixeltool usr/bin/pixeltool6
+usr/lib/qt6/bin/qdistancefieldgenerator usr/bin/qdistancefieldgenerator6
+usr/lib/qt6/bin/qtplugininfo usr/bin/qtplugininfo6
+usr/lib/qt6/bin/qdbusviewer usr/bin/qdbusviewer6
+usr/lib/qt6/bin/qtdiag usr/bin/qtdiag6

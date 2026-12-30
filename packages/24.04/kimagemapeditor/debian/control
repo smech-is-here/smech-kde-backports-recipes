@@ -1,0 +1,43 @@
+Source: kimagemapeditor
+Section: web
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libkf6config-dev (>= 6.0.0~),
+               libkf6configwidgets-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6dbusaddons-dev (>= 6.0.0~),
+               libkf6doctools-dev (>= 6.0.0~),
+               libkf6guiaddons-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6parts-dev (>= 6.0.0~),
+               libkf6widgetsaddons-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               pkg-kde-tools (>= 0.12),
+               qt6-base-dev (>= 6.5.0~),
+               qt6-webengine-dev (>= 6.5.0~),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://apps.kde.org/en/kimagemapeditor
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kimagemapeditor
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kimagemapeditor
+
+Package: kimagemapeditor
+Architecture: amd64 amd64v3 arm64 armhf
+Section: editors
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: HTML image map editor
+ KImageMapEditor is a tool that allows you to edit image maps in HTML
+ files. As well as providing a standalone application, KImageMapEditor
+ makes itself available as a KPart for embedding into larger applications.
+ .
+ This package is part of KDE web development module.

@@ -1,0 +1,646 @@
+kdesdk-thumbnailers (4:25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:41 +0000
+
+kdesdk-thumbnailers (4:25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:49:45 +0000
+
+kdesdk-thumbnailers (4:25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:22:08 +0000
+
+kdesdk-thumbnailers (4:25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 21:54:07 +0000
+
+kdesdk-thumbnailers (4:25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:02:25 +0000
+
+kdesdk-thumbnailers (4:25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:19:50 +0000
+
+kdesdk-thumbnailers (4:25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:04:06 +0000
+
+kdesdk-thumbnailers (4:25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:51:56 +0000
+
+kdesdk-thumbnailers (4:25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:13:53 +0000
+
+kdesdk-thumbnailers (4:25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:44:22 +0100
+
+kdesdk-thumbnailers (4:25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:53:24 +0100
+
+kdesdk-thumbnailers (4:25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:23:34 +0100
+
+kdesdk-thumbnailers (4:25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:44:08 +0100
+
+kdesdk-thumbnailers (4:25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:09:37 +0100
+
+kdesdk-thumbnailers (4:25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:42:00 +0100
+
+kdesdk-thumbnailers (4:25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:43:47 +0100
+
+kdesdk-thumbnailers (4:25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:05:33 +0100
+
+kdesdk-thumbnailers (4:25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:48:13 +0100
+
+kdesdk-thumbnailers (4:24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:40:47 +0000
+
+kdesdk-thumbnailers (4:24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:15:22 +0000
+
+kdesdk-thumbnailers (4:24.12.1-1ubuntu1) plucky; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 23 Jan 2025 15:30:51 +0000
+
+kdesdk-thumbnailers (4:24.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (24.12.1).
+  * Build against Qt6, update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.0, no change required.
+  * Remove inactive uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 23 Jan 2025 15:07:51 +0100
+
+kdesdk-thumbnailers (4:22.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 11:57:50 +0100
+
+kdesdk-thumbnailers (4:22.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.1).
+  * Bump Standards-Version to 4.6.2, no change required.
+  * Add Albert Astals Cid’s master key to upstream signing keys.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 06 Jan 2023 23:05:37 +0100
+
+kdesdk-thumbnailers (4:22.12.0-2) unstable; urgency=medium
+
+  * Upload with a correctly released changelog.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 10 Dec 2022 16:04:38 +0100
+
+kdesdk-thumbnailers (4:22.12.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.08.3).
+  * Bump Standards-Version to 4.6.1, no change required.
+  * New upstream release (22.11.90).
+  * New upstream release (22.12.0).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 10 Dec 2022 00:12:55 +0100
+
+kdesdk-thumbnailers (4:21.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (21.12.3).
+  * Bump Standards-Version to 4.6.0, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 06 Mar 2022 22:47:25 +0100
+
+kdesdk-thumbnailers (4:21.08.0-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.0).
+
+ -- Norbert Preining <norbert@preining.info>  Mon, 16 Aug 2021 16:10:20 +0900
+
+kdesdk-thumbnailers (4:21.04.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.0).
+  * Borrow minimal upstream signing key from k3b.
+  * Drop Kubuntu from maintainer name.
+  * Added myself to the uploaders.
+
+ -- Norbert Preining <norbert@preining.info>  Wed, 28 Apr 2021 10:05:43 +0900
+
+kdesdk-thumbnailers (4:20.12.0-1) unstable; urgency=medium
+
+  * New upstream release (20.12.0).
+  * Refresh copyright information.
+  * Bump Standards-Version to 4.5.1, no change required.
+  * Refresh upstream metadata.
+  * Removed George Kiagiadakis, Maximiliano Curia, Modestas Vainius from
+    the uploaders, thanks for your work on the package!
+  * Added myself to the uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 02 Jan 2021 12:40:37 +0100
+
+kdesdk-thumbnailers (4:20.08.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Remove deprecated Name field from upstream metadata
+
+  [ Pino Toscano ]
+  * New upstream release.
+  * Add the configuration for the CI on salsa.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 22 Aug 2020 09:24:57 +0200
+
+kdesdk-thumbnailers (4:20.04.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release (20.04.2).
+  * Bump debhelper compatibility level to 13.
+  * Move upstream URLs from deprecated cgit to new invent.kde.org GitLab
+    platform.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 16 Jun 2020 12:25:24 +0200
+
+kdesdk-thumbnailers (4:19.12.2-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Switch debian/watch to new KDE release service URL.
+  * New upstream release (19.12.2).
+  * Update build dependencies according to upstream build system:
+    - cmake >= 3.5
+  * Drop kde-l10n and dbgsym migration rules, not needed anymore after 2
+    stable releases.
+  * Switch to debhelper-compat build dependency, bump compatibility level to
+    12.
+  * Move Vcs-* fields to Salsa.
+  * Borrow minimal upstream signing key from k3b.
+  * Switch from dhmk to dh --with kf5.
+  * Add hardening=+all build hardening flag.
+  * Refresh debian/copyright.
+  * Bump Standards-Version to 4.5.0:
+    - Add Rules-Requires-Root: no.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 25 Feb 2020 00:31:05 +0100
+
+kdesdk-thumbnailers (4:17.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+  [ Maximiliano Curia ]
+  * Bump kde-l10n breaks/replaces versions
+  * Update uploaders list as requested by MIA team (Closes: #879332)
+
+  [ Pino Toscano ]
+  * New upstream release.
+  * Simplify watch file, and switch it to https.
+  * Adjust l10npkgs_firstversion_ok to the version where kde-l10n will drop
+    translations.
+  * Bump Standards-Version to 4.1.1, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 20 Nov 2017 21:50:16 +0100
+
+kdesdk-thumbnailers (4:17.08.1-1) experimental; urgency=medium
+
+  * New upstream release (17.08.1)
+  * Bump Standards-Version to 4.1.0.
+  * Update upstream metadata
+  * Release to experimental
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 13 Sep 2017 15:44:11 +0200
+
+kdesdk-thumbnailers (4:17.08.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Tue, 05 Sep 2017 14:00:02 +0000
+
+kdesdk-thumbnailers (4:17.08.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 17 Aug 2017 09:34:26 +0000
+
+kdesdk-thumbnailers (4:17.04.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 12 Jul 2017 10:20:18 +0000
+
+kdesdk-thumbnailers (4:17.04.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 07 Jun 2017 12:21:30 +0000
+
+kdesdk-thumbnailers (4:17.04.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 11 May 2017 18:15:36 +0000
+
+kdesdk-thumbnailers (4:17.04.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 19 Apr 2017 13:03:50 +0000
+
+kdesdk-thumbnailers (4:16.12.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Mar 2017 13:48:16 +0000
+
+kdesdk-thumbnailers (4:16.12.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Feb 2017 16:58:36 +0000
+
+kdesdk-thumbnailers (4:16.12.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 11 Jan 2017 13:18:04 +0000
+
+kdesdk-thumbnailers (4:16.12.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 14 Dec 2016 16:26:44 +0000
+
+kdesdk-thumbnailers (4:16.08.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Mon, 21 Nov 2016 13:53:00 +0000
+
+kdesdk-thumbnailers (4:16.08.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Fri, 14 Oct 2016 13:39:49 +0000
+
+kdesdk-thumbnailers (4:16.08.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Fri, 16 Sep 2016 13:06:20 +0000
+
+kdesdk-thumbnailers (4:16.08.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Stop forcing the local installation to debian/tmp, letting the package
+    directory as install place.
+    - remove kdesdk-thumbnailers.install, no more used now
+  * Wrap too long changelog line in entry for version 4:15.12.0-2.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 27 Aug 2016 23:11:52 +0200
+
+kdesdk-thumbnailers (4:16.08.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 17 Aug 2016 11:48:21 +0000
+
+kdesdk-thumbnailers (4:16.04.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Tue, 12 Jul 2016 11:38:34 +0000
+
+kdesdk-thumbnailers (4:16.04.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Mon, 11 Jul 2016 15:03:55 +0000
+
+kdesdk-thumbnailers (4:15.12.0-2) unstable; urgency=medium
+
+  [ Automatic packaging ]
+  * Bump Standards-Version to 3.9.8
+
+  [ Maximiliano Curia ]
+  * Replace the "Historical name" ddeb-migration by its "Modern, clearer"
+    replacement dbgsym-migration.
+  * Add upstream metadata (DEP-12)
+  * debian/control: Update Vcs-Browser and Vcs-Git fields
+  * Update install files
+  * Use qt-kde-team 3 rules
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 25 May 2016 11:58:41 +0200
+
+kdesdk-thumbnailers (4:15.12.0-1) experimental; urgency=medium
+
+  * New upstream release (15.12.0).
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 01 Feb 2016 10:22:53 +0100
+
+kdesdk-thumbnailers (4:14.12.2-1) experimental; urgency=medium
+
+  * Prepare Debian release.
+  * Bump Standards-Version to 3.9.6, no changes needed.
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 18 Feb 2015 19:02:16 +0100
+
+kdesdk-thumbnailers (4:14.12.2-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Tue, 10 Feb 2015 08:16:55 -0800
+
+kdesdk-thumbnailers (4:14.12.0-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release
+  * Remove kdelibs5-dev depend version as there was not a new release.
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Mon, 15 Dec 2014 16:03:27 +0100
+
+kdesdk-thumbnailers (4:14.11.97-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release candidate
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Tue, 02 Dec 2014 18:39:39 -0800
+
+kdesdk-thumbnailers (4:14.11.95-0ubuntu1) vivid; urgency=medium
+
+  * Initial release for KDE applications 14.12 series
+   - Change maintainer to Debian/Kubuntu
+   - Fix Watch file applications locations
+   - Fix VCS for new kde-applications location
+   - Fix copyright file, std-shortanme.
+  * Debian merge, remaining changes:
+   - Keep dbg package
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Tue, 25 Nov 2014 02:36:30 +0000
+
+kdesdk-thumbnailers (4:4.14.2-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release
+  * Fix spaces in copyright shortname and use GPL-KDEeV for KDE clause.
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Fri, 10 Oct 2014 04:47:29 -0700
+
+kdesdk-thumbnailers (4:4.14.1-0ubuntu1) utopic; urgency=medium
+
+  * New upstream release
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Mon, 22 Sep 2014 17:07:54 +0200
+
+kdesdk-thumbnailers (4:4.14.0-0ubuntu1) utopic; urgency=medium
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 20 Aug 2014 12:50:11 +0200
+
+kdesdk-thumbnailers (4:4.13.97-0ubuntu1) utopic; urgency=medium
+
+  * New upstream beta release RC
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Fri, 01 Aug 2014 16:37:45 +0200
+
+kdesdk-thumbnailers (4:4.13.95-0ubuntu1) utopic; urgency=medium
+
+  * New upstream beta release
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Wed, 30 Jul 2014 18:08:27 +0200
+
+kdesdk-thumbnailers (4:4.13.90-0ubuntu1) utopic; urgency=medium
+
+  * New upstream beta release
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Thu, 24 Jul 2014 23:03:00 +0200
+
+kdesdk-thumbnailers (4:4.13.3-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 23 Jul 2014 10:38:00 +0200
+
+kdesdk-thumbnailers (4:4.13.2-0ubuntu1) utopic; urgency=medium
+
+  * new upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 18 Jun 2014 11:54:42 +0100
+
+kdesdk-thumbnailers (4:4.13.0-0ubuntu2) utopic; urgency=medium
+
+  * Merge with debian, remaining changes
+    - Keep debug package
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Wed, 11 Jun 2014 19:27:37 +0200
+
+kdesdk-thumbnailers (4:4.13.0-0ubuntu1) trusty; urgency=medium
+
+  * New upstream KDE Software Compilation release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 10 Apr 2014 21:58:14 +0100
+
+kdesdk-thumbnailers (4:4.12.97-0ubuntu1) trusty; urgency=medium
+
+  * New upstream release candidate
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Wed, 02 Apr 2014 11:22:45 +0200
+
+kdesdk-thumbnailers (4:4.12.95-0ubuntu1) trusty; urgency=medium
+
+  * New upstream beta release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Sun, 23 Mar 2014 12:24:15 +0100
+
+kdesdk-thumbnailers (4:4.12.90-0ubuntu1) trusty; urgency=medium
+
+  * New upstream beta release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 19 Mar 2014 10:52:33 +0000
+
+kdesdk-thumbnailers (4:4.12.4-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 28 Apr 2014 12:24:23 +0200
+
+kdesdk-thumbnailers (4:4.12.3-0ubuntu1) trusty; urgency=medium
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Tue, 04 Mar 2014 20:44:27 +0100
+
+kdesdk-thumbnailers (4:4.12.2-1) experimental; urgency=medium
+
+  * Bump Standards-Version to 3.9.5, no changes needed.
+  * New upstream release.
+  * Bump kde-sc-dev-latest build dependency.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 10 Feb 2014 11:31:52 +0100
+
+kdesdk-thumbnailers (4:4.12.2-0ubuntu1) trusty; urgency=medium
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Tue, 04 Feb 2014 23:54:34 +0000
+
+kdesdk-thumbnailers (4:4.12.1-0ubuntu1) trusty; urgency=low
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Thu, 16 Jan 2014 08:12:42 +0000
+
+kdesdk-thumbnailers (4:4.12.0-0ubuntu1) trusty; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 18 Dec 2013 16:53:51 +0000
+
+kdesdk-thumbnailers (4:4.11.97-0ubuntu1) trusty; urgency=low
+
+  * New upstream RC release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 29 Nov 2013 13:04:22 +0000
+
+kdesdk-thumbnailers (4:4.11.95-0ubuntu1) trusty; urgency=low
+
+  * New upstream beta release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Mon, 25 Nov 2013 18:00:15 +0100
+
+kdesdk-thumbnailers (4:4.11.80-0ubuntu1) trusty; urgency=low
+
+  * New upstream beta release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Sat, 23 Nov 2013 17:38:27 +0100
+
+kdesdk-thumbnailers (4:4.11.3-1) unstable; urgency=low
+
+  * New upstream release.
+  * Update build dependencies.
+
+ -- Maximiliano Curia <maxy@debian.org>  Sat, 09 Nov 2013 14:25:47 +0100
+
+kdesdk-thumbnailers (4:4.11.2-1) experimental; urgency=low
+
+  * First release of kdesdk after being split by upstream.
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 08 Oct 2013 10:58:36 +0200
+
+kdesdk-thumbnailers (4:4.11.2-0ubuntu1) saucy; urgency=low
+
+  * New upstream bugfix release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 30 Sep 2013 14:22:15 +0100
+
+kdesdk-thumbnailers (4:4.11.1-0ubuntu1) saucy; urgency=low
+
+  * New upstream bugfix release.
+
+ -- Howard Chan <smartboyhw@gmail.com>  Fri, 06 Sep 2013 22:21:05 +0100
+
+kdesdk-thumbnailers (4:4.11.0-0ubuntu1) saucy; urgency=low
+
+  [ Howard Chan ]
+  * New upstream release
+
+  [ Jonathan Riddell ]
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 14 Aug 2013 00:13:08 +0100
+
+kdesdk-thumbnailers (4:4.10.97-0ubuntu1) saucy; urgency=low
+
+  * New upstream RC 2 release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 26 Jul 2013 19:31:28 +0100
+
+kdesdk-thumbnailers (4:4.10.95-0ubuntu1) saucy; urgency=low
+
+  * New upstream RC release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Fri, 19 Jul 2013 12:32:20 +0000
+
+kdesdk-thumbnailers (4:4.10.90-0ubuntu1) saucy; urgency=low
+
+  [ Philip Muškovac ]
+  * kdesdk-thumbnailers breaks/replaces kdesdk-misc << 4:4.10.80
+
+  [ Michał Zając ]
+  * New upstream bet release
+
+ -- Michał Zając <quintasan@kubuntu.org>  Fri, 28 Jun 2013 18:11:49 +0100
+
+kdesdk-thumbnailers (4:4.10.80-0ubuntu1) saucy; urgency=low
+
+  * New upstream release
+  * Initial package, split from kdesdk-thumbnailers
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 21 Jun 2013 02:40:22 +0100

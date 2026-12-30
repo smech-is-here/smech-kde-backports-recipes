@@ -1,0 +1,66 @@
+rust-cxx-build (1.0.192-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:40:36 +0200
+
+rust-cxx-build (1.0.192-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxx-build 1.0.192 from crates.io using debcargo 2.7.11
+  * Drop relax-deps.patch, incorporated below
+  * Add revert-codespan-reporting-0.13.patch to retain 0.12 compatibility
+
+ -- Michał Sawicz <michal.sawicz@canonical.com>  Sun, 21 Dec 2025 18:59:58 +0100
+
+rust-cxx-build (1.0.141-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxx-build 1.0.141 from crates.io using debcargo 2.7.10
+  * Relax codespan-reporting to 0.12
+  * Fix lintian synopsis-too-long warning
+
+ -- Nadzeya Hutsko <nadzya.info@gmail.com>  Fri, 10 Oct 2025 15:11:03 +0200
+
+rust-cxx-build (1.0.141-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxx-build 1.0.141 from crates.io using debcargo 2.7.7
+
+ -- Matthias Geiger <werdahias@debian.org>  Wed, 05 Mar 2025 20:16:46 +0100
+
+rust-cxx-build (1.0.130-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxx-build 1.0.130 from crates.io using debcargo 2.7.6 (Closes: #1093906)
+    + newer versions require foldhash which is not currently in Debian.
+  * Ignore test test_relativize_symlink_unix, it fails if CARGO_TARGET_DIR
+    is set.
+
+ -- Peter Michael Green <plugwash@debian.org>  Sun, 09 Feb 2025 19:27:56 +0000
+
+rust-cxx-build (1.0.87-1) unstable; urgency=medium
+
+  * Package cxx-build 1.0.87 from crates.io using debcargo 2.6.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Tue, 24 Jan 2023 18:59:19 +0100
+
+rust-cxx-build (1.0.86-2) unstable; urgency=medium
+
+  * Package cxx-build 1.0.86 from crates.io using debcargo 2.6.0
+  * Added missing autopkgtest dependency
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Mon, 23 Jan 2023 13:29:12 +0100
+
+rust-cxx-build (1.0.86-1) unstable; urgency=medium
+
+  * Package cxx-build 1.0.86 from crates.io using debcargo 2.6.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Wed, 11 Jan 2023 19:42:20 +0100
+
+rust-cxx-build (1.0.73-1) unstable; urgency=medium
+
+  * Package cxx-build 1.0.73 from crates.io using debcargo 2.5.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Mon, 19 Sep 2022 21:44:55 +0200

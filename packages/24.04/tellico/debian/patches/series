@@ -1,0 +1,4 @@
+upstream_Adapt-XML-validation-tests-to-libxml2-2.15.patch
+skip-failing-filelisting-test.diff
+tests-avoid-Group_Statistics.diff
+Change-XML-removeInvalidXml-to-check-chars-as-explic.diff

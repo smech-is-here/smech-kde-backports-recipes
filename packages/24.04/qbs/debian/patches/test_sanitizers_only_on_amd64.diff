@@ -1,0 +1,27 @@
+Description: test sanitizers only on amd64
+ In Debian, sanitizers are available not on all architectures.
+ For example, libtsan0 is available only on (amd64, arm64, ppc64, ppc64el).
+Author: Dmitry Shachnev <mitya57@debian.org>
+Forwarded: not-needed
+Last-Update: 2023-08-09
+
+--- a/tests/auto/blackbox/testdata/sanitizer/sanitizer.qbs
++++ b/tests/auto/blackbox/testdata/sanitizer/sanitizer.qbs
+@@ -6,8 +6,6 @@ CppApplication {
+     property bool supportsSanitizer: {
+         if (qbs.toolchain.includes("mingw") || qbs.toolchain.contains("emscripten"))
+             return false;
+-        if (sanitizer === "address")
+-            return Sanitizers.address._supported;
+         if (qbs.toolchain.includes("clang-cl")) {
+             if (cpp.toolchainInstallPath.includes("Microsoft Visual Studio")
+                     && qbs.architecture === "x86_64") {
+@@ -23,7 +21,7 @@ CppApplication {
+             // thread sanitizer is not supported
+             return sanitizer !== "thread";
+         }
+-        return true;
++        return qbs.architecture === "x86_64";
+     }
+ 
+     condition: {

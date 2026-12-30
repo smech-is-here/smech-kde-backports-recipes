@@ -1,0 +1,5 @@
+usr/lib/*/qt6/plugins/cantor_plugins/assistants/cantor_qalculateplotassistant.so
+usr/lib/*/qt6/plugins/cantor_plugins/backends/cantor_qalculatebackend.so
+usr/share/config.kcfg/qalculatebackend.kcfg
+usr/share/icons/hicolor/*/apps/qalculatebackend.png
+usr/share/knsrcfiles/cantor_qalculate.knsrc

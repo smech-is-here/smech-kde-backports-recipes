@@ -1,0 +1,301 @@
+Source: marble
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Matthias Geiger <werdahias@debian.org>,
+Build-Depends: cmake (>= 3.20~),
+               debhelper-compat (= 13),
+               dh-apparmor,
+               dh-sequence-kf6,
+               dh-sequence-pkgkde-symbolshelper,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.5.0~),
+               gettext,
+               libabsl-dev,
+               libgps-dev (>= 3.22),
+               libkf6config-dev (>= 6.5.0~),
+               libkf6coreaddons-dev (>= 6.5.0~),
+               libkf6crash-dev (>= 6.5.0~),
+               libkf6doctools-dev (>= 6.4.0~),
+               libkf6i18n-dev (>= 6.5.0~),
+               libkf6kio-dev (>= 6.4.0~),
+               libkf6parts-dev (>= 6.5.0~),
+               libkf6runner-dev (>= 6.5.0~),
+               libopencv-core-dev,
+               libopencv-highgui-dev,
+               libopencv-imgproc-dev,
+               libopencv-videoio-dev,
+               libphonon4qt6-dev,
+               libphonon4qt6experimental-dev,
+               libplasma-dev (>= 6.0.0~),
+               libprotobuf-dev,
+               libprotoc-dev,
+               libshp-dev,
+               pkg-kde-tools,
+               pkgconf,
+               protobuf-compiler,
+               qml6-module-org-kde-kcmutils,
+               qml6-module-org-kde-kirigamiaddons-formcard,
+               qml6-module-org-kde-plasma-plasma5support,
+               qt6-5compat-dev (>= 6.6~),
+               qt6-base-dev (>= 6.6~),
+               qt6-declarative-dev (>= 6.6~),
+               qt6-declarative-private-dev,
+               qt6-multimedia-dev,
+               qt6-positioning-dev,
+               qt6-serialport-dev,
+               qt6-svg-dev (>= 6.6~),
+               qt6-tools-dev,
+               qt6-webengine-dev (>= 6.6~) [amd64 arm64 armhf i386],
+               shared-mime-info,
+               zlib1g-dev,
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://marble.kde.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/marble
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/marble
+
+Package: libastro-dev
+Architecture: any
+Section: libdevel
+Multi-Arch: same
+Depends: libastro1 (= ${binary:Version}),
+         ${misc:Depends},
+Description: development files for the Marble astrononmy library
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains development files for building software that uses the
+ Marble astronomy library
+ .
+ This package is part of the KDE education module.
+
+Package: libastro1
+Architecture: any
+Section: libs
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Marble astronomy library
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains shared libraries for astronomy support in marble.
+ .
+ This package is part of the KDE education module.
+
+Package: libmarble-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends: libastro-dev (= ${binary:Version}),
+         libmarblewidget-qt6-28 (= ${binary:Version}),
+         qt6-declarative-dev (>= 6.6~),
+         qt6-svg-dev (>= 6.6~),
+         qt6-webengine-dev (>= 6.6~) [amd64 arm64 armhf i386],
+         ${misc:Depends},
+         ${sameVersionDep:qt6-base-dev:libmarblewidget-qt6-28},
+         ${shlibs:Depends},
+Description: development files for the Marble globe widget library
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains development files for building software that uses the
+ Marble globe widget library.
+ .
+ This package is part of the KDE education module.
+
+Package: libmarblewidget-qt6-28
+Architecture: any
+Section: libs
+Multi-Arch: same
+Depends: marble-qt-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Recommends: marble-plugins (= ${binary:Version}),
+Description: Marble globe widget library
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains shared libraries for the Marble globe widget.
+ .
+ This package is part of the KDE education module.
+
+Package: marble
+Architecture: any
+Section: misc
+Depends: marble-data (>= ${source:Version}),
+         marble-plugins (= ${binary:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Suggests: gosmore, monav-routing-daemon, routino, apparmor
+Description: globe and map widget
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package is part of the KDE education module.
+
+Package: marble-behaim
+Architecture: any
+Section: misc
+Depends: marble-data (>= ${source:Version}),
+         marble-plugins (= ${binary:Version}),
+         ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Breaks: marble-maps (<< 4:24.12.0-1~),
+Replaces: marble-maps (<< 4:24.12.0-1~),
+Description: Behaim globe
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package displays a virtual representation of Martin Behaim’s globe.
+ .
+ This package is part of the KDE education module.
+
+Package: marble-data
+Architecture: all
+Section: misc
+Multi-Arch: foreign
+Depends: marble-qt-data (= ${source:Version}), ${misc:Depends},
+Description: data files for Marble
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains the architecture-independent data files for the Marble
+ desktop globe.
+ .
+ This package is part of the KDE education module.
+
+Package: marble-maps
+Architecture: any
+Section: misc
+Depends: marble-data (>= ${source:Version}),
+         marble-plugins (= ${binary:Version}),
+         ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Suggests: gosmore, monav-routing-daemon, routino,
+Description: globe and map widget for mobile form factors
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package is part of the KDE education module.
+
+Package: marble-plugins
+Architecture: any
+Section: misc
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: plugins for Marble
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains various plugins for the Marble desktop globe. The Marble
+ globe widget library may not be of much use if this package is not installed.
+ .
+ This package is part of the KDE education module.
+
+Package: marble-qt
+Architecture: any
+Section: misc
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: globe and map widget (no KDE dependencies)
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package provides a build of Marble that only depends on Qt libraries
+ with no additional KDE dependencies.
+ .
+ This package is part of the KDE education module.
+
+Package: marble-qt-data
+Architecture: all
+Section: misc
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: Qt-only data files for Marble
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains the architecture-independent data files for the Qt-only
+ version of the Marble desktop globe.
+ .
+ This package is part of the KDE education module.
+
+Package: plasma-marble
+Architecture: any
+Section: misc
+Depends: marble-data (>= ${source:Version}),
+         marble-plugins (= ${binary:Version}),
+         plasma-framework,
+         ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: Plasma integration for Marble
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains the Marble integration with Plasma:
+  * the Plasma runner
+  * the World Clock widget
+  * the Plasma wallpaper
+ .
+ This package is part of the KDE education module.
+
+Package: qml6-module-org-kde-marble
+Architecture: any
+Section: misc
+Depends: ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: Marble QML module
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains the QML bindings for libmarble.
+ .
+ This package is part of the KDE education module.
+
+Package: qml6-module-org-kde-marble-imageprovider
+Architecture: any
+Section: misc
+Depends: ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: Marble impage provider QML module
+ Marble is a generic geographical map widget and framework for KDE
+ applications. The Marble widget shows the earth as a sphere but does not
+ require hardware acceleration.  A minimal set of geographical data is
+ included, so it can be used without an internet connection.
+ .
+ This package contains the QML bindings for libmarble’s image providers.
+ .
+ This package is part of the KDE education module.

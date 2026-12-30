@@ -1,0 +1,3 @@
+fix-test-case
+fix-tests-because-qt-isodate-behavior-change.patch
+fix-install-paths.patch

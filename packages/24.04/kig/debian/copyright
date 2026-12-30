@@ -1,0 +1,290 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: kig
+Upstream-Contact: kde-edu@mail.kde.org
+Source: https://invent.kde.org/education/kig
+
+Files: *
+Copyright: 2012-2015, David E. Narvaez <david.narvaez@computer.org>
+           2012, David E. Narvaez <david@piensalibre.net>
+           2002-2004, Dominique Devriese <devriese@kde.org>
+           1999-2003, Ilya Baran <ibaran@mit.edu>
+           2000, Marc Bartsch <marc.bartsch@topmail.de>
+           2002-2005, Maurizio Paolini <paolini@dmf.unicatt.it>
+           2001-2002, Peter Dimov
+           2009, Petr Gajdos <pgajdos@suse.cz>
+           2009, Petr Gajdos <pgajdos@suse.cz> and
+           2007, Pino Toscano <pino@kde.org>
+           2004-2006, Pino Toscano <toscano.pino@tiscali.it>
+           2010-2012, Raoul Bourquin <raoulb@bluewin.ch>
+           2010-2011, Raoul Bourquin <raoulb@bluewin.ch> (asymptote exporter part)
+           2012, Raoul Bourquin <raoulb@bluewin.ch> (PGF/TikZ exporter part)
+License: GPL-2.0-or-later
+
+Files: po/*
+Copyright: 2024-2025, Adrián Chaves (Gallaecio)
+           2025, Alexander Yavorsky <kekcuha@gmail.com>
+           2015-2025, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2011, Bartosz Dziewoński
+           2005-2025, Eloy Cuadra <ecuadra@eloihr.net>
+           2022-2025, Emir SARI <emir_sari@icloud.com>
+           2010-2024, Freek de Kruijf <freekdekruijf@kde.nl>
+           2024, Johannes Obermayr <johannesobermayr@gmx.de>
+           2004, Juan Manuel Garcia Molina <juanma@superiodico.net>
+           2024, KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+           2022-2024, Kisaragi Hiu <mail@kisaragi-hiu.com>
+           2025, Marcus Gama <marcus.gama@gmail.com>
+           2005, Maurizio Paolini-Daniele Zambelli
+           2002-2004, Miguel Revilla Rodríguez <yo@miguelrevilla.com>
+           2022-2024, Mincho Kondarev <mkondarev@yahoo.de>
+           2024, Mohi Mirdamadi <mohi.pub@gmail.com>
+           2005-2006, Pablo de Vicente <pablo.devicente@gmail.com>
+           2022-2024, Paolo Zamponi <feus73@gmail.com>
+           2004-2005, Rafael Beccar <rafael.beccar@kdemail.net>
+           2006-2008, Santiago Fernández Sancho <santi@kde-es.org>
+           2004-2024, Stefan Asserhäll <stefan.asserhall@gmail.com>
+           2014-2024, Steve Allewell <steve.allewell@gmail.com>
+           2018-2024, Tommi Nieminen <translator@legisign.org>
+           2012-2025, Xavier Besnard <xavier.besnard@kde.org>
+           2021-2025, Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+           2011-2024, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+License: GPL-2.0-or-later
+
+Files: cmake/modules/FindBoostPython.cmake
+Copyright: 2006, Pino Toscano <toscano.pino@tiscali.it>
+License: BSD-3-Clause
+
+Files: .flatpak-manifest.json
+       .gitlab-ci.yml
+       .kde-ci.yml
+       snapcraft.yaml
+Copyright: None
+           2024, Scarlett Moore <sgmoore@kde.org>
+License: CC0-1.0
+Comment: Automatically extracted
+
+Files: org.kde.kig.metainfo.xml
+Copyright: 2014, Andreas Cord-Landwehr <cordlandwehr@kde.org>
+License: CC0-1.0
+Comment: Manually collected
+
+Files: doc/*
+Copyright: 2002-2004, Dominique Devriese <devriese@kde.org>
+           2004-2005, Pino Toscano <toscano.pino@tiscali.it>
+License: GFDL-1.2-or-later
+
+Files: pykig/pykig.py
+Copyright: 2011, Bartosz Dziewoński
+           2005, Maurizio Paolini-Daniele Zambelli
+License: GPL-1
+Comment: Manually collected
+
+Files: filters/geogebra-filter.cpp
+       filters/geogebra-filter.h
+       geogebra/geogebrasection.cpp
+       geogebra/geogebrasection.h
+       geogebra/geogebratransformer.cpp
+       geogebra/geogebratransformer.h
+Copyright: 2014, Aniket Anvit <seeanvit@gmail.com>
+           2013-2014, David E. Narvaez <david.narvaez@computer.org>
+License: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
+
+Files: po/uk/kig.po
+Copyright: 2007, Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>
+           2007-2024, Yuri Chornoivan <yurchor@ukr.net>
+License: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
+Comment: Manually collected
+
+Files: modes/linkslabel.cpp
+       modes/linkslabel.h
+Copyright: 2002, Dominique Devriese <devriese@kde.org>
+License: LGPL-2.1-or-later
+
+Files: debian/*
+Copyright: 2011-2025, Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+           2011, Harald Sitter <apachelogger@ubuntu.com>
+License: GPL-2.0-or-later
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the
+    distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: CC0-1.0
+ To the extent possible under law, the author(s) have dedicated all
+ copyright and related and neighboring rights to this software to the
+ public domain worldwide. This software is distributed without any
+ warranty.
+ .
+ On Debian systems, the complete text of the CC0 Public Domain
+ Dedication can be found in `/usr/share/common-licenses/CC0-1.0’.
+
+License: GFDL-1.2-or-later
+ Permission is granted to copy, distribute and/or modify this
+ document under the terms of the GNU Free Documentation License,
+ Version 1.2 or any later version published by the Free Software
+ Foundation; with no Invariant Sections, no Front-Cover Texts, and no
+ Back-Cover Texts.
+ .
+ On Debian systems, the complete text of the GNU Free Documentation
+ License version 1.2 can be found in
+ `/usr/share/common-licenses/GFDL-1.2’.
+
+License: GPL-1
+ This file is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY.  No author or distributor accepts
+ responsibility to anyone for the consequences of using it or for
+ whether it serves any particular purpose or works at all, unless he
+ says so in writing.  Refer to the GNU General Public License for
+ full details.
+ .
+ Everyone is granted permission to copy, modify and redistribute this
+ file, but only under the conditions described in the GNU General
+ Public License.  A copy of this license is supposed to have been
+ given to you along with this file so you can know your rights and
+ responsibilities.  It should be in a file named COPYING.  Among
+ other things, the copyright notice and this notice must be preserved
+ on all copies.
+ .
+ On Debian systems, the full text of the GNU General Public License
+ version 1 can be found in the file
+ `/usr/share/common-licenses/GPL-1’.
+
+License: GPL-2.0-only
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; version 2.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+
+License: GPL-2.0-or-later
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+
+License: GPL-3.0-only
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GPL License as published by the Free
+ Software Foundation, version 3.
+ .
+ This package is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 3 can be found in
+ `/usr/share/common-licenses/GPL-3’.
+
+License: LGPL-2.1-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version
+ 2.1 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in
+ `/usr/share/common-licenses/LGPL-2.1’.
+
+License: LGPL-2.1-or-later
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License as
+ published by the Free Software Foundation; either version 2.1 of the
+ License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in
+ `/usr/share/common-licenses/LGPL-2.1’.
+
+License: LGPL-3.0-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version
+ 3 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 3 can be found in
+ `/usr/share/common-licenses/LGPL-3’.
+
+License: LicenseRef-KDE-Accepted-GPL
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 3 of the license or (at
+ your option) at any later version that is accepted by the membership
+ of KDE e.V. (or its successor approved by the membership of KDE
+ e.V.), which shall act as a proxy as defined in Section 14 of
+ version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+
+License: LicenseRef-KDE-Accepted-LGPL
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License as
+ published by the Free Software Foundation; either version 3 of the
+ license or (at your option) any later version that is accepted by
+ the membership of KDE e.V. (or its successor approved by the
+ membership of KDE e.V.), which shall act as a proxy as defined in
+ Section 6 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+

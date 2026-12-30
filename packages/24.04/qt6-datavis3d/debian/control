@@ -1,0 +1,80 @@
+Source: qt6-datavis3d
+Section: libs
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-pkgkde-symbolshelper,
+ dh-sequence-qmldeps,
+ cmake (>= 3.24~),
+ libgl-dev,
+ libssl-dev,
+ libvulkan-dev [linux-any],
+ ninja-build,
+ pkg-kde-tools,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-base-private-dev (>= 6.10.2+dfsg~),
+ qt6-declarative-dev (>= 6.10.2+dfsg~),
+ qt6-declarative-private-dev (>= 6.10.2+dfsg~),
+ xauth <!nocheck>,
+ xvfb <!nocheck>
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-datavis3d
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-datavis3d.git
+
+Package: libqt6datavisualization6
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Data Visualization library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains a set of APIs to visualize data in 3D as bar, scatter,
+ and surface graphs.
+
+Package: qml6-module-qtdatavisualization
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${qml6:Depends}, ${shlibs:Depends},
+Breaks: libqt6datavisualizationqml6,
+Replaces: libqt6datavisualizationqml6,
+Description: Qt 6 Data Visualization QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the Data Visualization QML module for QtDeclarative.
+
+Package: qt6-datavis3d-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Breaks: libqt6datavisualization6-dev (<< 6.3.1-3~),
+        qt6-datavisualization-dev (<< 6.6.1-1~),
+Replaces: libqt6datavisualization6-dev (<< 6.3.1-3~),
+          qt6-datavisualization-dev (<< 6.6.1-1~),
+Depends: libqt6datavisualization6 (= ${binary:Version}),
+         qml6-module-qtdatavisualization (= ${binary:Version}),
+         qt6-base-dev,
+         ${misc:Depends},
+Description: Qt 6 Data Visualization - development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the development files needed to build Qt applications
+ using the Qt Data Visualization library.
+
+Package: qt6-datavis3d-examples
+Architecture: any
+Multi-Arch: same
+Section: misc
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 data visualization 3D examples
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the examples for the Qt data visualization 3D submodule.

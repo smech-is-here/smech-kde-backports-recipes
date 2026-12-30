@@ -1,0 +1,28 @@
+#!/usr/bin/make -f
+
+include /usr/share/dpkg/architecture.mk
+
+export DEB_BUILD_MAINT_OPTIONS := hardening=+all # #741439, #799738
+
+ifeq ($(DEB_HOST_ARCH_OS),linux)
+  ARCH_CONFIGURE = -Ddvbin=enabled
+endif
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- \
+		-Dlibmpv=true \
+		-Dbuild-date=false \
+		-Dcdda=enabled \
+		-Ddvdnav=enabled \
+		$(ARCH_CONFIGURE)
+
+execute_after_dh_auto_install:
+	mv debian/tmp/usr/share/zsh/site-functions debian/tmp/usr/share/zsh/vendor-completions
+	mkdir -p debian/tmp/etc/mpv
+	cp -f debian/mpv.conf.ubuntu debian/tmp/etc/mpv/mpv.conf
+
+override_dh_installchangelogs:
+	dh_installchangelogs RELEASE_NOTES

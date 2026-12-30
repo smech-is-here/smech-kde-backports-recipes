@@ -1,0 +1,73 @@
+Source: grantleetheme
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-pkgkde-symbolshelper,
+               extra-cmake-modules (>= 6.6.0~),
+               libkf6colorscheme-dev (>= 6.6.0~),
+               libkf6guiaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6newstuff-dev (>= 6.6.0~),
+               libkf6texttemplate-dev (>= 6.3.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libxkbcommon-dev,
+               qt6-base-dev (>= 6.7.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/grantleetheme
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/grantleetheme
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/grantleetheme
+Rules-Requires-Root: no
+
+Package: libgrantleetheme-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: KDE PIM grantlee theme support - data files
+ This library provides the grantlee theme support for KDE PIM.
+ .
+ This package provides the data files.
+
+Package: libgrantleetheme-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkf6texttemplate-dev (>= 6.3.0~),
+         libkpim6grantleetheme6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.7.0~),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM grantlee theme support - devel files
+ This library provides the grantlee theme support for KDE PIM.
+ .
+ This package provides the development files.
+
+Package: libgrantleetheme-plugins
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM grantlee theme support - plugins
+ This library provides the grantlee theme support for KDE PIM.
+ .
+ This package provides the plugins distributed with the library.
+
+Package: libkpim6grantleetheme6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libgrantleetheme-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Recommends: libgrantleetheme-plugins (= ${binary:Version}),
+Description: KDE PIM grantlee theme support - library
+ This library provides the grantlee theme support for KDE PIM.
+ .
+ This package provides the shared libraries.

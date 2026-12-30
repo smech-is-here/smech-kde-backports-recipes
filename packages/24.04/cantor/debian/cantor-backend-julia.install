@@ -1,0 +1,6 @@
+usr/bin/cantor_juliaserver
+usr/lib/*/qt6/plugins/cantor_plugins/backends/cantor_juliabackend.so
+usr/share/cantor/julia/
+usr/share/cantor/juliabackend/
+usr/share/config.kcfg/juliabackend.kcfg
+usr/share/icons/hicolor/*/apps/juliabackend.png

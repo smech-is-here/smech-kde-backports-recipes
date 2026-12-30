@@ -1,0 +1,4 @@
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtWebChannel/6.*
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtWebChannelQuick/6.*
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_webchannel_private.pri
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_webchannelquick_private.pri

@@ -1,0 +1,111 @@
+Description: Restart greeter when it exits unexpectedly
+ When the greeter's compositor (kwin_wayland) crashes or the greeter
+ process exits with HELPER_SUCCESS without being asked to stop, SDDM
+ did not detect this as a failure and left the user with a black screen.
+ .
+ This patch adds a m_stopping flag so onHelperFinished can distinguish
+ between an intentional stop (user login, explicit stop) and an
+ unexpected exit (compositor crash). Display::slotAuthenticationFinished
+ calls expectStop() when user auth succeeds so that the natural greeter
+ exit during session handoff is not mistaken for a crash. In the latter
+ case, the failed() signal is emitted so Display restarts the greeter.
+Author: Erich Eickmeyer <eeickmeyer@ubuntu.com>
+Forwarded: not-yet
+Last-Update: 2026-04-03
+---
+ src/daemon/Display.cpp |    5 +++++
+ src/daemon/Greeter.cpp |   22 +++++++++++++++++++++-
+ src/daemon/Greeter.h   |    2 ++
+ 3 files changed, 28 insertions(+), 1 deletion(-)
+
+Index: b/src/daemon/Greeter.cpp
+===================================================================
+--- a/src/daemon/Greeter.cpp
++++ b/src/daemon/Greeter.cpp
+@@ -251,6 +251,9 @@ namespace SDDM {
+         if (!m_started)
+             return;
+ 
++        // mark as intentionally stopping
++        m_stopping = true;
++
+         // log message
+         qDebug() << "Greeter stopping...";
+ 
+@@ -266,6 +269,13 @@ namespace SDDM {
+         }
+     }
+ 
++    void Greeter::expectStop() {
++        // Called when a user session login succeeds so that
++        // the subsequent greeter exit is treated as expected
++        // rather than as a crash.
++        m_stopping = true;
++    }
++
+     void Greeter::finished() {
+         // check flag
+         if (!m_started)
+@@ -313,8 +323,12 @@ namespace SDDM {
+     }
+ 
+     void Greeter::onHelperFinished(Auth::HelperExitStatus status) {
+-        // reset flag
++        // check if the greeter was running but not intentionally stopped
++        bool wasUnexpected = m_started && !m_stopping;
++
++        // reset flags
+         m_started = false;
++        m_stopping = false;
+ 
+         // log message
+         qDebug() << "Greeter stopped." << status;
+@@ -329,6 +343,12 @@ namespace SDDM {
+             Q_EMIT ttyFailed();
+         } else if (status == Auth::HELPER_SESSION_ERROR) {
+             Q_EMIT failed();
++        } else if (wasUnexpected) {
++            // Greeter exited successfully but was not asked to stop.
++            // This typically means the compositor crashed.  Signal
++            // failure so the display is restarted.
++            qWarning() << "Greeter exited unexpectedly, requesting display restart";
++            Q_EMIT failed();
+         }
+     }
+ 
+Index: b/src/daemon/Greeter.h
+===================================================================
+--- a/src/daemon/Greeter.h
++++ b/src/daemon/Greeter.h
+@@ -48,6 +48,7 @@ namespace SDDM {
+     public slots:
+         bool start();
+         void stop();
++        void expectStop();
+         void finished();
+ 
+     private slots:
+@@ -67,6 +68,7 @@ namespace SDDM {
+ 
+     private:
+         bool m_started { false };
++        bool m_stopping { false };
+ 
+         Display * const m_display { nullptr };
+         QString m_socket;
+Index: b/src/daemon/Display.cpp
+===================================================================
+--- a/src/daemon/Display.cpp
++++ b/src/daemon/Display.cpp
+@@ -487,6 +487,11 @@ namespace SDDM {
+         if (success) {
+             qDebug() << "Authentication for user " << user << " successful";
+ 
++            // The greeter will exit naturally as part of the session
++            // handoff (e.g. new compositor takes DRM master).  Mark
++            // the exit as expected so it is not treated as a crash.
++            m_greeter->expectStop();
++
+             if (!m_reuseSessionId.isNull()) {
+                 OrgFreedesktopLogin1ManagerInterface manager(Logind::serviceName(), Logind::managerPath(), QDBusConnection::systemBus());
+                 manager.UnlockSession(m_reuseSessionId);

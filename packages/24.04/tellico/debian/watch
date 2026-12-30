@@ -1,0 +1,3 @@
+version=4
+https://tellico-project.org/archive \
+https://tellico-project.org/files/@PACKAGE@-([\d.]+)\.tar\.xz

@@ -1,0 +1,16 @@
+usr/share/bash-completion/
+usr/share/doc/
+usr/share/icons/
+usr/share/kdevappwizard/
+usr/share/kdevclangsupport/
+usr/share/kdevcodegen/
+usr/share/kdevcodeutils/
+usr/share/kdevelop/
+usr/share/kdevfiletemplates/
+usr/share/kdevgdb/
+usr/share/kdevlldb/
+usr/share/kdevmanpage/
+usr/share/kdevplatform/
+usr/share/knotifications6/
+usr/share/knsrcfiles/
+usr/share/mime/packages/

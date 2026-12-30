@@ -1,0 +1,11 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@
+
+override_dh_auto_test:
+	# non-fatal, as tests fail on almost non-amd64 archs
+	-xvfb-run dh_auto_test
+

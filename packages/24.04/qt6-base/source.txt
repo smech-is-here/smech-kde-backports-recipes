@@ -1,0 +1,6 @@
+Source: qt6-base
+Version: 6.10.2+dfsg-7~bpo24.04.4
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-base/6.10.2+dfsg-7~bpo24.04.4/qt6-base_6.10.2+dfsg-7~bpo24.04.4.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-base/6.10.2+dfsg-7~bpo24.04.4/qt6-base_6.10.2+dfsg-7~bpo24.04.4.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-base/6.10.2+dfsg-7~bpo24.04.4/qt6-base_6.10.2+dfsg.orig.tar.xz

@@ -1,0 +1,192 @@
+kclock (25.12.3-0ubuntu2~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:36 +0000
+
+kclock (25.12.3-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for libplasma7.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 07 Mar 2026 04:56:04 +0000
+
+kclock (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:48:00 +0000
+
+kclock (25.12.2-0ubuntu3) resolute; urgency=medium
+
+  * Rebuild for Plasma 6.6.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 02 Mar 2026 08:25:37 +0000
+
+kclock (25.12.2-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for Qt 6.10.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 15 Feb 2026 12:53:20 +0000
+
+kclock (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:20:49 +0000
+
+kclock (25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 21:48:38 +0000
+
+kclock (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:00:57 +0000
+
+kclock (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:18:10 +0000
+
+kclock (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:02:33 +0000
+
+kclock (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+  * Update build-deps and deps with the info from cmake.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:50:55 +0000
+
+kclock (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:12:26 +0000
+
+kclock (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:42:46 +0100
+
+kclock (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:52:11 +0100
+
+kclock (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:21:51 +0100
+
+kclock (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:40:00 +0100
+
+kclock (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+  * Update build depends.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:07:10 +0100
+
+kclock (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:40:15 +0100
+
+kclock (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:41:50 +0100
+
+kclock (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:04:10 +0100
+
+kclock (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:46:06 +0100
+
+kclock (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:39:24 +0000
+
+kclock (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:13:55 +0000
+
+kclock (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 14:28:40 +0000
+
+kclock (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:09:04 +0000
+
+kclock (24.11.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (RC) release (24.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 29 Nov 2024 14:05:40 +0000
+
+kclock (24.11.80-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (beta) release (24.11.80)
+  * New build depend on libkf6crash-dev
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 22 Nov 2024 14:51:55 +0000
+
+kclock (24.08.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 07 Nov 2024 14:59:43 +0000
+
+kclock (24.08.1-1) unstable; urgency=medium
+
+  * Update to 24.08.1 (last upload was actually 23.08)
+  * Sponsored upload for Yifei Zhan <debian@zhan.science>
+
+ -- Russell Coker <russell@coker.com.au>  Tue, 17 Sep 2024 22:42:42 +1000
+
+kclock (24.08.0-1) unstable; urgency=medium
+
+  * Update to 24.08.0
+  * Sponsored upload for Yifei Zhan <yifei@zhan.science>
+
+ -- Russell Coker <russell@coker.com.au>  Sat, 14 Sep 2024 13:19:46 +1000
+
+kclock (23.08.0-1) unstable; urgency=medium
+
+  * Sponsored upload for Yifei Zhan <yifei@zhan.science>
+  * Initial release. (Closes: #1026985)
+
+ -- Russell Coker <russell@coker.com.au>  Sat, 09 Dec 2023 23:47:56 +1100

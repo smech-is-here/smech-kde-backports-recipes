@@ -1,0 +1,67 @@
+Source: kalzium
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: chemical-mime-data,
+               cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 5.92.0~),
+               gettext,
+               libeigen3-dev (>> 2.0.3),
+               libfacile-ocaml-dev,
+               libkf6archive-dev (>= 5.240.0~),
+               libkf6config-dev (>= 5.240.0~),
+               libkf6configwidgets-dev (>= 5.240.0~),
+               libkf6coreaddons-dev (>= 5.240.0~),
+               libkf6crash-dev (>= 5.92.0~),
+               libkf6doctools-dev (>= 5.240.0~),
+               libkf6i18n-dev (>= 5.240.0~),
+               libkf6itemviews-dev (>= 5.240.0~),
+               libkf6kio-dev (>= 5.240.0~),
+               libkf6newstuff-dev (>= 5.240.0~),
+               libkf6plotting-dev (>= 5.240.0~),
+               libkf6textwidgets-dev (>= 5.240.0~),
+               libkf6unitconversion-dev (>= 5.240.0~),
+               libkf6widgetsaddons-dev (>= 5.240.0~),
+               libkf6xmlgui-dev (>= 5.240.0~),
+               libopenbabel-dev (>= 3.1.1+dfsg-4),
+               libopengl-dev,
+               pkgconf,
+               qt6-5compat-dev (>= 6.4.0~),
+               qt6-base-dev (>= 6.4.0~),
+               qt6-scxml-dev (>= 6.4.0~),
+               qt6-svg-dev (>= 6.4.0~),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: http://edu.kde.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kalzium
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kalzium
+
+Package: kalzium
+Architecture: any
+Section: science
+Depends: kalzium-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Suggests: chemical-mime-data, khelpcenter,
+Description: periodic table and chemistry tools
+ Kalzium is a full-featured chemistry application, including a
+ Periodic Table of Elements, chemical reference, chemical equation solver, and
+ 3D molecule viewer.
+ .
+ This package is part of the KDE education module.
+
+Package: kalzium-data
+Architecture: all
+Section: science
+Depends: ${misc:Depends},
+Description: data files for Kalzium
+ This package contains architecture-independent data files for Kalzium, the
+ KDE periodic table application.
+ .
+ This package is part of the KDE education module.

@@ -1,0 +1,5 @@
+# kasts installs some .so files that are not meant to be used by any other
+# program, and lintian complains because they are in a shared library path
+package-name-doesnt-match-sonames
+shared-library-lacks-version
+no-symbols-control-file

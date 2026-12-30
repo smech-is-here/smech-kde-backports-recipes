@@ -1,0 +1,6 @@
+# private library
+itinerary: package-name-doesnt-match-sonames libSolidExtras
+# private library
+itinerary: no-symbols-control-file */libSolidExtras.so
+# private library
+itinerary: shared-library-lacks-version * libSolidExtras.so

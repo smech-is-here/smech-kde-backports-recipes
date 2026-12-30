@@ -1,0 +1,74 @@
+Source: kdepim-runtime
+Section: x11
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadicalendar-dev (>= 4:25.12.3~),
+               libakonadicontact-dev (>= 4:25.12.3~),
+               libakonadimime-dev (>= 4:25.12.3~),
+               libboost-system-dev,
+               libboost-thread-dev,
+               libkcalendarutils-dev (>= 4:25.12.3~),
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6codecs-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6configwidgets-dev (>= 6.6.0~),
+               libkf6contacts-dev (>= 6.6.0~),
+               libkf6dav-dev (>= 6.6.0~),
+               libkf6itemmodels-dev (>= 6.6.0~),
+               libkf6kcmutils-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6notifications-dev (>= 6.6.0~),
+               libkf6notifyconfig-dev (>= 6.6.0~),
+               libkf6textwidgets-dev (>= 6.3.0~),
+               libkf6wallet-dev (>= 6.6.0~),
+               libkf6windowsystem-dev (>= 6.6.0~),
+               libkgapi-dev (>= 25.12.3~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libkimap-dev (>= 25.12.3~),
+               libkldap-dev (>= 25.12.3~),
+               libkmailtransport-dev (>= 25.12.3~),
+               libkmbox-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libktextaddons-dev (>= 1.5.4~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               libplasmaactivities-dev (>= 6.1.0~),
+               libqca-qt6-dev (>= 2.3.7~),
+               libsasl2-dev,
+               pkgconf,
+               qt6-base-dev (>= 6.7.0~),
+               qt6-networkauth-dev (>= 6.7.0~),
+               qt6-speech-dev (>= 6.7.0~),
+               qt6-webengine-dev (>= 6.7.0~) [amd64 arm64 armhf i386],
+               qtkeychain-qt6-dev (>= 0.14.2~),
+               shared-mime-info (>= 1.8~),
+               xsltproc,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/kdepim-runtime
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdepim-runtime
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdepim-runtime
+Rules-Requires-Root: no
+
+Package: kdepim-runtime
+Architecture: amd64 amd64v3 arm64 armhf i386
+Depends: akonadi-server,
+         kio-ldap,
+         kmailtransport-plugins,
+         libsasl2-modules,
+         libsasl2-modules-kdexoauth2,
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: runtime components for Akonadi KDE
+ This package contains Akonadi agents written using KDE Development Platform
+ libraries.
+ Any package that uses Akonadi should probably pull this in as a dependency.
+ The kres-bridges is also parts of this package.
+ .
+ This package is part of the kdepim-runtime module.

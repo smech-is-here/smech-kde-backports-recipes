@@ -1,0 +1,22 @@
+Description: Add sendfile and wizard to System category.
+Author: Walter Lapchynski <wxl@ubuntu.com>
+--- a/src/sendfile/org.kde.bluedevilsendfile.desktop
++++ b/src/sendfile/org.kde.bluedevilsendfile.desktop
+@@ -140,6 +140,6 @@
+ Icon=preferences-system-bluetooth
+ Terminal=false
+ OnlyShowIn=LXQt;
+-Categories=Qt;KDE;X-Bluetooth;Network;
++Categories=Qt;KDE;X-Bluetooth;Network;System;
+ X-DBUS-ServiceName=org.kde.bluedevilsendfile
+ MimeType=application/vnd.kde.bluedevil-sendfile
+--- a/src/wizard/org.kde.bluedevilwizard.desktop
++++ b/src/wizard/org.kde.bluedevilwizard.desktop
+@@ -147,6 +147,6 @@
+ Icon=preferences-system-bluetooth
+ Terminal=false
+ OnlyShowIn=LXQt;
+-Categories=Qt;KDE;X-Bluetooth;Network;
++Categories=Qt;KDE;X-Bluetooth;Network;System;
+ X-DBUS-StartupType=Unique
+ X-DBUS-ServiceName=org.kde.bluedevilwizard

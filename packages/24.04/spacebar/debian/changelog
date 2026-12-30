@@ -1,0 +1,234 @@
+spacebar (1:6.6.4-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:25:19 +0000
+
+spacebar (1:6.6.4-0ubuntu1) resolute; urgency=medium
+
+  * New upstream bugfix release (6.6.4)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 07 Apr 2026 13:13:00 +0100
+
+spacebar (1:6.6.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.6.3)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 18 Mar 2026 14:46:45 +0000
+
+spacebar (1:6.6.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.6.2)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 03 Mar 2026 12:25:51 +0000
+
+spacebar (1:6.6.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.6.0)
+  * New upstream release (6.6.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 28 Feb 2026 22:18:08 +0000
+
+spacebar (1:6.5.5-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 23:17:09 +0000
+
+spacebar (1:6.5.5-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.5.5)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 13 Jan 2026 15:10:15 +0000
+
+spacebar (1:6.5.4-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.5.4)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 09 Dec 2025 11:24:37 +0000
+
+spacebar (1:6.5.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.5.3)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 18 Nov 2025 12:10:47 +0000
+
+spacebar (1:6.5.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.5.2)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 04 Nov 2025 17:15:20 +0000
+
+spacebar (1:6.5.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.5.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 29 Oct 2025 05:49:41 +0000
+
+spacebar (1:6.5.0-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 23 Oct 2025 11:01:08 +0100
+
+spacebar (1:6.5.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (6.5.0).
+  * Refresh copyright information.
+  * Release to unstable.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 16 Oct 2025 21:59:02 +0200
+
+spacebar (1:6.5.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (6.5.0)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 20 Oct 2025 18:40:27 +0100
+
+spacebar (1:6.4.91-1) experimental; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (6.4.91).
+  * Update build-deps and deps with the info from cmake.
+  * Add myself to the uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 05 Oct 2025 13:03:12 +0200
+
+spacebar (1:6.4.5-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (6.4.5)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 09 Sep 2025 17:04:54 +0100
+
+spacebar (1:6.4.4-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (6.4.4)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 12 Aug 2025 17:32:23 +0100
+
+spacebar (1:6.3.5-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (6.3.5)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 06 May 2025 21:37:23 +0100
+
+spacebar (1:6.3.4-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (6.3.2).
+  * Update build-deps and deps with the info from cmake.
+  * Standards-version 4.7.2 (no changes needed).
+  * d/watch: set pgpsigurlmangle option for uscan to check upstream signatures.
+  * d/qmldeps.overrides: add spacebarfakeserver.
+  * d/spacebar.lintian-overrides: add spacebar-fakeserver.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (6.3.4).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 06 Apr 2025 18:49:41 +0200
+
+spacebar (1:6.3.4-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (6.3.4)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 02 Apr 2025 08:59:52 +0100
+
+spacebar (1:6.3.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (6.3.3)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 11 Mar 2025 15:26:39 +0000
+
+spacebar (1:6.3.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (6.3.2)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 25 Feb 2025 18:19:32 +0000
+
+spacebar (1:6.3.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (6.3.1)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 18 Feb 2025 14:27:05 +0000
+
+spacebar (1:6.3.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (6.3.0)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 11 Feb 2025 12:58:55 +0000
+
+spacebar (1:6.2.91-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (6.2.91)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 23 Jan 2025 13:45:40 +0000
+
+spacebar (1:6.2.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (6.2.90)
+  * Update qmldeps.overrides.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 05:25:18 +0000
+
+spacebar (1:6.2.5-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (6.2.5)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 31 Dec 2024 19:06:09 +0000
+
+spacebar (1:6.2.4-2) unstable; urgency=medium
+
+  * Simplify d/rules using dh-sequence-kf6,-pkgkde-symbolshelper,-sodeps
+    build-deps
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sun, 29 Dec 2024 22:57:28 +0100
+
+spacebar (1:6.2.4-1ubuntu1) plucky; urgency=medium
+
+  * Merge from Debian. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 30 Dec 2024 02:55:08 +0000
+
+spacebar (1:6.2.4-1) unstable; urgency=medium
+
+  * New upstream release
+  * Update d/rules for building based on KF6 instead of KF5
+  * Update d/control after upstream CMakeLists.txt and use dh_qmldeps
+  * Update d/copyright after upstream changes
+  * Standards-version 4.7.0 (no changes needed)
+  * Update Vcs-* URLs to the new location in the Qt/KDE team’s GitLab group.
+  * Change maintainer to the Qt/KDE Team.
+  * Drop gbp.conf.
+  * Reexport upstream signing keys without extra signatures.
+  * Bump epoch due to new upstream versioning scheme.
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Tue, 24 Dec 2024 19:30:09 +0100
+
+spacebar (23.01.0-2) unstable; urgency=medium
+
+  * Replace kirigami-addons-dev with kirigami-addons5-dev in build-deps
+    (Closes: #1079483)
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Wed, 11 Dec 2024 19:13:51 +0100
+
+spacebar (23.01.0-1) unstable; urgency=medium
+
+  * New upstream release
+  * Bump Standards-Version to 4.6.2 (no change needed)
+  * Refresh Build-Deps after upstream CMakeLists.txt
+  * Refresh d/copyright after upstream-modified files
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sun, 12 Feb 2023 10:09:42 +0100
+
+spacebar (22.11-1) unstable; urgency=medium
+
+  [ Marco Mattiolo ]
+  * Initial release. Closes: #1023271
+
+ -- Arnaud Ferraris <aferraris@debian.org>  Tue, 03 Jan 2023 18:20:48 +0100

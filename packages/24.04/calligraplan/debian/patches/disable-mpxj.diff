@@ -1,0 +1,21 @@
+Author: Pino Toscano <pino@debian.org>
+Description: Do not build the mpxj import filter
+ Since the convert JAR is repacked, and the Java sources are not rebuilt,
+ the import filter is not working.
+ .
+ Hence do not build the mpxj import filter, and do not install planconvert.jar.
+Forwarded: not-needed
+Last-Update: 2026-01-19
+
+--- a/src/plugins/filters/mpxj/CMakeLists.txt
++++ b/src/plugins/filters/mpxj/CMakeLists.txt
+@@ -1,2 +1,2 @@
+ 
+-add_subdirectory( import )
++#add_subdirectory( import )
+--- a/src/convert/CMakeLists.txt
++++ b/src/convert/CMakeLists.txt
+@@ -1,2 +1,2 @@
+ 
+-install(FILES jar/planconvert.jar  DESTINATION ${KDE_INSTALL_DATADIR}/calligraplan/java)
++#install(FILES jar/planconvert.jar  DESTINATION ${KDE_INSTALL_DATADIR}/calligraplan/java)

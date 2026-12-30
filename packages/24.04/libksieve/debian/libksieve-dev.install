@@ -1,0 +1,12 @@
+usr/include/KPim6/KManageSieve/
+usr/include/KPim6/KSieve/
+usr/include/KPim6/KSieveCore/
+usr/include/KPim6/KSieveUi/
+usr/lib/*/cmake/KPim6KManageSieve/
+usr/lib/*/cmake/KPim6KSieve/
+usr/lib/*/cmake/KPim6KSieveCore/
+usr/lib/*/cmake/KPim6KSieveUi/
+usr/lib/*/libKPim6KManageSieve.so
+usr/lib/*/libKPim6KSieve.so
+usr/lib/*/libKPim6KSieveCore.so
+usr/lib/*/libKPim6KSieveUi.so

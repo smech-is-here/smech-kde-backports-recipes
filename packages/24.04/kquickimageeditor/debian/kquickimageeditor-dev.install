@@ -1,0 +1,5 @@
+usr/lib/*/cmake/KQuickImageEditor/
+usr/lib/*/qt6/mkspecs/
+usr/lib/${DEB_HOST_MULTIARCH}/libKQuickImageEditor.so
+usr/include/KQuickImageEditor/
+usr/include/kquickimageeditor/

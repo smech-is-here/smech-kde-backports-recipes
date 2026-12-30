@@ -1,0 +1,8 @@
+kdevelop-python: package-name-doesnt-match-sonames libkdevpythoncompletion libkdevpythonduchain libkdevpythonparser
+kdevelop-python: shared-library-lacks-version usr/lib/*/libkdevpythonduchain.so libkdevpythonduchain.so
+kdevelop-python: shared-library-lacks-version usr/lib/*/libkdevpythonparser.so libkdevpythonparser.so
+kdevelop-python: shared-library-lacks-version usr/lib/*/libkdevpythoncompletion.so libkdevpythoncompletion.so
+kdevelop-python: lacks-ldconfig-trigger usr/lib/*/libkdevpythonparser.so
+kdevelop-python: no-symbols-control-file usr/lib/*/libkdevpythonduchain.so
+kdevelop-python: no-symbols-control-file usr/lib/*/libkdevpythonparser.so
+kdevelop-python: no-symbols-control-file usr/lib/*/libkdevpythoncompletion.so

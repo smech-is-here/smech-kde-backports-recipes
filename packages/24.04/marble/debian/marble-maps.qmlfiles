@@ -1,0 +1,2 @@
+-qmlFiles
+	src/apps/marble-maps/*.qml

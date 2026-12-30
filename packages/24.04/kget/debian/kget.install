@@ -1,0 +1,15 @@
+usr/bin/kget
+usr/lib/*/libkgetcore.so.6
+usr/lib/*/libkgetcore.so.6.*
+usr/lib/*/qt6/plugins/kget/
+usr/lib/*/qt6/plugins/kget_kcms/
+usr/share/applications/org.kde.kget.desktop
+usr/share/config.kcfg/kget*
+usr/share/dbus-1/services/org.kde.kget.service
+usr/share/icons/
+usr/share/kget/pics/kget_splash.png
+usr/share/kio/servicemenus/
+usr/share/knotifications6/kget.notifyrc
+usr/share/locale/*/LC_MESSAGES/kget.mo
+usr/share/metainfo/org.kde.kget.appdata.xml
+usr/share/qlogging-categories6/kget.categories

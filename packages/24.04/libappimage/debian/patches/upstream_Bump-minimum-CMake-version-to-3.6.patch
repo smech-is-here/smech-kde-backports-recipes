@@ -1,0 +1,58 @@
+From e5f6ea562611d534dc8e899a12ddf15c50e820be Mon Sep 17 00:00:00 2001
+From: James Cuzella <james.cuzella@lyraphase.com>
+Date: Fri, 23 May 2025 16:34:38 -0600
+Subject: [PATCH] Bump minimum CMake version to 3.6
+
+---
+ CMakeLists.txt                  | 2 +-
+ cmake/reproducible_builds.cmake | 2 +-
+ cmake/scripts.cmake             | 2 +-
+ src/libappimage/CMakeLists.txt  | 2 +-
+ 4 files changed, 4 insertions(+), 4 deletions(-)
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 1665707..01b57c8 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1,4 +1,4 @@
+-cmake_minimum_required(VERSION 3.4)
++cmake_minimum_required(VERSION 3.6)
+ 
+ project(libappimage)
+ 
+diff --git a/cmake/reproducible_builds.cmake b/cmake/reproducible_builds.cmake
+index 7fefaf4..dd4cb82 100644
+--- a/cmake/reproducible_builds.cmake
++++ b/cmake/reproducible_builds.cmake
+@@ -2,7 +2,7 @@
+ # it will replace such paths with relative ones
+ # see https://reproducible-builds.org/docs/build-path/ for more information
+ 
+-cmake_minimum_required(VERSION 3.4)
++cmake_minimum_required(VERSION 3.6)
+ 
+ include(CheckCCompilerFlag)
+ 
+diff --git a/cmake/scripts.cmake b/cmake/scripts.cmake
+index f792d1b..0228e73 100644
+--- a/cmake/scripts.cmake
++++ b/cmake/scripts.cmake
+@@ -1,4 +1,4 @@
+-cmake_minimum_required(VERSION 3.2)
++cmake_minimum_required(VERSION 3.6)
+ 
+ include(ExternalProject)
+ 
+diff --git a/src/libappimage/CMakeLists.txt b/src/libappimage/CMakeLists.txt
+index 0926933..4700522 100644
+--- a/src/libappimage/CMakeLists.txt
++++ b/src/libappimage/CMakeLists.txt
+@@ -1,4 +1,4 @@
+-cmake_minimum_required(VERSION 3.2)
++cmake_minimum_required(VERSION 3.6)
+ 
+ add_subdirectory(core)
+ add_subdirectory(utils)
+-- 
+2.51.0
+

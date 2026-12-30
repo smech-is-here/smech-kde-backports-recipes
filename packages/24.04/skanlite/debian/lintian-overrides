@@ -1,0 +1,2 @@
+# only generic Qt options
+skanlite: no-manual-page [usr/bin/skanlite]

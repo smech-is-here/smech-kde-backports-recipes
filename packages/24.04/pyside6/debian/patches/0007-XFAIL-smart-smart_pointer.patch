@@ -1,0 +1,20 @@
+From: Stuart Prescott <stuart@debian.org>
+Date: Mon, 14 Oct 2024 12:39:53 +1100
+Subject: XFAIL smart::smart_pointer
+
+Failure seen on armel
+---
+ build_history/blacklist.txt | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/build_history/blacklist.txt b/build_history/blacklist.txt
+index 895bca1..52ebc12 100644
+--- a/build_history/blacklist.txt
++++ b/build_history/blacklist.txt
+@@ -1,5 +1,6 @@
+ [smart::smart_pointer]
+     darwin ci
++    py3
+ [testmodifydocumentation]
+     darwin arm
+ [signals::signal_signature_test]

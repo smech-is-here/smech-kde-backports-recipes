@@ -1,0 +1,45 @@
+Source: kdegraphics-mobipocket
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 5.92.0~),
+               libkf5kio-dev,
+               libxkbcommon-dev (>= 0.5.0~),
+               pkg-kde-tools,
+               pkgconf,
+               qt6-5compat-dev (>= 6.5.0~),
+               qt6-base-dev (>= 6.5.0~),
+               qtbase5-dev (>= 5.12.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/graphics/kdegraphics-mobipocket
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdegraphics-mobipocket
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdegraphics-mobipocket
+Rules-Requires-Root: no
+
+Package: libqmobipocket6-dev
+Architecture: any
+Depends: libqmobipocket6-3 (= ${binary:Version}),
+         qt6-base-dev (>= 6.5.0~),
+         ${misc:Depends},
+Section: libdevel
+Description: development files for the QMobipocket6 library
+ QMobipocket6 is a Qt6 library for reading Mobipocket documents.
+ .
+ This package contains the files necessary for development.
+ .
+ This package is part of the KDE graphics module.
+
+Package: libqmobipocket6-3
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Section: libs
+Multi-Arch: same
+Description: Qt6 library for reading Mobipocket documents
+ QMobipocket6 is a Qt6 library for reading Mobipocket documents.
+ .
+ This package is part of the KDE graphics module.

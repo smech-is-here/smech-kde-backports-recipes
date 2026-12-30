@@ -1,0 +1,7 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --with kf6
+
+override_dh_auto_configure:
+	dh_auto_configure -Skf6 -- -DKDE_INSTALL_BINDIR=/usr/games

@@ -1,0 +1,4 @@
+usr/lib/*/libKPim6MessageViewer.so.6
+usr/lib/*/libKPim6MessageViewer.so.6.*
+usr/lib/*/qt6/plugins/pim6/messageviewer/headerstyle/messageviewer_defaultgrantleeheaderstyleplugin.so
+usr/lib/*/qt6/plugins/pim6/messageviewer/kf6/ktexttemplate/messageviewer_ktexttemplate_extension.so

@@ -1,0 +1,5 @@
+upstream_Fix-typos-Unsuported-Unsupported-180.patch
+upstream_Fix-build-with-gcc-13.1.1.patch
+enable_debianabimanager.diff
+upstream_Bump-minimum-CMake-version-to-3.6.patch
+upstream_Install-gtest-from-distro.patch

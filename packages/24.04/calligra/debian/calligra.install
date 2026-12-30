@@ -1,0 +1,4 @@
+usr/bin/calligralauncher
+usr/lib/*/qt6/qml/org/kde/calligra/
+usr/share/applications/org.kde.calligra.desktop
+usr/share/metainfo/org.kde.calligra.metainfo.xml

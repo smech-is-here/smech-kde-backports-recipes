@@ -1,0 +1,37 @@
+Source: smech-kde-update
+Section: admin
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://launchpad.net/smech-kde-update
+Vcs-Git: https://git.launchpad.net/smech-kde-update
+Vcs-Browser: https://git.launchpad.net/smech-kde-update
+
+Package: smech-kde-update
+Architecture: all
+Depends: ${misc:Depends}, python3 (>= 3.10), apt
+Recommends: smech-kde-revert
+Description: staged, recoverable upgrade of the KDE Plasma desktop from the Smech KDE PPA
+ The Smech KDE Backports PPA backports the KDE stack from another LTS to an
+ LTS, from a supported interim release to an LTS, from upstream to an LTS, from
+ upstream to an interim release, and from a supported interim release to
+ another still-supported interim release. With it added, "apt upgrade" is not
+ supported: it cannot safely move a supported Ubuntu or Kubuntu release to a
+ much newer KDE Plasma. A major jump replaces and removes many packages,
+ "apt upgrade" never removes anything, and a full upgrade swaps the desktop
+ out from under the running session.
+ .
+ smech-kde-update does it in stages. It checks that the release is still
+ supported and that the PPA offers a newer Plasma, backs up the package state
+ and every user's KDE settings, stops and disables the display manager so a
+ failure still leaves a text console, removes the old Plasma packages without
+ purging them (configuration files are kept), installs the new Plasma and
+ reinstalls the KDE apps that were installed before, and then re-enables the
+ display manager. An interrupted run resumes, and --recover restores the
+ display manager. For a point release within the same Plasma generation it
+ does a simple backup and full upgrade instead.
+ .
+ Add the PPA, do not run "apt upgrade", and run "sudo smech-kde-update" from
+ a text console.

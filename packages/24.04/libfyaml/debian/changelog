@@ -1,0 +1,87 @@
+libfyaml (0.9.4-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:42:03 +0200
+
+libfyaml (0.9.4-1) unstable; urgency=medium
+
+  * New upstream version 0.9.4
+  * Update libfyaml0.symbols
+
+ -- Timo Röhling <roehling@debian.org>  Thu, 12 Feb 2026 18:19:17 +0100
+
+libfyaml (0.9.3-1) unstable; urgency=medium
+
+  * New upstream version 0.9.3
+    - Fix abort in in AppStream:as-test_yaml (Closes: #1126193)
+
+ -- Timo Röhling <roehling@debian.org>  Tue, 27 Jan 2026 11:46:11 +0100
+
+libfyaml (0.9.2-1) unstable; urgency=medium
+
+  * New upstream version 0.9.2
+  * Bump Standards-Version to 4.7.3
+  * Update .symbols file
+  * Update d/copyright to reflect licensing change
+
+ -- Timo Röhling <roehling@debian.org>  Fri, 02 Jan 2026 23:50:58 +0100
+
+libfyaml (0.9-2) unstable; urgency=medium
+
+  * Link against libatomic where needed
+  * Disable build log prettifier (shave)
+  * Hide symbols less agressively (causes segfault on mips64el)
+
+ -- Timo Röhling <roehling@debian.org>  Wed, 24 Sep 2025 11:46:02 +0200
+
+libfyaml (0.9-1) unstable; urgency=medium
+
+  * Migrate debian/watch to version 5 format
+  * New upstream version 0.9 (Closes: #1107090, #1115982)
+  * Wrap and sort Debian package files
+  * Bump Standards-Version to 4.7.2
+  * Keep exported ABI clean
+  * Depend on pkgconf instead of pkg-config
+  * Update d/copyright
+
+ -- Timo Röhling <roehling@debian.org>  Mon, 22 Sep 2025 21:33:49 +0200
+
+libfyaml (0.8-1) unstable; urgency=medium
+
+  * New upstream version 0.8
+  * Add .symbols for public API
+  * Add hardening flags to build
+
+ -- Timo Röhling <roehling@debian.org>  Sun, 18 Jun 2023 22:40:15 +0200
+
+libfyaml (0.7.12-2) unstable; urgency=medium
+
+  * Fix d/watch
+  * Bump Standards-Version to 4.6.2
+
+ -- Timo Röhling <roehling@debian.org>  Fri, 23 Dec 2022 14:16:49 +0100
+
+libfyaml (0.7.12-1) unstable; urgency=medium
+
+  * Update VCS URLs to current valid ones.
+  * New upstream version 0.7.12
+
+ -- Jose Luis Blanco Claraco <joseluisblancoc@gmail.com>  Tue, 22 Feb 2022 22:25:26 +0100
+
+libfyaml (0.7.11-2) unstable; urgency=medium
+
+  * Source only upload to enable testing migration.
+  * Add myself as uploader.
+
+ -- Timo Röhling <roehling@debian.org>  Fri, 18 Feb 2022 14:04:26 +0100
+
+libfyaml (0.7.11-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #998859)
+    Thanks to Pantelis Antoniou for his contribution
+    to the packaging.
+
+ -- Jose Luis Blanco Claraco <joseluisblancoc@gmail.com>  Fri, 14 Jan 2022 22:51:33 +0100
+

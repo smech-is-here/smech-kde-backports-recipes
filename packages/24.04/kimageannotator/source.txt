@@ -1,0 +1,6 @@
+Source: kimageannotator
+Version: 0.7.2-2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kimageannotator/0.7.2-2~bpo24.04.1/kimageannotator_0.7.2-2~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kimageannotator/0.7.2-2~bpo24.04.1/kimageannotator_0.7.2-2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kimageannotator/0.7.2-2~bpo24.04.1/kimageannotator_0.7.2.orig.tar.gz

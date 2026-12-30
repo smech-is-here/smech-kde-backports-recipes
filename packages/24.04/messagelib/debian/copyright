@@ -1,0 +1,815 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: messagelib
+Upstream-Contact: kde-devel@kde.org
+Source: https://invent.kde.org/pim/messagelib
+
+Files: *
+Copyright: 2010, Casey Link <unnamedrambler@gmail.com>
+           2009, Constantin Berzan <exit3219@gmail.com>
+           2004-2005, Cornelius Schumacher <schumacher@kde.org>
+           2023, Daniel Vrátil <dvratil@kde.org>
+           2007, David Faure <faure@kde.org>
+           2015, David Rosca <nowrep@gmail.com>
+           2019, Glen Ditchfield <GJDitchfield@acm.org>
+           2004, Jakob Schröter <js@camaya.net>
+           2009-2016, Klaralvdalens Datakonsult AB, a KDAB Group company <info@kdab.net>
+           2010-2024, Laurent Montel <montel@kde.org>
+           2009-2010, Leo Franchi <lfranchi@kde.org>
+           1997, Markus Wuebben <markus.wuebben@kde.org>
+           2013-2022, Sandro Kanuß <sknauss@kde.org>
+           2001, the KMime authors.
+           2010, Thomas McGuire <thomas.mcguire@kdab.com>
+           2010, Torgny Nyblom <nyblom@kde.org>
+           2007-2017, Volker Krause <vkrause@kde.org>
+License: LGPL-2+
+
+Files: messagecomposer/autotests/draftstatustest.cpp
+       messagecomposer/autotests/followupreminderselectdatedialogtest.cpp
+       messagecomposer/autotests/followupreminderselectdatedialogtest.h
+       messagecomposer/autotests/globalparttest.cpp
+       messagecomposer/autotests/globalparttest.h
+       messagecomposer/autotests/infoparttest.cpp
+       messagecomposer/autotests/infoparttest.h
+       messagecomposer/autotests/sendlaterdialogtest.cpp
+       messagecomposer/autotests/sendlaterdialogtest.h
+       messagecomposer/autotests/sendlaterinfotest.cpp
+       messagecomposer/autotests/sendlaterinfotest.h
+       messagecomposer/autotests/textparttest.cpp
+       messagecomposer/autotests/textparttest.h
+       messagecomposer/src/attachment/attachmentcontrollerbase.cpp
+       messagecomposer/src/attachment/attachmentcontrollerbase.h
+       messagecomposer/src/attachment/attachmentmodel.cpp
+       messagecomposer/src/attachment/attachmentmodel.h
+       messagecomposer/src/attachment/editorwatcher.cpp
+       messagecomposer/src/attachment/editorwatcher.h
+       messagecomposer/src/composer/autocryptkeyresolvercore.cpp
+       messagecomposer/src/composer/autocryptkeyresolvercore.h
+       messagecomposer/src/composer/composerlineedit.cpp
+       messagecomposer/src/composer/composerlineedit.h
+       messagecomposer/src/composer/keyresolver.cpp
+       messagecomposer/src/composer/keyresolver.h
+       messagecomposer/src/composer-ng/autotests/richtextcomposerngtest.cpp
+       messagecomposer/src/composer-ng/autotests/richtextcomposerngtest.h
+       messagecomposer/src/composer-ng/autotests/richtextcomposersignaturestest.cpp
+       messagecomposer/src/composer-ng/autotests/richtextcomposersignaturestest.h
+       messagecomposer/src/composer-ng/richtextcomposerng.cpp
+       messagecomposer/src/composer-ng/richtextcomposerng.h
+       messagecomposer/src/composer-ng/richtextcomposersignatures.cpp
+       messagecomposer/src/composer-ng/richtextcomposersignatures.h
+       messagecomposer/src/composer/signaturecontroller.cpp
+       messagecomposer/src/composer/signaturecontroller.h
+       messagecomposer/src/contactpreference/autotests/contactpreferencetest.cpp
+       messagecomposer/src/contactpreference/autotests/contactpreferencetest.h
+       messagecomposer/src/contactpreference/contactpreference.cpp
+       messagecomposer/src/contactpreference/contactpreference.h
+       messagecomposer/src/contactpreference/savecontactpreferencejob.cpp
+       messagecomposer/src/contactpreference/savecontactpreferencejob.h
+       messagecomposer/src/followupreminder/followupreminder.cpp
+       messagecomposer/src/followupreminder/followupremindercreatejob.cpp
+       messagecomposer/src/followupreminder/followupremindercreatejob.h
+       messagecomposer/src/followupreminder/followupreminder.h
+       messagecomposer/src/followupreminder/followupreminderselectdatedialog.cpp
+       messagecomposer/src/followupreminder/followupreminderselectdatedialog.h
+       messagecomposer/src/helper/messagefactoryng.cpp
+       messagecomposer/src/helper/messagefactoryng.h
+       messagecomposer/src/helper/messagehelper.cpp
+       messagecomposer/src/helper/messagehelper.h
+       messagecomposer/src/imagescaling/autotests/imagescalingtest.cpp
+       messagecomposer/src/imagescaling/autotests/imagescalingtest.h
+       messagecomposer/src/imagescaling/imagescaling.cpp
+       messagecomposer/src/imagescaling/imagescaling.h
+       messagecomposer/src/imagescaling/imagescalingselectformat.cpp
+       messagecomposer/src/imagescaling/imagescalingselectformat.h
+       messagecomposer/src/imagescaling/imagescalingutils.cpp
+       messagecomposer/src/imagescaling/imagescalingutils.h
+       messagecomposer/src/imagescaling/imagescalingwidget.cpp
+       messagecomposer/src/imagescaling/imagescalingwidget.h
+       messagecomposer/src/imagescaling/tests/imagescaling_gui.cpp
+       messagecomposer/src/imagescaling/tests/imagescaling_gui.h
+       messagecomposer/src/job/aliasesexpandjob.cpp
+       messagecomposer/src/job/aliasesexpandjob.h
+       messagecomposer/src/job/attachmentclipboardjob.cpp
+       messagecomposer/src/job/attachmentclipboardjob.h
+       messagecomposer/src/job/attachmentvcardfromaddressbookjob.cpp
+       messagecomposer/src/job/attachmentvcardfromaddressbookjob.h
+       messagecomposer/src/job/distributionlistexpandjob.cpp
+       messagecomposer/src/job/distributionlistexpandjob.h
+       messagecomposer/src/job/emailaddressresolvejob.cpp
+       messagecomposer/src/job/emailaddressresolvejob.h
+       messagecomposer/src/mdn/mdnadvicedialog.cpp
+       messagecomposer/src/mdn/mdnadvicedialog.h
+       messagecomposer/src/mdn/mdnadvicehelper.cpp
+       messagecomposer/src/mdn/mdnadvicehelper.h
+       messagecomposer/src/plugineditorgrammar/plugineditorgrammarcustomtoolsviewinterface.cpp
+       messagecomposer/src/plugineditorgrammar/plugineditorgrammarcustomtoolsviewinterface.h
+       messagecomposer/src/sender/akonadisender.cpp
+       messagecomposer/src/sender/akonadisender.h
+       messagecomposer/src/sender/messagesender.h
+       messagecomposer/src/sendlater/sendlatercreatejob.cpp
+       messagecomposer/src/sendlater/sendlatercreatejob.h
+       messagecomposer/src/sendlater/sendlaterdialog.cpp
+       messagecomposer/src/sendlater/sendlaterdialog.h
+       messagecomposer/src/sendlater/sendlaterinfo.cpp
+       messagecomposer/src/sendlater/sendlaterinfo.h
+       messagecomposer/src/sendlater/sendlaterjob.cpp
+       messagecomposer/src/sendlater/sendlaterjob.h
+       messagecomposer/src/sendlater/sendlaterremovejob.cpp
+       messagecomposer/src/sendlater/sendlaterremovejob.h
+       messagecomposer/src/sendlater/sendlatertimedatewidget.cpp
+       messagecomposer/src/sendlater/sendlatertimedatewidget_p.h
+       messagecomposer/src/sendlater/sendlaterutil.cpp
+       messagecomposer/src/sendlater/sendlaterutil.h
+       messagecomposer/src/sendlater/sendlaterutil_p.h
+       messagecomposer/src/snippet/convertsnippetvariablemenu.cpp
+       messagecomposer/src/snippet/convertsnippetvariablemenu.h
+       messagecomposer/src/statusbarwidget/statusbarlabeltoggledstate.cpp
+       messagecomposer/src/statusbarwidget/statusbarlabeltoggledstate.h
+       messagecomposer/src/utils/kleo_util.h
+       messagecore/src/attachment/attachmentfromfolderjob.cpp
+       messagecore/src/attachment/attachmentfromfolderjob.h
+       messagecore/src/attachment/attachmentfromurlbasejob.cpp
+       messagecore/src/attachment/attachmentfromurlbasejob.h
+       messagecore/src/misc/imagecollector.cpp
+       messagecore/src/misc/imagecollector.h
+       messagelist/src/core/aggregation.cpp
+       messagelist/src/core/aggregation.h
+       messagelist/src/core/delegate.cpp
+       messagelist/src/core/delegate.h
+       messagelist/src/core/enums.h
+       messagelist/src/core/filter.cpp
+       messagelist/src/core/filter.h
+       messagelist/src/core/filtersavedmanager.cpp
+       messagelist/src/core/filtersavedmanager.h
+       messagelist/src/core/groupheaderitem.cpp
+       messagelist/src/core/groupheaderitem.h
+       messagelist/src/core/item.cpp
+       messagelist/src/core/item.h
+       messagelist/src/core/item_p.h
+       messagelist/src/core/manager.cpp
+       messagelist/src/core/manager.h
+       messagelist/src/core/messageitem.cpp
+       messagelist/src/core/messageitem.h
+       messagelist/src/core/messageitem_p.h
+       messagelist/src/core/messageitemsetmanager.cpp
+       messagelist/src/core/messageitemsetmanager.h
+       messagelist/src/core/model.cpp
+       messagelist/src/core/model.h
+       messagelist/src/core/modelinvariantindex.cpp
+       messagelist/src/core/modelinvariantindex.h
+       messagelist/src/core/modelinvariantindex_p.h
+       messagelist/src/core/modelinvariantrowmapper.cpp
+       messagelist/src/core/modelinvariantrowmapper.h
+       messagelist/src/core/modelinvariantrowmapper_p.h
+       messagelist/src/core/model_p.h
+       messagelist/src/core/optionset.cpp
+       messagelist/src/core/optionset.h
+       messagelist/src/core/sortorder.cpp
+       messagelist/src/core/sortorder.h
+       messagelist/src/core/storagemodelbase.cpp
+       messagelist/src/core/storagemodelbase.h
+       messagelist/src/core/theme.cpp
+       messagelist/src/core/themedelegate.cpp
+       messagelist/src/core/themedelegate.h
+       messagelist/src/core/theme.h
+       messagelist/src/core/threadingcache.cpp
+       messagelist/src/core/threadingcache.h
+       messagelist/src/core/view.cpp
+       messagelist/src/core/view.h
+       messagelist/src/core/widgetbase.cpp
+       messagelist/src/core/widgetbase.h
+       messagelist/src/core/widgets/autotests/configurefilterswidgettest.cpp
+       messagelist/src/core/widgets/autotests/configurefilterswidgettest.h
+       messagelist/src/core/widgets/autotests/filternamewidgettest.cpp
+       messagelist/src/core/widgets/autotests/filternamewidgettest.h
+       messagelist/src/core/widgets/autotests/searchmessagebybuttonstest.cpp
+       messagelist/src/core/widgets/autotests/searchmessagebybuttonstest.h
+       messagelist/src/core/widgets/autotests/searchstatusbuttonstest.cpp
+       messagelist/src/core/widgets/autotests/searchstatusbuttonstest.h
+       messagelist/src/core/widgets/configurefiltersdialog.cpp
+       messagelist/src/core/widgets/configurefiltersdialog.h
+       messagelist/src/core/widgets/configurefilterswidget.cpp
+       messagelist/src/core/widgets/configurefilterswidget.h
+       messagelist/src/core/widgets/filternamedialog.cpp
+       messagelist/src/core/widgets/filternamedialog.h
+       messagelist/src/core/widgets/filternamewidget.cpp
+       messagelist/src/core/widgets/filternamewidget.h
+       messagelist/src/core/widgets/filtersavedmenu.cpp
+       messagelist/src/core/widgets/filtersavedmenu.h
+       messagelist/src/core/widgets/quicksearchwarning.cpp
+       messagelist/src/core/widgets/quicksearchwarning.h
+       messagelist/src/core/widgets/searchcollectionindexingwarning.cpp
+       messagelist/src/core/widgets/searchcollectionindexingwarning.h
+       messagelist/src/core/widgets/searchlinestatus.cpp
+       messagelist/src/core/widgets/searchlinestatus.h
+       messagelist/src/core/widgets/searchmessagebybuttons.cpp
+       messagelist/src/core/widgets/searchmessagebybuttons.h
+       messagelist/src/core/widgets/searchstatusbuttons.cpp
+       messagelist/src/core/widgets/searchstatusbuttons.h
+       messagelist/src/messagelistutil.cpp
+       messagelist/src/messagelistutil.h
+       messagelist/src/messagelistutil_p.h
+       messagelist/src/pane.cpp
+       messagelist/src/pane.h
+       messagelist/src/storagemodel.cpp
+       messagelist/src/storagemodel.h
+       messagelist/src/utils/aggregationeditor.cpp
+       messagelist/src/utils/aggregationeditor.h
+       messagelist/src/utils/comboboxutils.cpp
+       messagelist/src/utils/comboboxutils.h
+       messagelist/src/utils/configureaggregationsdialog.cpp
+       messagelist/src/utils/configureaggregationsdialog.h
+       messagelist/src/utils/configureaggregationsdialog_p.h
+       messagelist/src/utils/configurethemesdialog.cpp
+       messagelist/src/utils/configurethemesdialog.h
+       messagelist/src/utils/configurethemesdialog_p.h
+       messagelist/src/utils/optionseteditor.cpp
+       messagelist/src/utils/optionseteditor.h
+       messagelist/src/utils/themeeditor.cpp
+       messagelist/src/utils/themeeditor.h
+       messagelist/src/widget.cpp
+       messagelist/src/widget.h
+       messageviewer/src/antispam/antispamconfig.cpp
+       messageviewer/src/antispam/antispamconfig.h
+       messageviewer/src/antispam/spamheaderanalyzer.cpp
+       messageviewer/src/antispam/spamheaderanalyzer.h
+       messageviewer/src/header/headerstrategy.cpp
+       messageviewer/src/header/headerstrategy.h
+       messageviewer/src/header/headerstyle.cpp
+       messageviewer/src/header/headerstyle.h
+       messageviewer/src/header/richheaderstrategy.cpp
+       messageviewer/src/header/richheaderstrategy.h
+       messageviewer/src/htmlwriter/filehtmlwriter.cpp
+       messageviewer/src/htmlwriter/filehtmlwriter.h
+       messageviewer/src/htmlwriter/webengineembedpart.cpp
+       messageviewer/src/htmlwriter/webengineembedpart.h
+       messageviewer/src/htmlwriter/webengineparthtmlwriter.cpp
+       messageviewer/src/htmlwriter/webengineparthtmlwriter.h
+       messageviewer/src/interfaces/bodyparturlhandler.h
+       messageviewer/src/interfaces/htmlwriter.h
+       messageviewer/src/interfaces/urlhandler.h
+       messageviewer/src/messagepartthemes/default/messagepartrenderbase.cpp
+       messageviewer/src/messagepartthemes/default/messagepartrendererbase.h
+       messageviewer/src/messagepartthemes/default/messagepartrendererfactory.cpp
+       messageviewer/src/messagepartthemes/default/messagepartrendererfactory.h
+       messageviewer/src/messagepartthemes/default/messagepartrendererfactory_p.h
+       messageviewer/src/messageviewerheaderplugins/defaultgrantleeheaderstyleplugin/defaultgrantleeheaderstrategy.cpp
+       messageviewer/src/messageviewerheaderplugins/defaultgrantleeheaderstyleplugin/defaultgrantleeheaderstrategy.h
+       messageviewer/src/messageviewerheaderplugins/defaultgrantleeheaderstyleplugin/defaultgrantleeheaderstyleinterface.cpp
+       messageviewer/src/messageviewerheaderplugins/defaultgrantleeheaderstyleplugin/defaultgrantleeheaderstyleinterface.h
+       messageviewer/src/messageviewerheaderplugins/defaultgrantleeheaderstyleplugin/defaultgrantleeheaderstyleplugin.cpp
+       messageviewer/src/messageviewerheaderplugins/defaultgrantleeheaderstyleplugin/defaultgrantleeheaderstyleplugin.h
+       messageviewer/src/ui/settings.ui
+       messageviewer/src/utils/mimetype.cpp
+       messageviewer/src/utils/mimetype.h
+       messageviewer/src/viewer/attachmentstrategy.cpp
+       messageviewer/src/viewer/attachmentstrategy.h
+       messageviewer/src/viewer/autotests/printmessagetest.cpp
+       messageviewer/src/viewer/autotests/printmessagetest.h
+       messageviewer/src/viewer/csshelperbase.cpp
+       messageviewer/src/viewer/csshelperbase.h
+       messageviewer/src/viewer/csshelper.cpp
+       messageviewer/src/viewer/csshelper.h
+       messageviewer/src/viewer/objecttreeemptysource.cpp
+       messageviewer/src/viewer/objecttreeemptysource.h
+       messageviewer/src/viewer/objecttreeviewersource.cpp
+       messageviewer/src/viewer/objecttreeviewersource.h
+       messageviewer/src/viewer/printmessage.cpp
+       messageviewer/src/viewer/printmessage.h
+       messageviewer/src/viewer/stl_util.h
+       messageviewer/src/viewer/urlhandlermanager.cpp
+       messageviewer/src/viewer/urlhandlermanager.h
+       messageviewer/src/viewer/urlhandlermanager_p.h
+       messageviewer/src/viewer/viewer.cpp
+       messageviewer/src/viewer/viewer.h
+       messageviewer/src/viewer/viewer_p.cpp
+       messageviewer/src/viewer/viewer_p.h
+       messageviewer/src/viewer/viewerpurposemenuwidget.cpp
+       messageviewer/src/viewer/viewerpurposemenuwidget.h
+       messageviewer/src/widgets/attachmentdialog.cpp
+       messageviewer/src/widgets/attachmentdialog.h
+       messageviewer/src/widgets/configurewidget.cpp
+       messageviewer/src/widgets/configurewidget.h
+       messageviewer/src/widgets/htmlstatusbar.cpp
+       messageviewer/src/widgets/htmlstatusbar.h
+       messageviewer/src/widgets/mailsourceviewtextbrowserwidget.cpp
+       messageviewer/src/widgets/mailsourceviewtextbrowserwidget.h
+       messageviewer/src/widgets/printingsettings.cpp
+       messageviewer/src/widgets/printingsettings.h
+       mimetreeparser/src/bodypartformatter.cpp
+       mimetreeparser/src/bodypartformatterfactory.cpp
+       mimetreeparser/src/bodypartformatterfactory.h
+       mimetreeparser/src/bodypartformatterfactory_p.h
+       mimetreeparser/src/cryptohelper.cpp
+       mimetreeparser/src/cryptohelper.h
+       mimetreeparser/src/enums.h
+       mimetreeparser/src/interfaces/bodypart.cpp
+       mimetreeparser/src/interfaces/bodypartformatter.cpp
+       mimetreeparser/src/interfaces/bodypartformatter.h
+       mimetreeparser/src/interfaces/bodypart.h
+       mimetreeparser/src/interfaces/objecttreesource.cpp
+       mimetreeparser/src/interfaces/objecttreesource.h
+       mimetreeparser/src/job/qgpgmejobexecutor.cpp
+       mimetreeparser/src/job/qgpgmejobexecutor.h
+       mimetreeparser/src/memento/compositememento.cpp
+       mimetreeparser/src/memento/compositememento.h
+       mimetreeparser/src/memento/cryptobodypartmemento.cpp
+       mimetreeparser/src/memento/cryptobodypartmemento.h
+       mimetreeparser/src/memento/decryptverifybodypartmemento.cpp
+       mimetreeparser/src/memento/decryptverifybodypartmemento.h
+       mimetreeparser/src/memento/keycachememento.cpp
+       mimetreeparser/src/memento/keycachememento.h
+       mimetreeparser/src/memento/verifydetachedbodypartmemento.cpp
+       mimetreeparser/src/memento/verifydetachedbodypartmemento.h
+       mimetreeparser/src/memento/verifyopaquebodypartmemento.cpp
+       mimetreeparser/src/memento/verifyopaquebodypartmemento.h
+       mimetreeparser/src/nodehelper.cpp
+       mimetreeparser/src/nodehelper.h
+       mimetreeparser/src/objecttreeparser.cpp
+       mimetreeparser/src/objecttreeparser.h
+       mimetreeparser/src/partmetadata.h
+       mimetreeparser/src/partnodebodypart.cpp
+       mimetreeparser/src/partnodebodypart.h
+       mimetreeparser/src/simpleobjecttreesource.cpp
+       mimetreeparser/src/utils/util.cpp
+       mimetreeparser/src/utils/util.h
+       templateparser/autotests/templateparserutiltest.cpp
+       templateparser/autotests/templateparserutiltest.h
+       templateparser/src/customtemplates.cpp
+       templateparser/src/customtemplates.h
+       templateparser/src/customtemplatesmenu.cpp
+       templateparser/src/customtemplatesmenu.h
+       templateparser/src/defaulttemplates.cpp
+       templateparser/src/defaulttemplates.h
+       templateparser/src/templatesconfiguration.cpp
+       templateparser/src/templatesconfiguration.h
+       templateparser/src/templatesinsertcommandpushbutton.cpp
+       templateparser/src/templatesinsertcommandpushbutton.h
+       templateparser/src/templatestexteditor.cpp
+       templateparser/src/templatestexteditor.h
+       templateparser/src/templatesutil.cpp
+       templateparser/src/templatesutil.h
+       templateparser/src/templatesutil_p.h
+Copyright: 2009, Andras Mantia <andras@kdab.net>
+           2002-2003, Carsten Pfeiffer <pfeiffer@kde.org>
+           2009, Constantin Berzan <exit3219@gmail.com>
+           2016-2023, Daniel Vrátil <dvratil@kde.org>
+           2006, Dmitry Morozhnikov <dmiceman@mail.ru>
+           2002-2004, Ingo Kloecker <kloecker@kde.org>
+           2002-2003, Karl -Heinz Zimmer <khz@kde.org>
+           2009, Kevin Ottens <ervin@kde.org>
+           2002-2016, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.net>
+           2011-2024, Laurent Montel <montel@kde.org>
+           2010, Leo Franchi <lfranchi@kde.org>
+           2003-2004, Marc Mutz <mutz@kde.org>
+           1997, Markus Wuebben <markus.wuebben@kde.org>
+           2011, Martin Bednár <serafean@gmail.com>
+           2009, Martin Koller <kollix@aon.at>
+           2009, Michael Leupold <lemma@confuego.org>
+           2004, Patrick Audley <paudley@blackcat.ca>
+           2015-2023, Sandro Knauß <sknauss@kde.org>
+           2008, Szymon Tomasz Stefanek <pragma@kvirc.net>
+           2001-2002, the KPGP authors
+           2009, Thomas McGuire <mcguire@kde.org>
+           2005, Till Adam <adam@kde.org>
+           2010-2011, Torgny Nyblom <nyblom@kde.org>
+           2007-2010, Volker Krause <vkrause@kde.org>
+           2003, Zack Rusin <zack@kde.org>
+License: GPL-2+
+
+Files: messagecomposer/autotests/composerviewbasetest.cpp
+       messagecomposer/autotests/composerviewbasetest.h
+       messagecomposer/src/mdn/autotests/mdnwarningwidgetjobtest.cpp
+       messagecomposer/src/mdn/autotests/mdnwarningwidgetjobtest.h
+       messagecomposer/src/mdn/tests/mndadvicedialoggui.cpp
+       messagecomposer/src/statusbarwidget/autotests/statusbarlabeltoggledstatetest.cpp
+       messagecomposer/src/statusbarwidget/autotests/statusbarlabeltoggledstatetest.h
+       messagecore/autotests/attachmentupdatejobtest.cpp
+       messagecore/autotests/attachmentupdatejobtest.h
+       messagecore/autotests/mailinglisttest.cpp
+       messagecore/autotests/mailinglisttest.h
+       messagelist/src/core/widgets/autotests/quicksearchwarningtest.cpp
+       messagelist/src/core/widgets/autotests/quicksearchwarningtest.h
+       messagelist/src/core/widgets/autotests/searchlinestatustest.cpp
+       messagelist/src/core/widgets/autotests/searchlinestatustest.h
+       messageviewer/autotests/mailsourceviewtextbrowserwidgettest.cpp
+       messageviewer/autotests/mailsourceviewtextbrowserwidgettest.h
+       messageviewer/autotests/urlhandlermanagertest.cpp
+       messageviewer/autotests/urlhandlermanagertest.h
+       messageviewer/autotests/viewergrantleethemesupporttest.cpp
+       messageviewer/autotests/viewergrantleethemesupporttest.h
+       messageviewer/autotests/viewertest.cpp
+       messageviewer/autotests/viewertest.h
+       messageviewer/autotests/zoomactionmenutest.cpp
+       messageviewer/autotests/zoomactionmenutest.h
+       messageviewer/src/htmlwriter/autotests/webengineembedparttest.cpp
+       messageviewer/src/htmlwriter/autotests/webengineembedparttest.h
+       messageviewer/src/utils/autotests/messageviewerutilstest.cpp
+       messageviewer/src/utils/autotests/messageviewerutilstest.h
+       templateparser/autotests/customtemplatesmenutest.cpp
+       templateparser/autotests/customtemplatesmenutest.h
+       templateparser/tests/templateconfigurewidget_gui.cpp
+       templateparser/tests/templateconfigurewidget_gui.h
+       templateparser/tests/templateeditor_gui.cpp
+       templateparser/tests/templateeditor_gui.h
+       templateparser/tests/templateparseremailrequester.cpp
+       templateparser/tests/templateparseremailrequester.h
+Copyright: 2013-2024, Laurent Montel <montel@kde.org>
+           2017, Sandro Knauß <sknauss@kde.org>
+License: GPL-2
+
+Files: messagecomposer/src/job/attachmentfrompublickeyjob.cpp
+       messagecomposer/src/job/attachmentfrompublickeyjob.h
+       messagecore/autotests/stringutiltest.h
+       messagecore/src/utils/stringutil.cpp
+       messagecore/src/utils/stringutil.h
+       messagelist/src/utils/aggregationcombobox.cpp
+       messagelist/src/utils/aggregationcombobox.h
+       messagelist/src/utils/aggregationcombobox_p.h
+       messagelist/src/utils/aggregationconfigbutton.cpp
+       messagelist/src/utils/aggregationconfigbutton.h
+       messagelist/src/utils/themecombobox.cpp
+       messagelist/src/utils/themecombobox.h
+       messagelist/src/utils/themecombobox_p.h
+       messagelist/src/utils/themeconfigbutton.cpp
+       messagelist/src/utils/themeconfigbutton.h
+       messageviewer/src/header/autotests/grantleeheaderformattertest.cpp
+       messageviewer/src/header/autotests/grantleeheaderformattertest.h
+       messageviewer/src/header/autotests/grantleeheaderstyletest.cpp
+       messageviewer/src/header/autotests/grantleeheaderstyletest.h
+       messageviewer/src/messagepartthemes/default/autotests/objecttreeparsertest.cpp
+       messageviewer/src/messagepartthemes/default/autotests/objecttreeparsertest.h
+       messageviewer/src/messagepartthemes/default/autotests/quotehtmltest.cpp
+       messageviewer/src/messagepartthemes/default/autotests/quotehtmltest.h
+       messageviewer/tests/viewertest_gui.cpp
+       mimetreeparser/autotests/cryptohelpertest.cpp
+       mimetreeparser/autotests/cryptohelpertest.h
+       mimetreeparser/autotests/nodehelpertest.cpp
+       mimetreeparser/autotests/nodehelpertest.h
+Copyright: 2009, Constantin Berzan <exit3219@gmail.com>
+           2010, David Faure <faure@kde.org>
+           2009, James Bendig <james@imptalk.com>
+           2016-2024, Laurent Montel <montel@kde.org>
+           2015, Sandro Knauß <bugs@sandroknauss.de>
+           2015, Sandro Knauß <knauss@kolabsys.com>
+           2016-2018, Sandro Knauß <sknauss@kde.org>
+           2009, Thomas McGuire <mcguire@kde.org>
+License: GPL-2+3+KDEeV
+
+Files: po/ca/libmessagecomposer6.po
+       po/ca/libmessagecore6.po
+       po/ca/libtemplateparser6.po
+       po/ca@valencia/libmessagecomposer6.po
+       po/ca@valencia/libmessagecore6.po
+       po/ca@valencia/libtemplateparser6.po
+       po/uk/*
+Copyright: 2009-2020, This_file_is_part_of_KDE
+License: LGPL-2.1+3+KDEeV
+
+Files: messagecomposer/src/job/inserttextfilejob.cpp
+       messagecomposer/src/job/inserttextfilejob.h
+       messagecore/src/misc/mailinglist.cpp
+       messagecore/src/misc/mailinglist.h
+       messagecore/src/utils/colorutil.cpp
+       messagecore/src/utils/colorutil.h
+Copyright: 2015, Daniel Vrátil <dvratil@kde.org>
+           2010, Thomas McGuire <mcguire@kde.org>
+License: LGPL-2.1+
+
+Files: messagecore/autotests/stringutiltest.cpp
+       messagecore/src/settings/messagecoresettings.cpp
+       messagecore/src/settings/messagecoresettings.h
+       messageviewer/src/messagepartthemes/default/autotests/rendertest.h
+       messageviewer/src/messagepartthemes/default/autotests/showonlymimeparttest.cpp
+       messageviewer/src/messagepartthemes/default/autotests/showonlymimeparttest.h
+       messageviewer/src/utils/iconnamecache.cpp
+       messageviewer/src/utils/iconnamecache.h
+Copyright: 2016-2017, Sandro Knauß <sknauss@kde.org>
+           2009-2010, Thomas McGuire <mcguire@kde.org>
+           2010, Volker Krause <vkrause@kde.org>
+License: LGPL-2+3+KDEeV
+
+Files: messagecomposer/autotests/qtest_messagecomposer.h
+       messagecore/autotests/qtest_messagecore.h
+Copyright: 2009, Constantin Berzan <exit3219@gmail.com>
+           2009, Volker Krause <vkrause@kde.org>
+License: LGPL-2
+
+Files: messagecomposer/src/recipient/recipient.cpp
+       messagecomposer/src/recipient/recipient.h
+       messagecomposer/src/settings/messagecomposersettings.cpp
+       messagecomposer/src/settings/messagecomposersettings.h
+       messagecomposer/tests/recipientseditortest.cpp
+       messagecomposer/tests/recipientseditortest.h
+       messageviewer/src/settings/messageviewersettings.cpp
+       messageviewer/src/settings/messageviewersettings.h
+       messageviewer/src/utils/messageviewerutil.cpp
+       messageviewer/src/utils/messageviewerutil.h
+       messageviewer/src/utils/messageviewerutil_p.h
+Copyright: 2004, Cornelius Schumacher <schumacher@kde.org>
+           2005, David Faure <faure@kde.org>
+           2005, Till Adam <adam@kde.org>
+           2010, Volker Krause <vkrause@kde.org>
+License: GPL-2+_WITH_Qt-Commercial-exception-1.0
+
+Files: cmake/modules/kdepim_add_gpg_crypto_test.cmake
+       cmake/modules/kdepim_generate_crypto_test_wrapper.cmake
+       CMakePresets.json
+Copyright: 2006, Alexander Neundorf <neundorf@kde.org>
+           2021-2024, Laurent Montel <montel@kde.org>
+           2013, Sandro Knauß <mail@sandroknauss.de>
+License: BSD-3-Clause
+
+Files: messageviewer/src/widgets/invitationsettings.cpp
+       messageviewer/src/widgets/invitationsettings.h
+Copyright: None
+License: BSL-1
+
+Files: CMakeLists.txt
+       .git-blame-ignore-revs
+       .gitignore
+       .gitlab-ci.yml
+       .kde-ci.yml
+       .krazy
+       messagecomposer/autotests/CMakeLists.txt
+       messagecomposer/CMakeLists.txt
+       messagecomposer/config-messagecomposer.h.in
+       messagecomposer/metainfo.yaml
+       messagecomposer/src/CMakeLists.txt
+       messagecomposer/src/composer/autotests/CMakeLists.txt
+       messagecomposer/src/composer-ng/autotests/CMakeLists.txt
+       messagecomposer/src/contactpreference/autotests/CMakeLists.txt
+       messagecomposer/src/imagescaling/autotests/CMakeLists.txt
+       messagecomposer/src/imagescaling/tests/CMakeLists.txt
+       messagecomposer/src/mdn/autotests/CMakeLists.txt
+       messagecomposer/src/mdn/tests/CMakeLists.txt
+       messagecomposer/src/Messages.sh
+       messagecomposer/src/plugineditor/autotests/CMakeLists.txt
+       messagecomposer/src/snippet/autotests/CMakeLists.txt
+       messagecomposer/src/statusbarwidget/autotests/CMakeLists.txt
+       messagecomposer/tests/CMakeLists.txt
+       messagecore/autotests/CMakeLists.txt
+       messagecore/CMakeLists.txt
+       messagecore/.krazy
+       messagecore/metainfo.yaml
+       messagecore/src/CMakeLists.txt
+       messagecore/tests/CMakeLists.txt
+       messagelist/autotests/CMakeLists.txt
+       messagelist/CMakeLists.txt
+       messagelist/.krazy
+       messagelist/metainfo.yaml
+       messagelist/src/CMakeLists.txt
+       messagelist/src/core/widgets/autotests/CMakeLists.txt
+       messagelist/src/Messages.sh
+       messagelist/src/pics/CMakeLists.txt
+       messageviewer/autotests/CMakeLists.txt
+       messageviewer/CMakeLists.txt
+       messageviewer/.krazy
+       messageviewer/metainfo.yaml
+       messageviewer/src/about/CMakeLists.txt
+       messageviewer/src/about/default/CMakeLists.txt
+       messageviewer/src/CMakeLists.txt
+       messageviewer/src/dkim-verify/autotests/CMakeLists.txt
+       messageviewer/src/dkim-verify/CMakeLists.txt
+       messageviewer/src/dkim-verify/tests/CMakeLists.txt
+       messageviewer/src/header/autotests/CMakeLists.txt
+       messageviewer/src/htmlwriter/autotests/CMakeLists.txt
+       messageviewer/src/mdn/autotests/CMakeLists.txt
+       messageviewer/src/messagepartthemes/default/autotests/CMakeLists.txt
+       messageviewer/src/messagepartthemes/grantlee/CMakeLists.txt
+       messageviewer/src/messageviewerheaderplugins/CMakeLists.txt
+       messageviewer/src/messageviewerheaderplugins/defaultgrantleeheaderstyleplugin/CMakeLists.txt
+       messageviewer/src/openurlwith/autotests/CMakeLists.txt
+       messageviewer/src/pics/CMakeLists.txt
+       messageviewer/src/remote-content/autotests/CMakeLists.txt
+       messageviewer/src/scamdetection/autotests/CMakeLists.txt
+       messageviewer/src/scamdetection/tests/CMakeLists.txt
+       messageviewer/src/utils/autotests/CMakeLists.txt
+       messageviewer/src/viewerplugins/tests/CMakeLists.txt
+       messageviewer/src/viewer/renderer/autotests/CMakeLists.txt
+       messageviewer/src/viewer/webengine/tests/CMakeLists.txt
+       messageviewer/src/widgets/autotests/CMakeLists.txt
+       messageviewer/tests/CMakeLists.txt
+       metainfo.yaml
+       mimetreeparser/autotests/CMakeLists.txt
+       mimetreeparser/CMakeLists.txt
+       mimetreeparser/Messages.sh
+       mimetreeparser/metainfo.yaml
+       mimetreeparser/src/CMakeLists.txt
+       mimetreeparser/src/temporaryfile/autotests/CMakeLists.txt
+       sanitizers.supp
+       templateparser/autotests/CMakeLists.txt
+       templateparser/CMakeLists.txt
+       templateparser/.krazy
+       templateparser/metainfo.yaml
+       templateparser/src/CMakeLists.txt
+       templateparser/src/Messages.sh
+       templateparser/tests/CMakeLists.txt
+       webengineviewer/CMakeLists.txt
+       webengineviewer/metainfo.yaml
+       webengineviewer/src/autotests/CMakeLists.txt
+       webengineviewer/src/checkphishingurl/autotests/CMakeLists.txt
+       webengineviewer/src/checkphishingurl/tests/CMakeLists.txt
+       webengineviewer/src/CMakeLists.txt
+       webengineviewer/src/developertool/autotests/CMakeLists.txt
+       webengineviewer/src/findbar/autotests/CMakeLists.txt
+       webengineviewer/src/Messages.sh
+       webengineviewer/src/tests/CMakeLists.txt
+       webengineviewer/src/urlinterceptor/blockexternalresourcesurlinterceptor/autotests/CMakeLists.txt
+       webengineviewer/src/webengineaccesskey/autotests/CMakeLists.txt
+       webengineviewer/src/widgets/tracking/autotests/CMakeLists.txt
+Copyright: 2020-2024, Laurent Montel <montel@kde.org>
+           None
+License: CC0-1.0
+
+Files: debian/*
+Copyright: 2016, Maximiliano Curia <maxy@debian.org>
+           2024 Patrick Franz <deltaone@debian.org>
+License: LGPL-2+
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. The name of the author may not be used to endorse or promote products
+    derived from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSL-1
+ Permission is hereby granted, free of charge, to any person or organization
+ obtaining a copy of the software and accompanying documentation covered by
+ this license (the "Software") to use, reproduce, display, distribute,
+ execute, and transmit the Software, and to prepare derivative works of the
+ Software, and to permit third-parties to whom the Software is furnished to
+ do so, all subject to the following:
+ .
+ The copyright notices in the Software and this entire statement, including
+ the above license grant, this restriction and the following disclaimer,
+ must be included in all copies of the Software, in whole or in part, and
+ all derivative works of the Software, unless such copies or derivative
+ works are solely in the form of machine-executable object code generated by
+ a source language processor.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT
+ SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE
+ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ DEALINGS IN THE SOFTWARE.
+
+License: GPL-2
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; version 2 of the license.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+_WITH_Qt-Commercial-exception-1.0
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2'.
+ .
+ As a special exception, the copyright holder(s) give permission to link
+ this program with the Qt Library (commercial or non-commercial edition),
+ and distribute the resulting executable, without including the source
+ code for the Qt library in the source distribution.
+
+License: GPL-2+3+KDEeV
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License as
+ published by the Free Software Foundation; either version 2 of
+ the License or (at your option) version 3 or any later version
+ accepted by the membership of KDE e.V. (or its successor approved
+ by the membership of KDE e.V.), which shall act as a proxy
+ defined in Section 14 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2', likewise,
+ the complete text of the GNU General Public License version 3
+ can be found in `/usr/share/common-licenses/GPL-3'.
+
+License: LGPL-2
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License version 2 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ The complete text of the GNU Library General Public License version 2
+ can be found in `/usr/share/common-licenses/LGPL-2'.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Library General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or (at your
+ option) any later version.
+ .
+ This library is distributed in the hope that it will be useful, but WITHOUT
+ ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Library General Public
+ License for more details.
+ .
+ The complete text of the GNU Library General Public License version 2
+ can be found in `/usr/share/common-licenses/LGPL-2'.
+
+License: LGPL-2+3+KDEeV
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License as published
+ by the Free Software Foundation; either version 2 of the License or
+ ( at your option ) version 3 or, at the discretion of KDE e.V.
+ ( which shall act as a proxy as in section 14 of the GPLv3 ), any later version
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ The complete text of the GNU Library General Public License version 2
+ can be found in `/usr/share/common-licenses/LGPL-2', likewise,
+ the complete text of the GNU Lesser General Public License version 3
+ can be found in `/usr/share/common-licenses/LGPL-3'.
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ The complete text of the GNU Lesser General Public License version 2.1
+ can be found in `/usr/share/common-licenses/LGPL-2.1'.
+
+License: LGPL-2.1+3+KDEeV
+ This file is distributed under the license LGPL version 2.1 or
+ version 3 or later versions approved by the membership of KDE e.V.
+ .
+ The complete text of the GNU Lesser General Public License version 2.1
+ can be found in `/usr/share/common-licenses/LGPL-2.1', likewise,
+ the complete text of the GNU Lesser General Public License version 3
+ can be found in `/usr/share/common-licenses/LGPL-3'.
+
+License: CC0-1.0
+ CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL
+ SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT
+ RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS.
+ CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR
+ THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR
+ DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+ PROVIDED HEREUNDER.
+ .
+ Statement of Purpose
+ .
+ The laws of most jurisdictions throughout the world automatically confer
+ exclusive Copyright and Related Rights (defined below) upon the creator and
+ subsequent owner(s) (each and all, an "owner") of an original work of
+ authorship and/or a database (each, a "Work").
+ .
+ On Debian systems, the complete text of the Creative Commons Zero v1.0 Universal
+ license can be found in "/usr/share/common-licenses/CC0-1.0".

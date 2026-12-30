@@ -1,0 +1,53 @@
+Source: opentimelineio
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Homepage: https://github.com/AcademySoftwareFoundation/OpenTimelineIO
+Standards-Version: 4.7.2
+Build-Depends: debhelper-compat (= 13),
+ cmake,
+ libimath-dev
+
+Package: libopentimelineio-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ libopentimelineio0 (= ${binary:Version})
+Description: API for editorial cut information - development files
+ An interchange format and API for editorial cut information. OTIO contains
+ information about the order and length of cuts and references to external
+ media.  It is not however, a container format for media.
+ .
+ For integration with applications, the core OTIO library is implemented in
+ C++ and provides an in-memory data model, as well as library functions for
+ interpreting, manipulating, and serializing that data model.
+ .
+ The project also supports an official Python binding, which is intended to
+ be an idiomatic and ergonomic binding for Python developers. The Python
+ binding includes a plugin system which supports a number of different types
+ of plugins, most notably adapters, which can be used to read and write
+ legacy formats into the OTIO data model.
+ .
+ This package contains the development files for the library.
+
+Package: libopentimelineio0
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+ ${shlibs:Depends}
+Description: API for editorial cut information
+ An interchange format and API for editorial cut information. OTIO contains
+ information about the order and length of cuts and references to external
+ media.  It is not however, a container format for media.
+ .
+ For integration with applications, the core OTIO library is implemented in
+ C++ and provides an in-memory data model, as well as library functions for
+ interpreting, manipulating, and serializing that data model.
+ .
+ The project also supports an official Python binding, which is intended to
+ be an idiomatic and ergonomic binding for Python developers. The Python
+ binding includes a plugin system which supports a number of different types
+ of plugins, most notably adapters, which can be used to read and write
+ legacy formats into the OTIO data model.

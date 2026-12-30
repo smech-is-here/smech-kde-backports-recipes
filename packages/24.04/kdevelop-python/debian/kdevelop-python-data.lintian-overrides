@@ -1,0 +1,2 @@
+# file parsed as documentation, and not a real source
+kdevelop-python-data: unusual-interpreter python* [usr/share/kdevpythonsupport/documentation_files/*]

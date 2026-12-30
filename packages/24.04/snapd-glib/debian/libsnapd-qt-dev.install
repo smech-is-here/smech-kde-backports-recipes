@@ -1,0 +1,4 @@
+usr/include/snapd-qt-2
+usr/lib/*/cmake
+usr/lib/*/pkgconfig/snapd-qt-2.pc
+usr/lib/*/libsnapd-qt*.so

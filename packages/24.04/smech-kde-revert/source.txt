@@ -1,0 +1,5 @@
+Source: smech-kde-revert
+Version: 0.1.0
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/smech-kde-revert/0.1.0/smech-kde-revert_0.1.0.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/smech-kde-revert/0.1.0/smech-kde-revert_0.1.0.tar.xz

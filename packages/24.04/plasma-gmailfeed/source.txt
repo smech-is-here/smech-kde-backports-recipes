@@ -1,0 +1,6 @@
+Source: plasma-gmailfeed
+Version: 2.0-2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-gmailfeed/2.0-2~bpo24.04.2/plasma-gmailfeed_2.0-2~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-gmailfeed/2.0-2~bpo24.04.2/plasma-gmailfeed_2.0-2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-gmailfeed/2.0-2~bpo24.04.2/plasma-gmailfeed_2.0.orig.tar.xz

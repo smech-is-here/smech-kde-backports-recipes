@@ -1,0 +1,6 @@
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtLottie/6.*
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtLottieVectorImageGenerator/6.*
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtLottieVectorImageHelpers/6.*
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_lottie_private.pri
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_lottievectorimagegenerator_private.pri
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_lottievectorimagehelpers_private.pri

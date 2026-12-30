@@ -1,0 +1,6 @@
+Source: kpipewire
+Version: 6.6.7-0ubuntu0.1~bpo24.04.4
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kpipewire/6.6.7-0ubuntu0.1~bpo24.04.4/kpipewire_6.6.7-0ubuntu0.1~bpo24.04.4.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kpipewire/6.6.7-0ubuntu0.1~bpo24.04.4/kpipewire_6.6.7-0ubuntu0.1~bpo24.04.4.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kpipewire/6.6.7-0ubuntu0.1~bpo24.04.4/kpipewire_6.6.7.orig.tar.xz

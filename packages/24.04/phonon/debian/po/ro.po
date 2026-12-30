@@ -1,0 +1,70 @@
+# Mesajele în limba română pentru pachetul phonon.
+# Romanian translation of phonon.
+# Copyright © 2023 THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the phonon package.
+#
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2023.
+#
+# Cronologia traducerii fișierului „phonon”:
+# Traducerea inițială, făcută de R-GC, pentru versiunea phonon 4 4.11.1-4(2019-08-31).
+# Actualizare a traducerii pentru versiunea Y, făcută de X, Y(anul).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: phonon 4 4.11.1-4\n"
+"Report-Msgid-Bugs-To: phonon@packages.debian.org\n"
+"POT-Creation-Date: 2019-08-31 16:06+0000\n"
+"PO-Revision-Date: 2023-03-16 14:30+0100\n"
+"Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
+"Language-Team: Romanian <debian-l10n-romanian@lists.debian.org>\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n==0 || (n!=1 && n%100>=1 && "
+"n%100<=19) ? 1 : 2);\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#. Type: title
+#. Description
+#: ../phonon4qt5-backend-null.templates:1001
+msgid "Warning: Phonon4Qt5 is not functional"
+msgstr "Avertisment: Phonon4Qt5 nu este funcțional"
+
+#. Type: note
+#. Description
+#: ../phonon4qt5-backend-null.templates:2001
+msgid "Missing back-end for Phonon4Qt5"
+msgstr "Lipsește back-end pentru Phonon4Qt5"
+
+#. Type: note
+#. Description
+#: ../phonon4qt5-backend-null.templates:2001
+msgid ""
+"Applications using Phonon4Qt5 (the KF 5 multimedia framework) will produce no "
+"audio or video output, because only a dummy Phonon back-end is installed on "
+"this system. This is typically an unintended configuration."
+msgstr ""
+"Aplicațiile care utilizează Phonon4Qt5 (cadru multimedia KF 5) nu vor produce "
+"ieșire audio sau video, deoarece pe acest sistem este instalat doar un back-end "
+"Phonon fals. Aceasta este de obicei o configurație neintenționată."
+
+#. Type: note
+#. Description
+#: ../phonon4qt5-backend-null.templates:2001
+msgid ""
+"To restore full Phonon4Qt5 multimedia capabilities, install one of the real "
+"Phonon4Qt5 back-end packages which are currently available for this system:"
+msgstr ""
+"Pentru a restabili capabilitățile multimedia complete ale Phonon4Qt5, instalați "
+"unul dintre pachetele de back-end reale Phonon4Qt5 care sunt disponibile în "
+"prezent pentru acest sistem:"
+
+#. Type: note
+#. Description
+#. Translators: do not translate variable names
+#. only translate "(recommended)" (the one in parenthesis)
+#: ../phonon4qt5-backend-null.templates:2001
+msgid "${recommended4qt5_backend} (recommended)${other_backends}"
+msgstr "${recommended4qt5_backend} (recomandat)${other_backends}"

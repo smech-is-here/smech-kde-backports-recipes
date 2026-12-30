@@ -1,0 +1,10 @@
+usr/include/KPim6/KIdentityManagementCore/
+usr/include/KPim6/KIdentityManagementQuick/
+usr/include/KPim6/KIdentityManagementWidgets/
+usr/lib/*/cmake/KPim6IdentityManagementCore/
+usr/lib/*/cmake/KPim6IdentityManagementQuick/
+usr/lib/*/cmake/KPim6IdentityManagementWidgets/
+usr/lib/*/libKPim6IdentityManagementCore.so
+usr/lib/*/libKPim6IdentityManagementQuick.so
+usr/lib/*/libKPim6IdentityManagementWidgets.so
+usr/share/dbus-1/interfaces/kf6_org.kde.pim.IdentityManager.xml

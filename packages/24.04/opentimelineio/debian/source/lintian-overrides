@@ -1,0 +1,4 @@
+opentimelineio source: debian-watch-does-not-check-openpgp-signature [debian/watch]
+opentimelineio source: very-long-line-length-in-source-file *
+opentimelineio source: upstream-metadata-file-is-missing
+opentimelineio source: license-problem-json-evil [debian/patches/01-remove-json.org-license.diff]

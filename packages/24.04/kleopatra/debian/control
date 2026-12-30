@@ -1,0 +1,65 @@
+Source: kleopatra
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               dbus <!nocheck>,
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               git,
+               libakonadimime-dev (>= 4:25.12.3~),
+               libassuan-dev (>= 2.4.2~),
+               libgpg-error-dev (>= 1.36~),
+               libgpgme-dev (>= 1.21.0~),
+               libgpgmepp-dev (>= 1.23.2~),
+               libkf6codecs-dev (>= 6.6.0~),
+               libkf6colorscheme-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6coreaddons-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6dbusaddons-dev (>= 6.6.0~),
+               libkf6doctools-dev (>= 6.6.0~),
+               libkf6guiaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6itemmodels-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6notifications-dev (>= 6.6.0~),
+               libkf6statusnotifieritem-dev (>= 6.6.0~),
+               libkf6textwidgets-dev (>= 6.3.0~),
+               libkf6widgetsaddons-dev (>= 6.6.0~),
+               libkf6windowsystem-dev (>= 6.6.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libkleo-dev (>= 4:25.12.3~),
+               libkmailtransport-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libmimetreeparser-dev (>= 25.12.3~),
+               libqgpgmeqt6-dev (>= 1.23.2~),
+               qt6-base-dev (>= 6.7.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/kleopatra
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kleopatra
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kleopatra
+Rules-Requires-Root: no
+
+Package: kleopatra
+Architecture: any
+Depends: dirmngr,
+         gnupg,
+         gpgsm,
+         paperkey,
+         pinentry-qt | pinentry-x11,
+         ${misc:Depends},
+         ${shlibs:Depends},
+Recommends: kf6-breeze-icon-theme,
+Description: Certificate Manager and Unified Crypto GUI
+ Kleopatra is a certificate manager and a universal crypto GUI. It supports
+ managing X.509 and OpenPGP certificates in the GpgSM keybox and retrieving
+ certificates from LDAP servers.

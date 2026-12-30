@@ -1,0 +1,6 @@
+Source: plasma-vault
+Version: 6.6.7-0ubuntu0.1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-vault/6.6.7-0ubuntu0.1~bpo24.04.2/plasma-vault_6.6.7-0ubuntu0.1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-vault/6.6.7-0ubuntu0.1~bpo24.04.2/plasma-vault_6.6.7-0ubuntu0.1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-vault/6.6.7-0ubuntu0.1~bpo24.04.2/plasma-vault_6.6.7.orig.tar.xz

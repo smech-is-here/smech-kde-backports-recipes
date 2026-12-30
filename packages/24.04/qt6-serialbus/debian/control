@@ -1,0 +1,86 @@
+Source: qt6-serialbus
+Section: libs
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ dh-exec,
+ cmake (>= 3.24~),
+ libgl-dev,
+ libvulkan-dev [linux-any],
+ linux-libc-dev [linux-any],
+ ninja-build,
+ pkg-kde-tools,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-base-private-dev (>= 6.10.2+dfsg~),
+ qt6-serialport-dev (>= 6.10.2~)
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-serialbus
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-serialbus.git
+
+Package: libqt6serialbus6
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Breaks: libqt6serialbus6-plugins (<< 6.3.1-3~),
+Replaces: libqt6serialbus6-plugins (<< 6.3.1-3~),
+Description: Qt 6 Serial Bus library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt 6 Serial Bus module provides the Qt module for general purpose
+ serial bus access, support for CAN and potentially other
+ serial buses.
+ .
+ This package contains the shared library for Qt 6 Serial Bus.
+
+Package: libqt6serialbus6-bin
+Architecture: linux-any
+Section: utils
+Multi-Arch: foreign
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Serial Bus helper binaries
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt 6 Serial Bus module provides the Qt module for general purpose
+ serial bus access, support for CAN and potentially other
+ serial buses.
+ .
+ This package contains helper binaries for the Qt 6 Serial Bus module.
+
+Package: qt6-serialbus-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libqt6serialbus6 (= ${binary:Version}),
+         libqt6serialbus6-bin (= ${binary:Version}) [linux-any],
+         qt6-base-dev,
+         qt6-serialport-dev,
+         ${misc:Depends},
+Breaks: libqt6serialbus6-dev (<< 6.4.1-2~),
+Replaces: libqt6serialbus6-dev (<< 6.4.1-2~),
+Description: Qt 6 Serial Bus development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The Qt 6 Serial Bus module provides the Qt module for general purpose
+ serial bus access, support for CAN and potentially other
+ serial buses.
+ .
+ This package contains the header development files used for building Qt 6
+ applications using qtserialbus.
+
+Package: qt6-serialbus-examples
+Architecture: any
+Multi-Arch: same
+Section: misc
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 serial bus examples
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the examples for the Qt serial bus submodule.

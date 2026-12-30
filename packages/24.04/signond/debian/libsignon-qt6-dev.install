@@ -1,0 +1,4 @@
+usr/include/signon-qt6/SignOn/
+usr/lib/*/cmake/SignOnQt6/
+usr/lib/*/libsignon-qt6.so
+usr/lib/*/pkgconfig/libsignon-qt6.pc

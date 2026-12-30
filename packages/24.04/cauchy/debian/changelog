@@ -1,0 +1,42 @@
+cauchy (0.9.0-0ubuntu6~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:08 +0000
+
+cauchy (0.9.0-0ubuntu6) resolute; urgency=medium
+
+  * No-change mass rebuild for Ubuntu 26.04 (LP: #2132257)
+
+ -- Graham Inggs <ginggs@ubuntu.com>  Wed, 10 Dec 2025 20:23:42 +0000
+
+cauchy (0.9.0-0ubuntu5) noble; urgency=high
+
+  * No change rebuild against frame pointers and time_t.
+
+ -- Julian Andres Klode <juliank@ubuntu.com>  Mon, 22 Apr 2024 11:40:32 +0200
+
+cauchy (0.9.0-0ubuntu4) focal; urgency=medium
+
+  * No-change rebuild for libgcc-s1 package name change.
+
+ -- Matthias Klose <doko@ubuntu.com>  Mon, 23 Mar 2020 07:11:03 +0100
+
+cauchy (0.9.0-0ubuntu3) bionic; urgency=high
+
+  * No change rebuild to pick up -fPIE compiler default
+
+ -- Balint Reczey <rbalint@ubuntu.com>  Tue, 03 Apr 2018 12:16:18 +0000
+
+cauchy (0.9.0-0ubuntu2) wily; urgency=medium
+
+  * Rename library packages for g++5 ABI transition.
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Sat, 08 Aug 2015 05:58:09 +0000
+
+cauchy (0.9.0-0ubuntu1) trusty; urgency=low
+
+  * Initial release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 26 Nov 2013 19:40:57 +0000

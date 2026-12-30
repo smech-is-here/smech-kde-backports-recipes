@@ -1,0 +1,161 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: zanshin
+Source: http://zanshin.kde.org/
+
+Files: *
+Copyright: 2014, Bensi Mario <mbensi@ipsquad.net>
+           2012, Christian Mollekopf <chrigi_1@fastmail.fm>
+           2014, Christian Mollekopf <mollekopf@kolabsys.com>
+           2014-2019, David Faure <faure@kde.org>
+           2014-2015, Franck Arrecot <franck.arrecot@gmail.com>
+           2014, Franck Arrecot<franck.arrecot@kgmail.com>
+           2011-2019, Kevin Ottens <ervin@kde.org>
+           2014-2015, Mario Bensi <mbensi@ipsquad.net>
+           2011, Nokia Corporation and/or its subsidiary(-ies).
+           2015, René J.V. Bertin <rjvbertin@gmail.com>
+           2014, Rémi Benoit <r3m1.benoit@gmail.com>
+           2015, Theo Vaucher <theo.vaucher@gmail.com>
+License: GPL-2+3+KDEeV
+
+Files: src/zanshin/app/org.kde.zanshin.metainfo.xml
+Copyright: 2014, Matthias Klumpp <matthias@tenstral.net>
+License: CC0-1.0
+
+Files: 3rdparty/kdepim/libkdepim/kdateedit.cpp
+       3rdparty/kdepim/libkdepim/kdateedit.h
+       3rdparty/kdepim/libkdepim/kdatepickerpopup.cpp
+       3rdparty/kdepim/libkdepim/kdatepickerpopup.h
+Copyright: 2004, Bram Schoenmakers <bramschoenmakers@kde.nl>
+           2002, Cornelius Schumacher <schumacher@kde.org>
+           2002, David Jarvie <software@astrojar.org.uk>
+           2003-2004, Reinhold Kainhofer <reinhold@kainhofer.com>
+           2004, Tobias Koenig <tokoe@kde.org>
+License: LGPL-2+
+
+Files: 3rdparty/mockitopp/detail/stubbing/action.hpp
+       3rdparty/mockitopp/detail/stubbing/dynamic_object.hpp
+       3rdparty/mockitopp/detail/stubbing/dynamic_vfunction.hpp
+       3rdparty/mockitopp/detail/stubbing/proxy_vfunction.hpp
+       3rdparty/mockitopp/detail/util/cxx0x_static_assert.hpp
+       3rdparty/mockitopp/detail/util/horrible_cast.hpp
+       3rdparty/mockitopp/detail/util/pointers.hpp
+       3rdparty/mockitopp/detail/util/remove_member_function_pointer_cv.hpp
+       3rdparty/mockitopp/detail/util/tr1_tuple.hpp
+       3rdparty/mockitopp/detail/util/tr1_type_traits.hpp
+       3rdparty/mockitopp/exceptions.hpp
+       3rdparty/mockitopp/matchers/base/any.hpp
+       3rdparty/mockitopp/matchers/base/equal.hpp
+       3rdparty/mockitopp/matchers/base/is_not.hpp
+       3rdparty/mockitopp/matchers/base/null.hpp
+       3rdparty/mockitopp/matchers.hpp
+       3rdparty/mockitopp/matchers/Matcher.hpp
+       3rdparty/mockitopp/matchers/regex.hpp
+       3rdparty/mockitopp/matchers/type/std_container.hpp
+       3rdparty/mockitopp/matchers/type/std_string.hpp
+       3rdparty/mockitopp/matchers/type/string_literal.hpp
+       3rdparty/mockitopp/mockitopp.hpp
+       3rdparty/mockitopp/mock_object.hpp
+Copyright: 2008, Trevor Pounds
+License: MIT
+
+Files: debian/*
+Copyright: 2012, Fathi Boudra <fabo@debian.org>
+           2016, Pino Toscano <pino@debian.org>
+           2022, 
+License: GPL-2+
+
+License: CC0-1.0
+ To the extent possible under law, the author(s) have dedicated all
+ copyright and related and neighboring rights to this software to the
+ public domain worldwide. This software is distributed without any
+ warranty.
+ .
+ You should have received a copy of the CC0 Public Domain Dedication
+ along with this software. If not, see
+ <https://creativecommons.org/publicdomain/zero/1.0/>.
+ .
+ On Debian systems, the complete text of the CC0 Public Domain
+ Dedication can be found in `/usr/share/common-licenses/CC0-1.0'.
+
+License: GPL-2+
+ This package is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License can be found in `/usr/share/common-licenses/GPL-2' and
+ `/usr/share/common-licenses/GPL-3'.
+
+License: GPL-2+3+KDEeV
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License as
+ published by the Free Software Foundation; either version 2 of
+ the License or (at your option) version 3 or any later version
+ accepted by the membership of KDE e.V. (or its successor appro-
+ ved by the membership of KDE e.V.), which shall act as a proxy
+ defined in Section 14 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see http://www.gnu.org/licenses/.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2', likewise, the complete text of
+ the GNU General Public License version 3 can be found in
+ `/usr/share/common-licenses/GPL-3'.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ You should have received a copy of the GNU Library General Public
+ License along with this library; see the file COPYING.LIB.  If not,
+ write to the Free Software Foundation, Inc., 51 Franklin Street,
+ Fifth Floor, Boston, MA 02110-1301, USA.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/LGPL-2'.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person
+ obtaining a copy of this software and associated documentation files
+ (the "Software"), to deal in the Software without restriction,
+ including without limitation the rights to use, copy, modify, merge,
+ publish, distribute, sublicense, and/or sell copies of the Software,
+ and to permit persons to whom the Software is furnished to do so,
+ subject to the following conditions:
+ .
+ The above copyright notice and this permission notice (including the
+ next paragraph) shall be included in all copies or substantial
+ portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.

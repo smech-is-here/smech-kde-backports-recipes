@@ -1,0 +1,35 @@
+Source: kbruch
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libkf6config-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6doctools-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6widgetsaddons-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               pkg-kde-tools,
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.2
+Homepage: https://edu.kde.org/kbruch/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kbruch
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kbruch
+Rules-Requires-Root: no
+
+Package: kbruch
+Architecture: any
+Section: math
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Suggests: khelpcenter,
+Description: fraction learning aid for KDE
+ KBruch is an aid for learning how to calculate with fractions.
+ .
+ This package is part of the KDE education module.

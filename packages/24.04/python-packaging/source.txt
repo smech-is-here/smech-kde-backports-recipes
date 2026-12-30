@@ -1,0 +1,6 @@
+Source: python-packaging
+Version: 26.0-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/python-packaging/26.0-1~bpo24.04.1/python-packaging_26.0-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/python-packaging/26.0-1~bpo24.04.1/python-packaging_26.0-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/python-packaging/26.0-1~bpo24.04.1/python-packaging_26.0.orig.tar.gz

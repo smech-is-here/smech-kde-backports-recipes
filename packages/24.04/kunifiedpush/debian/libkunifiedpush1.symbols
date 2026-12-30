@@ -1,0 +1,50 @@
+# SymbolsHelper-Confirmed: 25.11.80 amd64 amd64v3 arm64 armhf ppc64el riscv64 s390x
+libKUnifiedPush.so.1 libkunifiedpush1 #MINVER#
+* Build-Depends-Package: libkunifiedpush-dev
+ _ZN12KUnifiedPush17ContentEncryption12generateKeysEv@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionC1EOS0_@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionC1ERK10QByteArrayS3_S3_@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionC1Ev@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionC2EOS0_@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionC2ERK10QByteArrayS3_S3_@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionC2Ev@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionD1Ev@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionD2Ev@Base 25.08.0
+ _ZN12KUnifiedPush17ContentEncryptionaSEOS0_@Base 25.08.0
+ _ZN12KUnifiedPush9Connector11qt_metacallEN11QMetaObject4CallEiPPv@Base 1.0.0
+ _ZN12KUnifiedPush9Connector11qt_metacastEPKc@Base 1.0.0
+ (arch=!amd64v3)_ZN12KUnifiedPush9Connector11removeStateEv@Base 25.11.80
+ _ZN12KUnifiedPush9Connector12stateChangedENS0_5StateE@Base 1.0.0
+ _ZN12KUnifiedPush9Connector14registerClientERK7QString@Base 1.0.0
+ _ZN12KUnifiedPush9Connector15endpointChangedERK7QString@Base 1.0.0
+ _ZN12KUnifiedPush9Connector15messageReceivedERK10QByteArray@Base 1.0.0
+ _ZN12KUnifiedPush9Connector16staticMetaObjectE@Base 1.0.0
+ _ZN12KUnifiedPush9Connector16unregisterClientEv@Base 1.0.0
+ _ZN12KUnifiedPush9Connector17setVapidPublicKeyERK7QString@Base 25.08.0
+ _ZN12KUnifiedPush9Connector21vapidPublicKeyChangedEv@Base 25.08.0
+ _ZN12KUnifiedPush9Connector25setVapidPublicKeyRequiredEb@Base 25.08.0
+ _ZN12KUnifiedPush9Connector29vapidPublicKeyRequiredChangedEv@Base 25.08.0
+ _ZN12KUnifiedPush9ConnectorC1ERK7QStringP7QObject@Base 1.0.0
+ _ZN12KUnifiedPush9ConnectorC2ERK7QStringP7QObject@Base 1.0.0
+ _ZN12KUnifiedPush9ConnectorD0Ev@Base 1.0.0
+ _ZN12KUnifiedPush9ConnectorD1Ev@Base 1.0.0
+ _ZN12KUnifiedPush9ConnectorD2Ev@Base 1.0.0
+ _ZNK12KUnifiedPush17ContentEncryption10authSecretEv@Base 25.08.0
+ _ZNK12KUnifiedPush17ContentEncryption10privateKeyEv@Base 25.08.0
+ _ZNK12KUnifiedPush17ContentEncryption7decryptERK10QByteArray@Base 25.08.0
+ _ZNK12KUnifiedPush17ContentEncryption7hasKeysEv@Base 25.08.0
+ _ZNK12KUnifiedPush17ContentEncryption9publicKeyEv@Base 25.08.0
+ _ZNK12KUnifiedPush9Connector10metaObjectEv@Base 1.0.0
+ _ZNK12KUnifiedPush9Connector14vapidPublicKeyEv@Base 25.08.0
+ _ZNK12KUnifiedPush9Connector22vapidPublicKeyRequiredEv@Base 25.08.0
+ _ZNK12KUnifiedPush9Connector26contentEncryptionPublicKeyEv@Base 25.08.0
+ _ZNK12KUnifiedPush9Connector27contentEncryptionAuthSecretEv@Base 25.08.0
+ _ZNK12KUnifiedPush9Connector5stateEv@Base 1.0.0
+ _ZNK12KUnifiedPush9Connector8endpointEv@Base 1.0.0
+ (optional=templinst|arch=amd64v3 armhf riscv64)_ZNKSt8_Rb_treeI7QStringSt4pairIKS0_8QVariantESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE4findERS2_@Base 25.08.0
+ (optional=templinst|arch=armhf riscv64|subst)_ZNSt5dequeIN12KUnifiedPush16ConnectorPrivate7CommandESaIS2_EE17_M_reallocate_mapE{size_t}b@Base 25.11.80
+ (optional=templinst|arch=amd64v3 armhf riscv64)_ZNSt8_Rb_treeI7QStringSt4pairIKS0_8QVariantESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE24_M_get_insert_unique_posERS2_@Base 25.08.0
+ (optional=templinst|arch=amd64v3 armhf riscv64)_ZNSt8_Rb_treeI7QStringSt4pairIKS0_8QVariantESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS4_ERS2_@Base 25.08.0
+ _ZTIN12KUnifiedPush9ConnectorE@Base 1.0.0
+ _ZTSN12KUnifiedPush9ConnectorE@Base 1.0.0
+ _ZTVN12KUnifiedPush9ConnectorE@Base 1.0.0

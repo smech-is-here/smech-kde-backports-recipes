@@ -1,0 +1,2 @@
+# test data
+kdevelop source: source-contains-cmake-cache-file [plugins/cmake/tests/manual/with_build_dir/builddir/CMakeCache.txt]

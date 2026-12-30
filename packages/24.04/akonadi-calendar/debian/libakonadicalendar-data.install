@@ -1,0 +1,6 @@
+usr/share/akonadi/plugins/serializer/akonadi_serializer_kcalcore.desktop
+usr/share/locale/*/LC_MESSAGES/libakonadi-calendar6-serializer.mo
+usr/share/locale/*/LC_MESSAGES/libakonadi-calendar6.mo
+usr/share/locale/*/LC_MESSAGES/kalendarac.mo
+usr/share/qlogging-categories6/akonadi-calendar.categories
+usr/share/qlogging-categories6/akonadi-calendar.renamecategories

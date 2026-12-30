@@ -1,0 +1,6 @@
+Source: libaccounts-glib
+Version: 1.27-3~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libaccounts-glib/1.27-3~bpo24.04.2/libaccounts-glib_1.27-3~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libaccounts-glib/1.27-3~bpo24.04.2/libaccounts-glib_1.27-3~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libaccounts-glib/1.27-3~bpo24.04.2/libaccounts-glib_1.27.orig.tar.bz2

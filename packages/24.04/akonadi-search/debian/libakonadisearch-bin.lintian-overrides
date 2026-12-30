@@ -1,0 +1,3 @@
+# akonadi agent, not something to be run manually by the user
+libakonadisearch-bin: no-manual-page [usr/bin/akonadi_*_agent]
+libakonadisearch-bin: no-manual-page [usr/bin/akonadi_html_to_text]

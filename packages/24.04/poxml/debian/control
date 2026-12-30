@@ -1,0 +1,32 @@
+Source: poxml
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.0.0~),
+               libgettextpo-dev,
+               libkf6doctools-dev (>= 6.0.0~),
+               pkg-kde-tools (>= 0.12),
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.2
+Homepage: https://invent.kde.org/sdk/poxml
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/poxml
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/poxml
+
+Package: poxml
+Architecture: any
+Section: devel
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: tools for translating DocBook XML files with Gettext
+ This is a collection of tools that facilitate translating DocBook XML
+ files using Gettext message files (PO files).
+ .
+ Also included are several command-line utilities for manipulating DocBook XML
+ files, PO files and PO template files.
+ .
+ This package is part of the KDE Software Development Kit module.

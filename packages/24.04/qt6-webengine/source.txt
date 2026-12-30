@@ -1,0 +1,6 @@
+Source: qt6-webengine
+Version: 6.10.2+dfsg-1~bpo24.04.3
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-webengine/6.10.2+dfsg-1~bpo24.04.3/qt6-webengine_6.10.2+dfsg-1~bpo24.04.3.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-webengine/6.10.2+dfsg-1~bpo24.04.3/qt6-webengine_6.10.2+dfsg-1~bpo24.04.3.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-webengine/6.10.2+dfsg-1~bpo24.04.3/qt6-webengine_6.10.2+dfsg.orig.tar.xz

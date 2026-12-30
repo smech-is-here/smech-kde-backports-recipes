@@ -1,0 +1,148 @@
+Source: libkgapi
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-pkgkde-symbolshelper,
+               extra-cmake-modules (>= 6.6.0~),
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6contacts-dev (>= 6.6.0~),
+               libkf6wallet-dev (>= 6.6.0~),
+               libsasl2-dev,
+               libxkbcommon-dev,
+               qt6-base-dev (>= 6.7.0~),
+               xauth,
+               xvfb,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/libkgapi
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libkgapi
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libkgapi
+Rules-Requires-Root: no
+
+Package: libkgapi-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: Google API library for KDE -- data files
+ LibKGAPI (previously called LibKGoogle) is a C++ library that implements APIs
+ for various Google services.
+ .
+ This package contains data files.
+
+Package: libkgapi-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkf6calendarcore-dev (>= 6.6.0~),
+         libkf6contacts-dev (>= 6.6.0~),
+         libkpim6gapiblogger6 (= ${binary:Version}),
+         libkpim6gapicalendar6 (= ${binary:Version}),
+         libkpim6gapicore6 (= ${binary:Version}),
+         libkpim6gapidrive6 (= ${binary:Version}),
+         libkpim6gapilatitude6 (= ${binary:Version}),
+         libkpim6gapimaps6 (= ${binary:Version}),
+         libkpim6gapipeople6 (= ${binary:Version}),
+         libkpim6gapitasks6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.7.0~),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: Google API library for KDE -- development files
+ LibKGAPI (previously called LibKGoogle) is a C++ library that implements APIs
+ for various Google services.
+ .
+ This package contains development files for building software that uses
+ the LibKGAPI library.
+
+Package: libkpim6gapiblogger6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to integrate with Google Blogger service API
+ This package is part of libkgapi.
+
+Package: libkpim6gapicalendar6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to integrate with Google Calendar service API
+ This package is part of libkgapi.
+
+Package: libkpim6gapicore6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: core library to integrate with Google service APIs
+ This package is part of libkgapi.
+
+Package: libkpim6gapidrive6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to integrate with Google Drive service API
+ This package is part of libkgapi.
+
+Package: libkpim6gapilatitude6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to integrate with Google Latitude service API
+ This package is part of libkgapi.
+
+Package: libkpim6gapimaps6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to integrate with Google Maps service API
+ This package is part of libkgapi.
+
+Package: libkpim6gapipeople6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to integrate with Google People service API
+ This package is part of libkgapi.
+
+Package: libkpim6gapitasks6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to integrate with Google Tasks service API
+ This package is part of libkgapi.
+
+Package: libsasl2-modules-kdexoauth2
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkgapi-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to integrate with Cyrus SASL
+ This package is part of libkgapi.

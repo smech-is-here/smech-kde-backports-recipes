@@ -1,0 +1,3 @@
+usr/include/KPim6/MailCommon/
+usr/lib/*/cmake/KPim6MailCommon/
+usr/lib/*/libKPim6MailCommon.so

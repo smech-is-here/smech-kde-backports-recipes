@@ -1,0 +1,10 @@
+cantor: no-manual-page [usr/bin/cantor]
+cantor: no-manual-page [usr/bin/cantor_scripteditor]
+# private library
+cantor: lacks-ldconfig-trigger usr/lib/*/libcantor_config.so
+# private library
+cantor: package-name-doesnt-match-sonames libcantor-config
+# private library
+cantor: shared-library-lacks-version usr/lib/*/libcantor_config.so libcantor_config.so
+# private library
+cantor: no-symbols-control-file usr/lib/*/libcantor_config.so

@@ -1,0 +1,6 @@
+usr/share/knsrcfiles/ksieve_script.knsrc
+usr/share/locale/*/LC_MESSAGES/libksieve6.mo
+usr/share/qlogging-categories6/libksieve.categories
+usr/share/qlogging-categories6/libksieve.renamecategories
+usr/share/sieve/scripts/copy/template.desktop
+usr/share/sieve/scripts/copy/template.txt

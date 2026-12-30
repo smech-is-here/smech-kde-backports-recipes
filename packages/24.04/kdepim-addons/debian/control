@@ -1,0 +1,86 @@
+Source: kdepim-addons
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: ca-certificates,
+               cmake (>= 3.16~),
+               dbus <!nocheck>,
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadicalendar-dev (>= 4:25.12.3~),
+               libakonadicontact-dev (>= 4:25.12.3~),
+               libcalendarsupport-dev (>= 4:25.12.3~),
+               libgpgmepp-dev (>= 1.23.2~),
+               libgrantleetheme-dev (>= 25.12.3~),
+               libgravatar-dev (>= 4:25.12.3~),
+               libincidenceeditor-dev (>= 25.12.3~),
+               libkaddressbook-dev (>= 4:25.12.3~),
+               libkcalendarutils-dev (>= 4:25.12.3~),
+               libkdepim-dev (>= 4:25.12.3~),
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6colorscheme-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6configwidgets-dev (>= 6.6.0~),
+               libkf6contacts-dev (>= 6.6.0~),
+               libkf6dbusaddons-dev (>= 6.6.0~),
+               libkf6declarative-dev (>= 6.6.0~),
+               libkf6guiaddons-dev (>= 6.6.0~),
+               libkf6holidays-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6kcmutils-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6parts-dev (>= 6.6.0~),
+               libkf6prison-dev (>= 6.6.0~),
+               libkf6syntaxhighlighting-dev (>= 6.6.0~),
+               libkf6texttemplate-dev (>= 6.3.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libkimap-dev (>= 25.12.3~),
+               libkitinerary-dev (>= 25.12.3~),
+               libkldap-dev (>= 25.12.3~),
+               libkleo-dev (>= 4:25.12.3~),
+               libkmailtransport-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libkpimimportwizard-dev (>= 4:25.12.3~),
+               libkpimtextedit-dev (>= 25.12.3~),
+               libkpkpass-dev (>= 25.12.3~),
+               libksieve-dev (>= 4:25.12.3~),
+               libktextaddons-dev (>= 1.5.4~),
+               libktnef-dev (>= 4:25.12.3~),
+               libmailcommon-dev (>= 4:25.12.3~),
+               libmailimporter-dev (>= 4:25.12.3~),
+               libmarkdown2-dev (>= 2.2.5~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               libplasmaactivities-dev (>= 6.1.0~),
+               messagelib-dev (>= 4:25.12.3~),
+               qml6-module-org-kde-kcmutils,
+               qt6-base-dev (>= 6.7.0~),
+               qt6-webengine-dev (>= 6.7.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/kdepim-addons
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdepim-addons
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdepim-addons
+Rules-Requires-Root: no
+
+Package: kdepim-addons
+Architecture: amd64 amd64v3 arm64 armhf
+Multi-Arch: same
+Depends: ${misc:Depends}, ${qml6:Depends}, ${shlibs:Depends},
+Description: Addons for KDE PIM applications
+ KDE (the K Desktop Environment) is a powerful Open Source graphical
+ desktop environment for Unix workstations. It combines ease of use,
+ contemporary functionality, and outstanding graphical design with the
+ technological superiority of the Unix operating system.
+ .
+ This package includes a collection of extensions for the Personal Information
+ Management (PIM) desktop applications provided with the official release of
+ KDE Applications.

@@ -1,0 +1,160 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: kjournald
+Source: https://invent.kde.org/libraries/kjournald
+
+Files: *
+Copyright: 2021-2025, Andreas Cord-Landwehr <cordlandwehr@kde.org>
+           2021, Carl Schwan <carl@carlschwan.eu>
+License: LGPL-2.1-or-later OR MIT
+
+Files: po/*
+Copyright: 2024-2025, Adrián Chaves (Gallaecio)
+           2025, Alexander Yavorsky <kekcuha@gmail.com>
+           2022-2025, Alois Spitzbart <spitz234@hotmail.com>
+           2021, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2021-2025, Eloy Cuadra <ecuadra@eloihr.net>
+           2022-2025, Emir SARI <emir_sari@icloud.com>
+           2023, Enol P. <enolp@softastur.org>
+           2022, Frank Steinmetzger <dev-kde@felsenfleischer.de>
+           2022, Frederik Schwarzer <schwarzer@kde.org>
+           2021-2025, Freek de Kruijf <freekdekruijf@kde.nl>
+           2024-2025, Geraldo Simiao <geraldosimiao@fedoraproject.org>
+           2023-2025, giovanni <g.sora@tiscali.it>
+           2025, Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+           2024, Guðmundur Erlingsson <gudmundure@gmail.com>
+           2024, Johannes Obermayr <johannesobermayr@gmx.de>
+           2022-2025, Josep M. Ferrer <txemaq@gmail.com>
+           2024, kali <shreekantkalwar@gmail.com>
+           2024-2025, KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+           2023-2025, Kisaragi Hiu <mail@kisaragi-hiu.com>
+           2025, Marcus Gama <marcus.gama@gmail.com>
+           2023-2025, Olesya Gerasimenko <translation-team@basealt.ru>
+           2022-2025, Shinjo Park <kde@peremen.name>
+           2021-2025, Stefan Asserhäll <stefan.asserhall@gmail.com>
+           2025, Sveinn í Felli <sv1@fellsnet.is>
+           2022-2025, Tommi Nieminen <translator@legisign.org>
+           2024-2025, Toms Trasuns <toms.trasuns@posteo.net>
+           2021-2025, Vincenzo Reale <smart2128vr@gmail.com>
+           2022-2025, Vit Pelcak <vit@pelcak.org>
+           2021-2025, Xavier Besnard <xavier.besnard@kde.org>
+           2024-2025, Yaron Shahrabani <sh.yaron@gmail.com>
+           2024-2025, Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+           2021-2025, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+License: LGPL-2.1-or-later OR MIT
+
+Files: autotests/CMakeLists.txt
+       autotests/containertesthelper/CMakeLists.txt
+       autotests/filtercriteriamodel/CMakeLists.txt
+       autotests/localjournal/CMakeLists.txt
+       autotests/remotejournal/CMakeLists.txt
+       autotests/uniquequery/CMakeLists.txt
+       autotests/viewmodel/CMakeLists.txt
+       browser/CMakeLists.txt
+       CMakeLists.txt
+       KJournaldConfig.cmake.in
+       org/kde/kjournaldbrowser/CMakeLists.txt
+       org/kde/kjournald/CMakeLists.txt
+Copyright: 2021, Andreas Cord-Landwehr <cordlandwehr@kde.org>
+           Andreas Cord-Landwehr <cordlandwehr@kde.org>
+License: BSD-3-Clause
+
+Files: autotests/journalexportformat_binary_example.export
+       autotests/journalexportformat_example.export
+       autotests/journal.tar.gz
+       browser/org.kde.kjournaldbrowser.appdata.xml
+       browser/org.kde.kjournaldbrowser.desktop
+       .gitignore
+       .gitlab-ci.yml
+       .kde-ci.yml
+       Messages.sh
+       snapcraft.yaml
+Copyright: 2021, Andreas Cord-Landwehr <cordlandwehr@kde.org>
+           None
+           none
+           2024-2025, Scarlett Moore <sgmoore@kde.org>
+License: CC0-1.0
+
+Files: org/kde/kjournaldbrowser/ColoredCheckbox.qml
+       org/kde/kjournald/memory.h
+Copyright: 2021, Claudio Cambra <claudio.cambra@gmail.com>
+           2019-2021, Harald Sitter <sitter@kde.org>
+License: LGPL-2.1-or-later
+
+Files: .flatpak-manifest.json
+Copyright: 2022, Andreas Cord-Landwehr <cordlandwehr@kde.org>
+License: MIT
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the
+    distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: CC0-1.0
+ To the extent possible under law, the author(s) have dedicated all
+ copyright and related and neighboring rights to this software to the
+ public domain worldwide. This software is distributed without any
+ warranty.
+ .
+ On Debian systems, the complete text of the CC0 Public Domain
+ Dedication can be found in `/usr/share/common-licenses/CC0-1.0’.
+
+License: LGPL-2.1-or-later
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License as
+ published by the Free Software Foundation; either version 2.1 of the
+ License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in
+ `/usr/share/common-licenses/LGPL-2.1’.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person
+ obtaining a copy of this software and associated documentation files
+ (the "Software"), to deal in the Software without restriction,
+ including without limitation the rights to use, copy, modify, merge,
+ publish, distribute, sublicense, and/or sell copies of the Software,
+ and to permit persons to whom the Software is furnished to do so,
+ subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.

@@ -1,0 +1,6 @@
+Source: kcolorpicker
+Version: 0.3.1-3~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kcolorpicker/0.3.1-3~bpo24.04.1/kcolorpicker_0.3.1-3~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kcolorpicker/0.3.1-3~bpo24.04.1/kcolorpicker_0.3.1-3~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kcolorpicker/0.3.1-3~bpo24.04.1/kcolorpicker_0.3.1.orig.tar.gz

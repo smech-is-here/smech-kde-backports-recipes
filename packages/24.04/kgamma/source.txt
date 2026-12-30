@@ -1,0 +1,6 @@
+Source: kgamma
+Version: 6.6.4-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kgamma/6.6.4-0ubuntu1~bpo24.04.2/kgamma_6.6.4-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kgamma/6.6.4-0ubuntu1~bpo24.04.2/kgamma_6.6.4-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kgamma/6.6.4-0ubuntu1~bpo24.04.2/kgamma_6.6.4.orig.tar.xz

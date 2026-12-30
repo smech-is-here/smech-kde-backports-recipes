@@ -1,0 +1,6 @@
+Source: readstat
+Version: 1.1.9-6build2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/readstat/1.1.9-6build2~bpo24.04.2/readstat_1.1.9-6build2~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/readstat/1.1.9-6build2~bpo24.04.2/readstat_1.1.9-6build2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/readstat/1.1.9-6build2~bpo24.04.2/readstat_1.1.9.orig.tar.gz

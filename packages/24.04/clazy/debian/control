@@ -1,0 +1,48 @@
+Source: clazy
+Section: devel
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Pino Toscano <pino@debian.org>
+Build-Depends: chrpath,
+               clang (>= 1:19.0~),
+               clang-tidy (>= 1:19.0~),
+               clang-tools (>= 1:19.0~),
+               cmake (>= 3.13~),
+               debhelper-compat (= 13),
+               libclang-cpp-dev (>= 1:19.0~),
+               libclang-dev (>= 1:19.0~),
+               llvm-dev (>= 1:19.0~),
+               python3:any <!nocheck>,
+               libqt5networkauth5-dev <!nocheck>,
+               qtbase5-dev <!nocheck>,
+               libqt5svg5-dev <!nocheck>,
+               qtdeclarative5-dev <!nocheck>,
+               qtmultimedia5-dev <!nocheck>,
+               qt6-base-dev <!nocheck>,
+               qt6-declarative-dev <!nocheck>,
+               qt6-multimedia-dev <!nocheck>,
+               qt6-networkauth-dev <!nocheck>,
+               qt6-scxml-dev <!nocheck>,
+               qt6-svg-dev <!nocheck>,
+Standards-Version: 4.7.3
+Homepage: https://www.kdab.com/clazy-video/
+Vcs-Git: https://salsa.debian.org/qt-kde-team/extras/clazy.git
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/extras/clazy
+
+Package: clazy
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends}, ${clazy:clang}
+Description: Clang plugin for additional warnings
+ Clazy is a Clang plugin which extends the compiler with over
+ 50 warnings related to Qt best practices ranging from unneeded
+ memory allocations to API misuse. It’s an opensource project
+ spawned by KDAB’s R&D efforts for better C++ tooling.
+
+Package: clazy-tests
+Architecture: any
+Depends: ${misc:Depends}, clazy (= ${binary:Version}),
+         ${clazy:clang-tidy},
+         ${clazy:clang-tools},
+Description: test files for Clazy
+ This package contains all the test files needed for running the autopkgtest
+ of Clazy. This is hardly useful to install in any other context than this.

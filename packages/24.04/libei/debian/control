@@ -1,0 +1,136 @@
+Source: libei
+Section: x11
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Uploaders: Jeremy Bícha <jbicha@ubuntu.com>
+Build-Depends:
+ debhelper-compat (= 13),
+ libevdev-dev,
+ libsystemd-dev,
+ libxkbcommon-dev,
+ meson,
+ pkgconf,
+ python3-attr <!nocheck> <!noinsttest>,
+ python3-dbusmock <!nocheck> <!noinsttest>,
+ python3-jinja2:native,
+ python3-pytest <!nocheck> <!noinsttest>,
+ python3-structlog <!nocheck> <!noinsttest>,
+ python3-yaml <!nocheck> <!noinsttest>
+Standards-Version: 4.7.3
+Homepage: https://gitlab.freedesktop.org/libinput/libei
+Vcs-Git: https://salsa.debian.org/xorg-team/lib/libei.git
+Vcs-Browser: https://salsa.debian.org/xorg-team/lib/libei
+
+Package: libei1
+Section: libs
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends}
+Description: Emulated Input client library
+ libei is a library for Emulated Input, primarily aimed at the Wayland
+ stack. It provides three parts:
+  - EI (Emulated Input) for the client side (libei)
+  - EIS (Emulated Input Server) for the server side (libeis)
+  - oeffis for D-Bus communication with the XDG RemoteDesktop portal
+ .
+ This package provides the Emulated Input client library.
+
+Package: libeis1
+Section: libs
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends}
+Description: Emulated Input server library
+ libei is a library for Emulated Input, primarily aimed at the Wayland
+ stack. It provides three parts:
+  - EI (Emulated Input) for the client side (libei)
+  - EIS (Emulated Input Server) for the server side (libeis)
+  - oeffis for D-Bus communication with the XDG RemoteDesktop portal
+ .
+ This package provides the Emulated Input Server library.
+
+Package: liboeffis1
+Section: libs
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends}
+Description: RemoteDesktop portal DBus helper library
+ libei is a library for Emulated Input, primarily aimed at the Wayland
+ stack. It provides three parts:
+  - EI (Emulated Input) for the client side (libei)
+  - EIS (Emulated Input Server) for the server side (libeis)
+  - oeffis for D-Bus communication with the XDG RemoteDesktop portal
+ .
+ This package provides the D-Bus XDG RemoteDesktop portal helper library.
+
+Package: libei-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends:
+ libei1 (= ${binary:Version}),
+ ${misc:Depends}
+Description: Emulated Input client library (development headers)
+ libei is a library for Emulated Input, primarily aimed at the Wayland
+ stack. It provides three parts:
+  - EI (Emulated Input) for the client side (libei)
+  - EIS (Emulated Input Server) for the server side (libeis)
+  - oeffis for D-Bus communication with the XDG RemoteDesktop portal
+ .
+ This package provides development headers for the Emulated Input client
+ library.
+
+Package: libeis-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends:
+ libeis1 (= ${binary:Version}),
+ ${misc:Depends}
+Description: Emulated Input server library (development headers)
+ libei is a library for Emulated Input, primarily aimed at the Wayland
+ stack. It provides three parts:
+  - EI (Emulated Input) for the client side (libei)
+  - EIS (Emulated Input Server) for the server side (libeis)
+  - oeffis for D-Bus communication with the XDG RemoteDesktop portal
+ .
+ This package provides development headers for the Emulated Input Server
+ library.
+
+Package: liboeffis-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends:
+ liboeffis1 (= ${binary:Version}),
+ libsystemd-dev,
+ ${misc:Depends}
+Description: RemoteDesktop portal DBus helper library (development headers)
+ libei is a library for Emulated Input, primarily aimed at the Wayland
+ stack. It provides three parts:
+  - EI (Emulated Input) for the client side (libei)
+  - EIS (Emulated Input Server) for the server side (libeis)
+  - oeffis for D-Bus communication with the XDG RemoteDesktop portal
+ .
+ This package provides development headers for the D-Bus XDG RemoteDesktop
+ portal helper library.
+
+Package: libei-tests
+Architecture: any
+Build-Profiles: <!noinsttest>
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends}
+Description: Emulated Input client library - installed tests
+ libei is a library for Emulated Input, primarily aimed at the Wayland
+ stack. It provides three parts:
+  - EI (Emulated Input) for the client side (libei)
+  - EIS (Emulated Input Server) for the server side (libeis)
+  - oeffis for D-Bus communication with the XDG RemoteDesktop portal
+ .
+ This package includes tests to be used on the installed system.

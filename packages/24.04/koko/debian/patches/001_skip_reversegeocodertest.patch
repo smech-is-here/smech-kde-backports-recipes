@@ -1,0 +1,25 @@
+From: Marco Mattiolo <marco.mattiolo@hotmail.it>
+Date: Sun, 05 Nov 2023 19:09:20 +0100
+Subject: Skip the execution of failing autotest
+
+This patch is not upstreamable, as its aim is to skip execution of an
+otherwise failing autotest. Support to avoid autotest to fail has been asked
+upstream ( https://invent.kde.org/graphics/koko/-/issues/67 ).
+.
+This patch can be dropped as soon as a way to execute the relevant autotest
+is found.
+
+Forwarded:not-needed
+---
+
+--- a/autotests/CMakeLists.txt	2023-11-05 18:29:39.357128911 +0100
++++ b/autotests/CMakeLists.txt	2023-11-05 19:06:37.264947786 +0100
+@@ -10,8 +10,3 @@
+     TEST_NAME "kdtreetest"
+     LINK_LIBRARIES Qt::Test
+ )
+-
+-ecm_add_test(reversegeocodertest.cpp ../src/reversegeocoder.cpp ../src/kdtree.cpp
+-    TEST_NAME "reversegeocodertest"
+-    LINK_LIBRARIES Qt::Test
+-)

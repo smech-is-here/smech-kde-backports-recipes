@@ -1,0 +1,151 @@
+kongress (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:09 +0000
+
+kongress (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:47:23 +0000
+
+kongress (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:41:34 +0000
+
+kongress (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:09:36 +0000
+
+kongress (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:27:19 +0000
+
+kongress (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:09:56 +0000
+
+kongress (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 07:59:28 +0000
+
+kongress (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:26:24 +0000
+
+kongress (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:50:25 +0100
+
+kongress (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:10:44 +0100
+
+kongress (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:56:09 +0100
+
+kongress (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:52:56 +0100
+
+kongress (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:42:56 +0100
+
+kongress (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:49:04 +0100
+
+kongress (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:52:28 +0100
+
+kongress (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:11:40 +0100
+
+kongress (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+  * Add pkgconf build depend.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:55:13 +0100
+
+kongress (24.12.2-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Package moved to the KDE Gear set.
+  * Add/update Heiko Becker’s key in upstream keyring.
+  * New upstream release (24.12.2).
+  * Build against Qt6, update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.0, no change required.
+  * Switch to declarative KF6 debhelper build sequence.
+  * Switch to dh-sequence-qmldeps for runtime QML dependencies.
+  * Refresh upstream metadata.
+  * Review copyright information.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 13 Feb 2025 22:27:24 +0100
+
+kongress (1.0.1-2) unstable; urgency=medium
+
+
+  [ Aurélien COUDERC ]
+  * Switch maintainer email address to the alioth-lists.debian.net
+    domain.
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.6.2, no change required.
+  * Update upstream metadata.
+  * Add lintian override for kongress not having a manpage.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 02 Jan 2023 23:51:47 +0100
+
+kongress (1.0.1-1) unstable; urgency=medium
+
+  * New upstream release (1.0.1):
+    - Fix display of talk time on notifications
+    - Prevent kongressac from crashing
+    - Fix grouping of talks into conference days
+    - Fix alarm schedule time
+    - Prevent duplicate conference entries from being displayed
+    - Do not display generic, multi-day calendar events on the daily schedule
+    - Fix translation congiguration
+  * Minor fixes to debian/copyright.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 29 Mar 2021 10:42:07 +0200
+
+kongress (1.0-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #981109)
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 26 Jan 2021 16:26:16 +0100

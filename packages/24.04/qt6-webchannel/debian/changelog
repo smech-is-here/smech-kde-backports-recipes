@@ -1,0 +1,333 @@
+qt6-webchannel (6.10.2-1~bpo24.04.4) noble; urgency=medium
+
+  * Install the *TransitiveExtras.cmake files that noble's CMake
+    generates. The CMake config includes them, so their absence broke
+    reverse build dependencies.
+
+ -- Smech <smech@smech.xyz>  Sat, 26 Dec 2026 20:49:38 +0200
+
+qt6-webchannel (6.10.2-1~bpo24.04.3) noble; urgency=medium
+
+  * Build changes for noble: documentation packages dropped and the docs
+    build skipped (the documentation tools come from qt6-tools, which
+    needs these modules first); dh_missing only lists unpackaged files
+    (the *TransitiveExtras.cmake files that the noble CMake generates
+    are not listed in the packaging).
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:03:17 +0200
+
+qt6-webchannel (6.10.2-1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:16:50 +0000
+
+qt6-webchannel (6.10.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.10.2).
+  * Bump Qt B-Ds to 6.10.2.
+  * Update d/watch to format version 5.
+  * Update list of installed files.
+  * Bump Standards-Version to 4.7.3 (no changes needed).
+  * Remove Priority: optional, not needed anymore.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 06 Feb 2026 19:52:26 +0100
+
+qt6-webchannel (6.9.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Enable ccache only whhen build in corresponding build profile.
+  * Drop Rules-Requires-Root: no, not needed any more.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Nov 2025 10:30:19 +0100
+
+qt6-webchannel (6.9.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 22 Sep 2025 21:08:13 +0200
+
+qt6-webchannel (6.9.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.2).
+  * Bump Qt B-Ds to 6.9.2.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 12 Sep 2025 19:43:33 +0200
+
+qt6-webchannel (6.9.1-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Do not use ccache on hurd.
+  * Remove binary package qt6-webchannel-private-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 28 Aug 2025 19:47:31 +0200
+
+qt6-webchannel (6.9.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New binary package qt6-webchannel-private-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 30 Jul 2025 22:41:00 +0200
+
+qt6-webchannel (6.9.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.1).
+  * Bump Qt B-Ds to 6.9.1.
+  * Update list of installed files.
+  * Bump Standards-Version to 4.7.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 22 Jul 2025 11:16:49 +0200
+
+qt6-webchannel (6.8.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Mar 2025 13:29:29 +0100
+
+qt6-webchannel (6.8.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.8.2).
+  * Bump Qt B-Ds to 6.8.2.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 09 Feb 2025 10:45:48 +0100
+
+qt6-webchannel (6.7.2-3) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Use dh_qmldeps to detect QML dependencies.
+  * Add qml6-module packages to -dev package for QML dependency detection.
+  * Use dh-sequence-pkgkde-symbolshelper instead of --with.
+
+  [ Patrick Franz ]
+  * Install cmake-files for QmlPlugins.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 09 Nov 2024 10:19:20 +0100
+
+qt6-webchannel (6.7.2-2) unstable; urgency=medium
+
+  * Remove virtual package libqt6webchannel6-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 05 Oct 2024 02:11:28 +0200
+
+qt6-webchannel (6.7.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.7.2).
+  * Bump Qt B-Ds to 6.7.2.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 01 Sep 2024 01:05:59 +0200
+
+qt6-webchannel (6.6.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 06 Jun 2024 18:46:45 +0200
+
+qt6-webchannel (6.6.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.2).
+  * Bump Qt B-Ds to 6.6.2.
+  * Build-depend on pkgconf instead of pkg-config as the latter has been
+    superseded by the former.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 17 Feb 2024 13:53:35 +0100
+
+qt6-webchannel (6.6.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.1).
+  * Bump Qt B-Ds to 6.6.1.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 12 Dec 2023 19:42:53 +0100
+
+qt6-webchannel (6.6.0-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add missing dependency of libqt6webchannelquick6 to qt6-webchannel-
+    dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 15 Nov 2023 22:49:12 +0100
+
+qt6-webchannel (6.6.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 15 Nov 2023 18:09:00 +0100
+
+qt6-webchannel (6.6.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.0).
+  * Bump Qt B-Ds to 6.6.0.
+  * Update list of installed files and new binary package
+    libqt6webchannelquick6.
+  * Update symbols from buildlogs.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 15 Nov 2023 00:13:25 +0100
+
+qt6-webchannel (6.4.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 27 Jul 2023 20:25:34 +0200
+
+qt6-webchannel (6.4.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Remove build-dependency on libqt6opengl6-dev as it has been merged
+    into qt6-base-dev.
+  * Add binary package for examples (Closes: #1042248).
+  * Add binary packages for documentation.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 27 Jul 2023 00:28:12 +0200
+
+qt6-webchannel (6.4.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Switch to the official 6.4.2 tarball, the tarball is the same.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 24 Jan 2023 12:09:46 +0100
+
+qt6-webchannel (6.4.2~rc1-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Add a Provides for libqt6webchannel6-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 31 Dec 2022 14:50:08 +0100
+
+qt6-webchannel (6.4.2~rc1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 30 Dec 2022 16:59:23 +0100
+
+qt6-webchannel (6.4.2~rc1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.2).
+  * Bump Qt B-Ds to 6.4.2.
+  * Bump Standards-Version to 4.6.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 27 Dec 2022 22:29:33 +0100
+
+qt6-webchannel (6.4.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Rename libqt6webchannel6-dev to qt6-webchannel-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 30 Nov 2022 23:52:35 +0100
+
+qt6-webchannel (6.4.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.1).
+  * Bump Qt B-Ds to 6.4.1.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 16 Nov 2022 19:05:36 +0100
+
+qt6-webchannel (6.4.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Enable link time optimization (Closes: #1015629).
+  * Pass QT_HOST_PATH to cmake in cross-builds, thx to Helmut Grohne
+    (Closes: #1023077).
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 05 Nov 2022 10:02:45 +0100
+
+qt6-webchannel (6.4.0-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Bump minimum CMake version in order to get pkg-config's .pc files.
+
+  [ Patrick Franz ]
+  * Increase CMake verbosity level.
+  * New upstream release (6.4.0).
+  * Bump Qt B-Ds to 6.4.0.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 13 Oct 2022 12:33:59 +0200
+
+qt6-webchannel (6.3.1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 15 Aug 2022 19:24:11 +0200
+
+qt6-webchannel (6.3.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.1).
+  * Bump Qt B-Ds to 6.3.1.
+  * Bump Standards-Version to 4.6.1 (no changes needed).
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 17 Jul 2022 16:48:23 +0200
+
+qt6-webchannel (6.3.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.0).
+  * Bump Qt B-Ds to 6.3.0.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 15 Jun 2022 18:18:38 +0200
+
+qt6-webchannel (6.2.4-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 22 Apr 2022 20:07:55 +0200
+
+qt6-webchannel (6.2.4-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.4).
+  * Bump Qt B-Ds to 6.2.4.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 31 Mar 2022 23:16:19 +0200
+
+qt6-webchannel (6.2.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 15 Feb 2022 22:07:02 +0100
+
+qt6-webchannel (6.2.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 06 Dec 2021 09:17:32 +0100
+
+qt6-webchannel (6.2.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.2).
+  * Bump Qt B-Ds to 6.2.2.
+  * Update installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 06 Dec 2021 08:26:26 +0100
+
+qt6-webchannel (6.2.1-1) experimental; urgency=medium
+
+  * Initial release (Closes: #1000164)
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 24 Nov 2021 23:46:42 +0100

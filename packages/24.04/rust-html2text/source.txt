@@ -1,0 +1,6 @@
+Source: rust-html2text
+Version: 0.12.6-3~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-html2text/0.12.6-3~bpo24.04.1/rust-html2text_0.12.6-3~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-html2text/0.12.6-3~bpo24.04.1/rust-html2text_0.12.6-3~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-html2text/0.12.6-3~bpo24.04.1/rust-html2text_0.12.6.orig.tar.gz

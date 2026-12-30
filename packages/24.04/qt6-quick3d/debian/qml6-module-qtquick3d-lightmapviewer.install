@@ -1,0 +1,3 @@
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick3D/lightmapviewer/LightmapViewer.qml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick3D/lightmapviewer/lightmapviewer.qmltypes
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick3D/lightmapviewer/qmldir

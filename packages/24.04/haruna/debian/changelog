@@ -1,0 +1,328 @@
+haruna (1.7.1-1ubuntu3~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:22 +0000
+
+haruna (1.7.1-1ubuntu3) resolute; urgency=medium
+
+  * No-change rebuild for Qt 6.10.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 11 Feb 2026 15:50:35 +0000
+
+haruna (1.7.1-1ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 21:39:33 +0000
+
+haruna (1.7.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 16 Jan 2026 14:59:15 +0000
+
+haruna (1.7.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Bump Standards-Version to 4.7.3, no changes required.
+  * Drop Priority: optional, no more needed since dpkg 1.22.13.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 16 Jan 2026 07:49:25 +0100
+
+haruna (1.7.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update the build dependencies according to the upstream build system:
+    - bump cmake to 3.16
+  * Update copyright.
+  * Add newly introduced internal QML modules to debian/qmldeps.overrides.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 23 Dec 2025 11:24:54 +0100
+
+haruna (1.6.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 25 Oct 2025 09:11:59 +0200
+
+haruna (1.5.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Drop Rules-Requires-Root: no, no more needed since Debian trixie.
+  * Update the build dependencies according to the upstream build system:
+    - drop kirigami2-dev, which is KF5
+    - drop libavdevice-dev, and libavfilter-dev, not directly required
+    - drop breeze-dev, and yt-dlp, which are runtime dependencies
+    - drop qml6-module-org-kde-desktop, not used
+    - add more QML dependencies: qml6-module-org-kde-config,
+      qml6-module-org-kde-kitemmodels, qml6-module-qtquick-controls,
+      qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, and
+      qml6-module-qtquick-shapes
+  * Update copyright.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 12 Oct 2025 10:04:40 +0200
+
+haruna (1.4.0-2) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Update project homepage.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 04 May 2025 15:35:22 +0200
+
+haruna (1.4.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (1.4.0).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 00:17:23 +0200
+
+haruna (1.3.3-2) unstable; urgency=medium
+
+  * Team upload.
+  * Bump Standards-Version to 4.7.2, no changes required.
+  * Drop empty DEB_LDFLAGS_MAINT_APPEND in debian/rules.
+  * Drop the appstream build dependency: it is not needed to check the AppStream
+    files at build time.
+  * Add the configuration for the CI on salsa.
+  * Add the libkdsingleapplication-qt6-dev build dependency to use
+    KDSingleApplication as available as system library rather than the embedded
+    copy.
+  * Drop an unused license from debian/copyright.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 20 Mar 2025 09:29:46 +0100
+
+haruna (1.3.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (1.3.3).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 28 Feb 2025 09:56:12 +0100
+
+haruna (1.3.2-3) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Move package under the Qt/KDE Extras Team’s umbrella. (Closes:
+    #1095589)
+  * Update build-deps and deps with the info from cmake.
+  * Added myself to the uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 10 Feb 2025 22:59:06 +0100
+
+haruna (1.3.2-2) unstable; urgency=medium
+
+  * QA upload.
+  * Orphan the package. (See #1095589)
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 09 Feb 2025 09:21:14 -0500
+
+haruna (1.3.2-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Fri, 24 Jan 2025 00:39:36 -0500
+
+haruna (1.3.0-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Mon, 20 Jan 2025 12:40:06 -0500
+
+haruna (1.2.1-2) unstable; urgency=medium
+
+  * Merge changes from Ubuntu.
+  * debian/control: Add missing qml module:
+    + qml6-module-org-kde-desktop. (Closes: #1088098)
+  * debian/control: Add version requirement on pkg-kde-tools to ensure
+    package building correctness.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 10 Dec 2024 21:31:21 -0500
+
+haruna (1.2.1-1ubuntu1) plucky; urgency=medium
+
+  * Add missing qml modules for dh_qmldeps.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 18 Nov 2024 07:33:47 +0000
+
+haruna (1.2.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/watch: Fix upstream monitoring script.
+  * debian/copyright: Update copyright information.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 17 Nov 2024 13:22:23 -0500
+
+haruna (1.1.1-1) unstable; urgency=medium
+
+  * New upstream release.
+    + Migrate to KF6 and Qt6.
+  * debian/: Migrate to new packaging.
+  * debian/qmldepends.overrides: Added to override internal qml
+    dependency lookup.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 17 Nov 2024 12:52:57 -0500
+
+haruna (0.12.3-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 18 Nov 2023 18:57:47 -0500
+
+haruna (0.12.1-1) unstable; urgency=medium
+
+  * New upstream bugfix release (0.12.1)
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 05 Sep 2023 11:00:26 -0400
+
+haruna (0.12.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/copyright: Update information.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 26 Aug 2023 15:09:06 -0400
+
+haruna (0.11.3-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Thu, 13 Jul 2023 07:54:28 -0400
+
+haruna (0.11.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 13 Jun 2023 11:17:03 -0400
+
+haruna (0.10.3-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 31 Jan 2023 20:45:55 -0500
+
+haruna (0.10.2-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 11 Jan 2023 21:01:32 -0500
+
+haruna (0.9.3-1) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 06 Nov 2022 13:12:38 -0500
+
+haruna (0.9.3-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 08 Oct 2022 14:28:45 -0400
+
+haruna (0.9.2-1~exp1) experimental; urgency=medium
+
+  * New upstream releases.
+  * Merge changes from Ubuntu:
+
+  [ Rik Mills ]
+  * Add dh-sequence-kf5 to build-dependency list.
+  * Add pkg-kde-tools into build-dependency list.
+
+ -- Boyuan Yang <byang@debian.org>  Mon, 03 Oct 2022 16:54:45 -0400
+
+haruna (0.9.1-1) unstable; urgency=medium
+
+  * Merge changes from Ubuntu:
+
+  [ Rik Mills ]
+  * Add upstream signing key to verify release tarballs.
+  * Update watch file to fetch the real signed release tarballs from the
+    KDE download server, instead of bogus tarballs generated from git tags.
+
+  [ Boyuan Yang ]
+  * New upstream release.
+  * debian/control: Add new build-dep libkf5i18n-dev.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 27 Aug 2022 18:49:42 -0400
+
+haruna (0.9.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/control: Update information to prefer yt-dlp over youtube-dl.
+  * debian/copyright: Update information.
+
+ -- Boyuan Yang <byang@debian.org>  Thu, 18 Aug 2022 14:27:56 -0400
+
+haruna (0.8.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/patches: Drop ffmpeg5.0 patch, merged upstream.
+  * debian/copyright: Update information.
+  * debian/control: Add new runtime dependency
+    qml-module-org-kde-qqc2desktopstyle.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 24 Apr 2022 14:08:32 -0400
+
+haruna (0.7.3-2) unstable; urgency=medium
+
+  * Team upload
+
+  [ Debian Janitor ]
+  * Trim trailing whitespace.
+
+  [ Sebastian Ramacher ]
+  * debian/patches: Apply upstream patch to build with ffmpeg 5.0 (Closes:
+    #1004636)
+
+ -- Sebastian Ramacher <sramacher@debian.org>  Sun, 03 Apr 2022 22:53:03 +0200
+
+haruna (0.7.3-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/watch: Update monitoring script.
+  * debian/control: Update runtime and build dependencies.
+  * debian/copyright: Update information.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 29 Jan 2022 21:21:53 -0500
+
+haruna (0.6.3.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * debian/upstream/metadata: Add metadata file.
+  * debian/copyright: Update copyright information.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 14 Aug 2021 23:38:23 -0400
+
+haruna (0.6.3-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 02 May 2021 19:47:05 -0400
+
+haruna (0.6.1-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 11 Apr 2021 11:43:45 -0400
+
+haruna (0.6.0-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 03 Apr 2021 13:00:04 -0400
+
+haruna (0.5.0-2) unstable; urgency=medium
+
+  * Source-only upload for testing migration.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 03 Feb 2021 22:12:45 -0500
+
+haruna (0.5.0-1) unstable; urgency=medium
+
+  * Initial release.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 24 Jan 2021 21:57:26 -0500

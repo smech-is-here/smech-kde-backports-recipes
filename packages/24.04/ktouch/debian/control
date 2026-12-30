@@ -1,0 +1,74 @@
+Source: ktouch
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Benxi Yang <ybx332@gmail.com>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.0.0~),
+               libkf6completion-dev (>= 6.0.0~),
+               libkf6config-dev (>= 6.0.0~),
+               libkf6configwidgets-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6doctools-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6iconthemes-dev (>= 6.0.0~),
+               libkf6itemviews-dev (>= 6.0.0~),
+               libkf6kcmutils-dev (>= 6.0.0~),
+               libkf6textwidgets-dev (>= 6.0.0~),
+               libkf6widgetsaddons-dev (>= 6.0.0~),
+               libkf6windowsystem-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               libqt6quickcontrols2-6 (>= 6.6.0~),
+               libqt6xml6 (>= 6.6.0~),
+               libxcb-xkb-dev,
+               libxkbfile-dev,
+               libxml2-dev,
+               pkgconf,
+               qml6-module-org-kde-charts (>= 4:25.12.3~),
+               qml6-module-org-kde-coreaddons,
+               qml6-module-org-kde-kquickcontrolsaddons,
+               qml6-module-qt5compat-graphicaleffects,
+               qml6-module-qtquick,
+               qml6-module-qtquick-controls,
+               qml6-module-qtquick-effects,
+               qml6-module-qtquick-layouts,
+               qml6-module-qtquick-window,
+               qt6-base-dev (>= 6.6.0~),
+               qt6-base-private-dev,
+               qt6-declarative-dev (>= 6.6.0~),
+Standards-Version: 4.7.2
+Homepage: https://edu.kde.org/ktouch/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/ktouch
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/ktouch
+Rules-Requires-Root: no
+
+Package: ktouch
+Architecture: any
+Depends: ktouch-data (>= ${source:Version}),
+         libqt6sql6-sqlite,
+         ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: touch typing tutor for KDE
+ KTouch is an aid for learning how to type with speed and accuracy.  It
+ provides a sample text to type and indicates which fingers should be used for
+ each key.
+ .
+ A collection of lessons are included for a wide range of different languages
+ and keyboard layouts, and typing statistics are used to dynamically adjust the
+ level of difficulty.
+ .
+ This package is part of the KDE education module.
+
+Package: ktouch-data
+Architecture: all
+Depends: ${misc:Depends},
+Description: data files for ktouch
+ This package contains the architecture-independent data files for ktouch.
+ .
+ This package is part of the KDE education module.

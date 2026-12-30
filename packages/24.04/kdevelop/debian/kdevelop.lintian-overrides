@@ -1,0 +1,10 @@
+# private libraries
+kdevelop: no-symbols-control-file
+# private libraries
+kdevelop: package-name-doesnt-match-sonames
+# LLVM libs are not in a standard library path
+kdevelop: custom-library-search-path RUNPATH /usr/lib/llvm-*/lib *
+# supports bash and zsh only
+kdevelop: shell-script-fails-syntax-check [usr/bin/kdevplatform_shell_environment.sh]
+# supports bash and zsh only
+kdevelop: bash-term-in-posix-shell * [usr/bin/kdevplatform_shell_environment.sh:*]

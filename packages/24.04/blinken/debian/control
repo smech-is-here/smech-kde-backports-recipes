@@ -1,0 +1,49 @@
+Source: blinken
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6dbusaddons-dev (>= 6.0.0~),
+               libkf6doctools-dev (>= 6.0.0~),
+               libkf6guiaddons-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               libphonon4qt6-dev,
+               libphonon4qt6experimental-dev,
+               pkg-kde-tools,
+               qt6-base-dev (>= 6.5.0~),
+               qt6-multimedia-dev,
+               qt6-svg-dev (>= 6.5.0~),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://edu.kde.org/applications/all/blinken
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/blinken
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/blinken
+
+Package: blinken
+Architecture: any
+Depends: fonts-sjfonts, ${misc:Depends}, ${shlibs:Depends},
+Section: games
+Suggests: khelpcenter,
+Breaks: ${kde-l10n:all},
+Replaces: ${kde-l10n:all},
+Description: KDE version of the Simon electronic memory game
+ Blinken is based on an electronic game released in 1978, which
+ challenges players to remember sequences of increasing length.  On
+ the face of the device, there are 4 different color buttons, each
+ with its own distinctive sound.  These buttons light up randomly,
+ creating the sequence that the player must then recall.  If the
+ player is successful in remembering the sequence of lights in the
+ correct order, they advance to the next stage, where an identical
+ sequence with one extra step is presented.
+ .
+ This package is part of the KDE education module.

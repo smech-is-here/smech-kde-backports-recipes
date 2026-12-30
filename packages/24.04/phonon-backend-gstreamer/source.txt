@@ -1,0 +1,7 @@
+Source: phonon-backend-gstreamer
+Version: 4:4.10.0-2build5~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/phonon-backend-gstreamer/4:4.10.0-2build5~bpo24.04.2/phonon-backend-gstreamer_4.10.0-2build5~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/phonon-backend-gstreamer/4:4.10.0-2build5~bpo24.04.2/phonon-backend-gstreamer_4.10.0-2build5~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/phonon-backend-gstreamer/4:4.10.0-2build5~bpo24.04.2/phonon-backend-gstreamer_4.10.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/phonon-backend-gstreamer/4:4.10.0-2build5~bpo24.04.2/phonon-backend-gstreamer_4.10.0.orig.tar.xz.asc

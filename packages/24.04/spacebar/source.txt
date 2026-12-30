@@ -1,0 +1,6 @@
+Source: spacebar
+Version: 1:6.6.4-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/spacebar/1:6.6.4-0ubuntu1~bpo24.04.2/spacebar_6.6.4-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/spacebar/1:6.6.4-0ubuntu1~bpo24.04.2/spacebar_6.6.4-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/spacebar/1:6.6.4-0ubuntu1~bpo24.04.2/spacebar_6.6.4.orig.tar.xz

@@ -1,0 +1,35 @@
+Source: skanlite
+Section: graphics
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Kai Wasserbäch <curan@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 5.240.0~),
+               gettext,
+               libkf6coreaddons-dev (>= 5.240.0~),
+               libkf6crash-dev,
+               libkf6doctools-dev (>= 5.240.0~),
+               libkf6i18n-dev (>= 5.240.0~),
+               libkf6kio-dev (>= 5.240.0~),
+               libkf6xmlgui-dev (>= 5.240.0~),
+               libksane-dev (>= 25.12.3~),
+               libpng-dev,
+               qt6-base-dev (>= 6.4.0~),
+Standards-Version: 4.7.0
+Homepage: https://apps.kde.org/skanlite
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/skanlite
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/skanlite
+Rules-Requires-Root: no
+
+Package: skanlite
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: image scanner based on the KSane backend
+ Skanlite is a small and simple scanner application which allows easy scanning
+ of images with an attached scanner. Through the KSane backend, it can access
+ a wide variety of different scanner models.

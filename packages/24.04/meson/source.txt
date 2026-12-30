@@ -1,0 +1,6 @@
+Source: meson
+Version: 1.10.1-1ubuntu2~bpo24.04.3
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/meson/1.10.1-1ubuntu2~bpo24.04.3/meson_1.10.1-1ubuntu2~bpo24.04.3.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/meson/1.10.1-1ubuntu2~bpo24.04.3/meson_1.10.1-1ubuntu2~bpo24.04.3.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/meson/1.10.1-1ubuntu2~bpo24.04.3/meson_1.10.1.orig.tar.gz

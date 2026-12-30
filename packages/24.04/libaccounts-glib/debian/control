@@ -1,0 +1,98 @@
+Source: libaccounts-glib
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Pino Toscano <pino@debian.org>,
+Build-Depends: check,
+               dbus-daemon,
+               dbus-test-runner,
+               debhelper-compat (= 13),
+               dh-sequence-gir,
+               gir1.2-glib-2.0-dev,
+               gir1.2-gio-2.0-dev,
+               gir1.2-giounix-2.0-dev,
+               gir1.2-gobject-2.0-dev,
+               gobject-introspection (>= 1.41.4-1~),
+               gtk-doc-tools,
+               libglib2.0-dev (>= 2.26~),
+               libsqlite3-dev (>= 3.7.0),
+               libxml2-dev,
+               libxml2-utils,
+               meson (>= 0.48.0),
+               python3-gi,
+               valac,
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Build-Depends-Indep: libglib2.0-doc
+Standards-Version: 4.7.2
+Homepage: https://gitlab.com/accounts-sso/libaccounts-glib
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/3rdparty/libaccounts-glib
+Vcs-Git: https://salsa.debian.org/qt-kde-team/3rdparty/libaccounts-glib.git
+
+Package: libaccounts-glib-dev
+Section: libdevel
+Architecture: any
+Depends: gir1.2-accounts-1.0 (= ${binary:Version}),
+         libaccounts-glib0 (= ${binary:Version}),
+         libglib2.0-dev,
+         libsqlite3-dev,
+         libxml2-dev,
+         ${gir:Depends},
+         ${misc:Depends},
+Provides: ${gir:Provides}
+Description: Accounts database access - development files
+ Accounts and SSO (Single Sign-On) framework for Linux and POSIX based
+ platforms.
+ .
+ This package contains files the development files of the accounts database
+ access GLib-based API.
+
+Package: libaccounts-glib0
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends}
+Depends: ${misc:Depends}, ${shlibs:Depends}
+Description: Accounts database access - shared library
+ Accounts and SSO (Single Sign-On) framework for Linux and POSIX based
+ platforms.
+ .
+ This package contains shared libraries of the accounts database access
+ GLib-based API.
+
+Package: gir1.2-accounts-1.0
+Section: introspection
+Architecture: any
+Multi-Arch: same
+Depends: libaccounts-glib0 (= ${binary:Version}),
+         ${gir:Depends},
+         ${misc:Depends}
+Description: typelib file for libaccounts-glib0
+ Accounts and SSO (Single Sign-On) framework for Linux and POSIX based
+ platforms.
+ .
+ This package can be used by other packages using the GIRepository format to
+ generate dynamic bindings for libaccounts-glib0
+
+Package: libaccounts-glib-doc
+Section: doc
+Architecture: all
+Depends: ${misc:Depends}
+Recommends: libglib2.0-doc
+Description: Accounts database access - documentation
+ Accounts and SSO (Single Sign-On) framework for Linux and POSIX based
+ platforms.
+ .
+ This package contains the documentation of the accounts database access
+ GLib-based API.
+
+Package: libaccounts-glib-tools
+Architecture: any
+Multi-Arch: foreign
+Depends: ${misc:Depends}, ${shlibs:Depends}
+Description: Accounts database access - tools
+ Accounts and SSO (Single Sign-On) framework for Linux and POSIX based
+ platforms.
+ .
+ This package provides the tools useful for the libaccounts-glib
+ library.

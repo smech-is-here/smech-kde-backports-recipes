@@ -1,0 +1,3 @@
+# thia is a gui program, no man page needed
+marble-qt: no-manual-page [usr/bin/marble-qt]
+marble-qt: desktop-entry-lacks-keywords-entry [usr/share/applications/org.kde.marble-qt.desktop]

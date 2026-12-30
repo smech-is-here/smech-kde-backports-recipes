@@ -1,0 +1,1526 @@
+cantor (4:25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:08 +0000
+
+cantor (4:25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:43:43 +0000
+
+cantor (4:25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:17:08 +0000
+
+cantor (4:25.12.1-0ubuntu3) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 21:33:08 +0000
+
+cantor (4:25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * Add amd64v3 to build architectures.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 10 Jan 2026 08:43:03 +0000
+
+cantor (4:25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 10:56:21 +0000
+
+cantor (4:25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:13:02 +0000
+
+cantor (4:25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 13:58:04 +0000
+
+cantor (4:25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 07:52:34 +0000
+
+cantor (4:25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:20:15 +0000
+
+cantor (4:25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:38:17 +0100
+
+cantor (4:25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:04:45 +0100
+
+cantor (4:25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:48:18 +0100
+
+cantor (4:25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:27:10 +0100
+
+cantor (4:25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:02:06 +0100
+
+cantor (4:25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:35:07 +0100
+
+cantor (4:25.04.2-3ubuntu1) questing; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Build depend on current version of analitza.
+    - Apparmor profile to fix userns.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 19 Jun 2025 06:05:06 +0100
+
+cantor (4:25.04.2-3) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Demote sagemath again, to Suggests, according to policy §2.2.1
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 18 Jun 2025 23:42:16 +0200
+
+cantor (4:25.04.2-2) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Demote sagemath to Recommends since it’s not available in trixie.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 18 Jun 2025 09:11:13 +0200
+
+cantor (4:25.04.2-1ubuntu2) questing; urgency=medium
+
+  * Drop sagemath back to suggests for that backend.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 07 Jun 2025 23:10:47 +0100
+
+cantor (4:25.04.2-1ubuntu1) questing; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Build depend on current version of analitza.
+    - Apparmor profile to fix userns.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 07 Jun 2025 17:20:55 +0100
+
+cantor (4:25.04.2-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.1).
+    - Add missing include to fix LaTeX typesetting. (kde#490644)
+  * New upstream release (25.04.2).
+    - Translation fixes.
+  * Add missing build dependency on cups for printing support.
+  * Switch texlive recommended dependency to texlive-plain-generic, it
+    contains ulem.sty required for the rendering in Cantor.
+  * Make backends depend on the binaries they need to work.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 06 Jun 2025 15:35:25 +0200
+
+cantor (4:25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:36:46 +0100
+
+cantor (4:25.04.1-0ubuntu2) questing; urgency=medium
+
+  * No-change rebuild for libxml2 soname change.
+
+ -- Matthias Klose <doko@ubuntu.com>  Fri, 23 May 2025 06:06:27 +0200
+
+cantor (4:25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+  * Apparmor profile to fix userns.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 May 2025 12:09:31 +0100
+
+cantor (4:25.04.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Mark libcantorlibs28abi2 as Multi-Arch: same, and libcantorlibs-data as
+    Multi-Arch: foreign.
+  * Update debian/copyright.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 27 Apr 2025 09:18:42 +0200
+
+cantor (4:24.12.3-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.7.2, no changes required.
+  * Remove 11 obsolete maintscript entries in 10 files.
+  * CI: update/simplify configuration.
+  * Drop breaks/replaces for existing packages with versions older than what is
+    in Debian Bullseye.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 20 Mar 2025 07:26:06 +0100
+
+cantor (4:24.12.2-2) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Reupload source-only.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 28 Feb 2025 00:42:11 +0100
+
+cantor (4:24.12.2-1) unstable; urgency=medium
+
+  [ Salvo 'LtWorf' Tomaselli ]
+  * New upstream release
+  * New build depends
+
+  [ Aurélien COUDERC ]
+  * New upstream release (24.12.2). (Closes: #1093753)
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.0, no change required.
+  * Drop obsolete patch.
+  * Adapt packaging to various optional build dependencies being
+    available or not on various architectures.
+  * Switch to declarative dh-sequence-kf6 and dh-sequence-pkgkde-
+    symbolshelper debhelper sequences.
+  * Update project homepage.
+  * Update the list of installed files.
+  * Bump Debian ABI since upstream removed some symbols with the Qt6
+    transition but didn’t do it.
+  * Build with hardening=+all build hardening flag.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 24 Feb 2025 17:44:32 +0100
+
+cantor (4:22.12.3-1.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Rename libraries for 64-bit time_t transition.  Closes: #1062040
+
+ -- Steve Langasek <vorlon@debian.org>  Wed, 28 Feb 2024 05:45:28 +0000
+
+cantor (4:22.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 11:58:09 +0100
+
+cantor (4:22.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.1).
+  * Bump Standards-Version to 4.6.2, no change required.
+  * Add/update Albert Astals Cid’s master key in upstream signing keys.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 06 Jan 2023 23:58:35 +0100
+
+cantor (4:22.12.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.08.3).
+  * Update build-deps and deps with the info from cmake.
+  * Added myself to the uploaders.
+  * New upstream release (22.11.90).
+  * Update build-deps and deps with the info from cmake.
+  * New upstream release (22.12.0).
+  * Update symbols from build for 22.12.0.
+  * Refresh copyright information.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 11 Dec 2022 23:06:18 +0100
+
+cantor (4:22.04.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+  * Remove inactive Uploaders, adding myself as one to avoid leaving the source
+    with no human maintainers.
+  * Drop the unused ${shlibs:Depends} substvar from libcantor-dev.
+  * Update lintian overrides.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 07 Jul 2022 05:52:58 +0200
+
+cantor (4:22.04.2-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 10 Jun 2022 08:01:07 +0200
+
+cantor (4:22.04.1-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release:
+    - fixes build with KSyntaxHighlighting 5.94.0+ (Closes: #1012535)
+  * Bump Standards-Version to 4.6.1, no changes required.
+  * Update symbols file.
+  * The cantorlibs library broke ABI without an SONAME bump (sigh); hence,
+    apply the DebianABIManager to do a local SONAME bump:
+    - add patch enable_debianabimanager.diff
+    - rename libcantorlibs28 to libcantorlibs28abi1
+    - update install & symbols files accordingly
+  * Split the data of libcantorlibs to a separate data package, so there are
+    less conflicts on upgrades:
+    - create a new libcantorlibs-data arch:all binary package with the data
+      files of libcantorlibs28abi1
+    - make libcantorlibs28abi1 depend on libcantorlibs-data
+    - adjust the breaks/replaces in libcantorlibs28abi1 & libcantorlibs-data
+
+ -- Pino Toscano <pino@debian.org>  Thu, 09 Jun 2022 09:03:31 +0200
+
+cantor (4:21.12.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update the patches:
+    - discount-build-verbose.diff: drop, fixed upstream
+  * Replace the python3-dev build dependency with libpython3-dev: cantor builds
+    a plugin using the Python library, so explicitly using the library -dev
+    should make the situation more explicit.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 06 Mar 2022 12:22:29 +0100
+
+cantor (4:21.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Pino Toscano ]
+  * New upstream release.
+
+  [ Stéphane Glondu ]
+  * Drop the julia backend (Closes: #1000949)
+
+ -- Pino Toscano <pino@debian.org>  Sat, 04 Dec 2021 10:25:03 +0100
+
+cantor (4:21.08.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * libqalculate >= 3.8.0 is available in unstable now, so:
+    - bump the libqalculate-dev build dependency to 3.8.0, matching the
+      upstream build system requirement
+    - drop patch debian-lower-libqalculate.diff, no more needed
+  * Drop the breaks/replaces for versions older than Debian Buster.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 16 Oct 2021 06:21:16 +0200
+
+cantor (4:21.08.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Temporarily lower the libqalculate requirement, as what is currently in
+    unstable should be enough; patch debian-lower-libqalculate.diff.
+  * Bump Standards-Version to 4.6.0, no changes required.
+  * Drop the kde-l10n breaks/replaces, no more needed after two Debian stable
+    releases.
+  * Make sure to have strict dependencies on the library package.
+  * Add Build-Depends-Package in symbols file.
+  * Fix the section of a couple of binaries:
+    - libcantorlibs28 must be 'libs', as it is a shared library
+    - libcantor-dev must be 'libdevel', as it contains development files for a
+      shared library
+
+ -- Pino Toscano <pino@debian.org>  Sun, 22 Aug 2021 12:49:36 +0200
+
+cantor (4:21.08.0-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.0).
+  * Update build-deps and deps with the info from cmake
+  * Fix list of installed files.
+
+ -- Norbert Preining <norbert@preining.info>  Wed, 18 Aug 2021 08:29:11 +0900
+
+cantor (4:21.04.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.0).
+  * Borrow minimal upstream signing key from k3b.
+  * Update list of installed files.
+
+ -- Norbert Preining <norbert@preining.info>  Tue, 27 Apr 2021 13:37:52 +0900
+
+cantor (4:20.12.1-5) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * Add missing breaks (Closes: #988283)
+
+ -- Norbert Preining <norbert@preining.info>  Wed, 19 May 2021 16:16:20 +0900
+
+cantor (4:20.12.1-4) unstable; urgency=medium
+
+  [ John Scott ]
+  * Patch the Sage backend to work around issue in the SageMath package.
+    (Addresses: #972346)
+  * Update docs to reflect that Sage is in Debian now. (Closes: #980318)
+
+ -- Norbert Preining <norbert@preining.info>  Tue, 02 Feb 2021 11:03:04 +0900
+
+cantor (4:20.12.1-3) unstable; urgency=medium
+
+  * Revert changes of previous version, not buildable.
+
+ -- Norbert Preining <norbert@preining.info>  Sat, 16 Jan 2021 20:02:07 +0900
+
+cantor (4:20.12.1-2) experimental; urgency=medium
+
+  * Enable the Julia backend for other archs where Julia is built.
+
+ -- Norbert Preining <norbert@preining.info>  Fri, 15 Jan 2021 13:05:22 +0900
+
+cantor (4:20.12.1-1) experimental; urgency=medium
+
+  * Update Maintainer name part.
+  * New upstream release (20.12.1).
+  * Add symbols file.
+  * Add symbols helper to d/rules dh invocation.
+
+ -- Norbert Preining <norbert@preining.info>  Tue, 12 Jan 2021 10:02:17 +0900
+
+cantor (4:20.12.0-2) experimental; urgency=medium
+
+  * Ship development files and split out shared library into separate
+    packages.
+  * Remove Maxy from uploaders, thanks for your work. Add myself.
+
+ -- Norbert Preining <norbert@preining.info>  Tue, 05 Jan 2021 07:20:05 +0900
+
+cantor (4:20.12.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release (20.12.0).
+  * Drop superseeded patch find-newer-python.diff.
+  * Deregister all the /etc/xdg/*.knsrc files, moved.
+  * Update upstream metadata.
+
+ -- Norbert Preining <norbert@preining.info>  Tue, 15 Dec 2020 12:13:05 +0900
+
+cantor (4:20.08.3-3) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 21 Nov 2020 00:21:24 +0100
+
+cantor (4:20.08.3-2) experimental; urgency=medium
+
+  * Team upload.
+  * Enable the Julia backend, only on amd64 for now: (Closes: #808001)
+    - add a new cantor-backend-julia package, mentioning it in suggests and
+      descriptions
+    - add the julia, and libjulia-dev build dependencies
+    - remove debian/not-installed, no more needed now
+  * Make the discount build verbose; patch discount-build-verbose.diff.
+  * Update lintian overrides.
+  * Export CFLAGS including CPPFLAGS during build, so the discount copy is
+    configured, and built with all the right build flags.
+  * Bump Standards-Version to 4.5.1, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 19 Nov 2020 09:36:42 +0100
+
+cantor (4:20.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Remove the armhf, i386, and powerpc architectures from
+    cantor-backend-scilab, as it will not be supported anymore soon on those
+    architectures. (Closes: #973703)
+  * Find also Python 3.9 and Python 3.10; patch find-newer-python.diff.
+    (Closes: #972764)
+  * Bump the debhelper compatibility to 13:
+    - switch the debhelper-compat build dependency to 13
+  * Re-export upstream signing key without extra signatures.
+  * Set fields Upstream-Name, Upstream-Contact in debian/copyright.
+  * Remove obsolete fields Contact, Name from debian/upstream/metadata (already
+    present in machine-readable debian/copyright).
+  * Update install files.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 08 Nov 2020 13:02:39 +0100
+
+cantor (4:20.04.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 01 Aug 2020 08:38:45 +0200
+
+cantor (4:20.04.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Switch back the scilab-cli suggest in cantor-backend-scilab to a
+    dependency, as scilab was fixed in the meanwhile.
+  * Update the build dependencies according to the upstream build system:
+    - bump Qt packages to 5.8.0
+    - add libpoppler-qt5-dev
+  * Update install files
+    - fold libcantor-pythonbackend into cantor-backend-python3, and drop it;
+      add proper breaks/replaces
+  * Unregister /etc/xdg/cantor_python3.knsrc as conffile, as it was renamed.
+  * Switch from dhmk to the dh sequencer:
+    - invoke the dh sequencer using the kf5 addon
+    - call the right debhelper command instead of $(overridden_command)
+    - manually force the generation of the substvars for the kde-l10n breaks,
+      and the strict shlibs handling
+  * Bump the debhelper compatibility to 12:
+    - switch the debhelper build dependency to debhelper-compat 12
+    - remove debian/compat
+    - drop the dh_makeshlibs override, as -V is done by default
+  * Add Rules-Requires-Root: no.
+  * Add a debian/not-installed with the files of the not yet shipped julia
+    backend.
+  * Update lintian overrides.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 13 Jun 2020 12:46:05 +0200
+
+cantor (4:19.08.3-2) unstable; urgency=medium
+
+  * Team upload.
+  * Update watch file to the new release-service location.
+  * Bump Standards-Version to 4.5.0, no changes required.
+  * Demote the scilab-cli dependency in cantor-backend-scilab to a suggest,
+    as scilab currently FTBFSes in Debian. (Closes: #958189)
+
+ -- Pino Toscano <pino@debian.org>  Sun, 19 Apr 2020 17:01:37 +0200
+
+cantor (4:19.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Drop the Python 2 backend, as Python 2 will be removed from Debian:
+    (Closes: #936271)
+    - drop the cantor-backend-python2 binary
+    - remove the python-dev build dependency
+    - remove the cantor-backend-python2 suggest in cantor, and stop mentioning
+      it in the description
+  * Update almost all the URLs to https:
+    - use the actual homepage of Qalculate
+    - leave the homepage of Maxima as http, as https is not supported
+
+ -- Pino Toscano <pino@debian.org>  Wed, 13 Nov 2019 21:47:09 +0100
+
+cantor (4:19.08.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Bump Standards-Version to 4.4.1, no changes required.
+  * Drop the migration from cantor-dbg, no more needed after two Debian stable
+    releases.
+  * Update the build dependencies according to the upstream build system:
+    - bump cmake to 3.5.0
+    - explicitly add gettext
+  * Remove more development stuff.
+  * Add the configuration for the CI on salsa.
+  * Remove old cantor-backend-python2 breaks/replaces, older than oldstable.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 08 Oct 2019 07:15:15 +0200
+
+cantor (4:18.12.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Do not build the scilab backend on armel, mips, and mipsel
+    (Closes: #926565).
+
+ -- Simon Quigley <tsimonq2@debian.org>  Tue, 16 Apr 2019 18:44:00 -0500
+
+cantor (4:18.12.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release:
+    - fixes the SageMath backend (Closes: #910722, #911084)
+  * Update the build dependencies according to the build system:
+    - bump cmake to 3.1.0
+    - bump all the KF5 packages to 5.49.0
+    - add libkf5syntaxhighlighting-dev, and libmarkdown2-dev
+  * Update install files.
+  * Update lintian overrides.
+  * Update the patches:
+    - acceptable_answers: drop, as it does not apply anymore, and there is no
+      information on what it does nor its status
+  * Remove the 'testsuite' autopkgtest, since it fails, and it does not test
+    the packages in the archive
+    - dbus is not run anymore (Closes: #835839)
+  * Disable the build (passing -DBUILD_TESTING=OFF to cmake) of the unit tests,
+    as they are not run at build time.
+  * Bump Standards-Version to 4.3.0, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 26 Dec 2018 14:26:49 +0100
+
+cantor (4:18.08.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release:
+    - should work fine with SageMath >= 8.1 (Closes: #852780)
+    - fixes build with Qt >= 5.11 (Closes: #906651)
+  * Remove the transitional cantor-backend-python package.
+  * Bump Standards-Version to 4.2.1, no changes required.
+  * Bump the debhelper compatibility to 11:
+    - bump the debhelper build dependency to 11~
+    - bump compat to 11
+  * Switch Vcs-* fields to salsa.debian.org.
+  * Use https for Format in copyright.
+  * Update install files.
+  * Update lintian overrides.
+  * Update the patches:
+    - maxima_multiresults: drop, as it does not apply anymore, and there is no
+      information on what it does nor its status
+    - acceptable_answers: refresh
+    - maxima_waiting_the_carriage: drop, as it does not apply anymore, and
+      there is no  information on what it does nor its status
+  * Do not run the autopkgtest testsuite in parallel, since the jobs might
+    interfere with each other.
+  * Add the python3-numpy, and fonts-freefont-otf dependencies for the
+    autopkgtest testsuite: the former is needed by the Python 3 test, and the
+    latter for plots in Octave (which already recommends it).
+
+ -- Pino Toscano <pino@debian.org>  Sat, 08 Sep 2018 07:09:20 +0200
+
+cantor (4:17.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+  * New upstream release.
+  * Adjust l10npkgs_firstversion_ok to the version where kde-l10n will
+    drop translations.
+  * Bump Standards-Version to 4.1.1, no changes required.
+  * Simplify watch file, and switch it to https.
+  * Fix typo in an old changelog entry.
+  * Remove debian/not-installed, as it is no more useful now.
+  * Drop the cantor-dev package, since cantor does not provide stable API/ABI
+    for its libraries, and the current packaging does not support well
+    dependencies.
+  * Move backend-specific files to their own packages
+    - add proper breaks/replaces
+  * Drop the julia build dependency, since at the moment the julia backend
+    is not packaged.
+  * Drop the unused libkf5kdelibs4support-dev build dependency.
+  * Update lintian overrides.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 02 Dec 2017 10:58:04 +0100
+
+cantor (4:17.08.0-1) experimental; urgency=medium
+
+  * New upstream release (17.08.0)
+  * Re-enable cantor-backend-scilab
+  * Bump Standards-Version to 4.1.0.
+  * Update upstream metadata
+  * Bump kde-l10n breaks/replaces versions
+  * Release to experimental
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 18 Sep 2017 15:06:13 +0200
+
+cantor (4:17.08.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 17 Aug 2017 09:31:06 +0000
+
+cantor (4:17.04.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 12 Jul 2017 10:18:24 +0000
+
+cantor (4:17.04.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 07 Jun 2017 12:19:53 +0000
+
+cantor (4:17.04.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 11 May 2017 18:11:13 +0000
+
+cantor (4:17.04.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 19 Apr 2017 13:02:25 +0000
+
+cantor (4:16.12.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Mar 2017 13:46:25 +0000
+
+cantor (4:16.12.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Feb 2017 16:55:28 +0000
+
+cantor (4:16.12.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 11 Jan 2017 13:13:44 +0000
+
+cantor (4:16.12.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 14 Dec 2016 16:23:11 +0000
+
+cantor (4:16.08.3-1) unstable; urgency=medium
+
+  * New upstream release (16.08.3)
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 23 Nov 2016 20:49:59 +0100
+
+cantor (4:16.08.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Mon, 21 Nov 2016 13:52:12 +0000
+
+cantor (4:16.08.2-1) unstable; urgency=medium
+
+  [ Automatic packaging ]
+  * Refresh patches
+  * Update build-deps and deps with the info from cmake
+
+  [ Maximiliano Curia ]
+  * New upstream release (16.08.2)
+  * Update install files
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 19 Oct 2016 00:03:38 +0200
+
+cantor (4:16.08.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Fri, 14 Oct 2016 13:38:12 +0000
+
+cantor (4:16.08.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Fri, 16 Sep 2016 13:04:54 +0000
+
+cantor (4:16.08.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 17 Aug 2016 11:47:09 +0000
+
+cantor (4:16.04.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Tue, 12 Jul 2016 11:39:45 +0000
+
+cantor (4:16.04.2-1) unstable; urgency=medium
+
+  * Add new patch: upstream_drop_settingswidget_files.patch (Closes: 792078)
+    Thanks to Scott Kitterman for the report.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 24 Jun 2016 09:10:44 +0200
+
+cantor (4:16.04.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 16 Jun 2016 11:09:05 +0000
+
+cantor (4:16.04.1-1) unstable; urgency=medium
+
+  [ Automatic packaging ]
+  * Bump Standards-Version to 3.9.8
+  * Add scilab files to the not-installed list
+  * Update build-deps and deps with the info from cmake
+  * Refresh patches
+
+  [ Maximiliano Curia ]
+  * Replace the "Historical name" ddeb-migration by its "Modern, clearer" replacement dbgsym-migration.
+  * Add upstream metadata (DEP-12)
+  * Add new lintian-override for package-must-activate-ldconfig-trigger
+
+ -- Maximiliano Curia <maxy@debian.org>  Sat, 28 May 2016 01:27:36 +0200
+
+cantor (4:15.12.2-1) unstable; urgency=medium
+
+  * New upstream release (15.12.2).
+  * Disable scilab support, (wait for #749833 to be fixed to re-enable
+    it).
+  * Bump Standards-Version to 3.9.7, no changes needed.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 29 Feb 2016 09:02:06 +0100
+
+cantor (4:15.12.1-2) experimental; urgency=medium
+
+  * Install cantor_lua.knsrc only if present.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 12 Feb 2016 12:50:12 +0100
+
+cantor (4:15.12.1-1) experimental; urgency=medium
+
+  * New upstream release (15.12.0).
+  * New upstream release (15.12.1).
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 01 Feb 2016 10:24:13 +0100
+
+cantor (4:15.08.3-1) experimental; urgency=medium
+
+  * New upstream release (15.08.3).
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 02 Dec 2015 12:39:55 +0100
+
+cantor (4:15.08.1-1) experimental; urgency=medium
+
+  * New upstream release (15.08.1).
+
+ -- Maximiliano Curia <maxy@debian.org>  Sat, 19 Sep 2015 03:16:19 +0200
+
+cantor (4:15.08.0-1) experimental; urgency=medium
+
+  * New upstream release (15.04.0).
+  * New upstream release (15.04.1).
+  * New upstream release (15.04.2).
+  * New upstream release (15.04.3).
+  * New upstream release (15.08.0).
+  * Update build dependencies.
+  * Refresh patches.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 07 Sep 2015 18:15:59 +0200
+
+cantor (4:15.08.0-0ubuntu1) wily; urgency=medium
+
+  * New upstream release
+
+ -- Clive Johnston <clivejo@aol.com>  Wed, 26 Aug 2015 16:13:26 +0100
+
+cantor (4:15.07.90-0ubuntu1) wily; urgency=medium
+
+  * New upstream release
+  * PPA build
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 18 Aug 2015 08:57:01 +0100
+
+cantor (4:15.04.2-0ubuntu1) wily; urgency=medium
+
+  [ Scarlett Clark ]
+  * New upstream release
+
+  [ Jonathan Riddell ]
+  * PPA build
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 09 Jun 2015 18:22:28 +0200
+
+cantor (4:14.12.3-1) experimental; urgency=medium
+
+  * New upstream release (14.12.3).
+
+ -- Maximiliano Curia <maxy@debian.org>  Sun, 29 Mar 2015 15:13:10 +0200
+
+cantor (4:14.12.3-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release.
+  * Release to vivid
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Wed, 11 Mar 2015 14:52:09 -0700
+
+cantor (4:14.12.2-1) experimental; urgency=medium
+
+  * New upstream release (14.12.2).
+
+  [ Scarlett Clark ]
+  * Remove weaker suggests cantor-backend-qalculate, as
+    it is already a recommends.
+
+  [ Harald Sitter ]
+  * Add python-numpy to tests dependencies, should fix python test
+
+  [ Maximiliano Curia ]
+  * Bump Standards-Version to 3.9.6, no changes needed.
+
+ -- Maximiliano Curia <maxy@debian.org>  Sat, 21 Feb 2015 11:05:54 +0100
+
+cantor (4:14.12.0-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release
+  * Remove kdelibs5-dev depend version as there was not a new release.
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Mon, 15 Dec 2014 17:13:45 +0100
+
+cantor (4:14.11.97-0ubuntu2) vivid; urgency=medium
+
+  * Remove kalgebra backend, needs porting to Qt 5 for new libanalitza
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 09 Dec 2014 17:27:35 +0100
+
+cantor (4:14.11.97-0ubuntu1) vivid; urgency=medium
+
+  [ Scarlett Clark ]
+  * New upstream release candidate
+
+  [ Jonathan Riddell ]
+  * Tidy up debian/copyright
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 03 Dec 2014 11:52:32 +0100
+
+cantor (4:14.11.95-0ubuntu2) vivid; urgency=medium
+
+  * Fix Watch file applications locations
+  * Fix VCS for new kde-applications location
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Mon, 24 Nov 2014 08:22:03 -0800
+
+cantor (4:14.11.95-0ubuntu1) vivid; urgency=medium
+
+  * Initial release for KDE applications 14.12 series
+   - Change maintainer to Debian/Kubuntu
+   - Add missing *.knsrc files to cantor.install
+  * Debian merge, remaining changes:
+   - Add transitional package for cantor-backend-python2
+     with accompanying breaks/replace.
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Fri, 21 Nov 2014 15:36:36 -0800
+
+cantor (4:4.14.2-3) unstable; urgency=medium
+
+  * Team upload.
+  * Add libsoprano-dev to build-depends since it is no longer transitively
+    pulled in
+
+ -- Scott Kitterman <scott@kitterman.com>  Fri, 28 Aug 2015 16:54:15 -0400
+
+cantor (4:4.14.2-2) unstable; urgency=medium
+
+  [ Pino Toscano ]
+  * Update patches:
+    - octave_force_use_of_gnuplot: drop, applied upstream
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 21 Oct 2014 19:51:53 +0200
+
+cantor (4:4.14.2-1) unstable; urgency=medium
+
+  * New upstream release (4.14.2).
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 20 Oct 2014 17:13:24 +0200
+
+cantor (4:4.14.2-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Fri, 10 Oct 2014 02:33:40 -0700
+
+cantor (4:4.14.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Package the Lua backend:
+    - add a new cantor-backend-lua binary, and mention it in cantor
+    - add the libluajit-5.1-dev build dependency
+    - restrict it to amd64 and i386 only for now, since luajit is not
+      available on all the architectures
+
+ -- Pino Toscano <pino@debian.org>  Sat, 04 Oct 2014 18:00:02 +0200
+
+cantor (4:4.14.1-0ubuntu1) utopic; urgency=medium
+
+  * New upstream release
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Mon, 22 Sep 2014 16:23:04 +0200
+
+cantor (4:4.14.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update install files.
+  * Refresh patches.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 22 Aug 2014 21:58:28 +0200
+
+cantor (4:4.14.0-0ubuntu1) utopic; urgency=medium
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 20 Aug 2014 12:28:11 +0200
+
+cantor (4:4.13.97-0ubuntu2) utopic; urgency=medium
+
+  * Only build cantor-backend-lua for amd64, armhf, i386, and powerpc due to
+    build-deps not being available on arm64 and ppc64el
+
+ -- Scott Kitterman <scott@kitterman.com>  Sat, 09 Aug 2014 19:56:36 -0400
+
+cantor (4:4.13.97-0ubuntu1) utopic; urgency=medium
+
+  * New upstream beta release RC
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Fri, 01 Aug 2014 16:06:46 +0200
+
+cantor (4:4.13.95-0ubuntu1) utopic; urgency=medium
+
+  * New upstream beta release
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Wed, 30 Jul 2014 17:21:54 +0200
+
+cantor (4:4.13.90-0ubuntu1) utopic; urgency=medium
+
+  [ Scarlett Clark ]
+  * New upstream beta release
+
+  [ Jonathan Riddell ]
+  * Add cantor-backend-lua
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Thu, 24 Jul 2014 17:22:19 +0200
+
+cantor (4:4.13.3-2) unstable; urgency=medium
+
+  * Remove patch: testmaxima_inforeq_test, maxima honours the prompts
+    again.
+  * New patch: maxima_multiresults
+  * New patch: acceptable_answers
+  * New patch: maxima_waiting_the_carriage
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 12 Aug 2014 21:55:35 +0000
+
+cantor (4:4.13.3-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update blas and lapack b-d. (Closes: #750782) Thanks to Sébastien
+    Villemot
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 29 Jul 2014 11:41:11 +0200
+
+cantor (4:4.13.2-0ubuntu2) utopic; urgency=medium
+
+  * Make cantor-backend-maxima Arch: amd64 armhf i386 powerpc instead of
+    Arch: any since maxima is not available on arm64 or ppc64el
+
+ -- Scott Kitterman <scott@kitterman.com>  Tue, 24 Jun 2014 15:40:28 -0400
+
+cantor (4:4.13.2-0ubuntu1) utopic; urgency=medium
+
+  * new upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 18 Jun 2014 11:39:26 +0100
+
+cantor (4:4.13.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update analitza build-dep.
+  * Remove upstream applied patch: no_install_rpath_use_link_path.diff
+  * Remove upstream applied patch: maxima_backend_ps_file
+  * Refresh patches.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 19 May 2014 16:58:42 +0200
+
+cantor (4:4.13.0-0ubuntu2) utopic; urgency=medium
+
+  * Merge with debian, remaining changes:
+    - Drop octave_force_use_of_gnuplot, applied upstream
+    - Drop no_install_rpath_use_link_path.diff, applied upstream
+    - Drop maxima_backend_ps_file, applied upstream
+    - Add transitional package for cantor-backend-python2
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Fri, 30 May 2014 19:14:52 +0200
+
+cantor (4:4.13.0-0ubuntu1) trusty; urgency=medium
+
+  * New upstream KDE Software Compilation release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 10 Apr 2014 21:34:28 +0100
+
+cantor (4:4.12.97-0ubuntu1) trusty; urgency=medium
+
+  * New upstream release candidate
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Wed, 02 Apr 2014 11:05:45 +0200
+
+cantor (4:4.12.95-0ubuntu1) trusty; urgency=medium
+
+  [ Rohan Garg ]
+  * New upstream beta release
+
+  [ Philip Muškovac ]
+  * Drop no_install_rpath_use_link_path.diff, applied upstream
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Sun, 23 Mar 2014 11:52:51 +0100
+
+cantor (4:4.12.90-0ubuntu1) trusty; urgency=medium
+
+  * New upstream beta release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 19 Mar 2014 10:32:21 +0000
+
+cantor (4:4.12.4-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 28 Apr 2014 12:25:26 +0200
+
+cantor (4:4.12.3-1) experimental; urgency=medium
+
+  * New upstream release.
+  * New patch: octave_for_use_of_gnuplot
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 04 Mar 2014 00:06:19 +0100
+
+cantor (4:4.12.3-0ubuntu1) trusty; urgency=medium
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Tue, 04 Mar 2014 20:24:47 +0100
+
+cantor (4:4.12.2-1) experimental; urgency=low
+
+  * Drop kalgebra dependency, thanks to Rohan Garg. (Closes: #729496)
+  * Enable build failures on missing symbols.
+  * Add autopkgtest.
+  * New patch: maxima_backend_ps_file
+  * New patch: testmaxima_inforeq_test
+  * Disable testInformationRequest in maxima backend, as maxima is not
+    honouring prompt-* vars.
+  * New upstream release.
+  * New cantor backend: cantor-backend-python2
+  * Update install files.
+  * Bump kde-sc-dev-latest build dependency.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 10 Feb 2014 11:31:31 +0100
+
+cantor (4:4.12.2-0ubuntu1) trusty; urgency=medium
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Tue, 04 Feb 2014 23:33:48 +0000
+
+cantor (4:4.12.1-0ubuntu1) trusty; urgency=low
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Thu, 16 Jan 2014 07:53:53 +0000
+
+cantor (4:4.12.0-0ubuntu1) trusty; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 18 Dec 2013 16:20:51 +0000
+
+cantor (4:4.11.97-0ubuntu1) trusty; urgency=low
+
+  * New upstream RC release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 29 Nov 2013 12:26:59 +0000
+
+cantor (4:4.11.95-0ubuntu1) trusty; urgency=low
+
+  * New upstream beta release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Mon, 25 Nov 2013 17:38:34 +0100
+
+cantor (4:4.11.80-0ubuntu1) trusty; urgency=low
+
+  * New upstream beta release
+  * Add a new cantor-backend-python
+  * Add Build-Dep to libpython2.7-dev
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Sat, 23 Nov 2013 17:24:45 +0100
+
+cantor (4:4.11.3-1) unstable; urgency=low
+
+  * New upstream release.
+  * Update build dependencies.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 08 Nov 2013 15:24:01 +0100
+
+cantor (4:4.11.2-1) experimental; urgency=low
+
+  * New upstream release.
+  * Update build-dependencies.
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 09 Oct 2013 15:23:58 +0200
+
+cantor (4:4.11.2-0ubuntu1) saucy; urgency=low
+
+  * New upstream bugfix release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 30 Sep 2013 13:54:52 +0100
+
+cantor (4:4.11.1-0ubuntu1) saucy; urgency=low
+
+  * New upstream bugfix release.
+
+ -- Howard Chan <smartboyhw@gmail.com>  Fri, 06 Sep 2013 22:03:25 +0100
+
+cantor (4:4.11.0-0ubuntu1) saucy; urgency=low
+
+  [ Howard Chan ]
+  * New upstream release
+
+  [ Jonathan Riddell ]
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 13 Aug 2013 23:54:43 +0100
+
+cantor (4:4.10.97-0ubuntu1) saucy; urgency=low
+
+  * New upstream RC 2 release
+  * New upstream RC 2 release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 26 Jul 2013 19:01:19 +0100
+
+cantor (4:4.10.95-0ubuntu1) saucy; urgency=low
+
+  * New upstream RC release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Fri, 19 Jul 2013 12:31:39 +0000
+
+cantor (4:4.10.90-0ubuntu1) saucy; urgency=low
+
+  * New upstream bet release
+
+ -- Michał Zając <quintasan@kubuntu.org>  Fri, 28 Jun 2013 17:57:08 +0100
+
+cantor (4:4.10.80-0ubuntu1) saucy; urgency=low
+
+  [ Rohan Garg ]
+  * New upstream release
+
+  [ Jonathan Riddell ]
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 21 Jun 2013 00:43:55 +0100
+
+cantor (4:4.10.5-1) unstable; urgency=low
+
+  * New upstream release.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 12 Jul 2013 12:58:42 +0200
+
+cantor (4:4.10.4-1) experimental; urgency=low
+
+  * New upstream release.
+  * Bump debhelper build-dep and compat to 9.
+  * Bump Standards-Version to 3.9.4.
+  * Update vcs fields.
+  * Add myself to uploaders.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 14 Jun 2013 13:43:14 +0200
+
+cantor (4:4.10.4-0ubuntu1) saucy-proposed; urgency=low
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Thu, 06 Jun 2013 23:32:56 +0100
+
+cantor (4:4.10.3-0ubuntu1) saucy; urgency=low
+
+  * New upstream release
+  * Merge with Debian, no changes
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 23 May 2013 11:04:22 +0000
+
+cantor (4:4.10.2-1) experimental; urgency=low
+
+  * New upstream.
+  * Bump build-deps.
+  * Update uploaders.
+  * Update installed-files.
+
+ -- Sune Vuorela <sune@debian.org>  Fri, 05 Apr 2013 22:15:11 +0000
+
+cantor (4:4.10.2-0ubuntu1) raring; urgency=low
+
+  * New upstream bugfix release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sun, 31 Mar 2013 14:34:18 +0200
+
+cantor (4:4.10.1-0ubuntu1) raring-proposed; urgency=low
+
+  * New upstream bugfix release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Tue, 05 Mar 2013 15:10:32 +0000
+
+cantor (4:4.10.0-0ubuntu1) raring-proposed; urgency=low
+
+  * New upstream release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Wed, 06 Feb 2013 11:28:40 +0000
+
+cantor (4:4.9.98-0ubuntu1) raring-proposed; urgency=low
+
+  * New upstream release candidate
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 18 Jan 2013 14:53:44 +0000
+
+cantor (4:4.9.97-0ubuntu1) raring; urgency=low
+
+  * New upstream release candidate
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Thu, 03 Jan 2013 22:22:26 +0100
+
+cantor (4:4.9.95-0ubuntu1) raring; urgency=low
+
+  * New upstream RC release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 18 Dec 2012 23:13:40 +0000
+
+cantor (4:4.9.90-0ubuntu1) raring-proposed; urgency=low
+
+  * New upstream beta release
+    - Drop qreal_double_fix.diff, applied upstream
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 07 Dec 2012 17:33:59 +0000
+
+cantor (4:4.9.80-0ubuntu3) raring; urgency=low
+
+  * Add debian/patches/qreal_double_fix.diff to fix FTBFS on armfh
+    - Thanks to Jonathan Thomas for assisting
+
+ -- Scott Kitterman <scott@kitterman.com>  Wed, 28 Nov 2012 15:24:40 -0500
+
+cantor (4:4.9.80-0ubuntu2) raring; urgency=low
+
+  * Bump required version of analitza-dev build-dep to 4:4.9.80 since the
+    newer version is required to build
+
+ -- Scott Kitterman <scott@kitterman.com>  Thu, 22 Nov 2012 19:32:22 -0500
+
+cantor (4:4.9.80-0ubuntu1) raring; urgency=low
+
+  [ Jonathan Riddell ]
+  * New upstream beta release
+  * Update .install files
+
+  [ Scott Kitterman ]
+  * Add Kubuntu Vcs-* header fields
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 19 Nov 2012 15:41:26 +0000
+
+cantor (4:4.9.3-0ubuntu1) raring; urgency=low
+
+  * New upstream release (LP: #1074747)
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Tue, 06 Nov 2012 22:20:23 +0100
+
+cantor (4:4.9.2-0ubuntu1) quantal-proposed; urgency=low
+
+  * New upstream bugfix release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 02 Oct 2012 15:08:54 +0100
+
+cantor (4:4.9.1-0ubuntu1) quantal; urgency=low
+
+  * New upstream release
+
+ -- Harald Sitter <apachelogger@ubuntu.com>  Mon, 10 Sep 2012 18:14:30 +0530
+
+cantor (4:4.9.0-0ubuntu1) quantal; urgency=low
+
+  * Use direct build-depends versions rather than kde-sc-dev-latest
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 26 Jul 2012 16:58:00 +0100
+
+cantor (4:4.8.90-0ubuntu1) quantal; urgency=low
+
+  * New upstream beta release.
+
+ -- Felix Geyer <debfx@ubuntu.com>  Mon, 11 Jun 2012 21:59:28 +0200
+
+cantor (4:4.8.80-0ubuntu1) quantal; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 06 Jun 2012 13:33:37 +0100
+
+cantor (4:4.8.4-2) unstable; urgency=low
+
+  [ José Manuel Santamaría Lema ]
+  * Architecture for cantor-backend-scilab changed from 'any' to
+    'i386 amd64'.
+
+  [ Sune Vuorela ]
+  * Adapt some descriptions
+
+ -- Sune Vuorela <sune@debian.org>  Fri, 22 Jun 2012 09:04:26 +0200
+
+cantor (4:4.8.4-1) experimental; urgency=low
+
+  * Team upload. Upload to experimental.
+  * New upstream release.
+
+  [ José Manuel Santamaría Lema ]
+  * Bump kde-sc-dev-latest build dependency to 4:4.8.4.
+  * Bump kdelibs5-dev build dependency to 4:4.8.
+  * Build depend on libanalitza-dev instead of kalgebra-dev.
+  * Build depend on libqalculate-dev and libglib2.0-dev, needed to build the
+    qalculate backend.
+  * Update installed files.
+  * Add new backends:
+    - cantor-backend-qalculate
+    - cantor-backend-scilab
+  * Remove upstream_Qualify-which-setupUi-is-being-called.patch, applied
+    upstream.
+  * Add watch file.
+  * Update copyright file.
+  * Update lintian overrides.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Sun, 17 Jun 2012 16:55:31 -0300
+
+cantor (4:4.8.3-0ubuntu1) quantal; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Kolberg <bulldog98@kubuntu.org>  Sun, 20 May 2012 22:07:01 +0200
+
+cantor (4:4.8.2-0ubuntu1) precise; urgency=low
+
+  * New upstream release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sun, 01 Apr 2012 21:08:35 +0200
+
+cantor (4:4.8.1-0ubuntu1) precise; urgency=low
+
+  * New upstream release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sun, 04 Mar 2012 19:36:21 +0100
+
+cantor (4:4.8.0-0ubuntu1) precise; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 20 Jan 2012 12:10:25 +0000
+
+cantor (4:4.7.97-0ubuntu1) precise; urgency=low
+
+  * New upstream release candidate
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 05 Jan 2012 12:18:22 +0000
+
+cantor (4:4.7.95-0ubuntu1) precise; urgency=low
+
+  * New upstream release candidate
+    - update description for cantor
+    - update cantor-backend-qalculate.install and
+      cantor-backend-scilab.install
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sat, 24 Dec 2011 18:23:24 +0100
+
+cantor (4:4.7.90-0ubuntu1) precise; urgency=low
+
+  * new upstream beta release
+  * Add build-dep on libqalculate-dev
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 15 Dec 2011 14:17:54 +0000
+
+cantor (4:4.7.4-3) unstable; urgency=low
+
+  * Team upload.
+  * Backport upstream commit 56040ac851dc9180ae51c0e5041984abef54e7f2 to fix
+    building with GCC 4.7; patch
+    upstream_Qualify-which-setupUi-is-being-called.patch. (Closes: #667127)
+  * Bump Standards-Version to 3.9.3, no changes required.
+  * Add "standard footer" to the description of cantor-dbg to not have it
+    considered as too short.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 22 May 2012 11:32:34 +0200
+
+cantor (4:4.7.4-2) unstable; urgency=low
+
+  * Team upload. Upload to unstable.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 07 Mar 2012 18:48:42 +0100
+
+cantor (4:4.7.4-1) experimental; urgency=low
+
+  * New upstream release.
+
+  [ José Manuel Santamaría Lema ]
+  * Bump kde-sc-dev-latest build dependency to 4:4.7.4.
+  * Remove add_find_analitza_cmake.diff, applied upstream.
+
+  [ Pino Toscano ]
+  * cantor-backend-sage: demote sagemath to suggest (as it is not in Debian);
+    add notes in the description and in a new README.Debian about the need
+    of installing Sage manually. (Closes: #651825)
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Sun, 18 Dec 2011 01:39:29 +0100
+
+cantor (4:4.7.3-0ubuntu1) precise; urgency=low
+
+  [ Jonathan Riddell ]
+  * Merge with Debian git
+  * This package demoted to now in universe so we can now build-dep on R
+
+  [ Philip Muškovac ]
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 23 Nov 2011 23:46:54 +0000
+
+cantor (4:4.7.2-1) experimental; urgency=low
+
+  * Initial release. Start from the Ubuntu packaging, thanks!
+
+  [ Pino Toscano ]
+  * cantor: recommend texlive-latex-base and texlive-binaries for the
+    `latex` and `dvips` commands, used to pretty-print formulas.
+    (Closes: #601296)
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Sat, 03 Dec 2011 10:46:14 -0300
+
+cantor (4:4.7.2-0r2) raring; urgency=low
+
+  * Initial release. Start from the Ubuntu packaging, thanks!
+
+  [ Pino Toscano ]
+  * cantor: recommend texlive-latex-base and texlive-binaries for the
+    `latex` and `dvips` commands, used to pretty-print formulas.
+    (Closes: #601296)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Tue, 18 Oct 2011 01:02:36 +0200
+
+cantor (4:4.7.1-0ubuntu2) oneiric; urgency=low
+
+  * No-change rebuild so translations aren't stripped from .desktop
+    files anymore.
+
+ -- Felix Geyer <debfx-pkg@fobos.de>  Thu, 15 Sep 2011 22:52:05 +0200
+
+cantor (4:4.7.1-0ubuntu1) oneiric; urgency=low
+
+  * New upstream release
+    - Bump kde-sc-dev-latest build dependency to 4:4.7.1
+
+ -- Jonathan Kolberg <bulldog98@kubuntu-de.org>  Fri, 09 Sep 2011 00:53:49 -0400
+
+cantor (4:4.7.0-0ubuntu1) oneiric; urgency=low
+
+  * New upstream release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sat, 23 Jul 2011 01:27:31 +0200
+
+cantor (4:4.6.90+repack1-0ubuntu1) oneiric; urgency=low
+
+  * New upstream release candidate
+  * Update package for split tarball
+  * Disable cantor-backend-kalgebra which isn't built
+  * Repack to add missing COPYING files
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Thu, 30 Jun 2011 07:55:47 +0200

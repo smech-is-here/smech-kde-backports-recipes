@@ -1,0 +1,248 @@
+qmlkonsole (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:15:01 +0000
+
+qmlkonsole (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 14:02:40 +0000
+
+qmlkonsole (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:32:57 +0000
+
+qmlkonsole (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 14 Jan 2026 12:09:22 +0000
+
+qmlkonsole (25.12.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (25.12.0).
+  * Migrate to debian/watch version 5 syntax.
+  * d/control: drop redundant Rules-Requires-Root.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.12.1).
+  * Bump Standards-Version to 4.7.3, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 11 Jan 2026 22:40:27 +0100
+
+qmlkonsole (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:19:28 +0000
+
+qmlkonsole (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:38:54 +0000
+
+qmlkonsole (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:18:47 +0000
+
+qmlkonsole (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:58:00 +0000
+
+qmlkonsole (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:20:39 +0000
+
+qmlkonsole (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:59:19 +0100
+
+qmlkonsole (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:59:40 +0100
+
+qmlkonsole (25.08.0-1ubuntu1) questing; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Keep extra signatures in upstream signing key.
+    - Add .gitattributes for changelog merge driver.
+    - Add .gitignore
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 18 Aug 2025 07:28:57 +0100
+
+qmlkonsole (25.08.0-1) unstable; urgency=medium
+
+  [ Marco Mattiolo ]
+  * New upstream release (25.08.0).
+  * Update build-deps and deps with the info from cmake.
+  * Add/update Albert Astals Cid’s master key’s key in upstream keyring.
+  * d/copyright: refer to GNU website rather than FSF address for licenses.
+
+  [ Aurélien COUDERC ]
+  * Drop extra signatures on upstream signing keys.
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Fri, 15 Aug 2025 11:03:22 +0200
+
+qmlkonsole (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:35:14 +0100
+
+qmlkonsole (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 18:03:42 +0100
+
+qmlkonsole (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:28:28 +0100
+
+qmlkonsole (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:58:13 +0100
+
+qmlkonsole (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 12:04:06 +0100
+
+qmlkonsole (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:20:01 +0100
+
+qmlkonsole (25.04.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.2, no change required.
+  * Update project homepage.
+  * Drop patch applied upstream.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 22:19:32 +0200
+
+qmlkonsole (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+  * Drop included title.patch
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 20:06:20 +0100
+
+qmlkonsole (24.12.3-1ubuntu1) plucky; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Add .gitattributes for changelog merge driver.
+    - Add .gitignore
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 11 Mar 2025 12:33:12 +0000
+
+qmlkonsole (24.12.3-1) unstable; urgency=medium
+
+  * New upstream release
+  * Team upload
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 07 Mar 2025 16:09:23 +0100
+
+qmlkonsole (24.12.2-1) unstable; urgency=medium
+
+  * New upstream release
+  * Patch from Sune Vuorela to add no-op -T to the command line options
+  * Provides x-terminal-emulator (Closes: #1098472)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sat, 22 Feb 2025 09:26:14 +0100
+
+qmlkonsole (24.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Refresh upstream metadata.
+
+  [ Marco Mattiolo ]
+  * New upstream release (24.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Change maintainer to the Qt/KDE Team.
+  * Update Vcs-* URLs to the new location in the Qt/KDE team’s GitLab
+    group.
+  * Drop gbp.conf.
+  * Simplify packaging by using dh-* build-deps
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sat, 11 Jan 2025 10:48:46 +0100
+
+qmlkonsole (24.08.3-1) unstable; urgency=medium
+
+  * New upstream release
+  * Update d/rules for building on KF6 instead of KF5
+  * Update d/control after upstream changes (Closes: #1079480)
+  * Update d/copyright after upstream changes
+  * Standards-version 4.7.0 (no changes needed)
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Tue, 26 Nov 2024 22:19:53 +0100
+
+qmlkonsole (23.08.3-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sat, 25 Nov 2023 17:43:55 +0100
+
+qmlkonsole (23.08.2-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sat, 14 Oct 2023 18:09:10 +0200
+
+qmlkonsole (23.08.1-1) unstable; urgency=medium
+
+  * New upstream release
+  * Update remote tarball location in d/watch
+  * Use same d/upstream/signing-key.asc as other Plasma mobile packages
+  * Update d/control and d/copyright after upstream changes
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sun, 17 Sep 2023 21:08:44 +0200
+
+qmlkonsole (23.01.0-1) unstable; urgency=medium
+
+  [ Marco Mattiolo ]
+  * New upstream release
+  * Drop unneeded patch 001-keywords-in-desktop-file.patch
+  * Refresh Build-Deps after upstream CMakeLists.txt
+
+ -- Arnaud Ferraris <aferraris@debian.org>  Sat, 11 Feb 2023 23:58:43 +0100
+
+qmlkonsole (22.11-1) unstable; urgency=medium
+
+  [ Marco Mattiolo ]
+  * Initial release. Closes: #1023257
+
+ -- Arnaud Ferraris <aferraris@debian.org>  Wed, 04 Jan 2023 21:34:52 +0100

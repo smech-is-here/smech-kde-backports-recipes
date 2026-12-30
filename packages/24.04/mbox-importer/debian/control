@@ -1,0 +1,37 @@
+Source: mbox-importer
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Michael Meskes <meskes@debian.org>,
+           Sandro Knauß <hefee@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+           Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               libakonadi-dev (>= 4:25.12.3~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6service-dev (>= 6.6.0~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libmailcommon-dev (>= 4:25.12.3~),
+               libmailimporter-dev (>= 4:25.12.3~),
+               pkgconf,
+               qt6-base-dev (>= 6.7.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/mbox-importer
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/mbox-importer
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/mbox-importer
+Rules-Requires-Root: no
+
+Package: mbox-importer
+Section: utils
+Architecture: amd64 amd64v3 arm64 armhf i386
+Depends: kio6, ${misc:Depends}, ${shlibs:Depends},
+Description: MBox email archive importer
+ mbox-importer is a wizard to assist with importing MBox email archives into
+ Akonadi

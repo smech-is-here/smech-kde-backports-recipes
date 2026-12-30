@@ -1,0 +1,6 @@
+Source: libsignon-glib
+Version: 2.1-5~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libsignon-glib/2.1-5~bpo24.04.2/libsignon-glib_2.1-5~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libsignon-glib/2.1-5~bpo24.04.2/libsignon-glib_2.1-5~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libsignon-glib/2.1-5~bpo24.04.2/libsignon-glib_2.1.orig.tar.gz

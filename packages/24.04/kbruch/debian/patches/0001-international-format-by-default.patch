@@ -1,0 +1,39 @@
+Description: This uses the international format for fractions by default
+ so that people from any country can understand the question and reply
+ accordingly.
+Author: Salvo 'LtWorf' Tomaselli <ltworf@debian.org>
+Bug: https://bugs.kde.org/show_bug.cgi?id=497242
+Last-Update: 2024-12-09
+
+--- kbruch-24.08.3.orig/src/kbruch.kcfg
++++ kbruch-24.08.3/src/kbruch.kcfg
+@@ -58,17 +58,17 @@
+ 		<entry type="Bool" key="solutionMixed">
+ 			<label>Mixed number</label>
+ 			<whatsthis>Set if the fractions will appear in mixed form or not on solution.</whatsthis>
+-			<default>true</default>
++			<default>false</default>
+ 		</entry>
+ 		<entry type="Bool" key="answerMixed">
+ 			<label>Mixed number</label>
+ 			<whatsthis>Set if the fractions will need answers in mixed form or not on solution.</whatsthis>
+-			<default>true</default>
++			<default>false</default>
+ 		</entry>
+ 		<entry type="Bool" key="questionMixed">
+ 			<label>Mixed number</label>
+ 			<whatsthis>Set if the fractions will appear in mixed form or not in questions.</whatsthis>
+-			<default>true</default>
++			<default>false</default>
+ 		</entry>
+ 	</group>
+ 
+@@ -114,7 +114,7 @@
+ 		<entry type="Bool" key="showSpecialRatioNotation">
+ 			<label>Enable showing the result also as a mixed number</label>
+ 			<whatsthis>Enables/disables showing the result also in the special mixed-number notation.</whatsthis>
+-			<default>true</default>
++			<default>false</default>
+ 		</entry>
+ 	</group>
+ </kcfg>

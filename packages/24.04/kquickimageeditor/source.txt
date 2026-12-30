@@ -1,0 +1,7 @@
+Source: kquickimageeditor
+Version: 0.6.0-2build1~bpo24.04.3
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kquickimageeditor/0.6.0-2build1~bpo24.04.3/kquickimageeditor_0.6.0-2build1~bpo24.04.3.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kquickimageeditor/0.6.0-2build1~bpo24.04.3/kquickimageeditor_0.6.0-2build1~bpo24.04.3.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kquickimageeditor/0.6.0-2build1~bpo24.04.3/kquickimageeditor_0.6.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kquickimageeditor/0.6.0-2build1~bpo24.04.3/kquickimageeditor_0.6.0.orig.tar.xz.asc

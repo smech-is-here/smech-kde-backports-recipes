@@ -1,0 +1,9 @@
+# private library
+ksirk: package-name-doesnt-match-sonames libiris-ksirk2
+# private library
+ksirk: no-symbols-control-file
+
+# lintian detects this as an error, but the doc says it’s a "classification" tag
+ksirk: embedded-library libidn [usr/lib/x86_64-linux-gnu/libiris_ksirk.so.2.0.0]
+# to make lintian/ftp-master happy :-/
+ksirk: embedded-library libidn usr/lib/x86_64-linux-gnu/libiris_ksirk.so.2.0.0

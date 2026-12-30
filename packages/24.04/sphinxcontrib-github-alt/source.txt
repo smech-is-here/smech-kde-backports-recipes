@@ -1,0 +1,6 @@
+Source: sphinxcontrib-github-alt
+Version: 1.2-2build1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/sphinxcontrib-github-alt/1.2-2build1~bpo24.04.1/sphinxcontrib-github-alt_1.2-2build1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/sphinxcontrib-github-alt/1.2-2build1~bpo24.04.1/sphinxcontrib-github-alt_1.2-2build1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/sphinxcontrib-github-alt/1.2-2build1~bpo24.04.1/sphinxcontrib-github-alt_1.2.orig.tar.gz

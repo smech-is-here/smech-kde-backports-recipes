@@ -1,0 +1,5 @@
+usr/include/KPim6/KIMAP/
+usr/include/KPim6/KIMAPTest/
+usr/lib/*/cmake/KPim6IMAP/
+usr/lib/*/libKPim6IMAP.so
+usr/lib/*/libkimaptest6.a

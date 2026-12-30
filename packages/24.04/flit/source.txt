@@ -1,0 +1,6 @@
+Source: flit
+Version: 3.12.0-3~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/flit/3.12.0-3~bpo24.04.1/flit_3.12.0-3~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/flit/3.12.0-3~bpo24.04.1/flit_3.12.0-3~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/flit/3.12.0-3~bpo24.04.1/flit_3.12.0.orig.tar.gz

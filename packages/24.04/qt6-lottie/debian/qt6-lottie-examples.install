@@ -1,0 +1,2 @@
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/lottie/lottietoqml/bin/applottietoqmlexample
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/examples/lottie/qtlottieviewer/bin/qtlottieviewerexample

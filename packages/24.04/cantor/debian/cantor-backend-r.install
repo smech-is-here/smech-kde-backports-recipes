@@ -1,0 +1,5 @@
+usr/bin/cantor_rserver
+usr/lib/*/qt6/plugins/cantor_plugins/backends/cantor_rbackend.so
+usr/share/config.kcfg/rserver.kcfg
+usr/share/icons/hicolor/*/apps/rbackend.png
+usr/share/knsrcfiles/cantor_r.knsrc

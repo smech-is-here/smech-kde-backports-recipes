@@ -1,0 +1,9 @@
+Document: qt6-image-formats-plugins
+Title: Qt 6 Image Formats plugins
+Author: The Qt Company Ltd
+Abstract: This is the HTML documentation for Qt 6 Image Formats plugins
+Section: Programming/C++
+
+Format: HTML
+Index: /usr/share/doc/qt6-imageformats-doc-html/html/qtimageformats/qtimageformats-index.html
+Files: /usr/share/doc/qt6-imageformats-doc-html/html/qtimageformats/*.html

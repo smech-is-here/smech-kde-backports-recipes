@@ -1,0 +1,65 @@
+Source: libksane
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+           Scarlett Moore <sgmoore@kde.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16.0~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 5.240.0~),
+               gettext,
+               libkf6i18n-dev (>= 5.240.0~),
+               libkf6textwidgets-dev (>= 5.240.0~),
+               libkf6wallet-dev (>= 5.240.0~),
+               libkf6widgetsaddons-dev (>= 5.240.0~),
+               libksanecore-dev (>= 25.12.3~),
+               libsane-dev,
+               libx11-dev,
+               libxkbcommon-dev,
+               qt6-base-dev (>= 6.4.0~),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://invent.kde.org/graphics/libksane
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libksane
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libksane
+
+Package: libksane-data
+Architecture: all
+Depends: ${misc:Depends},
+Multi-Arch: foreign
+Breaks: libkf5sane-data,
+Replaces: libkf5sane-data,
+Description: scanner library (data files)
+ The KDE scanner library provides an API and widgets for using scanners and
+ other imaging devices supported by SANE.
+ .
+ This package contains data files used by the library.
+
+Package: libksane-dev
+Section: libdevel
+Architecture: any
+Depends: libksanewidgets6-6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.4.0~),
+         ${misc:Depends},
+Multi-Arch: same
+Description: scanner library development headers
+ The KDE scanner library provides an API and widgets for using scanners and
+ other imaging devices supported by SANE.
+ .
+ This package contains the scanner library development files.
+
+Package: libksanewidgets6-6
+Architecture: any
+Multi-Arch: same
+Depends: libksane-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: scanner library (runtime)
+ The KDE scanner library provides an API and widgets for using scanners and
+ other imaging devices supported by SANE.
+ .
+ This package contains the shared library.

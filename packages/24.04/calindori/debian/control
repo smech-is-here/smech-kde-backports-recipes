@@ -1,0 +1,40 @@
+Source: calindori
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Marco Mattiolo <marco.mattiolo@hotmail.it>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.0.0~),
+               kirigami-addons-dev,
+               libkf6calendarcore-dev (>= 5.240.0~),
+               libkf6config-dev (>= 5.240.0~),
+               libkf6coreaddons-dev (>= 5.240.0~),
+               libkf6dbusaddons-dev (>= 5.240.0~),
+               libkf6i18n-dev (>= 5.240.0~),
+               libkf6notifications-dev (>= 5.240.0~),
+               libkf6people-dev (>= 5.240.0~),
+               libkirigami-dev (>= 6.0.0~),
+               pkg-kde-tools,
+               pkgconf,
+               qt6-base-dev (>= 6.5.0~),
+               qt6-declarative-dev (>= 6.5.0~),
+               qt6-svg-dev (>= 6.5.0~),
+Standards-Version: 4.7.3
+Homepage: https://apps.kde.org/calindori/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/calindori
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/calindori
+
+Package: calindori
+Architecture: any
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: Calendar for Plasma Mobile
+ Calindori is a touch friendly calendar application.
+ It has been designed for mobile devices but it can also
+ run on desktop environments.

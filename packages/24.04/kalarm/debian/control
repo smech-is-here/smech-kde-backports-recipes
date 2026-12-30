@@ -1,0 +1,73 @@
+Source: kalarm
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Michael Meskes <meskes@debian.org>,
+           Sandro Knauß <hefee@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+           Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadicontact-dev (>= 4:25.12.3~),
+               libakonadimime-dev (>= 4:25.12.3~),
+               libkcalendarutils-dev (>= 4:25.12.3~),
+               libkf6auth-dev (>= 6.6.0~),
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6codecs-dev (>= 6.6.0~),
+               libkf6completion-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6configwidgets-dev (>= 6.6.0~),
+               libkf6contacts-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6dbusaddons-dev (>= 6.6.0~),
+               libkf6doctools-dev (>= 6.6.0~),
+               libkf6globalaccel-dev (>= 6.6.0~),
+               libkf6guiaddons-dev (>= 6.6.0~),
+               libkf6holidays-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6itemmodels-dev (>= 6.6.0~),
+               libkf6jobwidgets-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6notifications-dev (>= 6.6.0~),
+               libkf6notifyconfig-dev (>= 6.6.0~),
+               libkf6service-dev (>= 6.6.0~),
+               libkf6statusnotifieritem-dev (>= 6.6.0~),
+               libkf6textwidgets-dev (>= 6.6.0~),
+               libkf6widgetsaddons-dev (>= 6.6.0~),
+               libkf6windowsystem-dev (>= 6.6.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libkmailtransport-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libktextaddons-dev (>= 1.5.4~),
+               libmpv-dev,
+               libvlc-dev (>= 3.0.0~),
+               libvlccore-dev (>= 3.0.0~),
+               libx11-dev,
+               pkgconf,
+               qt6-base-dev (>= 6.7.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/kalarm
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kalarm
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kalarm
+Rules-Requires-Root: no
+
+Package: kalarm
+Architecture: any
+Depends: akonadi-server, ${misc:Depends}, ${shlibs:Depends},
+Description: alarm message, command and email scheduler
+ KAlarm provides a graphical interface to schedule personal timed events -
+ pop-up alarm messages, command execution and sending emails. There is a
+ range of options for configuring recurring events.
+ .
+ A pop-up alarm can show either a simple text message, or the contents of a
+ text or image file. It can optionally be spoken, or play a sound file. You
+ can choose its appearance, and set reminders. Among KAlarm's other
+ facilities, you can set up templates to allow KAlarm to be used as a 'tea
+ timer'.

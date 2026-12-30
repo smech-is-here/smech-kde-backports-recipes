@@ -1,0 +1,4 @@
+usr/lib/*/libKPim6AkonadiCalendar.so.6
+usr/lib/*/libKPim6AkonadiCalendar.so.6.*
+usr/lib/*/qt6/plugins/akonadi_serializer_kcalcore.so
+usr/lib/*/qt6/plugins/kf6/org.kde.kcalendarcore.calendars/libakonadicalendarplugin.so

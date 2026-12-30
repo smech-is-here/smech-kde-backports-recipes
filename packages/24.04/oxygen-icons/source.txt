@@ -1,0 +1,6 @@
+Source: oxygen-icons
+Version: 5:6.1.0+dfsg-2build1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/oxygen-icons/5:6.1.0+dfsg-2build1~bpo24.04.2/oxygen-icons_6.1.0+dfsg-2build1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/oxygen-icons/5:6.1.0+dfsg-2build1~bpo24.04.2/oxygen-icons_6.1.0+dfsg-2build1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/oxygen-icons/5:6.1.0+dfsg-2build1~bpo24.04.2/oxygen-icons_6.1.0+dfsg.orig.tar.xz

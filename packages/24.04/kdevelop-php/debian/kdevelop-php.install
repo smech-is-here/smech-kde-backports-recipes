@@ -1,0 +1,10 @@
+usr/lib/*/libkdevphpcompletion.so
+usr/lib/*/libkdevphpduchain.so
+usr/lib/*/libkdevphpparser.so
+usr/lib/*/qt6/plugins/kdevplatform/${env:KDEV_PLUGIN_VERSION}/kdevphpdocs.so
+usr/lib/*/qt6/plugins/kdevplatform/${env:KDEV_PLUGIN_VERSION}/kdevphplanguagesupport.so
+usr/lib/*/qt6/plugins/kdevplatform/${env:KDEV_PLUGIN_VERSION}/kdevphpunitprovider.so
+usr/share/kdevappwizard/templates/
+usr/share/kdevphpsupport/
+usr/share/metainfo/org.kde.kdev-php.metainfo.xml
+usr/share/qlogging-categories6/kdevphpsupport.categories

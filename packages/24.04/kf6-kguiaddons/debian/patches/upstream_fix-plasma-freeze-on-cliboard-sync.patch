@@ -1,0 +1,28 @@
+From 5724d86b54bcbb0bbde70270a1f5080d70c8116b Mon Sep 17 00:00:00 2001
+From: Dragoon Aethis <kde@dragonic.eu>
+Date: Mon, 30 Mar 2026 17:40:48 +0000
+Subject: [PATCH] waylandclipboard: Wait for up to 1s for the clipboard
+ contents
+
+The current timeout of 1m40s occasionally causes the Plasma Shell to
+freeze while waiting for clipboard contents from another, frozen app.
+---
+ src/systemclipboard/waylandclipboard.cpp | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/systemclipboard/waylandclipboard.cpp b/src/systemclipboard/waylandclipboard.cpp
+index c3fb6e3..a2f2c53 100644
+--- a/src/systemclipboard/waylandclipboard.cpp
++++ b/src/systemclipboard/waylandclipboard.cpp
+@@ -277,7 +277,7 @@ bool DataControlOffer::readData(int fd, QByteArray &data, const QString &mimeTyp
+     pfds[0].events = POLLIN;
+ 
+     while (true) {
+-        const int ready = poll(pfds, 1, 100000);
++        const int ready = poll(pfds, 1, 1000);
+         if (ready < 0) {
+             if (errno != EINTR) {
+                 qWarning("DataControlOffer: poll() failed for mimeType %s: %s", qPrintable(mimeType), strerror(errno));
+-- 
+GitLab
+

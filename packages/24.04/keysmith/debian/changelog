@@ -1,0 +1,182 @@
+keysmith (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:47 +0000
+
+keysmith (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:50:43 +0000
+
+keysmith (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:22:54 +0000
+
+keysmith (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:03:10 +0000
+
+keysmith (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:20:39 +0000
+
+keysmith (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:04:54 +0000
+
+keysmith (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:52:16 +0000
+
+keysmith (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:14:17 +0000
+
+keysmith (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:45:12 +0100
+
+keysmith (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:53:45 +0100
+
+keysmith (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:24:01 +0100
+
+keysmith (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:45:26 +0100
+
+keysmith (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:10:29 +0100
+
+keysmith (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:43:02 +0100
+
+keysmith (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:45:50 +0100
+
+keysmith (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:06:22 +0100
+
+keysmith (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+    Sync changes from Debian 25.03.90-1
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:49:16 +0100
+
+keysmith (25.03.90-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Yifei Zhan ]
+  * Update to 24.12.3 (Closes: #1095015)
+  * Switch upstream from GitHub to KDE Release Service
+  * Import upstream signing key
+  * Bypass broken test
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.03.90).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.2, no change required.
+  * Switch to team maintenance by the Debian Qt/KDE Maintainers team.
+  * Drop unnecessary dh_auto_configure override.
+  * Use dh-sequence-qmldeps to correctly inject runtime QML
+    dependencies.
+  * Simplify copyright information.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 03 Apr 2025 23:39:47 +0200
+
+keysmith (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:41:38 +0000
+
+keysmith (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:16:23 +0000
+
+keysmith (24.12.1-1) unstable; urgency=medium
+
+  * Update to 24.12.1
+
+ -- Yifei Zhan <debian@zhan.science>  Fri, 24 Jan 2025 01:23:24 -0500
+
+keysmith (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 14:30:39 +0000
+
+keysmith (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:11:16 +0000
+
+keysmith (24.11.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (RC) release (24.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 29 Nov 2024 14:07:36 +0000
+
+keysmith (24.11.80-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (beta) release (24.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 20 Nov 2024 15:11:31 +0000
+
+keysmith (24.08.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.08.3)
+  * wrap-and-sort
+  * Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 07 Nov 2024 14:22:21 +0000
+
+keysmith (24.08.1-1) experimental; urgency=medium
+
+  * Sponsored upload for Yifei Zhan <yifei@zhan.science>
+  * Initial release. (Closes: #1051410)
+
+ -- Russell Coker <russell@coker.com.au>  Sun, 22 Sep 2024 20:59:37 +1000

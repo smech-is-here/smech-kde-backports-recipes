@@ -1,0 +1,54 @@
+kjournald (25.12.3-0ubuntu1~bpo24.04.3) noble; urgency=medium
+
+  * debian/kjournaldbrowser.qmlfiles: use **/*.qml; noble's Python 3.12
+    rejects **.qml in dh_qmldeps.
+
+ -- Smech <smech@smech.xyz>  Tue, 29 Dec 2026 12:55:11 +0200
+
+kjournald (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:05 +0000
+
+kjournald (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:52:35 +0000
+
+kjournald (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * Debian merge; no changes needed. 
+  * New upstream release (25.12.2).
+
+ -- Scarlett Moore <sgmoore@debian.org>  Wed, 25 Feb 2026 07:07:07 +0000
+
+kjournald (25.12.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Drop Rules-Requires-Root: no, not needed anymore since trixie.
+  * Simplify debian/rules since we’re already using dh-sequence-kf6.
+  * Switch to debian/watch format version 5.
+  * Also package the qml6-module-org-kde-kjournald QML module.
+  * Fix section for libkjournald-dev.
+  * Fix multi-archness of libraries.
+  * Rewrite copyright information.
+  * Add/update Albert Astals Cid’s master key’s key in upstream keyring.
+  * Release to unstable.
+  * Switch to declarative dh-sequence-qmldeps for runtime QML
+    dependencies.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 11 Jan 2026 19:28:24 +0100
+
+kjournald (24.08.2-1) experimental; urgency=medium
+
+  * Initial release (Closes: #1086608).
+
+ -- Simon Quigley <tsimonq2@debian.org>  Fri, 01 Nov 2024 23:47:03 -0500

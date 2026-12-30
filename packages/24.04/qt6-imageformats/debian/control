@@ -1,0 +1,30 @@
+Source: qt6-imageformats
+Section: libs
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ cmake (>= 3.24~),
+ libgl-dev,
+ libmng-dev,
+ libtiff-dev,
+ libwebp-dev,
+ ninja-build,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-base-private-dev (>= 6.10.2+dfsg~)
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-imageformats.git
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-imageformats
+
+Package: qt6-image-formats-plugins
+Architecture: any
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Image Formats plugins
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains plugins for adding support for ICNS, MNG, TGA, TIFF,
+ WBMP and WEBP image formats.

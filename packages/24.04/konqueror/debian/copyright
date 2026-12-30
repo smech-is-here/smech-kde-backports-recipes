@@ -1,0 +1,866 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: konqueror
+Upstream-Contact: kde-devel@kde.org
+Source: https://invent.kde.org/network/konqueror
+
+Files: *
+Copyright: 2003, Alexander Kellett <lypanov@kde.org>
+           2001, Andreas Schlapbach <schlpbch@iam.unibe.ch>
+           2003, Antonio Larrosa <larrosa@kde.org>
+           2004, Arend van Beelen jr. <arend@auton.nl>
+           2000-2001, Carsten Pfeiffer <pfeiffer@kde.org>
+           2009, Christoph Feck <christoph@maxiom.de>
+           2009, Daivd Faure <faure@kde.org>
+           2007, Daniel García Moreno <danigm@gmail.com>
+           2001, David Faure <david@mandrakesoft.com>
+           1998-2016, David Faure <faure@kde.org>
+           2000-2001, Dawit Alemayehu <adawit@kde.org>
+           2002-2003, Douglas Hanley <douglash@caltech.edu>
+           2007-2008, Eduardo Robles Elvira <edulix@gmail.com>
+           2007, Fredrik Höglund <fredrik@kde.org>
+           2009, Fredy Yanardi <fyanardi@gmail.com>
+           2004, Gary Cramblitt <garycramblitt@comcast.net>
+           Georg Robbers <Georg.Robbers@urz.uni-hd.de>
+           2002, George Russell <george.russell@clara.net>
+           2005, Ivor Hewitt <ivor@ivor.org>
+           2015, Jeremy Whiting <jpwhiting@kde.org>
+           2002, John Firebaugh <jfirebaugh@kde.org>
+           2020, Jonathan Marten <jjm@keelhaul.me.uk>
+           2001, Joseph Wenninger <jowenn@kde.org>
+           2002-2003, Konqueror Developers <konq-e@kde.org>
+           2000, Kurt Granroth <granroth@kde.org>
+           2002, Leo Savernik <l.savernik@aon.at>
+           2003-2004, Lubos Lunak <l.lunak@kde.org>
+           2001, Malte Starostik <malte@kde.org>
+           2000-2001, Marco Pinelli <pinmc@orion.it>
+           2003, Martijn Klingens <klingens@kde.org>
+           2008, Matthias Grimrath <maps4711@gmx.de>
+           2000, Matthias Hoelzer-Kluepfel <hoelzer@kde.org>
+           1998-1999, Michael Reiher <michael.reiher@gmx.de>
+           2003-2004, Olaf Schmidt <ojschmidt@kde.org>
+           2006, Peter Penz <peter.penz@gmx.at>
+           2009, Pino Toscano <pino@kde.org>
+           2019, Raphael Rosch <kde-dev@insaner.com>
+           2003, Richard J. Moore <rich@kde.org>
+           1998-2003, Simon Hausmann <hausmann@kde.org>
+           2023-2025, Stefano Crocco <stefano.crocco@alice.it>
+           2002, Stephan Binner <binner@kde.org>
+           1999, Torben Weis <weis@kde.org>
+           2008, Urs Wolfer <uwolfer@kde.org>
+           Waldo Bastian <bastian@kde.org>
+           2008, Xavier Vello <xavier.vello@gmail.com>
+License: GPL-2.0-or-later
+Comment: Automatically extracted
+
+Files: plugins/fsview/main.cpp
+       settings/konqhtml/appearance.h
+       settings/konqhtml/cookies/kcookiesmain.cpp
+       settings/konqhtml/cookies/kcookiesmain.h
+       settings/konqhtml/generalopts.cpp
+       settings/konqhtml/generalopts.h
+       settings/konqhtml/htmlopts.cpp
+       settings/konqhtml/htmlopts.h
+       settings/konqhtml/jsopts.cpp
+       settings/konqhtml/jsopts.h
+       settings/konqhtml/policydlg.cpp
+       settings/konqhtml/policydlg.h
+Copyright: 1998, Bernd Wuebben
+           1998, David Faure
+           David Faure <faure@kde.org>
+           2000, Daniel Molkentin
+           2002, Josef Weidendorfer
+           2000, Kalle Dalheimer
+           2002-2003, Leo Savernik
+           2002, Leo Savernik <l.savernik@aon.at>
+           1996, Martin R. Jones
+           2007, Nick Shaforostoff
+           2007, Nick Shaforostoff <shafff@ukr.net>
+           2024, Stefano Crocco
+           1998, Sven Radej
+           1998, Torben Weis
+           Waldo Bastian <bastian@kde.org>
+           2001, Waldo Bastian <bastian@kde.org>
+           2002, whoever created and edited this file before
+License: GPL-2.0-or-later
+Comment: Manually collected
+
+Files: po/*
+Copyright: 2023-2025, Adrián Chaves (Gallaecio)
+           2017-2025, Adrián Chaves <adrian@chaves.io>
+           2017-2023, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2003, Antonio Crevillen <antonio.crevillen@hispalinux.es>
+           1998, Bernd Wuebben
+           2009, Cristina Yenyxe Gonzalez Garcia <the.blue.valkyrie@gmail.com>
+           2010-2012, Cristina Yenyxe González García <the.blue.valkyrie@gmail.com>
+           2000, Daniel Molkentin
+           1998, David Faure
+           David Faure <faure@kde.org>
+           2005-2025, Eloy Cuadra <ecuadra@eloihr.net>
+           2022-2025, Emir SARI <emir_sari@icloud.com>
+           2024, Enol P. <enolp@softastur.org>
+           2007, Enrique Matias Sanchez (aka Quique) <cronopios@gmail.com>
+           2009, Enrique Matias Sanchez <cronopios@gmail.com>
+           2009-2025, Freek de Kruijf <f.de.kruijf@hetnet.nl>
+           2011-2025, Freek de Kruijf <freekdekruijf@kde.nl>
+           2010-2025, g.sora <g.sora@tiscali.it>
+           2025, giovanni <g.sora@tiscali.it>
+           2016-2024, Giovanni Sora <g.sora@tiscali.it>
+           2025, Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+           2025, Iñigo Salvador Azurmendi <xalba@ni.eus>
+           2003-2009, Jaime Robles <jaime@kde.org>
+           2005, Jaime Robles <jaime@robles.nu>
+           2011, Javier Vinal <fjvinal@gmail.com>
+           2002, Josef Weidendorfer
+           2007-2024, Josep M. Ferrer <txemaq@gmail.com>
+           2005, Juan Manuel Garcia Molina <juanma@superiodico.net>
+           2024, kali <shreekantkalwar@gmail.com>
+           2024, kali <skkalwar999@gmail.com>
+           2000, Kalle Dalheimer
+           2025, KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+           2023-2025, KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+           2023-2025, Kisaragi Hiu <mail@kisaragi-hiu.com>
+           2023-2024, Kishore G <kishore96@gmail.com>
+           2018-2024, Kristof Kiszel <kiszel.kristof@gmail.com>
+           2024, Kristof Kiszel <ulysses@fsf.hu>
+           2002-2003, Leo Savernik
+           2002, Leo Savernik <l.savernik@aon.at>
+           2016-2025, Luigi Toscano <luigi.toscano@tiscali.it>
+           1996, Martin R. Jones
+           2020-2025, Matjaž Jeran <matjaz.jeran@amis.net>
+           2009-2011, Miguel Angel Quesada Fernandez <kesadalive@gmail.com>
+           2002-2004, Miguel Revilla Rodríguez <yo@miguelrevilla.com>
+           2022-2025, Mincho Kondarev <mkondarev@yahoo.de>
+           2007, Nick Shaforostoff
+           2007, Nick Shaforostoff <shafff@ukr.net>
+           2004-2005, Pablo de Vicente <p.devicente@wanadoo.es>
+           2005-2006, Pablo de Vicente <pablo.devicente@gmail.com>
+           2000-2004, Pablo de Vicente <vicente@oan.es>
+           2016-2024, Paolo Zamponi <feus73@gmail.com>
+           2003-2004, Rafael Osuna <rosuna@wol.es>
+           2009, Ricardo Varas Santana <ricardoivaras@gmail.com>
+           2013-2017, Rocio Gallego <traducciones@rociogallego.com>
+           2005-2006, Santiago Fernandez Sancho <santi@kde-es.org>
+           2004-2007, Santiago Fernández Sancho <santi@kde-es.org>
+           2007-2025, Shinjo Park <kde@peremen.name>
+           2004-2025, Stefan Asserhäll <stefan.asserhall@gmail.com>
+           2024, Stefano Crocco
+           2014-2024, Steve Allewell <steve.allewell@gmail.com>
+           1998, Sven Radej
+           2002, to whoever created and edited this file before
+           2009-2025, Tommi Nieminen <translator@legisign.org>
+           2024-2025, Toms Trasuns <toms.trasuns@posteo.net>
+           2024, Toms Trasūns <toms.trasuns@posteo.net>
+           1998, Torben Weis
+           2009-2024, Valter Mura <valtermura@gmail.com>
+           2021-2024, Vit Pelcak <vit@pelcak.org>
+           2010-2024, Vít Pelčák <vit@pelcak.org>
+           2001, Waldo Bastian <bastian@kde.org>
+           Waldo Bastian <bastian@kde.org>
+           2012-2025, Xavier Besnard <xavier.besnard@kde.org>
+           2024-2025, Yaron Shahrabani <sh.yaron@gmail.com>
+           2008-2025, zayed <zayed.alsaidi@gmail.com>
+           2012-2025, Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+           2011-2025, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+License: GPL-2.0-or-later
+
+Files: plugins/imagerotation/exif.py
+       webenginepart/tests/webenginepart_tester.cpp
+Copyright: 2006, Dirk Mueller <mueller@kde.org>
+           2002, Gene Cash All rights reserved.
+           2006, George Staikos <staikos@kde.org>
+           2009, Nokia Corporation and /or its subsidiary(-ies)
+           2006, Simon Hausmann <hausmann@kde.org>
+           2006, Zack Rusin <zack@kde.org>
+License: BSD-2-Clause
+
+Files: .gitlab-ci.yml
+       .kde-ci.yml
+       snapcraft.yaml
+Copyright: None
+           2024-2025, Scarlett Moore <sgmoore@kde.org>
+License: CC0-1.0
+Comment: Automatically extracted
+
+Files: org.kde.konqueror.appdata.xml
+Copyright: 2014, Matthias Klumpp <matthias@tenstral.net>
+License: CC0-1.0
+Comment: Manually collected
+
+Files: plugins/fsview/fsview.cpp
+       plugins/fsview/fsview.h
+       plugins/fsview/fsview_part.cpp
+       plugins/fsview/fsview_part.h
+       plugins/fsview/inode.cpp
+       plugins/fsview/inode.h
+       plugins/fsview/scan.cpp
+       plugins/fsview/scan.h
+       plugins/fsview/tests/scantest.cpp
+       plugins/fsview/treemap.cpp
+       plugins/fsview/treemap.h
+Copyright: 2002-2009, Josef Weidendorfer <Josef.Weidendorfer@gmx.de>
+           2006-2009, Peter Penz <peter.penz19@mail.com>
+License: GPL-2.0-only
+
+Files: cmake/modules/FindHunspell.cmake
+       cmake/modules/FindWebEngineDictConverter.cmake
+       libkonq/src/konq_spellcheckingconfigurationdispatcher.cpp
+       libkonq/src/konq_spellcheckingconfigurationdispatcher.h
+       settings/konqhtml/cache/cache.cpp
+       settings/konqhtml/cache/cache.h
+       settings/konqhtml/tabs/tabsoptions.cpp
+       settings/konqhtml/tabs/tabsoptions.h
+       settings/konqhtml/useragent/useragent.cpp
+       settings/konqhtml/useragent/useragent.h
+       src/implementations/konqbrowserwindowinterface.cpp
+       src/implementations/konqbrowserwindowinterface.h
+       src/pluginmetadatautils.cpp
+       src/pluginmetadatautils.h
+       src/urlloader.cpp
+       src/urlloader.h
+       webenginepart/src/certificateerrordialogmanager.cpp
+       webenginepart/src/certificateerrordialogmanager.h
+       webenginepart/src/navigationrecorder.cpp
+       webenginepart/src/navigationrecorder.h
+       webenginepart/src/spellcheckermanager.cpp
+       webenginepart/src/spellcheckermanager.h
+       webenginepart/src/ui/credentialsdetailswidget.cpp
+       webenginepart/src/ui/credentialsdetailswidget.h
+       webenginepart/src/webenginecustomizecacheablefieldsdlg.cpp
+       webenginepart/src/webenginecustomizecacheablefieldsdlg.h
+       webenginepart/src/webenginepartcontrols.cpp
+       webenginepart/src/webenginepartcontrols.h
+       webenginepart/src/webfieldsdataview.cpp
+       webenginepart/src/webfieldsdataview.h
+Copyright: 2020-2021, Stefano Crocco <posta@stefanocrocco.it>
+           2020-2023, Stefano Crocco <stefano.crocco@alice.it>
+License: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
+
+Files: plugins/akregator/konqfeedicon.cpp
+       plugins/akregator/konqfeedicon.h
+       plugins/akregator/pluginutil.cpp
+       plugins/akregator/pluginutil.h
+Copyright: 2023, Stefano Crocco <stefano.crocco@alice.it>
+           2004, Teemu Rytilahti <tpr@d5k.net>
+License: GPL-2.0-or-later_WITH_Qt-GPL-exception-1.0
+
+Files: webenginepart/autotests/webengine_testutils.h
+Copyright: 2016, The Qt Company Ltd. <https://www.qt.io/licensing/>
+License: GPL-3.0-only_WITH_Qt-GPL-exception-1.0 OR LicenseRef-Qt-Commercial
+
+Files: plugins/babelfish/plugin_babelfish.cpp
+       plugins/babelfish/plugin_babelfish.h
+       plugins/dirfilter/dirfilterplugin.cpp
+       plugins/dirfilter/dirfilterplugin.h
+       plugins/kimgalleryplugin/imgallerydialog.cpp
+       plugins/kimgalleryplugin/imgallerydialog.h
+       plugins/kimgalleryplugin/imgalleryplugin.cpp
+       plugins/kimgalleryplugin/imgalleryplugin.h
+       plugins/shellcmdplugin/kshellcmdplugin.cpp
+       plugins/shellcmdplugin/kshellcmdplugin.h
+       sidebar/trees/bookmark_module/bookmark_item.cpp
+       sidebar/trees/bookmark_module/bookmark_item.h
+       sidebar/trees/bookmark_module/bookmark_module.cpp
+       sidebar/trees/bookmark_module/bookmark_module.h
+       sidebar/trees/dirtree_module/dirtree_item.cpp
+       sidebar/trees/dirtree_module/dirtree_item.h
+       sidebar/trees/dirtree_module/dirtree_module.cpp
+       sidebar/trees/dirtree_module/dirtree_module.h
+       sidebar/trees/konq_sidebartree.cpp
+       sidebar/trees/konq_sidebartree.h
+       sidebar/trees/konq_sidebartreeitem.cpp
+       sidebar/trees/konq_sidebartreeitem.h
+       sidebar/trees/konq_sidebartreemodule.h
+       sidebar/trees/konq_sidebartreetoplevelitem.cpp
+       sidebar/trees/konq_sidebartreetoplevelitem.h
+       sidebar/web_module/web_module.cpp
+       sidebar/web_module/web_module.h
+Copyright: 2003, Rand 2342 <rand2342@yahoo.com>
+           Andreas Schlapbach <schlpbch@iam.unibe.ch>
+           2000, Carsten Pfeiffer <pfeiffer@kde.org>
+           2000-2010, David Faure <faure@kde.org>
+           2000-2011, Dawit Alemayehu <adawit@kde.org>
+           2003, George Staikos <staikos@kde.org>
+           2001, Kurt Granroth <granroth@kde.org>
+           2001-2003, Lukas Tinkl <lukas@kde.org>
+           2002, Michael Brade <brade@kde.org>
+           2008, Montel Laurent <montel@kde.org>
+           2003, Waldo Bastian <bastian@kde.org>
+License: LGPL-2.0-only
+
+Files: autotests/downloadactionquestiontest/downloadactionquestiontest.cpp
+       autotests/downloadactionquestiontest/downloadactionquestiontest.h
+       libkonq/src/konq_historyentry.cpp
+       libkonq/src/konq_historyentry.h
+       libkonq/src/konq_historyloader.cpp
+       libkonq/src/konq_historyloader_p.h
+       libkonq/src/konq_historyprovider.cpp
+       libkonq/src/konq_historyprovider.h
+       sidebar/bookmarks_module/bookmarks_module.cpp
+       sidebar/bookmarks_module/bookmarks_module.h
+       sidebar/history_module/history_module.cpp
+       sidebar/history_module/history_module.h
+       sidebar/konqmultitabbar.cpp
+       sidebar/konqmultitabbar.h
+       sidebar/module_manager.cpp
+       sidebar/module_manager.h
+       sidebar/places_module/places_module.cpp
+       sidebar/places_module/places_module.h
+       sidebar/test/modulemanagertest.cpp
+       sidebar/tree_module/tree_module.cpp
+       sidebar/tree_module/tree_module.h
+       sidebar/vertical_tabbar/vertical_tabbar.cpp
+       sidebar/vertical_tabbar/vertical_tabbar.h
+       src/downloadactionquestion.cpp
+       src/downloadactionquestion.h
+       src/konqmouseeventfilter.cpp
+       src/konqmouseeventfilter.h
+       webenginepart/autotests/webengine_partapi_test.cpp
+Copyright: 2016, Anthony Fieroni <bvbfan@abv.bg>
+           2000-2001, Carsten Pfeiffer <pfeiffer@kde.org>
+           2007-2016, David Faure <faure@kde.org>
+           2010, Pino Toscano <pino@kde.org>
+           2019, Raphael Rosch <kde-dev@insaner.com>
+           2024, Stefano Crocco <stefano.crocco@alice.it>
+License: LGPL-2.0-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
+
+Files: autotests/downloadactionquestiontest/downloadactionquestiontestjsonloader.cpp
+       autotests/downloadactionquestiontest/downloadactionquestiontestjsonloader.h
+       autotests/historymanagertest.cpp
+       autotests/undomanagertest.cpp
+       client/kfmclient.cpp
+       client/kfmclient.h
+       client/konqclientrequest.cpp
+       client/konqclientrequest.h
+       libkonq/autotests/allowedurlactionstest.cpp
+       libkonq/autotests/allowedurlactionstest.h
+       libkonq/autotests/konqpopupmenutest.cpp
+       libkonq/autotests/konqpopupmenutest.h
+       libkonqsettings/src/konqsettingsbase.cpp
+       libkonqsettings/src/konqsettingsbase.h
+       libkonq/src/browserarguments.cpp
+       libkonq/src/browserarguments.h
+       libkonq/src/browserextension.cpp
+       libkonq/src/browserextension.h
+       libkonq/src/browserinterface.cpp
+       libkonq/src/browserinterface.h
+       libkonq/src/historyprovider.cpp
+       libkonq/src/historyprovider.h
+       libkonq/src/htmlextension.cpp
+       libkonq/src/htmlextension.h
+       libkonq/src/htmlsettingsinterface.cpp
+       libkonq/src/htmlsettingsinterface.h
+       libkonq/src/interfaces/browser.cpp
+       libkonq/src/interfaces/browser.h
+       libkonq/src/interfaces/common.h
+       libkonq/src/interfaces/cookiejar.cpp
+       libkonq/src/interfaces/cookiejar.h
+       libkonq/src/interfaces/downloadjob.cpp
+       libkonq/src/interfaces/downloadjob.h
+       libkonq/src/interfaces/selectorinterface.cpp
+       libkonq/src/interfaces/selectorinterface.h
+       libkonq/src/interfaces/window.cpp
+       libkonq/src/interfaces/window.h
+       libkonq/src/konq_events.cpp
+       libkonq/src/konq_events.h
+       libkonq/src/konq_kpart_plugin.cpp
+       libkonq/src/konq_kpart_plugin.h
+       libkonq/src/konq_popupmenu.cpp
+       libkonq/src/konq_popupmenu.h
+       libkonq/src/konq_urlactions.cpp
+       libkonq/src/konq_urlactions.h
+       libkonq/src/libkonq_utils.cpp
+       libkonq/src/libkonq_utils.h
+       libkonq/src/textextension.cpp
+       libkonq/src/textextension.h
+       libkonq/src/windowargs.cpp
+       libkonq/src/windowargs.h
+       plugins/shellcmdplugin/kshellcmddialog.cpp
+       plugins/shellcmdplugin/kshellcmddialog.h
+       plugins/shellcmdplugin/kshellcmdexecutor.cpp
+       plugins/shellcmdplugin/kshellcmdexecutor.h
+       plugins/uachanger/uachangerplugin.cpp
+       plugins/uachanger/uachangerplugin.h
+       plugins/webarchiver/app/main.cpp
+       plugins/webarchiver/plugin_webarchiver.cpp
+       plugins/webarchiver/plugin_webarchiver.h
+       sidebar/konqsidebarplugin.cpp
+       sidebar/konqsidebarplugin.h
+       sidebar/test/vertical_tabbar/fakewindow.cpp
+       sidebar/test/vertical_tabbar/fakewindow.h
+       sidebar/test/vertical_tabbar/verticaltabbarmodeltest.cpp
+       sidebar/test/vertical_tabbar/verticaltabbarmodeltest.h
+       sidebar/vertical_tabbar/verticaltabbarmodel.cpp
+       sidebar/vertical_tabbar/verticaltabbarmodel.h
+       src/activitymanager.cpp
+       src/activitymanager.h
+       src/htmldefaults.h
+       src/implementations/konqbrowser.cpp
+       src/implementations/konqbrowser.h
+       src/implementations/konqwindow.cpp
+       src/implementations/konqwindow.h
+       src/konqactions.cpp
+       src/konqactions.h
+       src/konqbookmarkbar.cpp
+       src/konqbookmarkbar.h
+       src/konqbookmarkmenu.cpp
+       src/konqbookmarkmenu.h
+       src/konqembedsettings.cpp
+       src/konqembedsettings.h
+       src/konqprivate_export.h
+       src/ksortfilterproxymodel.cpp
+       src/ksortfilterproxymodel.h
+       src/ktabbar.cpp
+       src/ktabbar.h
+       src/ktabwidget.cpp
+       src/ktabwidget.h
+       webenginepart/src/actondownloadedfilebar.cpp
+       webenginepart/src/actondownloadedfilebar.h
+       webenginepart/src/choosepagesaveformatdlg.cpp
+       webenginepart/src/choosepagesaveformatdlg.h
+       webenginepart/src/cookies/cookiealertdlg.cpp
+       webenginepart/src/cookies/cookiealertdlg.h
+       webenginepart/src/profile.cpp
+       webenginepart/src/profile.h
+       webenginepart/src/settings/webengine_filter.cpp
+       webenginepart/src/settings/webengine_filter.h
+       webenginepart/src/settings/webenginesettings.cpp
+       webenginepart/src/settings/webenginesettings.h
+       webenginepart/src/ui/featurepermissionbar.cpp
+       webenginepart/src/ui/passwordbar.cpp
+       webenginepart/src/ui/passwordbar.h
+       webenginepart/src/ui/searchbar.cpp
+       webenginepart/src/ui/searchbar.h
+       webenginepart/src/wallet/walletkeymigrator.cpp
+       webenginepart/src/wallet/walletkeymigrator.h
+       webenginepart/src/wallet/webenginewallet.cpp
+       webenginepart/src/wallet/webenginewallet.h
+       webenginepart/src/wallet/webenginewalletprivate.cpp
+Copyright: 2000, Alexander Neundorf <neundorf@kde.org>
+           2013, Allan Sandfeld Jensen <sandfeld@kde.org>
+           2001, Andreas Schlapbach <schlpbch@iam.unibe.ch>
+           2008, Benjamin C. Meyer <ben@meyerhome.net>
+           2001, Carsten Pfeiffer <pfeiffer@kde.org>
+           2006, Daniel Teske <teske@squorn.de>
+           1998-2017, David Faure <faure@kde.org>
+           2001-2020, Dawit Alemayehu <adawit@kde.org>
+           2001, Holger Freyther <freyther@yahoo.com>
+           2005, Ivor Hewitt <ivor@kde.org>
+           2009, John Tapsell <tapsell@kde.org>
+           2020, Jonathan Marten <jjm@keelhaul.me.uk>
+           2001-2002, Joseph Wenninger <jowenn@kde.org>
+           1999, Kurt Granroth <granroth@kde.org>
+           2008, Laurent Montel <montel@kde.org>
+           2008, Maksim Orlovich <maksim@kde.org>
+           2007-2008, Omat Holding B.V. <info@omat.nl>
+           1999-2001, Simon Hausmann <hausmann@kde.org>
+           2018-2024, Stefano Crocco <stefano.crocco@alice.it>
+           2003, Stephan Binner <binner@kde.org>
+           1998-1999, Torben Weis <weis@kde.org>
+           2008-2009, Urs Wolfer <uwolfer@kde.org>
+           2008, Vyacheslav Tokarev <tsjoker@gmail.com>
+           2003, Zack Rusin <zack@kde.org>
+License: LGPL-2.0-or-later
+
+Files: po/ca/akregator_konqplugin.po
+       po/ca/autorefresh.po
+       po/ca/babelfish.po
+       po/ca/dirfilterplugin.po
+       po/ca/fsview.po
+       po/ca/imgalleryplugin.po
+       po/ca/kcmbookmarks.po
+       po/ca/kgetplugin.po
+       po/ca/khtmlsettingsplugin.po
+       po/ca/khtmltts.po
+       po/ca/kio6_bookmarks.po
+       po/ca/searchbarplugin.po
+       po/ca/uachangerplugin.po
+       po/ca@valencia/akregator_konqplugin.po
+       po/ca@valencia/autorefresh.po
+       po/ca@valencia/babelfish.po
+       po/ca@valencia/dirfilterplugin.po
+       po/ca@valencia/fsview.po
+       po/ca@valencia/imgalleryplugin.po
+       po/ca@valencia/kcmbookmarks.po
+       po/ca@valencia/kgetplugin.po
+       po/ca@valencia/khtmlsettingsplugin.po
+       po/ca@valencia/khtmltts.po
+       po/ca@valencia/kio6_bookmarks.po
+       po/ca@valencia/searchbarplugin.po
+       po/ca@valencia/uachangerplugin.po
+       po/ca@valencia/webarchiver.po
+       po/ca@valencia/webenginepart.po
+       po/ca/webarchiver.po
+       po/uk/akregator_konqplugin.po
+       po/uk/autorefresh.po
+       po/uk/babelfish.po
+       po/uk/dirfilterplugin.po
+       po/uk/fsview.po
+       po/uk/imgalleryplugin.po
+       po/uk/kcmbookmarks.po
+       po/uk/kcmkonqhtml.po
+       po/uk/kcmkonq.po
+       po/uk/kcmperformance.po
+       po/uk/kfmclient.po
+       po/uk/kgetplugin.po
+       po/uk/khtmlsettingsplugin.po
+       po/uk/khtmltts.po
+       po/uk/kio6_bookmarks.po
+       po/uk/konqueror.po
+       po/uk/kshellcmdplugin.po
+       po/uk/libkonq.po
+       po/uk/searchbarplugin.po
+       po/uk/uachangerplugin.po
+       po/uk/webarchiver.po
+       po/uk/webenginepart.po
+Copyright: 2004-2005, Albert Astals Cid <aacid@kde.org>
+           2002-2007, Andriy Rysin <arysin@bcsii.com>
+           2002-2020, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2002, Dmytro Kovalov <kov@tokyo.email.ne.jp>
+           2002-2005, Eugene Onischenko <oneugene@ukr.net>
+           2004-2008, Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>
+           2005-2024, Josep M. Ferrer <txemaq@gmail.com>
+           2009, Manuel Tortosa Moreno <manutortosa@gmail.com>
+           2008-2024, Yuri Chornoivan <yurchor@ukr.net>
+License: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
+Comment: Manually collected
+
+Files: src/konqurl.cpp
+       src/konqurl.h
+       src/konqutils.cpp
+       src/konqutils.h
+       webenginepart/src/capturesourcechooserdlg.cpp
+       webenginepart/src/capturesourcechooserdlg.h
+       webenginepart/src/cookies/webenginepartcookiejar.cpp
+       webenginepart/src/cookies/webenginepartcookiejar.h
+       webenginepart/src/schemehandlers/errorschemehandler.cpp
+       webenginepart/src/schemehandlers/errorschemehandler.h
+       webenginepart/src/schemehandlers/execschemehandler.cpp
+       webenginepart/src/schemehandlers/execschemehandler.h
+       webenginepart/src/schemehandlers/kiohandler.cpp
+       webenginepart/src/schemehandlers/kiohandler.h
+       webenginepart/src/ui/featurepermissionbar.h
+       webenginepart/src/webenginepage.cpp
+       webenginepart/src/webenginepage.h
+       webenginepart/src/webenginepart.cpp
+       webenginepart/src/webenginepartdownloadmanager.cpp
+       webenginepart/src/webenginepartdownloadmanager.h
+       webenginepart/src/webenginepart_ext.h
+       webenginepart/src/webenginepartfactory.cpp
+       webenginepart/src/webenginepartfactory.h
+       webenginepart/src/webenginepart.h
+       webenginepart/src/webengineurlrequestinterceptor.cpp
+       webenginepart/src/webengineurlrequestinterceptor.h
+       webenginepart/src/webengineview.cpp
+       webenginepart/src/webengineview.h
+       webenginepart/src/websslinfo.cpp
+       webenginepart/src/websslinfo.h
+Copyright: 2013, Allan Sandfeld Jensen <sandfeld@kde.org>
+           2021, Anthony Fieroni <bvbfan@abv.bg>
+           2009, Dawit Alemayehu <adawit@kde.org>
+           2008, Dirk Mueller <mueller@kde.org>
+           2008, Laurent Montel <montel@kde.org>
+           2018, Stefano Crocco <posta@stefanocrocco.it>
+           2017-2024, Stefano Crocco <stefano.crocco@alice.it>
+           2007, Trolltech ASA
+           2008-2010, Urs Wolfer <uwolfer@kde.org>
+License: LGPL-2.1-or-later
+
+Files: webenginepart/src/webenginepart_ext.cpp
+Copyright: 2009, Dawit Alemayehu <adawit@kde.org>
+License: LGPL-2.1-or-later AND BSD-3-Clause
+
+Files: debian/*
+Copyright: 2020-2022, Aurélien COUDERC <coucouf@debian.org>
+           2024-2025, Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+           2016, Raymond Wooninck <tittiatcoke@gmail.com>
+License: GPL-2.0-or-later
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the
+    distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the
+    distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: CC0-1.0
+ To the extent possible under law, the author(s) have dedicated all
+ copyright and related and neighboring rights to this software to the
+ public domain worldwide. This software is distributed without any
+ warranty.
+ .
+ On Debian systems, the complete text of the CC0 Public Domain
+ Dedication can be found in `/usr/share/common-licenses/CC0-1.0’.
+
+License: GPL-2.0-only
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; version 2.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+
+License: GPL-2.0-or-later
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+
+License: GPL-2.0-or-later_WITH_Qt-GPL-exception-1.0
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+ .
+ The Qt Company GPL Exception 1.0
+ .
+ Exception 1:
+ .
+ As a special exception you may create a larger work which contains
+ the output of this application and distribute that work under terms
+ of your choice, so long as the work is not otherwise derived from or
+ based on this application and so long as the work does not in itself
+ generate output that contains the output from this application in
+ its original or modified form.
+ .
+ Exception 2:
+ .
+ As a special exception, you have permission to combine this
+ application with Plugins licensed under the terms of your choice, to
+ produce an executable, and to copy and distribute the resulting
+ executable under the terms of your choice. However, the executable
+ must be accompanied by a prominent notice offering all users of the
+ executable the entire source code to this application, excluding the
+ source code of the independent modules, but including any changes
+ you have made to this application, under the terms of this license.
+
+License: GPL-3.0-only
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GPL License as published by the Free
+ Software Foundation, version 3.
+ .
+ This package is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 3 can be found in
+ `/usr/share/common-licenses/GPL-3’.
+
+License: GPL-3.0-only_WITH_Qt-GPL-exception-1.0
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GPL License as published by the Free
+ Software Foundation, version 3.
+ .
+ This package is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 3 can be found in
+ `/usr/share/common-licenses/GPL-3’.
+ .
+ The Qt Company GPL Exception 1.0
+ .
+ Exception 1:
+ .
+ As a special exception you may create a larger work which contains
+ the output of this application and distribute that work under terms
+ of your choice, so long as the work is not otherwise derived from or
+ based on this application and so long as the work does not in itself
+ generate output that contains the output from this application in
+ its original or modified form.
+ .
+ Exception 2:
+ .
+ As a special exception, you have permission to combine this
+ application with Plugins licensed under the terms of your choice, to
+ produce an executable, and to copy and distribute the resulting
+ executable under the terms of your choice. However, the executable
+ must be accompanied by a prominent notice offering all users of the
+ executable the entire source code to this application, excluding the
+ source code of the independent modules, but including any changes
+ you have made to this application, under the terms of this license.
+
+License: LGPL-2.0-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License version
+ 2 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/LGPL-2’.
+
+License: LGPL-2.0-or-later
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License as
+ published by the Free Software Foundation; either version 2 of the
+ License, or (at your option)  any later version.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/LGPL-2’.
+
+License: LGPL-2.1-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version
+ 2.1 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in
+ `/usr/share/common-licenses/LGPL-2.1’.
+
+License: LGPL-2.1-or-later
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License as
+ published by the Free Software Foundation; either version 2.1 of the
+ License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in
+ `/usr/share/common-licenses/LGPL-2.1’.
+
+License: LGPL-3.0-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version
+ 3 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 3 can be found in
+ `/usr/share/common-licenses/LGPL-3’.
+
+License: LicenseRef-KDE-Accepted-GPL
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 3 of the license or (at
+ your option) at any later version that is accepted by the membership
+ of KDE e.V. (or its successor approved by the membership of KDE
+ e.V.), which shall act as a proxy as defined in Section 14 of
+ version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+
+License: LicenseRef-KDE-Accepted-LGPL
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License as
+ published by the Free Software Foundation; either version 3 of the
+ license or (at your option) any later version that is accepted by
+ the membership of KDE e.V. (or its successor approved by the
+ membership of KDE e.V.), which shall act as a proxy as defined in
+ Section 6 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+
+License: LicenseRef-Qt-Commercial
+ As a special exception, the copyright holder(s) give permission to
+ link this program with the Qt Library (commercial or non-commercial
+ edition), and distribute the resulting executable, without including
+ the source code for the Qt library in the source distribution.

@@ -1,0 +1,27 @@
+Description: Build the testing helpers even in nocheck build profile
+
+Some items from these directories are shipped in the package
+(for potential use by other packages' tests),
+and nocheck is not allowed to change package contents.
+
+Author: Rebecca N. Palmer <rebecca_palmer@zoho.com>
+Bug-Debian: https://bugs.debian.org/1086766
+Forwarded: not-needed
+
+--- kimap-22.12.3.orig/CMakeLists.txt
++++ kimap-22.12.3/CMakeLists.txt
+@@ -89,11 +89,9 @@ endif()
+ ########### Targets ###########
+ add_subdirectory(src)
+ 
+-if(BUILD_TESTING)
+-    find_package(Qt6 ${QT_REQUIRED_VERSION} CONFIG REQUIRED Test)
+-    add_subdirectory(autotests)
+-    add_subdirectory(tests)
+-endif()
++find_package(Qt6 ${QT_REQUIRED_VERSION} CONFIG REQUIRED Test)
++add_subdirectory(autotests)
++add_subdirectory(tests)
+ 
+ ########### Install Files ###########
+ 

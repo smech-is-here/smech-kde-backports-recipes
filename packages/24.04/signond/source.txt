@@ -1,0 +1,6 @@
+Source: signond
+Version: 8.61+git20231015.c8ad982-8~bpo24.04.4
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/signond/8.61+git20231015.c8ad982-8~bpo24.04.4/signond_8.61+git20231015.c8ad982-8~bpo24.04.4.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/signond/8.61+git20231015.c8ad982-8~bpo24.04.4/signond_8.61+git20231015.c8ad982-8~bpo24.04.4.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/signond/8.61+git20231015.c8ad982-8~bpo24.04.4/signond_8.61+git20231015.c8ad982.orig.tar.gz

@@ -1,0 +1,2 @@
+# We use virtual packages to track the library rebuilds
+no-symbols-control-file usr/lib/*

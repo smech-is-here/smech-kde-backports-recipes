@@ -1,0 +1,6 @@
+Source: kde-gtk-config
+Version: 4:6.6.4-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kde-gtk-config/4:6.6.4-0ubuntu1~bpo24.04.2/kde-gtk-config_6.6.4-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kde-gtk-config/4:6.6.4-0ubuntu1~bpo24.04.2/kde-gtk-config_6.6.4-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kde-gtk-config/4:6.6.4-0ubuntu1~bpo24.04.2/kde-gtk-config_6.6.4.orig.tar.xz

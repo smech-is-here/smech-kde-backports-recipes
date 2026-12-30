@@ -1,0 +1,4 @@
+usr/include/mygpo-qt6/
+usr/lib/*/cmake/mygpo-qt6/
+usr/lib/*/libmygpo-qt6.so
+usr/lib/*/pkgconfig/libmygpo-qt6.pc

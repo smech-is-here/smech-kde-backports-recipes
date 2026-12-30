@@ -1,0 +1,45 @@
+Source: pim-sieve-editor
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Michael Meskes <meskes@debian.org>,
+           Sandro Knauß <hefee@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+           Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libkf6bookmarks-dev (>= 6.6.0~),
+               libkf6coreaddons-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6dbusaddons-dev (>= 6.6.0~),
+               libkf6doctools-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6userfeedback-dev (>= 6.6.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libkimap-dev (>= 25.12.3~),
+               libkmailtransport-dev (>= 25.12.3~),
+               libksieve-dev (>= 4:25.12.3~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               pkgconf,
+               qt6-base-dev (>= 6.7.0~),
+               qtkeychain-qt6-dev (>= 0.14.2~),
+               xauth,
+               xvfb,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/pim-sieve-editor
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/pim-sieve-editor
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/pim-sieve-editor
+Rules-Requires-Root: no
+
+Package: pim-sieve-editor
+Section: mail
+Architecture: amd64 amd64v3 arm64 armhf i386
+Depends: kio6, ${misc:Depends}, ${shlibs:Depends},
+Description: IMAP Sieve filter editor
+ An application to assist with editing IMAP Sieve filters.

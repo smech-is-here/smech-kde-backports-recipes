@@ -1,0 +1,6 @@
+Source: liblastfm
+Version: 1.2.0~git20250222.81e8f9d-2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/liblastfm/1.2.0~git20250222.81e8f9d-2~bpo24.04.1/liblastfm_1.2.0~git20250222.81e8f9d-2~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/liblastfm/1.2.0~git20250222.81e8f9d-2~bpo24.04.1/liblastfm_1.2.0~git20250222.81e8f9d-2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/liblastfm/1.2.0~git20250222.81e8f9d-2~bpo24.04.1/liblastfm_1.2.0~git20250222.81e8f9d.orig.tar.gz

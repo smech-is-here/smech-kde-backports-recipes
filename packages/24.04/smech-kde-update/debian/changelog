@@ -1,0 +1,7 @@
+smech-kde-update (0.2.4) noble; urgency=medium
+
+  * Point the going-back instructions (RESTORE.txt, man page, final
+    message) and the Recommends at the new smech-kde-revert tool instead
+    of ppa-purge.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 18:35:19 +0200

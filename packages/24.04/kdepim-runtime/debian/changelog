@@ -1,0 +1,2248 @@
+kdepim-runtime (4:25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:41 +0000
+
+kdepim-runtime (4:25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:46:01 +0000
+
+kdepim-runtime (4:25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:39:52 +0000
+
+kdepim-runtime (4:25.12.1-0ubuntu4) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 21:52:49 +0000
+
+kdepim-runtime (4:25.12.1-0ubuntu3) resolute; urgency=medium
+
+  * d/rules: Don't pass -Skf5 to dh_auto_configure.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 15 Jan 2026 16:44:42 +0000
+
+kdepim-runtime (4:25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * Add amd64v3 to build architectures.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 10 Jan 2026 11:37:41 +0000
+
+kdepim-runtime (4:25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:02:14 +0000
+
+kdepim-runtime (4:25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:19:38 +0000
+
+kdepim-runtime (4:25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:03:55 +0000
+
+kdepim-runtime (4:25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 07:55:32 +0000
+
+kdepim-runtime (4:25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:22:51 +0000
+
+kdepim-runtime (4:25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:44:10 +0100
+
+kdepim-runtime (4:25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:07:14 +0100
+
+kdepim-runtime (4:25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:51:40 +0100
+
+kdepim-runtime (4:25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:43:49 +0100
+
+kdepim-runtime (4:25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:41:08 +0100
+
+kdepim-runtime (4:25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:41:48 +0100
+
+kdepim-runtime (4:25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:43:33 +0100
+
+kdepim-runtime (4:25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:05:23 +0100
+
+kdepim-runtime (4:25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:47:58 +0100
+
+kdepim-runtime (4:24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 15 Mar 2025 14:15:29 -0500
+
+kdepim-runtime (4:24.12.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.12.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 23 Feb 2025 00:08:50 +0100
+
+kdepim-runtime (4:24.12.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 18 Dec 2024 22:53:22 +0100
+
+kdepim-runtime (4:24.12.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add/update Heiko Becker in upstream signing keys.
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 14 Dec 2024 15:39:43 +0100
+
+kdepim-runtime (4:24.08.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.08.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 12 Oct 2024 15:05:07 +0200
+
+kdepim-runtime (4:24.08.0-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Make kdepim-runtime depend on kmailtransport-plugins.
+  * Remove redundant patches.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 06 Oct 2024 20:14:18 +0200
+
+kdepim-runtime (4:24.08.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Limit the build to architectutes where akonadi-calendar is
+    available.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 28 Sep 2024 13:03:17 +0200
+
+kdepim-runtime (4:24.08.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.08.0).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 15 Sep 2024 17:47:06 +0200
+
+kdepim-runtime (4:22.12.3-2) unstable; urgency=medium
+
+  * Team upload.
+  * Remove inactive Uploaders.
+  * Stop using qtwebengine5-dev on mipsel, as it will be removed soon from
+    that architecture.
+  * Update lintian override info format in d/kdepim-runtime.lintian-overrides on
+    line 6, 8, 10.
+  * Remove 2 obsolete maintscript entries in 1 files.
+  * Re-export upstream signing key without extra signatures.
+  * Modernize building:
+    - add the dh-sequence-kf5 build dependency to use the kf5 addon
+      automatically, removing pkg-kde-tools
+    - drop all the manually specified addons and buildsystem for dh
+  * Remove breaks/replaces for existing packages with versions older than
+    oldstable.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 19 Jul 2023 05:58:11 +0200
+
+kdepim-runtime (4:22.12.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Remove inactive uploaders, thanks for your work.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 01 Mar 2023 21:32:52 +0100
+
+kdepim-runtime (4:22.12.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 05 Feb 2023 00:27:12 +0100
+
+kdepim-runtime (4:22.12.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 04 Jan 2023 21:35:43 +0100
+
+kdepim-runtime (4:22.12.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.0).
+  * Update build-deps and deps with the info from cmake.
+  * Update patches.
+  * Bump Standards-Version to 4.6.2 (No changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 22 Dec 2022 21:05:11 +0100
+
+kdepim-runtime (4:22.08.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.08.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 04 Nov 2022 21:55:01 +0100
+
+kdepim-runtime (4:22.08.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.08.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 29 Oct 2022 00:12:23 +0200
+
+kdepim-runtime (4:22.08.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 10 Sep 2022 13:09:36 +0200
+
+kdepim-runtime (4:22.08.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update upstream signing-key.
+  * Bump Standards-Version to 4.6.1 (No changes needed).
+  * New upstream release (22.08.0).
+  * Update build-deps and deps with the info from cmake.
+  * Update patches.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 31 Aug 2022 01:46:30 +0200
+
+kdepim-runtime (4:22.04.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.3).
+  * Update build-deps and deps with the info from cmake.
+  * Remove arch-restriction for libkpimgapi-dev B-D.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 14 Jul 2022 21:57:58 +0200
+
+kdepim-runtime (4:22.04.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 27 Jun 2022 22:02:14 +0200
+
+kdepim-runtime (4:22.04.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 19 Jun 2022 02:47:33 +0200
+
+kdepim-runtime (4:22.04.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Remove unused libkf5pimcommon-dev B-D.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 28 May 2022 00:54:40 +0200
+
+kdepim-runtime (4:22.04.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.1).
+  * Update build-deps and deps with the info from cmake.
+  * Remove dependency to kalarm as it is not used anymore.
+  * Remove make_qtwebengine_optional.patch as it is not needed anymore.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 26 May 2022 16:13:36 +0200
+
+kdepim-runtime (4:21.12.3-4) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 01 Apr 2022 22:11:00 +0200
+
+kdepim-runtime (4:21.12.3-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Fix patches.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 26 Mar 2022 16:42:26 +0100
+
+kdepim-runtime (4:21.12.3-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Fix patches.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 26 Mar 2022 09:28:46 +0100
+
+kdepim-runtime (4:21.12.3-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (21.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Add myself to Uploaders.
+  * Refresh patches.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 24 Mar 2022 23:28:23 +0100
+
+kdepim-runtime (4:21.08.1-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.1).
+  * Bump Standards-Version to 4.6.0, no change required.
+
+ -- Norbert Preining <norbert@preining.info>  Sat, 11 Sep 2021 07:21:04 +0900
+
+kdepim-runtime (4:21.08.0-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.0).
+  * Update patches.
+
+ -- Norbert Preining <norbert@preining.info>  Tue, 17 Aug 2021 12:44:15 +0900
+
+kdepim-runtime (4:21.04.3-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.3).
+
+ -- Norbert Preining <norbert@preining.info>  Fri, 09 Jul 2021 10:34:30 +0900
+
+kdepim-runtime (4:21.04.1-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.1).
+
+ -- Norbert Preining <norbert@preining.info>  Fri, 14 May 2021 06:10:11 +0900
+
+kdepim-runtime (4:21.04.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.0).
+  * Borrow minimal upstream signing key from k3b.
+  * Drop Kubuntu from maintainer name.
+  * Removed George Kiagiadakis, Maximiliano Curia, Modestas Vainius from
+    the uploaders, thanks for your work on the package!
+  * Added myself to the uploaders.
+  * Update patches.
+
+ -- Norbert Preining <norbert@preining.info>  Thu, 13 May 2021 09:46:14 +0900
+
+kdepim-runtime (4:20.08.3-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.5.1 (No changes needed).
+  * New upstream release (20.08.3).
+  * Update build-deps and deps with the info from cmake.
+  * Add kmailtransport-akonadi to Depends, as Exchange EWS resource
+    needs it to be able to send emails (Closes: #973567)
+  * Remove not existing version dependency from akonadi-server.
+  * Minimize the upstream GPG signing key.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 16 Dec 2020 01:50:15 +0100
+
+kdepim-runtime (4:20.08.2-4) unstable; urgency=medium
+
+  * Add libsasl2-modules to Depends (Closes: #970127)
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 26 Oct 2020 23:44:27 +0100
+
+kdepim-runtime (4:20.08.2-3) unstable; urgency=medium
+
+  * Team upload.
+  * Break/replace also libkf5libkdepim-plugins < 20.08. (Closes: #972664)
+
+ -- Pino Toscano <pino@debian.org>  Fri, 23 Oct 2020 14:39:37 +0200
+
+kdepim-runtime (4:20.08.2-2) unstable; urgency=medium
+
+  * Team upload to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 20 Oct 2020 00:09:02 +0200
+
+kdepim-runtime (4:20.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (20.08.2).
+  * Update build-deps and deps with the info from cmake.
+  * Update Homepage link to point to new invent.kde.org
+  * Update field Source in debian/copyright to invent.kde.org move.
+  * Update repository related entries to metadata file.
+  * Remove backported patch.
+  * Update patch hunks.
+  * Update copyright file for 20.08.
+  * Breaks/Replaces against libkf5libkdepim-data.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 16 Oct 2020 00:53:10 +0200
+
+kdepim-runtime (4:20.04.1-2) unstable; urgency=medium
+
+  * Team upload.
+  * Explicitly add the gettext build dependency.
+  * Switch from dhmk to the dh sequencer:
+    - invoke the dh sequencer using the kf5 addon
+    - call the right debhelper command instead of $(overridden_command)
+  * Unregister the old /etc/xdg/kdepim-runtime.categories, and
+    /etc/xdg/kdepim-runtime.renamecategories conffiles.
+  * Backport upstream commit bd64ab29116aa7318fdee7f95878ff97580162f2 to make
+    new POP3 connections encrypted by default (CVE-2020-15954); patch
+    upstream_Fix-Bug-423426-POP3-setup-wizard-defaults-to-unencry.patch.
+    (Closes: #966666)
+  * Update lintian overrides.
+  * Fix typo in the description of patch make_qtwebengine_optional.patch.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 22 Aug 2020 20:35:34 +0200
+
+kdepim-runtime (4:20.04.1-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (20.04.1).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 27 May 2020 00:00:37 +0200
+
+kdepim-runtime (4:20.04.0-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Update watch file to the new release-service location.
+  * Bump compat level to 13.
+  * Bump Standards-Version to 4.5.0 (No changes needed).
+  * Get rid of debug-symbol-migration package.
+  * Add Rules-Requires-Root field to control.
+  * New upstream release (20.04.0).
+  * Update build-deps and deps with the info from cmake.
+  * Update patch hunks.
+  * Update patch make_qtwebengine_optional.patch.
+  * Wrap long lines in changelog entries: 4:16.04.1-1.
+  * Set field Upstream-Contact in debian/copyright.
+  * Remove obsolete fields Contact, Name from debian/upstream/metadata
+    (already present in machine-readable debian/copyright).
+  * Enable hardening all.
+  * Cleanup copyright file.
+  * Remove unused license definitions for BSD_like_CMU-4-clause.
+  * Remove COPYING.LIB listed in copyright file.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 13 May 2020 12:23:26 +0200
+
+kdepim-runtime (4:19.08.3-2) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * update make_qtwebengine_optional.patch:
+    - build facebook and tomboynotes for all archs that have QtWebEngine
+    - disable ews for archs that don't have QtWebEngine
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 01 Dec 2019 11:14:31 +0100
+
+kdepim-runtime (4:19.08.3-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (19.08.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 30 Nov 2019 22:55:34 +0100
+
+kdepim-runtime (4:19.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (19.08.2).
+  * Update build-deps and deps with the info from cmake.
+  * Remove breaks against kde-l10n packages.
+  * Update patches for new upstream release.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 08 Nov 2019 10:41:26 +0100
+
+kdepim-runtime (4:18.08.3-6) unstable; urgency=medium
+
+  * Release to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 14 Nov 2019 23:51:03 +0100
+
+kdepim-runtime (4:18.08.3-5) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.4.1 (No changes needed).
+  * Bump compat level to 12.
+  * Add myself to Uploaders.
+  * Delete not needed Breaks/Confilcts.
+  * Enforce depdendencies between KDEPIM packages to enable bundling.
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 06 Oct 2019 22:43:28 +0200
+
+kdepim-runtime (4:18.08.3-4) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Remove not needed depdendency: kio-sieve.
+  * Restrict dependcy libsasl2-modules-kdexoauth2 for available archs.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 29 Mar 2019 09:53:18 +0100
+
+kdepim-runtime (4:18.08.3-3) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Add patch to make qtwebengine optional.
+  * Update Build-deps: make qtwebengine optional.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 21 Mar 2019 01:28:16 +0100
+
+kdepim-runtime (4:18.08.3-2) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Fix "Build on all release critical platforms" (Closes: #925155)
+    - Add patch to make libkf5gapi optional.
+    - Update Build-deps: make libkf5gapi optional.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 20 Mar 2019 21:20:53 +0100
+
+kdepim-runtime (4:18.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (18.08.3).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.3.0 (No changes needed).
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 04 Feb 2019 16:01:49 +0100
+
+kdepim-runtime (4:18.08.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.2.1 (No changes needed).
+  * Follow stable releases in KDE again.
+  * New upstream release (18.08.1).
+  * Update build-deps and deps with the info from cmake.
+  * Add libsasl2-modules-kdexoauth2 as dependecy for gmail accounts.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 02 Oct 2018 23:19:54 +0200
+
+kdepim-runtime (4:18.07.90-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Update watch file to match unstable releases, too.
+  * New upstream release (18.07.90).
+  * Update build-deps and deps with the info from cmake.
+  * Update copyright file for new upstream.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 18 Aug 2018 12:14:54 +0200
+
+kdepim-runtime (4:17.12.3-2) unstable; urgency=medium
+
+  * Team upload.
+  * Add the libqt5texttospeech5-dev build dependency to enable the
+    text-to-speech functionality.
+  * Bump Standards-Version to 4.1.4, no changes required.
+  * The upstream test suite is utterly broken, at least beyond any repair in
+    this version, hence:
+    - remove the autopkgtest stuff, since it times out, and it is even the
+      wrong place for running the test suite (as it will not test the installed
+      package) (Closes: #897450)
+    - disable again dh_auto_test
+    - pass -DBUILD_TESTING=OFF to cmake, to shorten the build time (since the
+      test suite is not run)
+    - comment out the dbus, xauth, and xvfb build dependencies, no more needed
+      now; add also akonadi-server, akonadi-backend-sqlite, and kinit as
+      commented, maybe they will be useful in the future
+    - create a new debian/testsuite.xsession script, modelled after
+      debian/tests/testsuite.xsession, that prepares the fake home directory,
+      and starts the needed services; its use is added to debian/rules, but
+      commented out
+  * Update lintian overrides.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 08 May 2018 17:05:13 +0200
+
+kdepim-runtime (4:17.12.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (17.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * use secure copyright format uri.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 31 Mar 2018 18:24:05 +0200
+
+kdepim-runtime (4:17.12.2-2) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * libkolab and kip-smtp are no more needed anymore, remove from
+    Depends.
+  * add libboost-program-options and libkolabxml in Build-Deps to build
+    kolab resource.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 15 Mar 2018 17:09:39 +0100
+
+kdepim-runtime (4:17.12.2-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (17.12.2).
+  * Update Vcs links to salsa.
+  * Update build-deps and deps with the info from cmake
+  * Remove not needed build-deps.
+  * Update copyright file.
+  * Enable build tests (make them non-failing).
+  * Bump debhelper build-dep and compat to 11.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 09 Mar 2018 15:14:06 +0100
+
+kdepim-runtime (4:17.08.3-3) unstable; urgency=medium
+
+  * Team upload.
+  * Do not delete .so symlinks for sasl2 plugins, otherwise they will not be
+    loaded; this fixes the XOAUTH2 authentication in the IMAP resource.
+  * Bump Standards-Version to 4.1.3, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 04 Jan 2018 15:36:34 +0100
+
+kdepim-runtime (4:17.08.3-2) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Pino Toscano ]
+  * Stop forcing debian/tmp as local installation directory, installing
+    everything to the final location
+    - drop kdepim-runtime.install, no more useful now
+    - make sure to not ship XML files of D-Bus interfaces, and development
+      symlinks of libraries
+    - drop not-installed, no more useful now
+  * Remove the akonadi-kde, kdepimlibs-kio-plugins, kdepimlibs5, and
+    libmaildir4 breaks/replaces, since those packages are for kdepimlibs 4.x.
+  * Simplify watch file, and switch it to https.
+  * Remove trailing whitespaces in changelog.
+  * Update lintian overrides.
+  * Remove alternative libqt5webengine5-dev build dependency.
+
+  [ Sandro Knauß ]
+  * Fix "kdepim-runtime depends on libkolab-dev" (Closes: #885111)
+    Change dependency to libkolab1
+
+ -- Pino Toscano <pino@debian.org>  Wed, 03 Jan 2018 12:51:06 +0100
+
+kdepim-runtime (4:17.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Maximiliano Curia ]
+  * New revision
+  * Update uploaders list as requested by MIA team (Closes: #879329)
+
+  [ Sandro Knauß ]
+  * New upstream release (17.08.3).
+  * Bump Standards-Version to 4.1.2 (No changes needed).
+  * Get rid of unnessary break/replaces of kde-l10n-(ast|eo).
+  * Remove not needed Build-Deps.
+  * tighten dependencies between libkolab (it must be compiled with the
+    same kdepim version).
+  * Bump debhelper build-dep and compat to 10.
+  * Set l10npkgs_firstversion_ok to 4:16.04.3-9~
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 21 Dec 2017 17:54:08 +0100
+
+kdepim-runtime (4:17.08.0-1) experimental; urgency=medium
+
+  * New upstream release (17.08.0)
+  * Bump Standards-Version to 4.1.0.
+  * Update upstream metadata
+  * Update build-deps and deps with the info from cmake
+  * Add breaks/replaces for kde-l10n-* packages
+  * Bump group breaks (17.08)
+  * Release to experimental
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 01 Sep 2017 22:20:51 +0200
+
+kdepim-runtime (4:17.08.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 17 Aug 2017 09:34:27 +0000
+
+kdepim-runtime (4:17.04.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 12 Jul 2017 10:20:18 +0000
+
+kdepim-runtime (4:17.04.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 07 Jun 2017 12:21:27 +0000
+
+kdepim-runtime (4:17.04.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 11 May 2017 18:15:41 +0000
+
+kdepim-runtime (4:17.04.0-1neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 19 Apr 2017 13:03:38 +0000
+
+kdepim-runtime (4:16.12.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Mar 2017 13:48:04 +0000
+
+kdepim-runtime (4:16.12.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Feb 2017 16:58:28 +0000
+
+kdepim-runtime (4:16.12.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 11 Jan 2017 13:18:03 +0000
+
+kdepim-runtime (4:16.12.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 14 Dec 2016 16:26:37 +0000
+
+kdepim-runtime (4:16.08.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Mon, 21 Nov 2016 13:53:00 +0000
+
+kdepim-runtime (4:16.08.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Fri, 14 Oct 2016 13:39:47 +0000
+
+kdepim-runtime (4:16.08.1-1~1.gbp34f313) UNRELEASED; urgency=medium
+
+  ** SNAPSHOT build @34f313c3c0e974387a40538bebae45ca379a3d1c **
+
+  [ Maximiliano Curia ]
+  ** SNAPSHOT build @bc83f941f2f56d2ec0952f7bbda3b6e263a9f9bb **
+
+  * UNRELEASED
+
+  [ Automatic packaging ]
+  * Update build-deps and deps with the info from cmake
+  * UNRELEASED
+
+ -- Automatic packaging <jenkins@gnuservers.com.ar>  Fri, 09 Sep 2016 00:42:47 +0200
+
+kdepim-runtime (4:16.08.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Fri, 16 Sep 2016 13:06:14 +0000
+
+kdepim-runtime (4:16.08.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 18 Aug 2016 10:39:16 +0000
+
+kdepim-runtime (4:16.04.2-2) unstable; urgency=medium
+
+  * Release to unstable.
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 05 Jul 2016 17:02:42 +0200
+
+kdepim-runtime (4:16.04.2-1) experimental; urgency=medium
+
+  * Drop obsolete qtquick1 build dependency
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 28 Jun 2016 19:47:52 +0200
+
+kdepim-runtime (4:16.04.1-2) experimental; urgency=medium
+
+  * Depend on the kf5 kio plugins.
+
+ -- Maximiliano Curia <maxy@debian.org>  Sat, 04 Jun 2016 13:46:20 +0200
+
+kdepim-runtime (4:16.04.1-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Add libkolab-dev to reenable kolab integration.
+
+  [ Automatic packaging ]
+  * Bump Standards-Version to 3.9.8
+  * Update build-deps and deps with the info from cmake
+
+  [ Maximiliano Curia ]
+  * Replace the "Historical name" ddeb-migration by its "Modern, clearer"
+    replacement dbgsym-migration.
+  * Add upstream metadata (DEP-12)
+  * debian/control: Update Vcs-Browser and Vcs-Git fields
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 03 Jun 2016 16:17:41 +0200
+
+kdepim-runtime (4:15.12.1-2) experimental; urgency=medium
+
+  * Bump build dependencies to match packages versions, and not
+    libraries versions.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 12 Feb 2016 19:01:58 +0100
+
+kdepim-runtime (4:15.12.1-1) experimental; urgency=medium
+
+  * New upstream release (15.12.0).
+  * New upstream release (15.12.1).
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 01 Feb 2016 10:22:16 +0100
+
+kdepim-runtime (4:15.08.3-1) experimental; urgency=medium
+
+  * New upstream release (15.08.3).
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 02 Dec 2015 12:38:36 +0100
+
+kdepim-runtime (4:15.08.2-1) experimental; urgency=medium
+
+  * New upstream release (15.08.2).
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 16 Oct 2015 08:06:49 +0200
+
+kdepim-runtime (4:15.08.1-1) experimental; urgency=medium
+
+  * New upstream release (15.08.1).
+
+ -- Maximiliano Curia <maxy@debian.org>  Sat, 19 Sep 2015 03:16:18 +0200
+
+kdepim-runtime (4:15.08.0-1) experimental; urgency=medium
+
+  * New upstream release (15.08.0).
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 11 Sep 2015 13:19:24 +0200
+
+kdepim-runtime (4:15.08.0-0ubuntu1) wily; urgency=medium
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 21 Aug 2015 17:41:27 +0100
+
+kdepim-runtime (4:15.07.90-0ubuntu2) wily; urgency=medium
+
+  * Remove explicit libkolab dependency
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 24 Aug 2015 10:21:44 +0100
+
+kdepim-runtime (4:15.07.90-0ubuntu1) wily; urgency=medium
+
+  [ Jonathan Riddell ]
+  * New upstream release
+
+  [ José Manuel Santamaría Lema ]
+  * Build depend on default boost libraries, this makes the package buildable
+    in wily.
+
+  [ Harald Sitter ]
+  * KDE Frameworks5 port
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 21 Aug 2015 17:37:19 +0100
+
+kdepim-runtime (4:4.14.10-2) unstable; urgency=medium
+
+  * Team upload.
+  * Remove hard coded Depends on libkolab0. Shlibs handles this just fine and
+    the hard carded Depends made kdepim-runtime uninstallable due to the
+    transition to libkolab0v5 (Closes: #797632)
+
+ -- Scott Kitterman <scott@kitterman.com>  Mon, 31 Aug 2015 22:29:35 -0400
+
+kdepim-runtime (4:4.14.10-1) unstable; urgency=medium
+
+  * New upstream release (4.14.7).
+  * New upstream release (4.14.8).
+  * New upstream release (4.14.9).
+  * New upstream release (4.14.10).
+  * New upstream patch: upstream_dont_trigger_overloaded-virtual_warning
+  * New upstream patch: upstream_silence_overloaded_virtual_warning
+  * Add libsoprano-dev build dep.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 31 Aug 2015 16:29:30 +0200
+
+kdepim-runtime (4:4.14.8-0ubuntu2) UNRELEASED; urgency=medium
+
+  * Vivid backport.
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Sat, 30 May 2015 08:19:03 -0700
+
+kdepim-runtime (4:4.14.7-0ubuntu1) UNRELEASED; urgency=medium
+
+  * New upstream release
+  * Fix watch file.
+  * wrap-and-sort
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Thu, 16 Apr 2015 06:13:54 -0700
+
+kdepim-runtime (4:4.14.6-1) experimental; urgency=medium
+
+  * New upstream release (4.14.6).
+  * Bump kdepimlibs build dep version, due to
+    Akonadi::MessageFlags::copyMessageFlags
+
+ -- Maximiliano Curia <maxy@debian.org>  Sun, 29 Mar 2015 15:13:02 +0200
+
+kdepim-runtime (4:4.14.6-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release
+  * Update watch file
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Fri, 13 Mar 2015 15:05:23 -0700
+
+kdepim-runtime (4:4.14.5-1) experimental; urgency=medium
+
+  * Prepare Debian release.
+  * Remove upstream patch: restart_akonadi.patch
+  * Refresh patches.
+  * Bump Standards-Version to 3.9.6, no changes needed.
+
+ -- Maximiliano Curia <maxy@debian.org>  Sun, 22 Feb 2015 10:37:06 +0100
+
+kdepim-runtime (4:4.14.5-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release
+  * Fix watch file.
+  * Fix watchfile to new applications download address.
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Tue, 10 Feb 2015 11:28:10 -0800
+
+kdepim-runtime (4:4.14.2-3) unstable; urgency=medium
+
+  * New patch: restart_akonadi.patch, restarts akonadi to complete kmail
+    migration. (Closes: #727800) Thanks to Diane Trout
+
+ -- Maximiliano Curia <maxy@debian.org>  Sat, 17 Jan 2015 11:41:00 +0100
+
+kdepim-runtime (4:4.14.2-2) unstable; urgency=medium
+
+  * Team upload.
+  * Add debian/patches/tlscancelled.patch to fix issue with inability to
+    cancel connections using unknown SSL certificates (Closes: #750995)
+  * Bump minimum kdepimlibs5-dev build-depends version to 4:4.14.2-2~
+    in order to ensure the added enum is available
+
+ -- Scott Kitterman <scott@kitterman.com>  Sun, 16 Nov 2014 22:14:26 -0500
+
+kdepim-runtime (4:4.14.2-1) unstable; urgency=medium
+
+  * New upstream release (4.14.2).
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 20 Oct 2014 17:13:01 +0200
+
+kdepim-runtime (4:4.14.2-0ubuntu1) vivid; urgency=medium
+
+  * New upstream release
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Fri, 10 Oct 2014 14:02:28 -0700
+
+kdepim-runtime (4:4.14.1-1) unstable; urgency=medium
+
+  * New upstream release (4.14.1).
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 19 Sep 2014 12:08:47 +0200
+
+kdepim-runtime (4:4.14.1-0ubuntu1) utopic; urgency=medium
+
+  * New upstream release
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Mon, 22 Sep 2014 16:48:11 +0200
+
+kdepim-runtime (4:4.14.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update build dependencies.
+  * Update kolab dependency version.
+  * Update install file.
+  * New patch: kolabproxy_unittest
+
+ -- Maximiliano Curia <maxy@debian.org>  Sun, 24 Aug 2014 01:16:43 +0200
+
+kdepim-runtime (4:4.14.0-0ubuntu1) utopic; urgency=medium
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 20 Aug 2014 12:48:05 +0200
+
+kdepim-runtime (4:4.13.97-0ubuntu1) utopic; urgency=medium
+
+  [ Scarlett Clark ]
+  * New upstream beta release RC
+
+  [ Jonathan Riddell ]
+  * Update build-dep to libkgapi 2.2
+  * Update .install file
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Fri, 01 Aug 2014 16:35:33 +0200
+
+kdepim-runtime (4:4.13.95-0ubuntu1) utopic; urgency=medium
+
+  * New upstream beta release
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Wed, 30 Jul 2014 18:04:08 +0200
+
+kdepim-runtime (4:4.13.90-0ubuntu1) utopic; urgency=medium
+
+  [ Scarlett Clark ]
+  * New upstream beta release
+
+  [ Jonathan Riddell ]
+  * Add new files to .install
+  * Add build-dep on libsasl2-dev
+
+ -- Scarlett Clark <scarlett@scarlettgatelyclark.com>  Thu, 24 Jul 2014 22:59:25 +0200
+
+kdepim-runtime (4:4.13.3-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Reenable kolab integration. (Closes: #755678)
+  * Update install file.
+  * Update build dependencies.
+
+ -- Maximiliano Curia <maxy@debian.org>  Thu, 31 Jul 2014 14:21:31 +0200
+
+kdepim-runtime (4:4.13.2-0ubuntu1) utopic; urgency=medium
+
+  * new upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 18 Jun 2014 11:53:06 +0100
+
+kdepim-runtime (4:4.13.1-1ubuntu1) utopic; urgency=medium
+
+  * Merge with debian git, remaining changes
+    - Add kubuntu_signonqt4.diff
+    - Add libkfbapi-dev to Build Depends
+    - Add libsignon-qt-dev to Build depends
+    - Add libaccounts-qt-dev to Build Depends
+
+  [ Jonathan Riddell ]
+  * Add ~ to build-dep version of libsignon to allow for backports
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Wed, 21 May 2014 18:36:19 +0200
+
+kdepim-runtime (4:4.13.1-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Update build dependencies.
+  * Remove upstream patch: fix_upstream_329805_akonadi_imap_crash.patch
+  * Update install files.
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 20 May 2014 11:13:13 +0200
+
+kdepim-runtime (4:4.13.0-0ubuntu1) trusty; urgency=medium
+
+  * New upstream KDE Software Compilation release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 10 Apr 2014 21:56:28 +0100
+
+kdepim-runtime (4:4.12.97-0ubuntu1) trusty; urgency=medium
+
+  * New upstream release candidate
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Wed, 02 Apr 2014 11:21:01 +0200
+
+kdepim-runtime (4:4.12.95-0ubuntu1) trusty; urgency=medium
+
+  * New upstream beta release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Sun, 23 Mar 2014 12:09:55 +0100
+
+kdepim-runtime (4:4.12.90-0ubuntu1) trusty; urgency=medium
+
+  [ Rohan Garg ]
+  * Add libaccounts-qt-dev, libsignon-qt-dev as build dependencies
+  * Update install file
+
+  [ Jonathan Riddell ]
+  * New upstream beta release
+  * Build with latest signon-qt to fix build failure
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 13 Mar 2014 23:59:30 +0000
+
+kdepim-runtime (4:4.12.4-2) unstable; urgency=medium
+
+  * Team upload
+  * Backport upstream patch to avoid akonadi_imap crash
+    (upstream bug: 329805)
+
+ -- Didier Raboud <odyx@debian.org>  Sat, 10 May 2014 00:52:26 +0200
+
+kdepim-runtime (4:4.12.4-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update install files.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 28 Apr 2014 12:23:48 +0200
+
+kdepim-runtime (4:4.12.3-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 04 Mar 2014 00:06:52 +0100
+
+kdepim-runtime (4:4.12.3-0ubuntu1) trusty; urgency=medium
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Tue, 04 Mar 2014 20:42:44 +0100
+
+kdepim-runtime (4:4.12.2-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Update install files.
+  * Update build dependencies.
+  * Bump kde-sc-dev-latest build dependency.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 10 Feb 2014 11:31:30 +0100
+
+kdepim-runtime (4:4.12.2-0ubuntu1) trusty; urgency=medium
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Tue, 04 Feb 2014 23:52:46 +0000
+
+kdepim-runtime (4:4.12.1-0ubuntu1) trusty; urgency=low
+
+  * New upstream bugfix release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Thu, 16 Jan 2014 08:10:50 +0000
+
+kdepim-runtime (4:4.12.0-0ubuntu1) trusty; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 18 Dec 2013 16:51:09 +0000
+
+kdepim-runtime (4:4.11.97-0ubuntu1) trusty; urgency=low
+
+  * New upstream RC release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 29 Nov 2013 12:49:27 +0000
+
+kdepim-runtime (4:4.11.95-0ubuntu1) trusty; urgency=low
+
+  * New upstream beta release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Mon, 25 Nov 2013 17:58:11 +0100
+
+kdepim-runtime (4:4.11.80-0ubuntu1) trusty; urgency=low
+
+  * New upstream beta release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Sat, 23 Nov 2013 17:37:07 +0100
+
+kdepim-runtime (4:4.11.5-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Build the unit tests.
+  * Add autopkgtests.
+  * Bump Standards-Version to 3.9.5, no changes needed.
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 29 Jan 2014 17:19:15 +0100
+
+kdepim-runtime (4:4.11.3-1) unstable; urgency=low
+
+  * New upstream release.
+  * Update build dependencies.
+  * Refresh patches.
+
+ -- Maximiliano Curia <maxy@debian.org>  Sun, 10 Nov 2013 00:48:22 +0100
+
+kdepim-runtime (4:4.11.2-2) experimental; urgency=low
+
+  * Update build-dependencies.
+
+ -- Maximiliano Curia <maxy@debian.org>  Mon, 07 Oct 2013 14:05:25 +0200
+
+kdepim-runtime (4:4.11.2-1) experimental; urgency=low
+
+  * New upstream release.
+  * Update build-dependencies.
+  * Update install files.
+
+ -- Maximiliano Curia <maxy@debian.org>  Sat, 05 Oct 2013 13:20:15 +0200
+
+kdepim-runtime (4:4.11.2-0ubuntu2) trusty; urgency=low
+
+  * Bump to Boost 1.54.
+
+ -- Dmitrijs Ledkovs <xnox@ubuntu.com>  Sat, 26 Oct 2013 22:26:43 +0100
+
+kdepim-runtime (4:4.11.2-0ubuntu1) saucy; urgency=low
+
+  * New upstream bugfix release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 30 Sep 2013 14:20:29 +0100
+
+kdepim-runtime (4:4.11.1-0ubuntu1) saucy; urgency=low
+
+  * New upstream bugfix release.
+
+ -- Howard Chan <smartboyhw@gmail.com>  Fri, 06 Sep 2013 22:19:50 +0100
+
+kdepim-runtime (4:4.11.0-0ubuntu1) saucy; urgency=low
+
+  [ Howard Chan ]
+  * New upstream release
+
+  [ Jonathan Riddell ]
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 14 Aug 2013 00:11:55 +0100
+
+kdepim-runtime (4:4.10.97-0ubuntu1) saucy; urgency=low
+
+  * New upstream RC 2 release
+  * Remove kubuntu_maildir_regression.diff now upstream
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 26 Jul 2013 19:29:24 +0100
+
+kdepim-runtime (4:4.10.95-0ubuntu2) saucy; urgency=low
+
+  * Add kubuntu_maildir_regression.diff from upstream, revert a
+    commit which causes maildir regression - slow behaviour and
+    duplicated mails.
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 23 Jul 2013 14:10:21 +0100
+
+kdepim-runtime (4:4.10.95-0ubuntu1) saucy; urgency=low
+
+  * New upstream RC release
+    - drop kubuntu_access_control.diff and kubuntu_no_crash_without_kolab.diff
+      again. Fixed upstream
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Fri, 19 Jul 2013 12:32:16 +0000
+
+kdepim-runtime (4:4.10.90-0ubuntu5) saucy; urgency=low
+
+  * Make sure google resources are installed
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Mon, 08 Jul 2013 20:02:47 +0100
+
+kdepim-runtime (4:4.10.90-0ubuntu4) saucy; urgency=low
+
+  * Add kubuntu_access_control.diff kubuntu_no_crash_without_kolab.diff
+    requested by Christian Mollekopf <mollekopf@kolabsys.com>
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 05 Jul 2013 16:41:27 +0100
+
+kdepim-runtime (4:4.10.90-0ubuntu3) saucy; urgency=low
+
+  * Add transitional package for akonadi-facebook
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Mon, 01 Jul 2013 15:26:49 +0100
+
+kdepim-runtime (4:4.10.90-0ubuntu2) saucy; urgency=low
+
+  * Add libkfbapi-dev to Build Deps to build facebook backend
+  * Break/Replaces on akonadi-facebook
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Mon, 01 Jul 2013 14:41:56 +0100
+
+kdepim-runtime (4:4.10.90-0ubuntu1) saucy; urgency=low
+
+  [ Michał Zając ]
+  * New upstream beta release
+
+  [ Howard Chan ]
+  * Removed 1 file and added 4 files to
+    kdepim-runtime.install
+  * Added 1 lintian warning to
+    kdepim-runtime.lintian-overrides
+
+ -- Howard Chan <smartboyhw@gmail.com>  Fri, 28 Jun 2013 18:10:39 +0100
+
+kdepim-runtime (4:4.10.80-0ubuntu1) saucy; urgency=low
+
+  [ Rohan Garg ]
+  * New upstream release
+
+  [ Howard Chan ]
+  * Fixed the .install files
+
+  [ Jonathan Riddell ]
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 21 Jun 2013 01:11:11 +0100
+
+kdepim-runtime (4:4.10.5-2) unstable; urgency=low
+
+  * Team upload.
+
+  [ Pino Toscano ]
+  * Enable the kolabproxy Akonadi resource: (Closes: #705406)
+    - add the libkolabxml-dev and libkolab-dev build dependencies
+    - update kdepim-runtime.install with the newly installed files
+    - make sure to force the minimum libkolab version to 0.4.2-7, as it
+      provides a wanted bugfix
+  * Install the akonaditray icons.
+  * Remove handling of libkdepim-runtime-dms-copy.so, no more shipped.
+  * Update lintian overrides.
+  * Disable the build of tests, they are not run anyway.
+  * Enable the Google Akonadi resource:
+    - add the libkgapi-dev and libqtwebkit-dev build dependencies
+    - update kdepim-runtime.install with the newly installed files
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Mon, 09 Sep 2013 09:59:51 -0300
+
+kdepim-runtime (4:4.10.5-1) unstable; urgency=low
+
+  * New upstream release.
+  * Temporarily disable libkgapi build-dep.
+  * Remove libkgapi based services.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 12 Jul 2013 15:39:52 +0200
+
+kdepim-runtime (4:4.10.4-1) experimental; urgency=low
+
+  * New upstream release.
+  * Update patches.
+  * Bump debhelper build-dep and compat to 9.
+  * Bump Standards-Version to 3.9.4.
+  * Update vcs fields.
+  * Add myself to uploaders.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 14 Jun 2013 16:18:57 +0200
+
+kdepim-runtime (4:4.10.4-0ubuntu1) saucy-proposed; urgency=low
+
+  * New upstream bugfix release
+    - Add libqtwebkit-dev, libqjson-dev, libkgapi-dev, libkolabxml-dev
+      libkolab-dev, libcurl4-openssl-dev to build-depends.
+    - Update install files
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Fri, 07 Jun 2013 00:28:12 +0100
+
+kdepim-runtime (4:4.10.3-0ubuntu1) saucy; urgency=low
+
+  * New upstream release
+  * Merge with Debian Unstable, remaining changes:
+    - Keep versioned boost build-depends
+    - Do not install the akonaditray .desktop file
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 23 May 2013 11:04:34 +0000
+
+kdepim-runtime (4:4.10.2-3) experimental; urgency=low
+
+  * Shuffle around build-deps to work around aptitude.
+  * Take a patch from upstream to reduce the warnings from the nepomuk-feeder.
+
+ -- Sune Vuorela <sune@debian.org>  Mon, 22 Apr 2013 08:49:22 +0200
+
+kdepim-runtime (4:4.10.2-2) experimental; urgency=low
+
+  [ Pino Toscano ]
+  * Bump build dependencies according to the upstream requirements:
+    - kdelibs5-dev >= 4:4.10
+    - kdepimlibs5-dev >= 4:4.10.1
+    - libakonadi-dev >= 1.8
+    - shared-desktop-ontologies >= 0.10
+  * Bump akonadi-server dependency to >= 1.8.
+
+ -- Sune Vuorela <sune@debian.org>  Wed, 17 Apr 2013 22:57:05 +0200
+
+kdepim-runtime (4:4.10.2-1) experimental; urgency=low
+
+  * New upstream release
+  * Update copyright file
+  * Update install files
+  * Update uploaders
+
+ -- Sune Vuorela <sune@debian.org>  Tue, 26 Mar 2013 14:42:10 +0000
+
+kdepim-runtime (4:4.10.2-0ubuntu1) raring; urgency=low
+
+  * New upstream bugfix release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sun, 31 Mar 2013 14:45:39 +0200
+
+kdepim-runtime (4:4.10.1-0ubuntu1) raring-proposed; urgency=low
+
+  * New upstream bugfix release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Tue, 05 Mar 2013 15:41:47 +0000
+
+kdepim-runtime (4:4.10.0-0ubuntu1) raring-proposed; urgency=low
+
+  * New upstream release
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Wed, 06 Feb 2013 11:49:44 +0000
+
+kdepim-runtime (4:4.9.98-0ubuntu1) raring-proposed; urgency=low
+
+  * New upstream release candidate
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 18 Jan 2013 15:30:05 +0000
+
+kdepim-runtime (4:4.9.97-0ubuntu1) raring; urgency=low
+
+  * New upstream release candidate
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Thu, 03 Jan 2013 22:32:26 +0100
+
+kdepim-runtime (4:4.9.95-0ubuntu1) raring; urgency=low
+
+  * New upstream RC release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 18 Dec 2012 23:26:40 +0000
+
+kdepim-runtime (4:4.9.90-0ubuntu1) raring-proposed; urgency=low
+
+  * New upstream beta release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 07 Dec 2012 17:49:43 +0000
+
+kdepim-runtime (4:4.9.80-0ubuntu1) raring; urgency=low
+
+  [ Jonathan Riddell ]
+  * New upstream beta release
+
+  [ Scott Kitterman ]
+  * Add nepomuk-core-dev to build-depends
+  * Build-depend on libboost-thread1.49-dev instead of libboost-thread-dev for
+    consistency
+  * Drop libkdepim-runtime-dms-copy.so from kdepim-runtime.install - it is
+    replaced by nepomuk-core
+  * Add new akonadi_icaldir_resource, nepomukpimindexerutility, and related
+    files to kdepim-runtime.install
+
+ -- Scott Kitterman <scott@kitterman.com>  Tue, 20 Nov 2012 21:10:50 -0500
+
+kdepim-runtime (4:4.9.3-0ubuntu1) raring; urgency=low
+
+  * New upstream release (LP: #1074747)
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Tue, 06 Nov 2012 22:33:42 +0100
+
+kdepim-runtime (4:4.9.2-0ubuntu2) quantal; urgency=low
+
+  * Rebuild to get missing binaries that were lost due to being copied from
+    proposed to release before they were built
+
+ -- Scott Kitterman <scott@kitterman.com>  Fri, 05 Oct 2012 07:08:33 -0400
+
+kdepim-runtime (4:4.9.2-0ubuntu1) quantal-proposed; urgency=low
+
+  * New upstream bugfix release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 02 Oct 2012 15:24:52 +0100
+
+kdepim-runtime (4:4.9.1-0ubuntu1) quantal; urgency=low
+
+  * New upstream release
+  * Build dep on libxerces-c-dev and libboost-thread-dev (were implicitly pulled
+    in earlier)
+  * Make sonames in .install more generic (4.9.* instead of 4.9.0)
+
+ -- Harald Sitter <apachelogger@ubuntu.com>  Mon, 10 Sep 2012 18:26:42 +0530
+
+kdepim-runtime (4:4.9.0-0ubuntu2) quantal; urgency=low
+
+  * Build-dep on kdelibs 4.9.0a, adjust .install files to new library
+    version no
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 02 Aug 2012 11:57:50 +0100
+
+kdepim-runtime (4:4.9.0-0ubuntu1) quantal; urgency=low
+
+  * New upstream release
+  * Use direct build-depends versions rather than kde-sc-dev-latest
+  * Add build-dep on libkolab, not in universe
+  * Build-dep on libkolabxml-dev
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 30 Jul 2012 10:27:09 +0100
+
+kdepim-runtime (4:4.8.90-0ubuntu5) quantal; urgency=low
+
+  * Add build-dep on libqtwebkit-dev
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 17 Jul 2012 13:36:53 +0100
+
+kdepim-runtime (4:4.8.90-0ubuntu4) quantal; urgency=low
+
+  * Add build-dep on libqjson-dev
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 17 Jul 2012 09:46:12 +0100
+
+kdepim-runtime (4:4.8.90-0ubuntu3) quantal; urgency=low
+
+  * Add build-dep on libkgapi-dev and add new files for Google resource
+    to kdepim-runtime.install
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 12 Jul 2012 15:14:26 +0100
+
+kdepim-runtime (4:4.8.90-0ubuntu2) quantal; urgency=low
+
+  * Do not add autostart link for akonaditray
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 09 Jul 2012 12:28:06 +0100
+
+kdepim-runtime (4:4.8.90-0ubuntu1) quantal; urgency=low
+
+  * New upstream beta release.
+
+ -- Felix Geyer <debfx@ubuntu.com>  Mon, 11 Jun 2012 23:17:13 +0200
+
+kdepim-runtime (4:4.8.80-0ubuntu1) quantal; urgency=low
+
+  * New upstream beta release
+   - Bump on build dependencies
+   - Removed Kolab and added tine20 stuff to kdepim-runtime.install
+
+ -- Michal Zajac <quintasan@kubuntu.org>  Sun, 27 May 2012 02:25:31 +0200
+
+kdepim-runtime (4:4.8.4-1) experimental; urgency=low
+
+  * New upstream release.
+  * Team upload.
+
+  [ George Kiagiadakis ]
+  * Add myself to uploaders.
+
+  [ Jan Losinski ]
+  * Update install files.
+
+  [ Modestas Vainius ]
+  * Require KDE SC 4.8.4 for building.
+  * Update lintian overrides.
+  * Drop debian_set_library_version.diff patch, not needed.
+  * Do not generate shlibs for usr/lib/libkdepim-runtime-dms-copy.so.
+
+  [ José Manuel Santamaría Lema ]
+  * Bump shared-desktop-ontologies build depend to 0.6.50.
+  * Update installed files.
+
+  [ Eshat Cakar ]
+  * Bump kdelibs5-dev and kdepimlibs5-dev build dependencies to 4:4.8.
+  * Update installed files in 4.8.
+  * Add watch file.
+  * Bump libakonadi-dev build dependency version to 1.7.2.
+
+ -- Modestas Vainius <modax@debian.org>  Sun, 24 Jun 2012 14:28:48 +0300
+
+kdepim-runtime (4:4.8.3-0ubuntu1) quantal; urgency=low
+
+  * New upstream release
+    - update kdepim-runtime.install
+      (libnepomukdatamanagement-copy was renamed to kdepim-runtime-dms-copy)
+  * Switch boost build-dep to 1.49
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Mon, 14 May 2012 11:30:55 +0200
+
+kdepim-runtime (4:4.8.2a-0ubuntu2) precise-proposed; urgency=low
+
+  * Rebuild for .pot generation
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 12 Apr 2012 16:32:02 +0100
+
+kdepim-runtime (4:4.8.2a-0ubuntu1) precise; urgency=low
+
+  * New upstream release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sat, 31 Mar 2012 19:18:21 +0200
+
+kdepim-runtime (4:4.8.1-0ubuntu1) precise; urgency=low
+
+  * New upstream release
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sat, 03 Mar 2012 18:27:36 +0100
+
+kdepim-runtime (4:4.8.0a-0ubuntu2) precise; urgency=low
+
+  * Bump kde library build-depends to 4.8 fix fail to build
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 26 Jan 2012 13:55:08 +0000
+
+kdepim-runtime (4:4.8.0a-0ubuntu1) precise; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Thu, 19 Jan 2012 12:01:24 +0000
+
+kdepim-runtime (4:4.7.97-0ubuntu1) precise; urgency=low
+
+  * New upstream RC release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 04 Jan 2012 13:14:59 +0000
+
+kdepim-runtime (4:4.7.95-0ubuntu1) precise; urgency=low
+
+  * New upstream release candidate
+  * Correctly refresh not-installed
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Sat, 24 Dec 2011 14:28:51 +0100
+
+kdepim-runtime (4:4.7.90-0ubuntu2) precise; urgency=low
+
+  * Add libnepomukdatamanagement-copy.so to kdepim-runtime.install
+    required by akonadi_nepomuk_feeder
+  * refresh not-installed
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Fri, 23 Dec 2011 00:35:07 +0100
+
+kdepim-runtime (4:4.7.90-0ubuntu1) precise; urgency=low
+
+  * new upstream beta release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Sat, 17 Dec 2011 19:11:47 +0000
+
+kdepim-runtime (4:4.7.3-0ubuntu1) precise; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Kolberg <bulldog98@kubuntu-de.org>  Sat, 29 Oct 2011 11:56:59 +0200
+
+kdepim-runtime (4:4.7.2+git111007-0ubuntu1) oneiric; urgency=low
+
+  * Update to KDE 4.7 branch head, commit 2271a28b
+
+ -- Scott Kitterman <scott@kitterman.com>  Fri, 07 Oct 2011 15:28:56 -0500
+
+kdepim-runtime (4:4.7.2-0ubuntu1) oneiric; urgency=low
+
+  * New upstream bugfix release
+  * Auto start akonaditray by symlinking the desktop file to
+    /usr/share/autostart
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Sat, 01 Oct 2011 23:42:23 +0530
+
+kdepim-runtime (4:4.7.1+git110930-0ubuntu1) oneiric; urgency=low
+
+  * Update to KDE 4.7 branch head, commit fec8aae3
+
+ -- Scott Kitterman <scott@kitterman.com>  Fri, 30 Sep 2011 19:35:10 -0400
+
+kdepim-runtime (4:4.7.1+git110927-0ubuntu1) oneiric; urgency=low
+
+  * Update to KDE 4.7 branch head, commit 6b65ce45
+    - Drop debian/patches/0001-Ignore-items-with-empty-remote-ids-here.patch
+      as it's included in the updated snapshot
+
+ -- Scott Kitterman <scott@kitterman.com>  Wed, 28 Sep 2011 00:33:36 -0400
+
+kdepim-runtime (4:4.7.1-0ubuntu3) oneiric; urgency=low
+
+  * Add debian/patches/0001-Ignore-items-with-empty-remote-ids-here.patch
+    cherry-picked from upstream to fix mail loss inducing problem with pop3
+    connections
+
+ -- Scott Kitterman <scott@kitterman.com>  Wed, 21 Sep 2011 00:14:59 -0400
+
+kdepim-runtime (4:4.7.1-0ubuntu2) oneiric; urgency=low
+
+  * No-change rebuild so translations aren't stripped from .desktop
+    files anymore.
+
+ -- Felix Geyer <debfx-pkg@fobos.de>  Fri, 16 Sep 2011 00:47:16 +0200
+
+kdepim-runtime (4:4.7.1-0ubuntu1) oneiric; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Kolberg <bulldog98@kubuntu-de.org>  Sat, 03 Sep 2011 12:06:10 +0200
+
+kdepim-runtime (4:4.7.0-0ubuntu1) oneiric; urgency=low
+
+  * New upstrem release
+    - update kdepim-runtime.install
+    - Update Vcs lines for new branch location.
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Fri, 22 Jul 2011 22:01:26 +0200
+
+kdepim-runtime (4:4.6.0-0ubuntu1) raring; urgency=low
+
+  * New upstream release
+    - refresh fix_ontology_vs_feeder_automoc_race_condition.diff
+    - update kdepim-runtime.install
+    - kdepim-runtime-dbg Breaks/Replaces kdepim-dbg << 4:4.5.96
+
+ -- Jonathan Kolberg <bulldog98@kubuntu-de.org>  Sat, 11 Jun 2011 14:00:20 +0200
+
+kdepim-runtime (4:4.4.11.1-6) unstable; urgency=low
+
+  * Team upload.
+  * Do not install the nepomuk feeders. They fill the nepomuk database with
+    data in ways that makes nepomuk queries amazingly slow. This came from
+    a discussion with upstream (Closes: #696054).
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Sun, 16 Dec 2012 13:11:35 -0300
+
+kdepim-runtime (4:4.4.11.1-5) unstable; urgency=low
+
+  * Add epoch to kdepim-runtime-dbg Breaks/Replaces on kdepim-dbg.
+  * Make kdepim-runtime-dbg depend on kdepim-runtime.
+  * Make kdepim-rumtime priority: optional since it is injected via shlibs into
+    depends of many other optional packages.
+
+ -- Modestas Vainius <modax@debian.org>  Sun, 24 Jun 2012 13:11:53 +0300
+
+kdepim-runtime (4:4.4.11.1-4) unstable; urgency=low
+
+  * Team upload.
+
+  [ Michael Biebl ]
+  * Hide akonaditray to not show up in the menu. (Closes: #613718)
+
+  [ Pino Toscano ]
+  * Override GENERIC_LIB_VERSION and KDE_NON_GENERIC_LIB_VERSION to not depend
+    on the kdelibs version. (Closes: #665060)
+  * Add Homepage in control.
+  * Small touches to the descriptions.
+  * Bump Standards-Version to 3.9.3, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 25 May 2012 14:33:17 +0200
+
+kdepim-runtime (4:4.4.11.1-3) unstable; urgency=low
+
+  [ Modestas Vainius ]
+  * Version kdepim-dbg Breaks/Replaces. Otherwise, kdepim-runtime-dbg is not
+    co-installable with kdepim-dbg.
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Bump Standards-Version. No changes required.
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Sat, 26 Nov 2011 21:43:16 -0300
+
+kdepim-runtime (4:4.4.11.1-2ubuntu1) oneiric; urgency=low
+
+  [ Jonathan Thomas ]
+  * Merge with Debian Unstable, remaining changes:
+    - Keep versioned boost build-depends
+    - Do not install the akonaditray .desktop file
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Mon, 30 May 2011 18:52:18 -0400
+
+kdepim-runtime (4:4.4.11.1-2) unstable; urgency=low
+
+  * Release to unstable.
+
+ -- Modestas Vainius <modax@debian.org>  Thu, 26 May 2011 22:55:30 +0300
+
+kdepim-runtime (4:4.4.11.1-1) experimental; urgency=low
+
+  * New upstream release.
+
+  [ José Manuel Santamaría Lema ]
+  * Update installed files.
+  * Bump build dependencies:
+    - kdelibs5-dev to 4:4.6
+    - kdepimlibs5-dev  to 4:4.6
+    - libakonadi-dev to 1.5.0
+    - kde-sc-dev-latest to 4:4.6.2
+  * Bump S-V to 3.9.1: add Breaks next to Replaces where needed.
+  * Refresh patch.
+  * Add debian/not-installed.
+  * Add myself to Uploaders.
+
+  [ Modestas Vainius ]
+  * Add abort-on-upstream-changes to debian/source/local-options.
+  * Switch debian/rules engine to dhmk qt-kde-team/2/*.
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Wed, 27 Apr 2011 12:23:43 +0300
+
+kdepim-runtime (4:4.4.10-0ubuntu2) natty; urgency=low
+
+  * Don't install the akonaditray desktop file anymore.
+
+ -- Felix Geyer <debfx-pkg@fobos.de>  Mon, 28 Feb 2011 22:26:56 +0100
+
+kdepim-runtime (4:4.4.10-0ubuntu1) natty; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 31 Jan 2011 15:49:11 +0000
+
+kdepim-runtime (4:4.4.9-0ubuntu1) natty; urgency=low
+
+  * New upstream release
+
+ -- Scott Kitterman <scott@kitterman.com>  Wed, 22 Dec 2010 18:15:30 -0500
+
+kdepim-runtime (4:4.4.8-0ubuntu1) natty; urgency=low
+
+  * New upstream release
+
+ -- Rohan Garg <rohangarg@ubuntu.com>  Mon, 06 Dec 2010 17:50:59 +0530
+
+kdepim-runtime (4:4.4.7-1) unstable; urgency=low
+
+  * New upstream release.
+
+ -- Modestas Vainius <modax@debian.org>  Fri, 22 Oct 2010 21:41:43 +0300
+
+kdepim-runtime (4:4.4.7-0ubuntu2) natty; urgency=low
+
+  * Bump so version to 4.6.0 in debian/kdepim-runtime.install for rebuild
+    against KDE 4.6 kdepimlibs and new akonadi
+  * Bump minimum version of kde-sc-dev-latest and kdepimlibs5-dev to 4:4.5.80
+
+ -- Scott Kitterman <scott@kitterman.com>  Wed, 24 Nov 2010 19:48:13 -0500
+
+kdepim-runtime (4:4.4.7-0ubuntu1) natty; urgency=low
+
+  * New upstream release
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Sat, 23 Oct 2010 20:23:11 +0200
+
+kdepim-runtime (4:4.4.6-1) unstable; urgency=low
+
+  * New upstream bugfix release.
+  * Point debian/control Vcs fields to the new Git repository.
+  * Fix a race between akonado_nepomuk_*_feeder_automoc and
+    autogeneration of ontology headers (nie.h). (Closes: #596908)
+
+ -- Modestas Vainius <modax@debian.org>  Sat, 18 Sep 2010 20:18:58 +0300
+
+kdepim-runtime (4:4.4.6-0ubuntu2) natty; urgency=low
+
+  * Merge with Debian unstable remaining changes:
+    - Bump soname in kdepim-runtime.install
+    - Keep versioned boost build-depends
+    - Build against kdelibs5-dev 4.5.2-0ubuntu1 for libkutils4 transition
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Sun, 17 Oct 2010 03:32:44 +0200
+
+kdepim-runtime (4:4.4.6-1) unstable; urgency=low
+
+  * New upstream bugfix release.
+  * Point debian/control Vcs fields to the new Git repository.
+  * Fix a race between akonado_nepomuk_*_feeder_automoc and
+    autogeneration of ontology headers (nie.h). (Closes: #596908)
+
+ -- Modestas Vainius <modax@debian.org>  Sat, 18 Sep 2010 20:18:58 +0300
+
+kdepim-runtime (4:4.4.6-0ubuntu1) maverick; urgency=low
+
+  [ Rohan Garg ]
+  * New upstream release
+  * Convert to source format 3.0
+
+  [ Alessandro Ghersi ]
+  * Bump build-dependencies
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Fri, 10 Sep 2010 17:31:34 +0530
+
+kdepim-runtime (4:4.4.5-1) unstable; urgency=low
+
+  * New upstream release.
+  * Bump kde-sc-dev-latest build dependency to 4:4.4.5.
+
+ -- Modestas Vainius <modax@debian.org>  Sun, 04 Jul 2010 19:00:52 +0300
+
+kdepim-runtime (4:4.4.5-0ubuntu1) maverick; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 28 Jun 2010 14:00:53 +0100
+
+kdepim-runtime (4:4.4.5-1) unstable; urgency=low
+
+  * New upstream release.
+  * Bump kde-sc-dev-latest build dependency to 4:4.4.5.
+
+ -- Modestas Vainius <modax@debian.org>  Sun, 04 Jul 2010 19:00:52 +0300
+
+kdepim-runtime (4:4.4.4-1) unstable; urgency=low
+
+  * New upstream release.
+
+  [ Modestas Vainius ]
+  * Bump pkg-kde-tools build dependency to (>= 0.9) for HTML_INSTALL_DIR
+    switch and 3.0 (quilt) source format support.
+  * Switch to 3.0 (quilt) source package format and original tar.bz2
+    tarballs.
+  * Drop quilt from Build-Depends, no longer needed for 3.0 (quilt).
+  * Remove debian/README.source. Patch support is part of source format
+    now.
+  * Drop quilt-build-dep-but-no-series-file from lintian source overrides,
+    it is no longer relevant.
+  * Bump kde-sc-dev-latest build dependency to 4:4.4.4.
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Tue, 01 Jun 2010 01:15:17 +0300
+
+kdepim-runtime (4:4.4.4-0ubuntu1) maverick; urgency=low
+
+  * New upstream release
+    - Bump build-depends
+    - Bump soname in kdepim-runtime.install
+  * Switch to dpkg-source 3.0 (quilt) format
+    - Remove README.source no longer need
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Tue, 08 Jun 2010 19:57:47 +0200
+
+kdepim-runtime (4:4.4.4-1) unstable; urgency=low
+
+  * New upstream release.
+
+  [ Modestas Vainius ]
+  * Bump pkg-kde-tools build dependency to (>= 0.9) for HTML_INSTALL_DIR
+    switch and 3.0 (quilt) source format support.
+  * Switch to 3.0 (quilt) source package format and original tar.bz2
+    tarballs.
+  * Drop quilt from Build-Depends, no longer needed for 3.0 (quilt).
+  * Remove debian/README.source. Patch support is part of source format
+    now.
+  * Drop quilt-build-dep-but-no-series-file from lintian source overrides,
+    it is no longer relevant.
+  * Bump kde-sc-dev-latest build dependency to 4:4.4.4.
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Tue, 01 Jun 2010 01:15:17 +0300
+
+kdepim-runtime (4:4.4.3-1ubuntu1) maverick; urgency=low
+
+  * Merge with Debian unstable, remaining changes:
+    - Keep versioned boost build-depends
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Thu, 20 May 2010 22:33:10 +0200
+
+kdepim-runtime (4:4.4.3-1) unstable; urgency=low
+
+  * New upstream release.
+
+  [ Modestas Vainius ]
+  * Bump kde-sc-dev-latest build dependency to 4.4.3.
+  * Release KDE SC 4.4.3 to unstable.
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Sat, 01 May 2010 23:37:56 +0300
+
+kdepim-runtime (4:4.4.3-0ubuntu1) lucid; urgency=low
+
+  * New upstream bugfix release
+    - Bump KDE build-depends to 4.4.3
+
+ -- Christian Mangold <neversfelde@ubuntu.com>  Fri, 30 Apr 2010 23:00:56 +0200
+
+kdepim-runtime (4:4.4.2-1) experimental; urgency=low
+
+  * New upstream release.
+
+  [ Modestas Vainius ]
+  * Add myself as uploader.
+  * Fix Vcs-Browser URL.
+  * Bump Standards-Version to 3.8.4: no changes neeeded.
+  * Bump KDE build dependencies to 4:4.4.
+  * Drop libknotificationitem-1-dev from Build-depends. No longer needed.
+  * Add kde-sc-dev-latest (>= 4:4.4.2) to Build-Depends.
+  * Bump pkg-kde-tools build dependency to 0.6.4.
+  * Bump akonadi build dependency to 1.3.0.
+  * Add new build depends:
+    - libstreamanalyzer-dev;
+    - shared-mime-info (>= 0.30);
+    - shared-desktop-ontologies (>= 0.2);
+  * Add lintian overrides.
+  * Add README.source.
+  * Switch kdepim-runtime-dbg section to debug and priority to extra.
+  * Make kdepim-runtime depend on the kdepimlibs-kio-plugins package.
+  * Make kdepim-runtime depend on akonadi-server (>= 1.3).
+  * Make kdepim-runtime break kdepimlibs5 (<< 4:4.4).
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Fri, 09 Apr 2010 18:40:01 +0300
+
+kdepim-runtime (4:4.4.2-0ubuntu1) lucid; urgency=low
+
+  * New upstream release
+    - Bump build-depends
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Sat, 27 Mar 2010 14:48:17 +0100
+
+kdepim-runtime (4:4.4.1-0ubuntu1) lucid; urgency=low
+
+  * New upstream release
+    - Bump build-dependends
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Sat, 27 Feb 2010 05:11:37 +0100
+
+kdepim-runtime (4:4.4.0-0ubuntu1) lucid; urgency=low
+
+  * New upstream release
+    - Bump build-dependends
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Thu, 04 Feb 2010 20:25:45 +0100
+
+kdepim-runtime (4:4.3.98-0ubuntu1) lucid; urgency=low
+
+  [ Christian Mangold ]
+  * New upstream release candidate
+    - Bump build dep versions
+
+  [ Alessandro Ghersi ]
+  * Bump Qt to 4.6.1
+
+ -- Christian Mangold <neversfelde@ubuntu.com>  Mon, 01 Feb 2010 22:52:14 +0100
+
+kdepim-runtime (4:4.3.95-0ubuntu1) lucid; urgency=low
+
+  * New upstream release:
+    - Bump build-depend versions
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Wed, 20 Jan 2010 13:24:58 +0100
+
+kdepim-runtime (4:4.3.90-0ubuntu1) lucid; urgency=low
+
+  * New upstream beta release:
+    - Bump build-depend versions
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Wed, 06 Jan 2010 18:57:08 -0500
+
+kdepim-runtime (4:4.3.85-0ubuntu2) lucid; urgency=low
+
+  * Remove debian/patches/* to fix FTBFS due to lack of quilt build-dep
+
+ -- Scott Kitterman <scott@kitterman.com>  Tue, 22 Dec 2009 09:19:25 -0500
+
+kdepim-runtime (4:4.3.85-0ubuntu1) lucid; urgency=low
+
+  * New upstream beta release:
+    - Bump build-depend versions
+    - Remove kubuntu_01_akonadiconsole_to_system.diff, akonadiconsole removed
+      upstream
+    - Update kdepim-runtime.install
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Fri, 18 Dec 2009 16:47:43 -0500
+
+kdepim-runtime (4:4.3.80-0ubuntu1) lucid; urgency=low
+
+  * New upstream beta release:
+    - Refresh all patches
+    - Bump build-depend versions
+    - Remove build-depend on libknotificationitem-dev, it's part of
+      kdelibs5-dev now
+    - Add build-depend on shared-desktop-ontologies for nepomuk support
+    - Add build-depend on libstreamanalyzer-dev for strigi support
+    - Add build-depend on libx11-dev to prevent FTBFS
+    - Update various .install files
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Thu, 03 Dec 2009 15:38:40 -0500
+
+kdepim-runtime (4:4.3.4-1) unstable; urgency=low
+
+  * New upstream release.
+
+  +++ Changes by Modestas Vainius:
+
+  * Bump KDE build dependencies to current version.
+  * Update install files.
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Wed, 09 Dec 2009 00:24:11 +0200
+
+kdepim-runtime (4:4.3.3-0ubuntu3) lucid; urgency=low
+
+  * Add missing epoch to Qt build-depends version
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 25 Nov 2009 13:47:01 +0000
+
+kdepim-runtime (4:4.3.3-0ubuntu2) lucid; urgency=low
+
+  * Rebuild against Qt 4.6 rc 1, which is binary incompatible with 4.6
+    beta
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 24 Nov 2009 08:59:54 +0000
+
+kdepim-runtime (4:4.3.3-0ubuntu1) lucid; urgency=low
+
+  * Merge with Debian testing, remaining changes:
+    - Keep versioned boost build-depends
+    - Keep build-depend on libknotificationitem-dev rather than -1-dev
+    - Keep kubuntu_01_akonadiconsole_to_system.diff
+    - Replace/conflict old kdepim-runtime packages
+    - kdepim-runtime depends on akonadi-server
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Sat, 07 Nov 2009 18:45:28 -0500
+
+kdepim-runtime (4:4.3.3-0ubuntu1) karmic; urgency=low
+
+  * New upstream release:
+    - Bump build-depend versions
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Sat, 31 Oct 2009 16:43:57 +0100
+
+kdepim-runtime (4:4.3.2-1) unstable; urgency=low
+
+  * New upstream release.
+
+ -- Fathi Boudra <fabo@debian.org>  Thu, 08 Oct 2009 15:56:57 +0200
+
+kdepim-runtime (4:4.3.2-0ubuntu1) karmic; urgency=low
+
+  * New upstream bugfix release:
+    - Bump build-depend versions
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Sat, 03 Oct 2009 08:22:41 -0400
+
+kdepim-runtime (4:4.3.1-1) unstable; urgency=low
+
+  * New upstream release.
+
+  +++ Changes by Modestas Vainius:
+
+  * Bump KDE build dependencies to 4.3.1.
+  * Bump Standards-Version to 3.8.3.
+  * Add debian/installgen.
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Sat, 29 Aug 2009 15:32:30 +0300
+
+kdepim-runtime (4:4.3.1-0ubuntu1) karmic; urgency=low
+
+  * New upstream release
+    - Bump build-depend versions
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Fri, 28 Aug 2009 23:50:33 +0200
+
+kdepim-runtime (4:4.3.0-1) unstable; urgency=low
+
+  * New upstream release.
+
+  +++ Changes by Modestas Vainius:
+
+  * Build depend on libboost-dev.
+  * Add Vcs-* field to debian/control.
+  * Do not install devel-only dbus interfaces xml.
+
+ -- Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>  Tue, 04 Aug 2009 09:19:59 +0200
+
+kdepim-runtime (4:4.3.0-0ubuntu1) karmic; urgency=low
+
+  * New upstream release:
+    - Bump build-depend versions
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Wed, 29 Jul 2009 19:25:53 -0400
+
+kdepim-runtime (4:4.2.98-0ubuntu2) karmic; urgency=low
+
+  * Rebuild with new pkg-kde-tools to build translation templates
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Wed, 29 Jul 2009 18:12:01 +0100
+
+kdepim-runtime (4:4.2.98-0ubuntu1) karmic; urgency=low
+
+  * New upstream release candidiate:
+    - Bump build-depend versions
+  * Have packages depend on (= ${source:Version}) of kdebase-runtime-data to
+    fix two lintian errors
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Wed, 22 Jul 2009 08:32:09 -0400
+
+kdepim-runtime (4.2.96-2) experimental; urgency=low
+
+  * Add akonadi-kde Replaces to kdepim-runtime: akonadi_serializer_bookmark.so
+    is also in akonadi-kde package.
+
+ -- Fathi Boudra <fabo@debian.org>  Wed, 15 Jul 2009 09:24:01 +0200
+
+kdepim-runtime (4.2.96-1) experimental; urgency=low
+
+  * Split out at source level from kdepim.
+
+ -- Sune Vuorela <debian@pusling.com>  Sun, 12 Jul 2009 11:31:53 +0000
+
+kdepim-runtime (4:4.2.96-0ubuntu1) karmic; urgency=low
+
+  * New upstream release
+  * Bump version of kdelibs5-dev build-dep to 4.2.96
+  * Update kdepim-runtime-libs4.install due to the removal of libmbox
+
+ -- Christian Mangold <neversfelde@ubuntu.com>  Fri, 10 Jul 2009 06:37:20 +0200
+
+kdepim-runtime (4:4.2.95a-0ubuntu2) karmic; urgency=low
+
+  * debian/control: add libmaildir4 (<< 4:4.2.95) in Replaces and Conflicts for
+    kdepim-runtime-libs4 package (LP: #394818)
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Thu, 02 Jul 2009 20:29:30 +0200
+
+kdepim-runtime (4:4.2.95a-0ubuntu1) karmic; urgency=low
+
+  * Repack the tarball to include COPYING and COPYING.LIB files
+  * debian/control: add Vcs-Browser and Vcs-Bzr
+
+ -- Alessandro Ghersi <alessandro-ghersi@kubuntu.org>  Thu, 02 Jul 2009 00:38:22 +0200
+
+kdepim-runtime (4:4.2.95-0ubuntu1) karmic; urgency=low
+
+  * Initial release
+
+ -- Jonathan Thomas <echidnaman@kubuntu.org>  Sat, 27 Jun 2009 13:37:43 -0400
+
+kdepim-runtime (4.2.96-2) experimental; urgency=low
+
+  * Add akonadi-kde Replaces to kdepim-runtime: akonadi_serializer_bookmark.so
+    is also in akonadi-kde package.
+
+ -- Fathi Boudra <fabo@debian.org>  Wed, 15 Jul 2009 09:24:01 +0200
+
+kdepim-runtime (4.2.96-1) experimental; urgency=low
+
+  * Split out at source level from kdepim.
+
+ -- Sune Vuorela <debian@pusling.com>  Sun, 12 Jul 2009 11:31:53 +0000

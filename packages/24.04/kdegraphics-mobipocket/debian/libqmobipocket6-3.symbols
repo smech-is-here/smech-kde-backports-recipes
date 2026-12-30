@@ -1,0 +1,19 @@
+# SymbolsHelper-Confirmed: 4:25.07.80 amd64 arm64 armhf ppc64el riscv64 s390x
+libQMobipocket6.so.3 libqmobipocket6-3 #MINVER#
+* Build-Depends-Package: libqmobipocket6-dev
+ _ZN10Mobipocket8DocumentC1EP9QIODevice@Base 4:25.07.80
+ _ZN10Mobipocket8DocumentC2EP9QIODevice@Base 4:25.07.80
+ _ZN10Mobipocket8DocumentD0Ev@Base 4:25.07.80
+ _ZN10Mobipocket8DocumentD1Ev@Base 24.02.2
+ _ZN10Mobipocket8DocumentD2Ev@Base 24.02.2
+ _ZNK10Mobipocket8Document10imageCountEv@Base 24.02.2
+ _ZNK10Mobipocket8Document4textEi@Base 24.02.2
+ _ZNK10Mobipocket8Document6hasDRMEv@Base 24.02.2
+ _ZNK10Mobipocket8Document7isValidEv@Base 24.02.2
+ _ZNK10Mobipocket8Document8getImageEi@Base 24.02.2
+ _ZNK10Mobipocket8Document8metadataEv@Base 24.02.2
+ _ZNK10Mobipocket8Document9thumbnailEv@Base 24.02.2
+ (optional=templinst)_ZNSt8_Rb_treeIN10Mobipocket8Document7MetaKeyESt4pairIKS2_7QStringESt10_Select1stIS6_ESt4lessIS2_ESaIS6_EE16_M_insert_uniqueIS6_EES3_ISt17_Rb_tree_iteratorIS6_EbEOT_@Base 24.02.2
+ _ZTIN10Mobipocket8DocumentE@Base 4:25.07.80
+ _ZTSN10Mobipocket8DocumentE@Base 4:25.07.80
+ _ZTVN10Mobipocket8DocumentE@Base 4:25.07.80

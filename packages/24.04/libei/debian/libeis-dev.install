@@ -1,0 +1,3 @@
+usr/include/libei-1.0/libeis.h
+usr/lib/*/libeis.so
+usr/lib/*/pkgconfig/libeis-1.0.pc

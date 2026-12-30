@@ -1,0 +1,24 @@
+sphinxcontrib-github-alt (1.2-2build1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 11:11:18 +0200
+
+sphinxcontrib-github-alt (1.2-2build1) resolute; urgency=medium
+
+  * No-change mass rebuild for Ubuntu 26.04 (LP: #2132257)
+
+ -- Sebastien Bacher <seb128@debian.org>  Thu, 29 Jan 2026 21:45:30 +0100
+
+sphinxcontrib-github-alt (1.2-2) unstable; urgency=medium
+
+  * Source-only upload
+
+ -- Julian Gilbey <jdg@debian.org>  Wed, 08 May 2024 17:23:02 +0100
+
+sphinxcontrib-github-alt (1.2-1) unstable; urgency=medium
+
+  * Initial upload (closes: #1060128)
+
+ -- Julian Gilbey <jdg@debian.org>  Mon, 08 Apr 2024 07:08:19 +0100

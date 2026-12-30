@@ -1,0 +1,322 @@
+kpublictransport (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:12 +0000
+
+kpublictransport (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:48:24 +0000
+
+kpublictransport (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:42:34 +0000
+
+kpublictransport (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 17 Jan 2026 11:15:38 +0000
+
+kpublictransport (25.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Drop Rules-Requires-Root: no, not needed anymore since trixie.
+  * Switch to debian/watch format version 5.
+  * Add/update Heiko Becker’s key in upstream keyring.
+  * Add build dependency on qt6-positioning-dev until qt6-location-dev
+    correctly depends on it.
+  * Refresh copyright information.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 14 Jan 2026 14:15:55 +0100
+
+kpublictransport (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:11:12 +0000
+
+kpublictransport (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:29:31 +0000
+
+kpublictransport (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:11:27 +0000
+
+kpublictransport (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+  * Update build-deps and deps with the info from cmake.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:54:57 +0000
+
+kpublictransport (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:17:23 +0000
+
+kpublictransport (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:51:56 +0100
+
+kpublictransport (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:56:29 +0100
+
+kpublictransport (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:27:33 +0100
+
+kpublictransport (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:54:39 +0100
+
+kpublictransport (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+  * Build depend on kirigami-addons-dev
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:43:54 +0100
+
+kpublictransport (25.04.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.3).
+    - Ignore empty path sections when computing the bounding box.
+    - Update Transitous coverage data.
+    - Parse more DB vehicle layout feature types.
+    - Fix DE-NI Efa endpoint URL.
+    - Update Transitous coverage data.
+    - NRW ZKS has a working SSL certificate meanwhile.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 27 Jul 2025 15:08:08 +0200
+
+kpublictransport (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:50:41 +0100
+
+kpublictransport (25.04.2-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.1).
+    - Treat neither a positive nor a negative cache hit as missing backend.
+    - Adapt test data to different storage format in 25.04.
+    - Fix ÖBB onboard API journey data parsing and extract track information.
+    - Add QML module dependency information.
+    - Fix MOTIS v2 admin area parsing.
+  * New upstream release (25.04.2).
+    - Fix OTP arrival platform parsing.
+    - Fix parsing of EFA operator names.
+    - Continue backend search until we find at least one that covers both
+    sides.
+    - Consider all higher coverage types as well for journey coverage checks.
+    - Make line asset loading also work for stopovers without coordinates.
+    - Retain trip identifiers in DB trip queries.
+    - Add onboard API support for Ouigo ES.
+    - Check type before reading a numeric JSON value.
+    - Include Estonia in DB's coverage area. (kde#504042)
+    - Make mode filters work on the bwegt EFA endpoint.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 10 Jun 2025 00:17:59 +0200
+
+kpublictransport (25.04.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Update build-deps and deps with the info from cmake.
+  * Review copyright information.
+  * Bump Standards-Version to 4.7.2, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 21:45:25 +0200
+
+kpublictransport (24.12.0-2) unstable; urgency=medium
+
+  * Release to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 19 Dec 2024 00:07:06 +0100
+
+kpublictransport (24.12.0-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 16 Dec 2024 21:56:57 +0100
+
+kpublictransport (24.08.2-2) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Use dh_qmldeps to detect QML dependencies.
+  * Use dh-sequence-pkgkde-symbolshelper instead of --with.
+  * Temporarily add qt6-declarative-private-dev to workaround #1087385.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 25 Nov 2024 14:39:56 +0100
+
+kpublictransport (24.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (24.08.2).
+  * Ship qml package in dev packge.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 12 Oct 2024 13:35:36 +0200
+
+kpublictransport (24.08.1-3) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Fix creation of virtual package.
+  * Add lintian-override for usage of virtual package.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 28 Sep 2024 23:20:41 +0200
+
+kpublictransport (24.08.1-2) experimental; urgency=medium
+
+  * Team upload.
+  * Update Standards-Version (no changes needed).
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 25 Sep 2024 22:31:44 +0200
+
+kpublictransport (24.08.1-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release (24.08.1.
+  * Update build-deps and deps with the info from cmake.
+  * Update copryright file.
+  * Switch to Qt6:
+    - Build qml6 module
+    - Update install paths to Qt6
+    - update B-ds to Qt6/KF6.
+  * Use virtual packages to bundle KDEPIM.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 25 Sep 2024 00:27:03 +0200
+
+kpublictransport (23.04.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * Add Build-Depends-Package to symbols file.
+  * Re-export upstream signing key without extra signatures.
+  * Update symbols from buildds for 23.04.2.
+  * Release to unstable with new lib libkpublictransportonboard1.
+  * Update symbols from build for 23.04.3.
+  * Replace build-deps: pkg-config -> pkgconf.
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 18 Feb 2024 21:02:49 +0100
+
+kpublictransport (23.04.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (23.04.2).
+  * Update build-deps and deps with the info from cmake.
+  * Update copyright.
+  * Update symbols from build for 23.04.2.
+  * Add new build-dep for Onboard service.
+  * Add new library libkpublictransportonboard1.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 15 Jun 2023 23:06:55 +0200
+
+kpublictransport (22.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 11:57:58 +0100
+
+kpublictransport (22.12.2-1) unstable; urgency=medium
+
+  * Added tzdata dependency to pass tests (Closes: #1029425)
+  * New upstream release
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Sun, 05 Feb 2023 14:19:47 +0100
+
+kpublictransport (22.12.1-1) unstable; urgency=medium
+
+  [ Matthias Geiger ]
+  * New upstream release
+  * Removed obsolete entries from libkpublictransport.install
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.6.2, no change required.
+  * Added myself to the uploaders.
+  * Add Albert Astals Cid’s master key to upstream signing keys.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 06 Jan 2023 23:38:45 +0100
+
+kpublictransport (22.04.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Fix the Maintainer to be the canonical address.
+  * Update the build dependencies according to the upstream build system:
+    - bump extra-cmake-modules to 5.91.0
+  * Update symbols file.
+  * Update copyright.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 11 Jun 2022 05:02:52 +0200
+
+kpublictransport (21.12.3-2) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Matthias Geiger ]
+  * Bump versions to 21.12.3 in symbols file.
+  * Update qml-module-org-kde-kpublictransport.install.
+  * Update signing-key.asc.
+  * Add libprotobuf-dev build dependency.
+
+  [ Pino Toscano ]
+  * Bump Standards-Version to 4.6.1, no changes required.
+  * CI: use a more standard pipeline configuration.
+  * debian/copyright: use spaces rather than tabs to start continuation lines.
+  * Small no-op whitespace changes.
+  * Slightly tighten the regexp for the library files.
+  * Tighten kpublictransport-data dependency in libkpublictransport1.
+  * Switch kpublictransport-data to Architecture: all & Multi-Arch: foreign,
+    as it is a data-only package.
+  * Update symbols file.
+  * Remove the unused ${shlibs:Depends} substvar from libkpublictransport-dev,
+    and kpublictransport-data.
+  * Properly use the pkgkde_symbolshelper dh addon, so "subst" symbols properly
+    work
+    - add the pkg-kde-tools build dependency for it
+
+ -- Pino Toscano <pino@debian.org>  Sun, 05 Jun 2022 10:50:28 +0200
+
+kpublictransport (21.12.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Matthias Geiger ]
+  * Initial release (Closes: #1008242)
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 22 Apr 2022 10:40:19 +0200

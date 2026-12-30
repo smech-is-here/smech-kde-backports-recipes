@@ -1,0 +1,57 @@
+Source: kontactinterface
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libkf6coreaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6parts-dev (>= 6.6.0~),
+               libkf6windowsystem-dev (>= 6.6.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libx11-dev,
+               qt6-base-dev (>= 6.7.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/kontactinterface
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kontactinterface
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kontactinterface
+Rules-Requires-Root: no
+
+Package: libkontactinterface-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: Kontact interface library - data files
+ This library provides the glue necessary for application "Parts" to be
+ embedded as a Kontact component (or plugin).
+ .
+ This package contains shared data files.
+
+Package: libkontactinterface-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkf6parts-dev (>= 6.6.0~),
+         libkpim6kontactinterface6 (= ${binary:Version}),
+         ${misc:Depends},
+Description: Kontact interface library - development files
+ This library provides the glue necessary for application "Parts" to be
+ embedded as a Kontact component (or plugin).
+ .
+ This package contains the development files.
+
+Package: libkpim6kontactinterface6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkontactinterface-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: Kontact interface library
+ This library provides the glue necessary for application "Parts" to be
+ embedded as a Kontact component (or plugin).

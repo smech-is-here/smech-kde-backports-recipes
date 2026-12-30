@@ -1,0 +1,135 @@
+Source: akonadi-search
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: ca-certificates,
+               cargo:native,
+               cmake (>= 3.16~),
+               corrosion,
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dpkg-dev (>= 1.22.5),
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadimime-dev (>= 4:25.12.3~),
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6contacts-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6dbusaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6kcmutils-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6runner-dev (>= 6.6.0~),
+               libkmime-dev (>= 25.12.3~),
+               libktextaddons-dev (>= 1.5.4~),
+               librust-cxx-1+default-dev (>= 1.0.106-~~),
+               librust-cxx-build-1+default-dev (>= 1.0.106-~~),
+               librust-html2text-0.12+default-dev,
+               libstd-rust-dev,
+               libxapian-dev,
+               qt6-base-dev (>= 6.7.0~),
+               rustc:native,
+               xauth,
+               xvfb,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/akonadi-search
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/akonadi-search
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/akonadi-search
+Rules-Requires-Root: no
+
+Package: libakonadisearch-bin
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Breaks: libkf5akonadisearch-bin,
+Replaces: libkf5akonadisearch-bin,
+Description: Akonadi search library - runtime binaries
+ Library used to search in the Akonadi PIM data server.
+ .
+ This package contains runtime binaries.
+
+Package: libakonadisearch-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Breaks: libkf5akonadisearch-bin,
+Replaces: libkf5akonadisearch-bin,
+Description: Akonadi search library - data files
+ Library used to search in the Akonadi PIM data server.
+ .
+ This package contains data files.
+
+Package: libakonadisearch-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libakonadi-dev (>= 4:25.12.3~),
+         libakonadimime-dev (>= 4:25.12.3~),
+         libkf6calendarcore-dev (>= 6.6.0~),
+         libkf6contacts-dev (>= 6.6.0~),
+         libkf6coreaddons-dev (>= 6.3.0~),
+         libkmime-dev (>= 25.12.3~),
+         libkpim6akonadisearchcore6 (= ${binary:Version}),
+         libkpim6akonadisearchdebug6 (= ${binary:Version}),
+         libkpim6akonadisearchpim6 (= ${binary:Version}),
+         libkpim6akonadisearchxapian6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.7.0~),
+         ${misc:Depends},
+         ${so:Depends},
+Description: Akonadi search library - development files
+ Library used to search in the Akonadi PIM data server.
+ .
+ This package contains the development files.
+
+Package: libakonadisearch-plugins
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Akonadi search library - runtime plugins
+ Library used to search in the Akonadi PIM data server.
+ .
+ This package contains runtime plugins.
+
+Package: libkpim6akonadisearchcore6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libakonadisearch-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Recommends: libakonadisearch-bin,
+            libakonadisearch-plugins (= ${binary:Version}),
+Description: Akonadi search core library
+ Internal library used to search in the Akonadi PIM data server.
+ This package contains the core library.
+
+Package: libkpim6akonadisearchdebug6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Akonadi search debug library
+ Internal library used to search in the Akonadi PIM data server.
+ This package contains the debug library.
+
+Package: libkpim6akonadisearchpim6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Recommends: libakonadisearch-bin,
+            libakonadisearch-plugins (= ${binary:Version}),
+Description: Akonadi search library
+ Library used to search in the Akonadi PIM data server.
+
+Package: libkpim6akonadisearchxapian6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Akonadi search xapian library
+ Internal library used to search in the Akonadi PIM data server.
+ This package contains the xapian library.

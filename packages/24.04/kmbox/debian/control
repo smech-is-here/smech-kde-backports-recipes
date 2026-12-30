@@ -1,0 +1,42 @@
+Source: kmbox
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               libkmime-dev (>= 25.12.3~),
+               qt6-base-dev (>= 6.6.0+dfsg~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/kmbox
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kmbox
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kmbox
+Rules-Requires-Root: no
+
+Package: libkmbox-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkmime-dev (>= 25.12.3~),
+         libkpim6mbox6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.6.0+dfsg~),
+         ${misc:Depends},
+Description: library for handling mbox mailboxes - development files
+ This is a library for handling mailboxes in mbox format, using a Qt/KMime C++
+ API.
+ .
+ This package contains the development files.
+
+Package: libkpim6mbox6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: library for handling mbox mailboxes
+ This is a library for handling mailboxes in mbox format, using a Qt/KMime C++
+ API.
+ .
+ This package is part of the KDE Development Platform PIM libraries module.

@@ -1,0 +1,7 @@
+upstream_Fix-build-with-Qt-6.10.patch
+skip_test_concurrent.diff
+test_sanitizers_only_on_amd64.diff
+no_nosys_specs.diff
+disable_bad_assembly.diff
+asan_atomic.diff
+path_max.diff

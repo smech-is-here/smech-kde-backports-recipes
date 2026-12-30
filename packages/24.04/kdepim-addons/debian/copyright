@@ -1,0 +1,304 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: kdepim-addons
+Upstream-Contact: kde-devel@kde.org
+Source: https://invent.kde.org/pim/kdepim-addons
+
+Files: *
+Copyright: 2004-2014, Allen Winter
+           2018, Allen Winter <winter@kde.org>
+           2006-2012, Allen Winter Ophavsret
+           2006-2012, Allen WinterTelif Hakkı
+           2008-2009, Andras Mantia <amantia@kde.org>
+           2003, Andreas Gungl <a.gungl@gmx.de>
+           2014, Clément Vannier <clement.vannier@free.fr>
+           2001-2004, Cornelius Schumacher <schumacher@kde.org>
+           2016, Daniel Vrátil <dvratil@kde.org>
+           1994-2006, Danny Sadinoff <danny@sadinoff.com>
+           2010-2014, David Rosca <nowrep@gmail.com>
+           2004, Fred Emmott <fred87@users.sf.net>
+           2004, Hendrik Muhs <Hendrik.Muhs@web.de>
+           Ivan Sagalaev <Maniac@SoftwareManiacs.Org>
+           2003, Jonathan Singer <jsinger@leeta.net>
+           2010, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.net>
+           2016, Laurent Montel
+           2007, Loïc Corbasson <loic.corbasson@gmail.com>
+           2003, Marc Mutz <mutz@kde.org>
+           2000-2003, Meni Livne <livne@kde.org>
+           2012-2018, Montel Laurent <montel@kde.org>
+           2017, Montel Laurent <montel@kde.org></span>
+           1997-1999, Preston Brown
+           2003-2004, Reinhold Kainhofer <reinhold@kainhofer.com>
+           2010, Rosetta Contributors and Canonical Ltd
+           2014, Sandro Knauß <knauss@kolabsys.com>
+           2010-2011, Stephen Kelly <steveire@gmail.com>
+           2013, Sérgio Martins <iamsergio@gmail.com>
+           2004, Till Adam <adam@kde.org>
+           2003-2009, Tobias Koenig <tokoe@kde.org>
+           2007-2010, Volker Krause <vkrause@kde.org>
+License: GPL-2+
+
+Files: kaddressbook/importexportplugins/csv/import/qcsvmodel.cpp
+       kaddressbook/importexportplugins/csv/import/qcsvmodel.h
+       kaddressbook/importexportplugins/csv/import/qcsvmodel_p.h
+       kaddressbook/importexportplugins/csv/import/qcsvreader.cpp
+       kaddressbook/importexportplugins/csv/import/qcsvreader.h
+       kaddressbook/plugins/mergelib/job/*
+       kaddressbook/plugins/mergelib/manualmerge/*
+       kaddressbook/plugins/mergelib/searchduplicate/*
+       kmailtransport/sendmail/sendmailconfigdialog.cpp
+       kmailtransport/sendmail/sendmailconfigdialog.h
+       kmailtransport/sendmail/sendmailconfigwidget.cpp
+       kmailtransport/sendmail/sendmailconfigwidget.h
+       kmailtransport/sendmail/sendmailjob.cpp
+       kmailtransport/sendmail/sendmailjob.h
+       kmailtransport/sendmail/sendmailtransportplugin.cpp
+       kmailtransport/sendmail/sendmailtransportplugin.h
+       plugins/messageviewer/bodypartformatter/autotests/rendertest.cpp
+       plugins/messageviewer/bodypartformatter/autotests/rendertest.h
+       plugins/messageviewer/bodypartformatter/autotests/testobjecttreesource.h
+       plugins/messageviewer/bodypartformatter/calendar/attendeeselector.cpp
+       plugins/messageviewer/bodypartformatter/calendar/attendeeselector.h
+       plugins/messageviewer/bodypartformatter/calendar/delegateselector.cpp
+       plugins/messageviewer/bodypartformatter/calendar/delegateselector.h
+       plugins/messageviewer/bodypartformatter/gnupgwks/gnupgwksformatter.cpp
+       plugins/messageviewer/bodypartformatter/gnupgwks/gnupgwksformatter.h
+       plugins/messageviewer/bodypartformatter/gnupgwks/gnupgwksmessagepart.cpp
+       plugins/messageviewer/bodypartformatter/gnupgwks/gnupgwksmessagepart.h
+       plugins/messageviewer/bodypartformatter/gnupgwks/gnupgwksurlhandler.cpp
+       plugins/messageviewer/bodypartformatter/gnupgwks/gnupgwksurlhandler.h
+       plugins/messageviewer/bodypartformatter/gnupgwks/pgpkeyformatter.cpp
+       plugins/messageviewer/bodypartformatter/gnupgwks/pgpkeyformatter.h
+       plugins/messageviewer/bodypartformatter/gnupgwks/pgpkeymemento.cpp
+       plugins/messageviewer/bodypartformatter/gnupgwks/pgpkeymemento.h
+       plugins/messageviewer/bodypartformatter/gnupgwks/pgpkeymessagepart.cpp
+       plugins/messageviewer/bodypartformatter/gnupgwks/pgpkeymessagepart.h
+       plugins/messageviewer/bodypartformatter/gnupgwks/pgpkeyurlhandler.cpp
+       plugins/messageviewer/bodypartformatter/gnupgwks/pgpkeyurlhandler.h
+       plugins/messageviewer/bodypartformatter/gnupgwks/plugin.cpp
+       plugins/messageviewer/bodypartformatter/gnupgwks/plugin.h
+       plugins/messageviewer/bodypartformatter/pkpass/pkpass_plugin.cpp
+       plugins/messageviewer/grantlee/grantleeextension.cpp
+       plugins/messageviewer/grantlee/grantleeextension.h
+       plugins/messageviewerheaderplugins/autotests/standardsheaderstyleplugintest.cpp
+       plugins/messageviewerheaderplugins/autotests/standardsheaderstyleplugintest.h
+       plugins/messageviewerheaderplugins/standardsheaderstyleplugin/standardheaderstrategy.cpp
+       plugins/messageviewerheaderplugins/standardsheaderstyleplugin/standardheaderstrategy.h
+       plugins/messageviewerheaderplugins/standardsheaderstyleplugin/standardsheaderstyleinterface.cpp
+       plugins/messageviewerheaderplugins/standardsheaderstyleplugin/standardsheaderstyleinterface.h
+       plugins/messageviewerheaderplugins/standardsheaderstyleplugin/standardsheaderstyleplugin.cpp
+       plugins/messageviewerheaderplugins/standardsheaderstyleplugin/standardsheaderstyleplugin.h
+       plugins/webengineurlinterceptor/donottrack/autotests/donottrackpluginurlinterceptortest.cpp
+       plugins/webengineurlinterceptor/donottrack/autotests/donottrackpluginurlinterceptortest.h
+       plugins/webengineurlinterceptor/donottrack/donottrackinterceptorinterface.cpp
+       plugins/webengineurlinterceptor/donottrack/donottrackinterceptorinterface.h
+       plugins/webengineurlinterceptor/donottrack/donottrackpluginurlinterceptor.cpp
+       plugins/webengineurlinterceptor/donottrack/donottrackpluginurlinterceptor.h
+       sieveeditor/imapfoldercompletion/sessionuiproxy.h
+Copyright: 2009, Constantin Berzan <exit3219@gmail.com>
+           2010, Klaralvdalens Datakonsult AB, a KDAB Group company <info@kdab.com>
+           2007, KovoKs <kovoks@kovoks.nl>
+           2016-2018, Laurent Montel <laurent.montel@kdab.com>
+           2012-2018, Montel Laurent <montel@kde.org>
+           2010, Leo Franchi <lfranchi@kde.org>
+           2001-2002, Michael Haeckel <haeckel@kde.org>
+           2016, Sandro Knauß <sknauss@kde.org>
+           1996-1998, Stefan Taferner <taferner@kde.org>
+           2009-2010, Stephen Kelly <steveire@gmail.com>
+           2009, Tobias Koenig <tokoe@kde.org>
+           2006-2018, Volker Krause <vkrause@kde.org>
+           author Stephen Kelly <stephen@kdab.com>
+           2016, eyeOS S.L.U., a Telefonica company <sales@eyeos.com>
+License: LGPL-2+
+
+Files: po/ca/cryptopageplugin.po
+       po/ca/customtoolsplugin.po
+       po/ca/importwizard_plugins.po
+       po/ca/kmail_editorconvertertext_plugins.po
+       po/ca/kmail_editorsendcheck_plugins.po
+       po/ca/kmailtransport_plugins.po
+       po/ca/messageviewer_application_gnupgwks_plugin.po
+       po/ca/messageviewer_application_mstnef_plugin.po
+       po/ca/messageviewer_bodypartformatter_pkpass.po
+       po/ca/messageviewer_semantic_plugin.po
+       po/ca/messageviewer_text_vcard_plugin.po
+       po/ca/pimeventsplugin.po
+       po/ca/sieveeditor_plugins.po
+       po/ca@valencia/cryptopageplugin.po
+       po/ca@valencia/customtoolsplugin.po
+       po/ca@valencia/importwizard_plugins.po
+       po/ca@valencia/kmail_editorconvertertext_plugins.po
+       po/ca@valencia/kmail_editorsendcheck_plugins.po
+       po/ca@valencia/kmailtransport_plugins.po
+       po/ca@valencia/messageviewer_application_gnupgwks_plugin.po
+       po/ca@valencia/messageviewer_application_mstnef_plugin.po
+       po/ca@valencia/messageviewer_bodypartformatter_pkpass.po
+       po/ca@valencia/messageviewer_semantic_plugin.po
+       po/ca@valencia/messageviewer_text_vcard_plugin.po
+       po/ca@valencia/pimeventsplugin.po
+       po/ca@valencia/sieveeditor_plugins.po
+       po/uk/*
+Copyright: 2004-2018, This_file_is_part_of_KDE
+License: LGPL-2.1+3+KDEeV
+
+Files: kmail/plugins/common/antispamwizard.cpp
+       kmail/plugins/common/antispamwizard.h
+       kmail/plugins/common/avscripts/kmail_antivir.sh
+       kmail/plugins/common/avscripts/kmail_clamav.sh
+       kmail/plugins/common/avscripts/kmail_fprot.sh
+       kmail/plugins/common/avscripts/kmail_sav.sh
+       kmail/plugins/mailmergeplugin/autotests/addressbookwidgettest.cpp
+       kmail/plugins/mailmergeplugin/autotests/addressbookwidgettest.h
+       kmail/plugins/mailmergeplugin/autotests/csvwidgettest.cpp
+       kmail/plugins/mailmergeplugin/autotests/csvwidgettest.h
+       kmail/plugins/mailmergeplugin/autotests/mailmergedialogtest.cpp
+       kmail/plugins/mailmergeplugin/autotests/mailmergedialogtest.h
+       kmail/plugins/mailmergeplugin/autotests/mailmergejobtest.cpp
+       kmail/plugins/mailmergeplugin/autotests/mailmergejobtest.h
+       kmail/plugins/mailmergeplugin/autotests/mailmergewidgettest.cpp
+       kmail/plugins/mailmergeplugin/autotests/mailmergewidgettest.h
+       kmail/plugins/mailmergeplugin/autotests/selectattachmentdialogtest.cpp
+       kmail/plugins/mailmergeplugin/autotests/selectattachmentdialogtest.h
+       kmail/plugins/mailmergeplugin/job/*
+       kmail/plugins/mailmergeplugin/tests/mailmergewidgettest_gui.cpp
+       kmail/plugins/mailmergeplugin/widgets/*
+       plugins/messageviewer/bodypartformatter/autotests/diffdata/diff-akonadiconsole-16.12-master.diff
+       plugins/messageviewerheaderplugins/briefheaderstyleplugin/briefheaderstyle.cpp
+       plugins/messageviewerheaderplugins/briefheaderstyleplugin/briefheaderstyle.h
+       plugins/messageviewerplugins/autotests/noteedittest.cpp
+       plugins/messageviewerplugins/autotests/noteedittest.h
+       plugins/messageviewerplugins/createnoteplugin/createnotejob.cpp
+       plugins/messageviewerplugins/createnoteplugin/createnotejob.h
+       plugins/messageviewerplugins/createnoteplugin/noteedit.cpp
+       plugins/messageviewerplugins/createnoteplugin/noteedit.h
+Copyright: 2003, Andreas Gungl <a.gungl@gmx.de>
+           2004, Fred Emmott <fred87@users.sf.net>
+           2004, Hendrik Muhs <Hendrik.Muhs@web.de>
+           2003, Marc Mutz <mutz@kde.org>
+           2013-2018, Laurent Montel <montel@kde.org>
+           2014, Sandro Knauß <knauss@kolabsys.com>
+License: GPL-2
+
+Files: plugins/messageviewer/bodypartformatter/calendar/memorycalendarmemento.cpp
+       plugins/messageviewer/bodypartformatter/calendar/memorycalendarmemento.h
+       plugins/plasma/pimeventsplugin/PimEventsConfig.qml
+       plugins/webengineurlinterceptor/adblock/lib/widgets/adblocksettingwidget.cpp
+       plugins/webengineurlinterceptor/adblock/lib/widgets/adblocksettingwidget.h
+Copyright: 2010-2012, Andrea Diamantini <adjam7@gmail.com>
+           2016, Daniel Vrátil <dvratil@kde.org>
+           2010, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.net>
+           2013-2018, Montel Laurent <montel@kde.org>
+License: GPL-2+3+KDEeV
+
+Files: plugins/webengineurlinterceptor/adblock/lib/adblockrule.cpp
+       plugins/webengineurlinterceptor/adblock/lib/adblockrule.h
+       plugins/webengineurlinterceptor/adblock/lib/adblocksubscription.cpp
+       plugins/webengineurlinterceptor/adblock/lib/adblocksubscription.h
+Copyright: 2009, Benjamin C. Meyer <ben@meyerhome.net>
+           2010-2014, David Rosca <nowrep@gmail.com>
+           2016-2018, Montel Laurent <montel@kde.org>
+           2009, Zsombor Gegesy <gzsombor@gmail.com>
+License: BSD-3-clause or GPL-2+
+
+Files: cmake/*
+Copyright: 2006, Alexander Neundorf <neundorf@kde.org>
+           2013, Sandro Knauß <mail@sandroknauss.de>
+           2016, The Qt Company Ltd
+License: BSD-3-clause
+
+Files: debian/*
+Copyright: 2016, Maximiliano Curia <maxy@debian.org>
+License: LGPL-2+
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. The name of the Kitware, Inc. may not be used to endorse or promote products
+    derived from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: GPL-2
+ This program is free software; you can redistribute it and/or modify it
+ under the terms of the GNU General Public License, version 2, as
+ published by the Free Software Foundation.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+
+ Kleopatra is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ Kleopatra is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+3+KDEeV
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License as
+ published by the Free Software Foundation; either version 2 of
+ the License or (at your option) version 3 or any later version
+ accepted by the membership of KDE e.V. (or its successor approved
+ by the membership of KDE e.V.), which shall act as a proxy
+ defined in Section 14 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2', likewise, the
+ complete text of the GNU General Public License version 3 can be
+ found in `/usr/share/common-licenses/GPL-3'.
+
+License: LGPL-2+
+ KleopatraClient is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ KleopatraClient is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ The complete text of the GNU Library General Public License version 2 can be
+ found in `/usr/share/common-licenses/LGPL-2'.
+
+License: LGPL-2.1+3+KDEeV
+ This file is distributed under the license LGPL version 2 or
+ version 3 or later versions approved by the membership of KDE e.V.
+ .
+ The complete text of the GNU Lesser General Public License version 2
+ can be found in `/usr/share/common-licenses/LGPL-2'.
+ .
+ The complete text of the GNU Lesser General Public License version 3
+ can be found in `/usr/share/common-licenses/LGPL-3'.

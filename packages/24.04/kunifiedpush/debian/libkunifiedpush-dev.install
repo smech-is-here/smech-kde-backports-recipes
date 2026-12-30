@@ -1,0 +1,5 @@
+usr/include/KUnifiedPush/KUnifiedPush/Connector
+usr/include/KUnifiedPush/kunifiedpush/
+usr/include/KUnifiedPush/kunifiedpush_version.h
+usr/lib/*/cmake/KUnifiedPush/
+usr/lib/*/libKUnifiedPush.so

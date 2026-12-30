@@ -1,0 +1,250 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: libktorrent
+Upstream-Contact: kde-devel@kde.org
+Source: https://invent.kde.org/network/libktorrent
+
+Files: *
+Copyright: 2012, Digia Plc and /or its subsidiary(-ies) <http://www.qt-project.org/legal>
+           2012, Digia Plc and /or its subsidiary(-ies). <http://www.qt-project.org/legal>
+           2005-2008, Ivan Vasic <ivasic@gmail.com>
+           2006, Ivan Vasić <ivasic@gmail.com>
+           2005, Joris Guisson & Maggioni Marcello <joris.guisson@gmail.com>
+           2005-2012, Joris Guisson <joris.guisson@gmail.com>
+License: GPL-2.0-or-later
+
+Files: po/*
+Copyright: 2017-2023, Adrián Chaves (Gallaecio) <adrian@chaves.io>
+           2009-2011, Andrew Coles <andrew_coles@yahoo.co.uk>
+           2007, Brendan Osborne <danborne.kde@gmail.com>
+           2009-2013, Burkhard Lück <lueck@hube-lueck.de>
+           2009-2010, Chusslove Illich <caslav.ilic@gmx.net>
+           2007-2008, Cindy McKee <cfmckee@gmail.com>
+           2012, Claus Christensen <claus_chr@webspeed.dk>
+           2010, Dalibor Djuric <daliborddjuric@gmail.com>
+           2006, Danny Kukawka <danny.kukawka@web.de>
+           2007, Darafei Praliaskouski <komzpa@licei2.com>
+           2011, Dimitrios Glentadakis <dglent@gmail.com>
+           2011-2015, Eloy Cuadra <ecuadra@eloihr.net>
+           2022-2024, Emir SARI <emir_sari@icloud.com>
+           2024, Enol P. <enolp@softastur.org>
+           2005-2012, Enrique Matias Sanchez (aka Quique) <cronopios@gmail.com>
+           2008-2010, Enrique Matias Sanchez (Quique) <cronopios@gmail.com>
+           2011-2012, Frederik Schwarzer <schwarzer@kde.org>
+           2008, George Pantsis <gpantsis@gmail.com>
+           2023, giovanni <g.sora@tiscali.it>, 2017, 2020
+           2006, Hasso Tepper <hasso@kde.org>
+           2013, Hizkuntza Politikarako Sailburuordetza <hizpol@ej-gv.es>
+           2006, Ion Gaztañaga <igaztanaga@gmail.com>
+           2009, Iñigo Salvador Azurmendi <xalba@euskalnet.net>
+           2007-2008, Jaime Robles <jaime@kde.org>
+           2006-2010, Jannick Kuhr <opensource@kuhr.org>
+           2015-2016, Javier Vinal <fjvinal@gmail.com>
+           2005, Joris Guisson <joris.guisson@gmail.com>
+           2011, KDE 4 <megaribi@epn.ba>
+           2024, Kisaragi Hiu <mail@kisaragi-hiu.com>
+           2011-2022, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+           2006, Marcos  <marcos@euskalgnu.org>
+           2008-2015, Marek Laane <bald@smail.ee>
+           2005-2008, Marek Laane <bald@starman.ee>
+           2009-2010, Markus Slopianka <markus.s@kdemail.net>
+           2010-2014, Martin Schlander <mschlander@opensuse.org>
+           2024, Mincho Kondarev <mkondarev@yahoo.de>
+           2023, Oliver Kellogg <olivermkellogg@gmail.com>
+           2005-2006, Patrick Trettenbrein <patrick.trettenbrein@kdemail.net>
+           2005, Pablo de Vicente <pablo.devicente@gmail.com>
+           2009-2010, Panagiotis Papadopoulos <pano_90@gmx.net>
+           2009, Petros <pvidalis@gmail.com>
+           2011, Quique <quique@sindominio.net>
+           2012-2013, Raul Gonzalez <raulgf83@gmail.com>
+           2007-2010, Slobodan Simic <slsimic@gmail.com>
+           2007-2008, Spiros Georgaras <sng@hellug.gr>
+           2008, Spiros Georgaras <sngeorgaras@otenet.gr>
+           2011, Stelios <sstavra@gmail.com>
+           2005, Stephan Johach <hunsum@gmx.de>
+           2014, Steve Allewell <steve.allewell@gmail.com>
+           2009-2024, Sveinn í Felli <sveinki@nett.is>
+           2005-2010, Thomas Reitelbach <tr@erdfunkstelle.de>
+           2024, Toms Trasuns <toms.trasuns@posteo.net>
+           2007-2009, Toussis Manolis <manolis@koppermind.homelinux.org>
+           2022, Vit Pelcak <vit@pelcak.org>
+           2010-2013, Vít Pelčák <vit@pelcak.org>
+           2023, Xavier Besnard <xavier.besnard@kde.org>
+           2024, Yaron Shahrabani <sh.yaron@gmail.com>
+           2009, Yasen Pramatarov <yasen@lindeas.com>
+           2013-2024, Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+           2005-2007, Zlatko Popov <zlatkopopov@fsa-bg.org>
+License: GPL-2.0-or-later
+Comment: Manually collected
+
+Files: po/ar/libktorrent6.po
+       po/ast/libktorrent6.po
+       po/bg/libktorrent6.po
+       po/he/libktorrent6.po
+       po/lv/libktorrent6.po
+       po/tr/libktorrent6.po
+       po/zh_TW/libktorrent6.po
+Copyright: 2022-2024, Emir SARI <emir_sari@icloud.com>
+           2024, Enol P. <enolp@softastur.org>
+           2024, Kisaragi Hiu <mail@kisaragi-hiu.com>
+           2024, Mincho Kondarev <mkondarev@yahoo.de>
+           2024, Toms Trasuns <toms.trasuns@posteo.net>
+           2024, Yaron Shahrabani <sh.yaron@gmail.com>
+           2022-2024, Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+License: GPL-2.0-or-later
+Comment: Automatically generated
+
+Files: po/ca/libktorrent6.po
+       po/ca@valencia/libktorrent6.po
+       po/uk/libktorrent6.po
+Copyright: 2012-2020, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2010-2011, Joan Maspons <joanmaspons@gmail.com>
+           2006-2022, Josep M. Ferrer <txemaq@gmail.com>
+           2009, Manuel Tortosa <manutortosa@gmail.com>
+           2006-2008, Xavier Batlle i Pelach <tevi@eltercer.cat>
+           2010-2015, Yuri Chornoivan <yurchor@ukr.net>
+License: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
+Comment: Manually collected
+
+Files: cmake/FindLibGcrypt.cmake
+       cmake/FindLibGMP.cmake
+Copyright: 2007, Charles Connell <charles@connells.org>
+           2016, Christophe Giboudeaux <cgiboudeaux@gmx.com>
+           2010, Joris Guisson <joris.guisson@gmail.com>
+           2006, Laurent Montel <montel@kde.org>
+License: BSD-3-Clause
+
+Files: src/util/win32.cpp
+       src/util/win32.h
+Copyright: 2006, Dan Kennedy.
+           2006, Juliusz Chroboczek.
+License: MIT
+
+Files: debian/*
+Copyright: 2022-2024, Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+           2010-2011, Modestas Vainius <modax@debian.org>
+           2016, Pino Toscano <pino@debian.org>
+License: GPL-2.0-or-later
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the
+    distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: GPL-2.0-or-later
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program; if not, write to the Free Software
+ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA
+ 02110-1301, USA. Also add information on how to contact you by
+ electronic and paper mail.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+
+License: LGPL-2.1-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version
+ 2.1 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU Lesser General Public
+ License along with this library; if not, write to the Free Software
+ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA
+ 02110-1301  USA Also add information on how to contact you by
+ electronic and paper mail.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in
+ `/usr/share/common-licenses/LGPL-2.1’.
+
+License: LGPL-3.0-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version
+ 3 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU Lesser General Public
+ License along with this library.  If not, see
+ <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 3 can be found in
+ `/usr/share/common-licenses/LGPL-3’.
+
+License: LicenseRef-KDE-Accepted-LGPL
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License as
+ published by the Free Software Foundation; either version 3 of the
+ license or (at your option) any later version that is accepted by
+ the membership of KDE e.V. (or its successor approved by the
+ membership of KDE e.V.), which shall act as a proxy as defined in
+ Section 6 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person
+ obtaining a copy of this software and associated documentation files
+ (the "Software"), to deal in the Software without restriction,
+ including without limitation the rights to use, copy, modify, merge,
+ publish, distribute, sublicense, and/or sell copies of the Software,
+ and to permit persons to whom the Software is furnished to do so,
+ subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.

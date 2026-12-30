@@ -1,0 +1,7 @@
+etc/xdg/KDE/kunifiedpush-distributor.conf
+etc/xdg/autostart/org.kde.kunifiedpush-distributor.desktop
+usr/bin/kunifiedpush-distributor
+usr/lib/*/qt6/plugins/plasma/kcms/systemsettings/kcm_push_notifications.so
+usr/lib/systemd/user/graphical-session.target.wants/kunifiedpush-distributor.service
+usr/lib/systemd/user/kunifiedpush-distributor.service
+usr/share/applications/kcm_push_notifications.desktop

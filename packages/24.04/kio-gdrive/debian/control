@@ -1,0 +1,36 @@
+Source: kio-gdrive
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+Build-Depends: appstream,
+               cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.3.0~),
+               intltool,
+               libaccounts-glib-dev,
+               libkaccounts6-dev (>= 4:25.12.3~),
+               libkf6doctools-dev (>= 6.3.0~),
+               libkf6i18n-dev (>= 6.3.0~),
+               libkf6kio-dev (>= 6.3.0~),
+               libkf6notifications-dev (>= 6.3.0~),
+               libkf6purpose-dev (>= 6.3.0~),
+               libkgapi-dev (>= 25.12.3~),
+               pkgconf,
+               qt6-base-dev (>= 6.5.0+dfsg~),
+               qtkeychain-qt6-dev (>= 0.12.0~),
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://invent.kde.org/network/kio-gdrive
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kio-gdrive
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kio-gdrive
+
+Package: kio-gdrive
+Architecture: any
+Depends: kaccounts-integration, ${misc:Depends}, ${shlibs:Depends},
+Enhances: dolphin,
+Description: KIO access for GDrive
+ KIO GDrive enables KIO-aware applications (such as Dolphin, Kate
+ or Gwenview) to access and edit Google Drive files in the cloud.

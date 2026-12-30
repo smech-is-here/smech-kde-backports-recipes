@@ -1,0 +1,32 @@
+Source: kdesdk-thumbnailers
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 5.100.0~),
+               libgettextpo-dev,
+               libkf6config-dev (>= 5.100.0~),
+               libkf6i18n-dev (>= 5.100.0~),
+               libkf6kio-dev (>= 5.100.0~),
+               pkg-kde-tools (>= 0.12),
+               qt6-base-dev (>= 5.15.2~),
+Standards-Version: 4.7.0
+Homepage: http://www.kde.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdesdk-thumbnailers
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdesdk-thumbnailers
+Rules-Requires-Root: no
+
+Package: kdesdk-thumbnailers
+Architecture: any
+Section: devel
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: kdesdk file format thumbnailers for KDE
+ It contains a plugin to allow KDE software to create thumbnails for Gettext
+ translations files (po).
+ .
+ This package is part of the KDE Software Development Kit module.

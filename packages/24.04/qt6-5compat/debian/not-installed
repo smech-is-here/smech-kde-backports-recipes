@@ -1,0 +1,2 @@
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtCore5Compat/6.*
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_core5compat_private.pri

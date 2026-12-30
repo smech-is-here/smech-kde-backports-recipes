@@ -1,0 +1,10 @@
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/+Material/PdfStyle.qml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/+Universal/PdfStyle.qml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/PdfLinkDelegate.qml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/PdfMultiPageView.qml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/PdfPageView.qml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/PdfScrollablePageView.qml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/PdfStyle.qml
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/libpdfquickplugin.so
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/plugins.qmltypes
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/QtQuick/Pdf/qmldir

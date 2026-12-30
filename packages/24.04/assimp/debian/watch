@@ -1,0 +1,9 @@
+Version: 5
+
+# Run the "uscan" command to check for upstream updates and more.
+Template: Github
+Dversionmangle: auto
+Owner: assimp
+Project: assimp
+Repacksuffix: +ds
+Uversionmangle: s%(rc|a|b|c)%~$1%

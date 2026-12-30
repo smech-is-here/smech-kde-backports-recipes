@@ -1,0 +1,3 @@
+usr/include/KPim6/KAddressBookImportExport/
+usr/lib/*/cmake/KPim6AddressbookImportExport/
+usr/lib/*/libKPim6AddressbookImportExport.so

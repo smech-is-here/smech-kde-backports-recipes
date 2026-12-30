@@ -1,0 +1,13 @@
+# SymbolsHelper-Confirmed: 1.11.0 amd64
+libKirigamiApp.so.6 libkirigamiapp6 #MINVER#
+* Build-Depends-Package: kirigami-addons-dev
+ _ZN11KirigamiApp5startE14QAnyStringViewS0_P21QQmlApplicationEngine@Base 1.11.0
+ _ZN11KirigamiAppC1Ev@Base 1.11.0
+ _ZN11KirigamiAppC2Ev@Base 1.11.0
+ _ZN11KirigamiAppD0Ev@Base 1.11.0
+ _ZN11KirigamiAppD1Ev@Base 1.11.0
+ _ZN11KirigamiAppD2Ev@Base 1.11.0
+ _ZN19KirigamiAppDefaults5applyEP15QGuiApplication@Base 1.11.0
+ _ZTI11KirigamiApp@Base 1.11.0
+ _ZTS11KirigamiApp@Base 1.11.0
+ _ZTV11KirigamiApp@Base 1.11.0

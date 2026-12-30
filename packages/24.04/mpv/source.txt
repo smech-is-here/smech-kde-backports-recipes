@@ -1,0 +1,6 @@
+Source: mpv
+Version: 0.41.0-2ubuntu4~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/mpv/0.41.0-2ubuntu4~bpo24.04.1/mpv_0.41.0-2ubuntu4~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/mpv/0.41.0-2ubuntu4~bpo24.04.1/mpv_0.41.0-2ubuntu4~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/mpv/0.41.0-2ubuntu4~bpo24.04.1/mpv_0.41.0.orig.tar.gz

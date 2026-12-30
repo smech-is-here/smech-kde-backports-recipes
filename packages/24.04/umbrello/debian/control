@@ -1,0 +1,64 @@
+Source: umbrello
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Scarlett Moore <sgmoore@debian.org>,
+Build-Depends: cmake (>= 3.16.0~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.1~),
+               gettext,
+               libkf6archive-dev,
+               libkf6completion-dev,
+               libkf6config-dev,
+               libkf6coreaddons-dev,
+               libkf6crash-dev,
+               libkf6doctools-dev,
+               libkf6i18n-dev,
+               libkf6iconthemes-dev,
+               libkf6kio-dev,
+               libkf6texteditor-dev,
+               libkf6widgetsaddons-dev,
+               libkf6windowsystem-dev,
+               libkf6xmlgui-dev,
+               libxml2-dev,
+               libxslt1-dev,
+               pkgconf,
+               qt6-base-dev (>= 6.7~),
+               qt6-svg-dev (>= 6.7~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.3
+Homepage: https://apps.kde.org/umbrello/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/umbrello
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/umbrello
+
+Package: umbrello
+Architecture: any
+Section: devel
+Depends: umbrello-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Suggests: khelpcenter,
+Breaks: umbrello-data (<< 4:22.12.0-2~),
+Replaces: umbrello-data (<< 4:22.12.0-2~),
+Description: UML modelling tool and code generator
+ Umbrello UML Modeller is a Unified Modelling Language diagram editor for KDE.
+ It can create diagrams of software and other systems in the industry-standard
+ UML format, and can also generate code from UML diagrams in a variety of
+ programming languages.
+ .
+ This package is part of the KDE Software Development Kit module.
+
+Package: umbrello-data
+Architecture: all
+Section: devel
+Depends: ${misc:Depends},
+Breaks: umbrello (<< 4:22.12.0~),
+Replaces: umbrello (<< 4:22.12.0~),
+Description: Umbrello shared files
+ Arch independent shared data files needed by Umbrello.
+ .
+ This package is part of the KDE Software Development Kit module.

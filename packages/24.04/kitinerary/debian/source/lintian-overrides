@@ -1,0 +1,8 @@
+# test data
+source-is-missing [autotests/structureddata/ew-invalid-json-array.html]
+# test data
+source-is-missing [autotests/extractordata/web/akademy2019.html]
+# test data
+source-is-missing [autotests/extractordata/web/mobilizon.html]
+# test data
+source-is-missing [autotests/extractordata/web/restaurant-complex.html]

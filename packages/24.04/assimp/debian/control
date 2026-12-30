@@ -1,0 +1,118 @@
+Source: assimp
+Section: graphics
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: IOhannes m zmölnig (Debian/GNU) <umlaeute@debian.org>
+Homepage: https://assimp.org
+Standards-Version: 4.7.3
+Build-Depends:
+ debhelper-compat (= 13),
+ cmake,
+ doxygen <!nodoc>,
+ libboost-dev,
+ libdraco-dev,
+# libgmock-dev <!nocheck>,
+# libgtest-dev <!nocheck>,
+ libminizip-dev,
+ libpugixml-dev,
+ libstb-dev,
+ libutfcpp-dev,
+ pkgconf,
+ rapidjson-dev,
+ zlib1g-dev | libz-dev,
+Build-Depends-Indep:
+ dh-sequence-doxygen <!nodoc>,
+Vcs-Git: https://salsa.debian.org/debian/assimp.git
+Vcs-Browser: https://salsa.debian.org/debian/assimp
+
+Package: libassimp6
+Architecture: any
+Multi-Arch: same
+Section: libs
+Pre-Depends:
+ ${misc:Pre-Depends},
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+Description: 3D model import library
+ Assimp is a library to import various well-known 3D model formats ("assets") in
+ a uniform manner.
+ Assimp aims at providing a full asset conversion pipeline for use in game
+ engines / realtime rendering systems of any kind but is not limited to this
+ audience.
+ .
+ The library is designed for maximum stability and flexibility. While written in
+ C++, a pure C API exists, as well as bindings to various other languages,
+ including Python, D and Blitzmax. Assimp loads models into a straightforward
+ data structure for easy processing by your application. Various post processing
+ steps (such as general optimization or computation of extra data like normal or
+ tangent vectors) can be executed on the imported data to suit your needs.
+ .
+ This package provides the shared object necessary to run an application
+ using Assimp.
+
+Package: libassimp-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends:
+ libassimp6 (<< ${source:Upstream-Version}+1~),
+ libassimp6 (>= ${source:Version}),
+ libpugixml-dev,
+ ${misc:Depends},
+Description: 3D model import library (development)
+ Assimp is a library to import various well-known 3D model formats ("assets") in
+ a uniform manner.
+ Assimp aims at providing a full asset conversion pipeline for use in game
+ engines / realtime rendering systems of any kind but is not limited to this
+ audience.
+ .
+ This package provides the files necessary to compile an application
+ using Assimp
+
+Package: libassimp-doc
+Architecture: all
+Build-Profiles: <!nodoc>
+Multi-Arch: foreign
+Section: doc
+Depends:
+ ${misc:Depends},
+Suggests:
+ libassimp-dev,
+Description: 3D model import library (documentation)
+ Assimp is a library to import various well-known 3D model formats ("assets") in
+ a uniform manner.
+ Assimp aims at providing a full asset conversion pipeline for use in game
+ engines / realtime rendering systems of any kind but is not limited to this
+ audience.
+ .
+ This package contains html documentation for the Assimp API.
+
+Package: assimp-utils
+Architecture: any
+Section: utils
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
+Description: 3D model import library (utilities)
+ Assimp is a library to import various well-known 3D model formats ("assets") in
+ a uniform manner.
+ Assimp aims at providing a full asset conversion pipeline for use in game
+ engines / realtime rendering systems of any kind but is not limited to this
+ audience.
+ .
+ This package contains additional commandline utilities (currently only
+ 'assimp') to interact with 3D models.
+
+Package: assimp-testmodels
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+Description: assimp 3D model import library (testdata)
+ Assimp is a library to import various well-known 3D model formats ("assets") in
+ a uniform manner.
+ Assimp aims at providing a full asset conversion pipeline for use in game
+ engines / realtime rendering systems of any kind but is not limited to this
+ audience.
+ .
+ This package contains 3D models in various formats for testing assimp.

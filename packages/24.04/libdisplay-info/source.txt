@@ -1,0 +1,6 @@
+Source: libdisplay-info
+Version: 0.3.0-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libdisplay-info/0.3.0-1~bpo24.04.1/libdisplay-info_0.3.0-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libdisplay-info/0.3.0-1~bpo24.04.1/libdisplay-info_0.3.0-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libdisplay-info/0.3.0-1~bpo24.04.1/libdisplay-info_0.3.0.orig.tar.bz2

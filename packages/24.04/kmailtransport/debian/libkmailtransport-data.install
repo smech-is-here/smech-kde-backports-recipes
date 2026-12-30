@@ -1,0 +1,4 @@
+usr/share/config.kcfg/mailtransport.kcfg
+usr/share/locale/*/LC_MESSAGES/libmailtransport6.mo
+usr/share/qlogging-categories6/kmailtransport.categories
+usr/share/qlogging-categories6/kmailtransport.renamecategories

@@ -1,0 +1,52 @@
+Source: kpkpass
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>,
+           Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.13.0~),
+               libkf6archive-dev (>= 6.13.0~),
+               libxkbcommon-dev,
+               pkgconf,
+               qt6-base-dev (>= 6.8.0~),
+               qt6-declarative-dev (>= 6.8.0~),
+               shared-mime-info (>= 1.8~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/kpkpass
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kpkpass
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kpkpass
+Rules-Requires-Root: no
+
+Package: libkpkpass-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkf6archive-dev (>= 6.13.0~),
+         libkpim6pkpass6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.8.0~),
+         ${misc:Depends},
+Description: library for Apple Wallet Pass reader - development files
+ This library provides an API for Apple Wallet Pass reader.
+ .
+ This package contains the development files.
+
+Package: libkpim6pkpass6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: library for Apple Wallet Pass reader
+ This library provides an API for Apple Wallet Pass reader.
+
+Package: qml6-module-org-kde-pkpass
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: qml module for Apple Wallet Pass reader
+ This library provides an API for Apple Wallet Pass reader.

@@ -1,0 +1,4 @@
+# it's the in-browser about page
+konqueror-data: package-contains-documentation-outside-usr-share-doc [usr/share/konqueror/about/*]
+# error pages for the web engine part
+konqueror-data: package-contains-documentation-outside-usr-share-doc [usr/share/webenginepart/*]

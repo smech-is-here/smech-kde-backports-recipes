@@ -1,0 +1,11 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@ --with kf6
+
+override_dh_auto_install:
+	dh_auto_install
+	# Python 2 script (#936783)
+	rm debian/tmp/usr/bin/hotshot2calltree

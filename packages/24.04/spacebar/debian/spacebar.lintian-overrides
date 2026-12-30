@@ -1,0 +1,6 @@
+# usr/bin/spacebar is quite intuitive graphical app
+spacebar: no-manual-page [usr/bin/spacebar]
+# spacebar-fakeserver is not intended for general users
+# it's aimed at debugging purposed, for details see
+# https://invent.kde.org/plasma-mobile/spacebar/-/merge_requests/170
+spacebar: no-manual-page [usr/bin/spacebar-fakeserver]

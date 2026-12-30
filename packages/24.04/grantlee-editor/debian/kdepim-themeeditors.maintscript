@@ -1,0 +1,2 @@
+rm_conffile /etc/xdg/grantleeditor.categories 4:20.04.1-2~
+rm_conffile /etc/xdg/grantleeditor.renamecategories 4:20.04.1-2~

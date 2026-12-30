@@ -1,0 +1,27 @@
+From 9a37f92f6bedd565f6e3349c31faa264e4b22d31 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?Jonah=20Br=C3=BCchert?= <jbb@kaidan.im>
+Date: Tue, 30 Apr 2024 23:23:05 +0200
+Subject: [PATCH] Print warning if the migrations directory does not exist
+
+---
+ src/threadeddatabase.cpp | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/src/threadeddatabase.cpp b/src/threadeddatabase.cpp
+index d2e839e..0deda63 100644
+--- a/src/threadeddatabase.cpp
++++ b/src/threadeddatabase.cpp
+@@ -64,6 +64,10 @@ void runDatabaseMigrations(QSqlDatabase &database, const QString &migrationDirec
+     createInternalTable(database);
+ 
+     QDir dir(migrationDirectory);
++    if (!dir.exists()) {
++        qCWarning(asyncdatabase) << "The migrations directory" << migrationDirectory
++                                 << "does not exist";
++    }
+     const auto entries = dir.entryList(QDir::Filter::Dirs | QDir::Filter::NoDotAndDotDot, QDir::SortFlag::Name);
+ 
+     const QString currentVersion = currentDatabaseVersion(database);
+-- 
+2.45.2
+

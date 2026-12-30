@@ -1,0 +1,5 @@
+Source: pkg-kde-tools
+Version: 0.19.1ubuntu2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pkg-kde-tools/0.19.1ubuntu2~bpo24.04.2/pkg-kde-tools_0.19.1ubuntu2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pkg-kde-tools/0.19.1ubuntu2~bpo24.04.2/pkg-kde-tools_0.19.1ubuntu2~bpo24.04.2.tar.xz

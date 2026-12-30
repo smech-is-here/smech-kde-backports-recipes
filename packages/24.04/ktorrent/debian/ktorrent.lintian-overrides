@@ -1,0 +1,4 @@
+# libktcore is a private library
+ktorrent: package-name-doesnt-match-sonames
+# libktcore is a private library
+ktorrent: no-symbols-control-file

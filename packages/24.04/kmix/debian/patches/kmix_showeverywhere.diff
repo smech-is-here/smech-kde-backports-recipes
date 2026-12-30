@@ -1,0 +1,16 @@
+Description: show kmix in the menus of other desktop environments
+ The patch remove OnlyShowIn=KDE from kmix.desktop
+Author: Modestas Vainius <modax@debian.org>
+Forwarded: no
+Last-Update: 2018-02-10
+
+--- a/desktop/org.kde.kmix.desktop
++++ b/desktop/org.kde.kmix.desktop
+@@ -1,7 +1,6 @@
+ [Desktop Entry]
+ Exec=kmix -qwindowtitle "%c"
+ X-DocPath=kmix/index.html
+-OnlyShowIn=KDE;
+ Type=Application
+ Icon=kmix
+ GenericName=Sound Mixer

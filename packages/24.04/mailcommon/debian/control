@@ -1,0 +1,105 @@
+Source: mailcommon
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               dbus,
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadicontact-dev (>= 4:25.12.3~),
+               libakonadimime-dev (>= 4:25.12.3~),
+               libgpgme-dev (>= 1.20.0~),
+               libgpgmepp-dev (>= 1.20.0~),
+               libkdepim-dev (>= 4:25.12.3~),
+               libkf6archive-dev (>= 6.6.0~),
+               libkf6codecs-dev (>= 6.6.0~),
+               libkf6completion-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6dbusaddons-dev (>= 6.6.0~),
+               libkf6guiaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6itemmodels-dev (>= 6.6.0~),
+               libkf6itemviews-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6syntaxhighlighting-dev (>= 6.6.0~),
+               libkf6textwidgets-dev (>= 6.3.0~),
+               libkf6widgetsaddons-dev (>= 6.6.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libkmailtransport-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libktextaddons-dev (>= 1.5.4~),
+               libmailimporter-dev (>= 4:25.12.3~),
+               libphonon4qt6-dev (>= 4:4.12.0~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               libplasmaactivities-dev (>= 6.1.0~),
+               libqgpgmeqt6-dev (>= 1.20.0~),
+               messagelib-dev (>= 4:25.12.3~),
+               qt6-base-dev (>= 6.7.0~),
+               qt6-multimedia-dev,
+               xauth,
+               xsltproc,
+               xvfb,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/mailcommon
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/mailcommon
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/mailcommon
+Rules-Requires-Root: no
+
+Package: libmailcommon-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: KDE PIM email utility library - data files
+ The mail common library provides utility functions for dealing with email.
+ .
+ This package contains the shared data distributed with the library.
+ .
+ This package is part of KDE PIM module.
+
+Package: libmailcommon-dev
+Section: libdevel
+Architecture: amd64 amd64v3 arm64 armhf i386
+Depends: libakonadi-dev (>= 4:25.12.3~),
+         libakonadimime-dev (>= 4:25.12.3~),
+         libkdepim-dev (>= 4:25.12.3~),
+         libkf6completion-dev (>= 6.6.0~),
+         libkpim6mailcommon6 (= ${binary:Version}),
+         libpimcommon-dev (>= 4:25.12.3~),
+         messagelib-dev (>= 4:25.12.3~),
+         ${misc:Depends},
+Description: KDE PIM email utility library - development files
+ The mail common library provides utility functions for dealing with email.
+ .
+ This package contains the development files needed for the KDE PIM mail common
+ library.
+ .
+ This package is part of KDE PIM module.
+
+Package: libmailcommon-plugins
+Architecture: amd64 amd64v3 arm64 armhf i386
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: KDE PIM email utility library - plugins
+ The mail common library provides utility functions for dealing with email.
+ .
+ This package contains the plugins distributed with the library.
+ .
+ This package is part of KDE PIM module.
+
+Package: libkpim6mailcommon6
+Provides: ${ABI:VirtualPackage},
+Architecture: amd64 amd64v3 arm64 armhf i386
+Multi-Arch: same
+Depends: libmailcommon-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM email utility library
+ The mail common library provides utility functions for dealing with email.
+ .
+ This package is part of KDE PIM module.

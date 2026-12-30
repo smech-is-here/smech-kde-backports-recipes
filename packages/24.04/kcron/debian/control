@@ -1,0 +1,41 @@
+Source: kcron
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16.0~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.3.0~),
+               gettext,
+               kirigami-addons-dev,
+               libkf6auth-dev (>= 6.3.0~),
+               libkf6configwidgets-dev (>= 6.3.0~),
+               libkf6coreaddons-dev (>= 6.3.0~),
+               libkf6declarative-dev,
+               libkf6doctools-dev (>= 6.3.0~),
+               libkf6i18n-dev (>= 6.3.0~),
+               libkf6iconthemes-dev (>= 6.3.0~),
+               libkf6kcmutils-dev (>= 6.3.0~),
+               libkf6kio-dev (>= 6.3.0~),
+               libkf6xmlgui-dev (>= 6.3.0~),
+               pkg-kde-tools,
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.0
+Homepage: https://kde.org/applications/utilities/org.kde.kcron
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kcron
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kcron
+Rules-Requires-Root: no
+
+Package: kde-config-cron
+Section: admin
+Architecture: any
+Depends: cron | cron-daemon | anacron, ${misc:Depends}, ${shlibs:Depends},
+Suggests: khelpcenter,
+Description: program scheduler frontend
+ kde-config-cron is a KDE configuration module for scheduling programs to run
+ at specific intervals using cron, the UNIX scheduling service.
+ .
+ This package is part of the KDE administration module.

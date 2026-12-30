@@ -1,0 +1,6 @@
+Source: libunibreak
+Version: 6.1-3build1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libunibreak/6.1-3build1~bpo24.04.2/libunibreak_6.1-3build1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libunibreak/6.1-3build1~bpo24.04.2/libunibreak_6.1-3build1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libunibreak/6.1-3build1~bpo24.04.2/libunibreak_6.1.orig.tar.gz

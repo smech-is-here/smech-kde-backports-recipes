@@ -1,0 +1,628 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: umbrello
+Upstream-Contact: Emmanuel Lepage Vallee <elv1313@gmail.com>
+                  Jeremy Paul Whiting <jpwhiting@kde.org>
+                  Ralf Habacker <ralf.habacker@freenet.de>
+Source: https://invent.kde.org/sdk/umbrello
+
+Files: *
+Copyright: 2003, Alexander Blum <blum@kewbee.de>
+           2011, Andi Fischer <andi.fischer@hispeed.ch>
+           2003, Andrew Sutton <ansutton@kent.edu>
+           2007, Aurélien Gâteau <agateau@kde.org>
+           2003, Brian Thomas
+           2003-2020, Brian Thomas <brian.thomas@gsfc.nasa.gov>
+           2003, Brian Thomas <thomas@mail630.gsfc.nasa.gov>
+           2003, David Hugh-Jones <hughjonesd@yahoo.co.uk>
+           2006, David Nolden <david.nolden.kdevelop@art-master.de>
+           2006, Gael de Chalendar (aka Kleag) kleag@free.fr
+           2001, Gustavo Madrigal <gmadrigal@nextphere.com>
+           2001, Gustavo Madrigal gmadrigal @nextphere.com
+           2002, Heiko Nardmann <h.nardmann@secunet.de>
+           2007, Jari-Matti Mäkelä <jmjm@iki.fi>
+           2003, Luis De la Parra <lparrab@gmx.net>
+           2002-2020, Luis De la Parra <luis@delaparra.org>
+           2002, Luis De la Parra Blum <luis@delaparra.org>
+           2010, Milian Wolff
+           2010, Milian Wolff <mail@milianw.de>
+           2008-2009, Niko Sams <niko.sams@gmail.com>
+           2003, Nikolaus Gradwohl <guru@local-guru.net>
+           2002-2021, Oliver Kellogg <okellogg@users.sourceforge.net>
+           2002, Paul Hensgen <phensgen@users.sourceforge.net>
+           2007, Piyush verma <piyush.verma@gmail.com>
+           2011-2020, Ralf Habacker <ralf.habacker@freenet.de>
+           2005, Rene Meyer <rene.meyer@sturmit.de>
+           2005, Richard Dale <Richard_Dale@tipitina.demon.co.uk>
+           2002, Roberto Raggi <roberto@kdevelop.org>
+           2011, Sven Brauch <svenbrauch@googlemail.com>
+           2004, Thorsten Kunz <tk AT bytecrash DOT net>
+           2004-2022, Umbrello UML Modeller Authors
+           2002-2025, Umbrello UML Modeller Authors <umbrello-devel@kde.org>
+           2002, Vincent Decorges <vincent.decorges@eivd.ch>
+License: GPL-2.0-or-later
+
+Files: po/*
+Copyright: 2024, Adrian Chaves (Gallaecio)
+           2024-2025, Adrián Chaves (Gallaecio)
+           2023, Agron Selimaj <as9902613@gmail.com>
+           2004-2006, Albert Astals Cid <aacid@kde.org>
+           2025, Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+           2003, Andrew Sutton <ansutton@kent.edu>
+           2008-2021, Burkhard Lück <lueck@hube-lueck.de>
+           2005-2025, Eloy Cuadra <ecuadra@eloihr.net>
+           2022-2025, Emir SARI <emir_sari@icloud.com>
+           2022, Frank Steinmetzger <dev-kde@felsenfleischer.de>
+           2007-2023, Frederik Schwarzer <schwarzer@kde.org>
+           2009-2025, Freek de Kruijf <freekdekruijf@kde.nl>
+           2010-2012, Gerhard Stengel <gstengel@gmx.net>
+           2013, Javier Viñal <fjvinal@gmail.com>
+           2003, Jens Krüger <jkrueger1@users.sourceforge.net>
+           2010, Johannes Obermayr <johannesobermayr@gmx.de>
+           2017-2025, Luigi Toscano <luigi.toscano@tiscali.it>
+           2004, Marcos Fouces Lago <mfouces@yahoo.es>
+           2003-2025, Marcus Gama <marcus.gama@gmail.com>
+           2008, Orestes Mas Casals <orestes@tsc.upc.edu>
+           2005, Pablo de Vicente <p.devicente@wanadoo.es>
+           2005-2006, Pablo de Vicente <pablo.devicente@gmail.com>
+           2010, Panagiotis Papadopoulos <pano_90@gmx.net>
+           2005, Pedro Jurado Maqueda <melenas@kdehispano.org>
+           2003, Revilla Rodríguez <yo@miguelrevilla.com>
+           2009-2012, Rolf Eike Beer <kde@opensource.sf-tec.de>
+           2003-2005, Sebastian Stein <seb.stein@hpfsc.de>
+           2014-2024, Shinjo Park <kde@peremen.name>
+           2004-2025, Stefan Asserhäll <stefan.asserhall@gmail.com>
+           2003-2006, Stephan Johach <hunsum@gmx.de>
+           2004, Thomas Diehl <thd@kde.org>
+           2005-2008, Thomas Reitelbach <tr@erdfunkstelle.de>
+           2025, Tommi Nieminen <translator@legisign.org>
+           2010-2025, Vít Pelčák <vit@pelcak.org>
+           2020-2025, Xavier Besnard <xavier.besnard@kde.org>
+           2025, Yaron Shahrabani <sh.yaron@gmail.com>
+           2022-2025, Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+           2011-2024, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+License: GPL-2.0-or-later
+
+Files: cmake/modules/ECMAddTests.cmake
+       cmake/modules/QtVersionOption.cmake
+Copyright: 2015, Alex Merry <alex.merry@kde.org>
+           2013, Alexander Richardson <arichardson.kde@gmail.com>
+           2021, Volker Krause <vkrause@kde.org>
+License: BSD-3-Clause
+
+Files: .flatpak-manifest.json
+       .gitlab-ci.yml
+       .kde-ci.yml
+Copyright: None
+           none
+License: CC0-1.0
+Comment: Automatically extracted
+
+Files: lib/kdev5-php/org.kde.umbrello.kdev-php.metainfo.xml
+       umbrello/org.kde.umbrello.appdata.xml
+Copyright: Kdevelop Developers <kdevelop-devel@kde.org>
+License: CC0-1.0
+Comment: Manually collected
+
+Files: lib/kdev5-php/docs/phpdocsconfig.cpp
+       lib/kdev5-php/docs/phpdocsconfig.h
+       lib/kdev5-php/docs/phpdocsmodel.cpp
+       lib/kdev5-php/docs/phpdocsmodel.h
+       lib/kdev5-php/docs/phpdocsplugin.cpp
+       lib/kdev5-php/docs/phpdocsplugin.h
+       lib/kdev5-php/docs/phpdocumentation.cpp
+       lib/kdev5-php/docs/phpdocumentation.h
+       lib/kdev5-php/docs/phpdocumentationwidget.cpp
+       lib/kdev5-php/docs/phpdocumentationwidget.h
+       umbrello/birdview.cpp
+       umbrello/birdviewdockwidget.cpp
+       umbrello/birdviewdockwidget.h
+       umbrello/birdview.h
+       umbrello/codeimport/sqlimport.cpp
+       umbrello/codeimport/sqlimport.h
+       umbrello/codeimpwizard/codeimportingwizard.cpp
+       umbrello/codeimpwizard/codeimportingwizard.h
+       umbrello/codeimpwizard/codeimpselectpage.cpp
+       umbrello/codeimpwizard/codeimpselectpage.h
+       umbrello/codeimpwizard/codeimpstatuspage.cpp
+       umbrello/codeimpwizard/codeimpstatuspage.h
+       umbrello/codeimpwizard/codeimpthread.cpp
+       umbrello/codeimpwizard/codeimpthread.h
+       umbrello/debug/debug_utils.cpp
+       umbrello/debug/debug_utils.h
+       umbrello/dialogs/codetextedit.cpp
+       umbrello/dialogs/codetextedit.h
+       umbrello/dialogs/codetexthighlighter.cpp
+       umbrello/dialogs/codetexthighlighter.h
+       umbrello/dialogs/diagramselectiondialog.cpp
+       umbrello/dialogs/diagramselectiondialog.h
+       umbrello/dialogs/widgets/imagetypewidget.cpp
+       umbrello/dialogs/widgets/imagetypewidget.h
+       umbrello/dialogs/widgets/resolutionwidget.cpp
+       umbrello/dialogs/widgets/resolutionwidget.h
+       umbrello/icon_utils.cpp
+       umbrello/icon_utils.h
+       unittests/testassociation.cpp
+       unittests/testassociation.h
+       unittests/testbase.cpp
+       unittests/testbase.h
+       unittests/testbasictypes.cpp
+       unittests/testbasictypes.h
+       unittests/testclassifier.cpp
+       unittests/testclassifier.h
+       unittests/testcppwriter.cpp
+       unittests/testcppwriter.h
+       unittests/testcrashhandler.cpp
+       unittests/testlistpopupmenu.cpp
+       unittests/testlistpopupmenu.h
+       unittests/testllvm.cpp
+       unittests/testllvmparser.cpp
+       unittests/testoptionstate.cpp
+       unittests/testoptionstate.h
+       unittests/testpackage.cpp
+       unittests/testpackage.h
+       unittests/testpreconditionwidget.cpp
+       unittests/testpreconditionwidget.h
+       unittests/testpythonwriter.cpp
+       unittests/testpythonwriter.h
+       unittests/testumlcanvasobject.cpp
+       unittests/testumlcanvasobject.h
+       unittests/testumlobject.cpp
+       unittests/testumlobject.h
+       unittests/testumlroledialog.cpp
+       unittests/testwidgetbase.cpp
+       unittests/testwidgetbase.h
+Copyright: 2011-2014, Andi Fischer <andi.fischer@hispeed.ch>
+           2008, Andreas Fischer <andi.fischer@hispeed.ch>
+           2012, Milian Wolff <mail@milianw.de>
+           2010, Nokia Corporation and /or its subsidiary(-ies) <qt-info@nokia.com>
+           2022, Oliver Kellogg <okellogg@users.sourceforge.net>
+           2012-2020, Ralf Habacker <ralf.habacker@freenet.de>
+           2009-2022, Umbrello UML Modeller Authors <umbrello-devel@kde.org>
+License: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
+
+Files: umbrello/docgenerators/xmi1docbook.xsl
+       umbrello/docgenerators/xmi2docbook.xsl
+Copyright: 2006, Gaël de Chalendar (Kleag) <kleag@free.fr>
+           1999-2001, Objects by Design Inc. All Rights Reserved.
+           2005-2022, Oliver Kellogg <okellogg@users.sourceforge.net>
+License: GPL-3.0-only
+
+Files: umbrello/dialogs/umlenumliteraldialog.cpp
+       umbrello/dialogs/umlenumliteraldialog.h
+Copyright: 2015, Tzvetelin Katchov <katchov@gmail.com>
+           2002-2022, Umbrello UML Modeller Authors <umbrello-devel@kde.org>
+License: GPL-3.0-or-later
+
+Files: lib/kdev5-php/completion/completiondebug.cpp
+       lib/kdev5-php/completion/completiondebug.h
+       lib/kdev5-php/completion/context.cpp
+       lib/kdev5-php/completion/context.h
+       lib/kdev5-php/completion/tests/bench_completion.cpp
+       lib/kdev5-php/completion/tests/bench_completion.h
+       lib/kdev5-php/completion/tests/test_completion.cpp
+       lib/kdev5-php/completion/tests/test_completion.h
+       lib/kdev5-php/docs/phpdocsdebug.cpp
+       lib/kdev5-php/docs/phpdocsdebug.h
+       lib/kdev5-php/duchain/completioncodemodel.cpp
+       lib/kdev5-php/duchain/completioncodemodel.h
+       lib/kdev5-php/duchain/duchaindebug.cpp
+       lib/kdev5-php/duchain/duchaindebug.h
+       lib/kdev5-php/duchain/dumptypes.cpp
+       lib/kdev5-php/duchain/dumptypes.h
+       lib/kdev5-php/duchain/editorintegrator.cpp
+       lib/kdev5-php/duchain/editorintegrator.h
+       lib/kdev5-php/duchain/expressionevaluationresult.cpp
+       lib/kdev5-php/duchain/expressionevaluationresult.h
+       lib/kdev5-php/duchain/navigation/declarationnavigationcontext.cpp
+       lib/kdev5-php/duchain/navigation/declarationnavigationcontext.h
+       lib/kdev5-php/duchain/navigation/includenavigationcontext.cpp
+       lib/kdev5-php/duchain/navigation/includenavigationcontext.h
+       lib/kdev5-php/duchain/navigation/magicconstantnavigationcontext.cpp
+       lib/kdev5-php/duchain/navigation/magicconstantnavigationcontext.h
+       lib/kdev5-php/duchain/navigation/navigationwidget.cpp
+       lib/kdev5-php/duchain/navigation/navigationwidget.h
+       lib/kdev5-php/duchain/phpducontext.cpp
+       lib/kdev5-php/duchain/phpducontext.h
+       lib/kdev5-php/duchain/tests/benchmarks.cpp
+       lib/kdev5-php/duchain/tests/benchmarks.h
+       lib/kdev5-php/duchain/tests/duchain.cpp
+       lib/kdev5-php/duchain/tests/duchain.h
+       lib/kdev5-php/duchain/tests/duchain_multiplefiles.cpp
+       lib/kdev5-php/duchain/tests/duchain_multiplefiles.h
+       lib/kdev5-php/duchain/tests/duchaintestbase.cpp
+       lib/kdev5-php/duchain/tests/duchaintestbase.h
+       lib/kdev5-php/duchain/tests/expressionparser.cpp
+       lib/kdev5-php/duchain/tests/expressionparser.h
+       lib/kdev5-php/duchain/tests/uses.cpp
+       lib/kdev5-php/duchain/tests/uses.h
+       lib/kdev5-php/parser/parserdebug.cpp
+       lib/kdev5-php/parser/parserdebug.h
+       lib/kdev5-php/parser/test/lexertest.cpp
+       lib/kdev5-php/parser/test/lexertest.h
+       lib/kdev5-php/phpdebug.cpp
+       lib/kdev5-php/phpdebug.h
+       lib/kdev5-php/testprovider/testproviderdebug.cpp
+       lib/kdev5-php/testprovider/testproviderdebug.h
+Copyright: 2007-2008, David Nolden <david.nolden.kdevelop@art-master.de>
+           2006-2008, Hamish Rodda <rodda@kde.org>
+           2015, Kevin Funk <kfunk@kde.org>
+           2009-2014, Milian Wolff <mail@milianw.de>
+           2008-2010, Niko Sams <niko.sams@gmail.com>
+License: LGPL-2.0-only
+
+Files: lib/cppparser/ast.cpp
+       lib/cppparser/ast.h
+       lib/cppparser/driver.cpp
+       lib/cppparser/driver.h
+       lib/cppparser/errors.cpp
+       lib/cppparser/errors.h
+       lib/cppparser/lexer.cpp
+       lib/cppparser/lexer.h
+       lib/cppparser/lookup.cpp
+       lib/cppparser/lookup.h
+       lib/cppparser/parser.cpp
+       lib/cppparser/parser.h
+       lib/cppparser/tree_parser.cpp
+       lib/cppparser/tree_parser.h
+       lib/interfaces/codemodel.cpp
+       lib/interfaces/codemodel.h
+       lib/interfaces/codemodel_treeparser.cpp
+       lib/interfaces/codemodel_treeparser.h
+       lib/interfaces/codemodel_utils.cpp
+       lib/interfaces/codemodel_utils.h
+       lib/kdev5-php/codegen/refactoring.cpp
+       lib/kdev5-php/codegen/refactoring.h
+       lib/kdev5-php/completion/codemodelitem.cpp
+       lib/kdev5-php/completion/codemodelitem.h
+       lib/kdev5-php/completion/helpers.cpp
+       lib/kdev5-php/completion/helpers.h
+       lib/kdev5-php/completion/implementationitem.cpp
+       lib/kdev5-php/completion/implementationitem.h
+       lib/kdev5-php/completion/includefileitem.cpp
+       lib/kdev5-php/completion/includefileitem.h
+       lib/kdev5-php/completion/item.cpp
+       lib/kdev5-php/completion/item.h
+       lib/kdev5-php/completion/keyworditem.cpp
+       lib/kdev5-php/completion/keyworditem.h
+       lib/kdev5-php/completion/model.cpp
+       lib/kdev5-php/completion/model.h
+       lib/kdev5-php/completion/worker.cpp
+       lib/kdev5-php/completion/worker.h
+       lib/kdev5-php/create_functions.php
+       lib/kdev5-php/docs/kdevphpdocsversion.h.cmake
+       lib/kdev5-php/duchain/builders/contextbuilder.cpp
+       lib/kdev5-php/duchain/builders/contextbuilder.h
+       lib/kdev5-php/duchain/builders/declarationbuilder.cpp
+       lib/kdev5-php/duchain/builders/declarationbuilder.h
+       lib/kdev5-php/duchain/builders/predeclarationbuilder.cpp
+       lib/kdev5-php/duchain/builders/predeclarationbuilder.h
+       lib/kdev5-php/duchain/builders/typebuilder.cpp
+       lib/kdev5-php/duchain/builders/typebuilder.h
+       lib/kdev5-php/duchain/builders/usebuilder.cpp
+       lib/kdev5-php/duchain/builders/usebuilder.h
+       lib/kdev5-php/duchain/declarations/classdeclaration.cpp
+       lib/kdev5-php/duchain/declarations/classdeclaration.h
+       lib/kdev5-php/duchain/declarations/classmethoddeclaration.cpp
+       lib/kdev5-php/duchain/declarations/classmethoddeclaration.h
+       lib/kdev5-php/duchain/declarations/functiondeclaration.cpp
+       lib/kdev5-php/duchain/declarations/functiondeclaration.h
+       lib/kdev5-php/duchain/declarations/namespacealiasdeclaration.cpp
+       lib/kdev5-php/duchain/declarations/namespacealiasdeclaration.h
+       lib/kdev5-php/duchain/declarations/namespacedeclaration.cpp
+       lib/kdev5-php/duchain/declarations/namespacedeclaration.h
+       lib/kdev5-php/duchain/declarations/traitmemberaliasdeclaration.cpp
+       lib/kdev5-php/duchain/declarations/traitmemberaliasdeclaration.h
+       lib/kdev5-php/duchain/declarations/traitmethodaliasdeclaration.cpp
+       lib/kdev5-php/duchain/declarations/traitmethodaliasdeclaration.h
+       lib/kdev5-php/duchain/declarations/variabledeclaration.cpp
+       lib/kdev5-php/duchain/declarations/variabledeclaration.h
+       lib/kdev5-php/duchain/expressionparser.cpp
+       lib/kdev5-php/duchain/expressionparser.h
+       lib/kdev5-php/duchain/expressionvisitor.cpp
+       lib/kdev5-php/duchain/expressionvisitor.h
+       lib/kdev5-php/duchain/helper.cpp
+       lib/kdev5-php/duchain/helper.h
+       lib/kdev5-php/duchain/types/integraltypeextended.cpp
+       lib/kdev5-php/duchain/types/integraltypeextended.h
+       lib/kdev5-php/duchain/types/structuretype.cpp
+       lib/kdev5-php/duchain/types/structuretype.h
+       lib/kdev5-php/kdevphpversion.h.cmake
+       lib/kdev5-php/parser/main.cpp
+       lib/kdev5-php/parser/phplexer.cpp
+       lib/kdev5-php/parser/phplexer.h
+       lib/kdev5-php/parser/tokenstream.h
+       lib/kdev5-php/testprovider/phpunitprovider.cpp
+       lib/kdev5-php/testprovider/phpunitprovider.h
+       lib/kdev5-php/testprovider/phpunitrunjob.cpp
+       lib/kdev5-php/testprovider/phpunitrunjob.h
+       lib/kdev5-php/testprovider/phpunittestsuite.cpp
+       lib/kdev5-php/testprovider/phpunittestsuite.h
+       lib/kdev5-php/testprovider/testdoxdelegate.cpp
+       lib/kdev5-php/testprovider/testdoxdelegate.h
+       lib/kdevplatform/shell/core_p.h
+       lib/kdevplatform/tests/autotestshell.cpp
+       lib/kdevplatform/tests/autotestshell.h
+       lib/kdevplatform/tests/testcore.cpp
+       lib/kdevplatform/tests/testcore.h
+Copyright: 2003-2004, Alexander Dymo <adymo@kdevelop.org>
+           2008, Andreas Pakulat <apaku@gmx.de>
+           2006-2008, David Nolden <david.nolden.kdevelop@art-master.de>
+           2006-2008, Hamish Rodda <rodda@kde.org>
+           2008, Harald Fernengel <harry@kdevelop.org>
+           2014, Heinz Wiesinger <pprkut@liwjatan.at>
+           2004, Jonas Jacobi <j.jacobi@gmx.de>
+           2013, Kevin Funk <kfunk@kde.org
+           2004, Matt Rogers <mattr@kde.org>
+           2012, Miha Čančula <miha@noughmad.eu>
+           2008-2013, Milian Wolff <mail@milianw.de>
+           2014, Miquel Sabaté <mikisabate@gmail.com>
+           2008-2010, Niko Sams <niko.sams@gmail.com>
+           2002-2003, Roberto Raggi <roberto@kdevelop.org>
+           2005, Tobias Erbsland <te@profzone.ch>
+License: LGPL-2.0-or-later
+
+Files: po/ca/*
+       po/ca@valencia/*
+       po/uk/*
+Copyright: 2009-2012, Manuel Tortosa Moreno <manutortosa@gmail.com>
+           2007-2025, Josep M. Ferrer <txemaq@gmail.com>
+           2003-2020, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2004-2006, Albert Astals Cid <aacid@kde.org>
+           2008, Orestes Mas Casals <orestes@tsc.upc.edu>
+           2004, Ivan Lloro Boada <antispam@wanadoo.es>
+           2008-2022, Yuri Chornoivan <yurchor@ukr.net>
+           2005-2008, Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>
+License: LGPL-2.1-only OR LGPL-3.0-only OR LicenseRef-KDE-Accepted-LGPL
+Comment: Manually collected
+
+Files: doc/*
+       po/ca/docs/*
+       po/da/docs/*
+       po/de/docs/*
+       po/en_GB/docs/*
+       po/eo/docs/*
+       po/es/docs/*
+       po/et/docs/*
+       po/fr/docs/*
+       po/gl/docs/*
+       po/it/docs/*
+       po/lt/docs/*
+       po/nl/docs/*
+       po/pl/docs/*
+       po/pt_BR/docs/*
+       po/pt/docs/*
+       po/ru/docs/*
+       po/sv/docs/*
+       po/uk/docs/*
+       po/zh_CN/docs/*
+Copyright: 2001-2002 Paul Hensgen <phensgen@users.sourceforge.net>
+           2002-2022 Umbrello UML Modeller Authors <uml-devel@uml.sf.net>
+           2002-2020 Els autors de l
+License: GFDL-1.2-or-later
+Comment: Needs to be after the section containing po/ca/*, po/ca@valencia/*, po/uk/*
+
+Files: tools/ci-build.sh
+       tools/ci-install.sh
+       tools/show-class-file-associations
+Copyright: 2015-2016, Collabora Ltd.
+           2025, Ralf Habacker <ralf.habacker@freenet.de>
+           2020-2024, Ralf Habacker ralf.habacker @freenet.de
+License: MIT
+
+Files: debian/*
+Copyright: 2007-2026, Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+License: GPL-2.0-or-later
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in
+    the documentation and/or other materials provided with the
+    distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its
+    contributors may be used to endorse or promote products derived
+    from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS
+ FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING,
+ BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN
+ ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: CC0-1.0
+ To the extent possible under law, the author(s) have dedicated all
+ copyright and related and neighboring rights to this software to the
+ public domain worldwide. This software is distributed without any
+ warranty.
+ .
+ On Debian systems, the complete text of the CC0 Public Domain
+ Dedication can be found in `/usr/share/common-licenses/CC0-1.0’.
+
+License: GFDL-1.2-or-later
+ Permission is granted to copy, distribute and/or modify this
+ document under the terms of the GNU Free Documentation License,
+ Version 1.2 or any later version published by the Free Software
+ Foundation; with no Invariant Sections, no Front-Cover Texts, and no
+ Back-Cover Texts.
+ .
+ On Debian systems, the complete text of the GNU Free Documentation
+ License version 1.2 can be found in
+ `/usr/share/common-licenses/GFDL-1.2’.
+
+License: GPL-2.0-only
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; version 2.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+
+License: GPL-2.0-or-later
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+
+License: GPL-3.0-only
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GPL License as published by the Free
+ Software Foundation, version 3.
+ .
+ This package is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 3 can be found in
+ `/usr/share/common-licenses/GPL-3’.
+
+License: GPL-3.0-or-later
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 3 can be found in
+ `/usr/share/common-licenses/GPL-3’.
+
+License: LGPL-2.0-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License version
+ 2 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/LGPL-2’.
+
+License: LGPL-2.0-or-later
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License as
+ published by the Free Software Foundation; either version 2 of the
+ License, or (at your option)  any later version.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/LGPL-2’.
+
+License: LGPL-2.1-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version
+ 2.1 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in
+ `/usr/share/common-licenses/LGPL-2.1’.
+
+License: LGPL-3.0-only
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version
+ 3 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 3 can be found in
+ `/usr/share/common-licenses/LGPL-3’.
+
+License: LicenseRef-KDE-Accepted-GPL
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 3 of the license or (at
+ your option) at any later version that is accepted by the membership
+ of KDE e.V. (or its successor approved by the membership of KDE
+ e.V.), which shall act as a proxy as defined in Section 14 of
+ version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+
+License: LicenseRef-KDE-Accepted-LGPL
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License as
+ published by the Free Software Foundation; either version 3 of the
+ license or (at your option) any later version that is accepted by
+ the membership of KDE e.V. (or its successor approved by the
+ membership of KDE e.V.), which shall act as a proxy as defined in
+ Section 6 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person
+ obtaining a copy of this software and associated documentation files
+ (the "Software"), to deal in the Software without restriction,
+ including without limitation the rights to use, copy, modify, merge,
+ publish, distribute, sublicense, and/or sell copies of the Software,
+ and to permit persons to whom the Software is furnished to do so,
+ subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS
+ BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.

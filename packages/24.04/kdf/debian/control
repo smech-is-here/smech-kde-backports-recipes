@@ -1,0 +1,44 @@
+Source: kdf
+Section: utils
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.3~),
+               gettext,
+               libkf6configwidgets-dev (>= 6.3~),
+               libkf6coreaddons-dev (>= 6.3~),
+               libkf6crash-dev,
+               libkf6doctools-dev (>= 6.3~),
+               libkf6i18n-dev (>= 6.3~),
+               libkf6iconthemes-dev (>= 6.3~),
+               libkf6jobwidgets-dev (>= 6.3~),
+               libkf6kcmutils-dev (>= 6.3~),
+               libkf6kio-dev (>= 6.3~),
+               libkf6notifications-dev (>= 6.3~),
+               libkf6statusnotifieritem-dev (>= 6.3~),
+               libkf6widgetsaddons-dev (>= 6.3~),
+               libkf6xmlgui-dev (>= 6.3~),
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.0
+Homepage: https://apps.kde.org/kdf
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdf
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdf
+Rules-Requires-Root: no
+
+Package: kdf
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: disk information utility
+ KDiskFree displays information about hard disks and other storage devices,
+ including the amount of free space available. It can also mount and unmount
+ storage devices and view them in the file manager.
+ .
+ KwikDisk is an icon for the system tray that provides convenient access to
+ the features of KDiskFree.
+ .
+ This package is part of the KDE Applications utilities module.

@@ -1,0 +1,6 @@
+Source: krita
+Version: 1:6.0.1~ufsg-0ubuntu2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/krita/1:6.0.1~ufsg-0ubuntu2~bpo24.04.2/krita_6.0.1~ufsg-0ubuntu2~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/krita/1:6.0.1~ufsg-0ubuntu2~bpo24.04.2/krita_6.0.1~ufsg-0ubuntu2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/krita/1:6.0.1~ufsg-0ubuntu2~bpo24.04.2/krita_6.0.1~ufsg.orig.tar.xz

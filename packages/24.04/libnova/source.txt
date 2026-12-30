@@ -1,0 +1,6 @@
+Source: libnova
+Version: 0.16-6~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libnova/0.16-6~bpo24.04.2/libnova_0.16-6~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libnova/0.16-6~bpo24.04.2/libnova_0.16-6~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libnova/0.16-6~bpo24.04.2/libnova_0.16.orig.tar.xz

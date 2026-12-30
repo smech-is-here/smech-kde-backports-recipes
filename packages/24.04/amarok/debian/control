@@ -1,0 +1,147 @@
+Source: amarok
+Section: sound
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian KDE Extras Team <pkg-kde-extras@lists.alioth.debian.org>
+Uploaders: Pino Toscano <pino@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+               dh-exec,
+               dh-sequence-kf6,
+               cmake (>= 3.16~),
+               extra-cmake-modules (>= 6.5.0~),
+               gettext,
+               libkirigami-dev,
+               libavformat-dev (>= 4:0.5),
+               libcrypt-dev,
+               libgdk-pixbuf-2.0-dev,
+               libglib2.0-dev,
+               libgpod-dev (>= 0.7.0),
+               libgstreamer-plugins-base1.0-dev,
+               libgstreamer1.0-dev,
+               libkf6archive-dev (>= 6.5.0~),
+               libkf6codecs-dev (>= 6.5.0~),
+               libkf6colorscheme-dev (>= 6.5.0~),
+               libkf6config-dev (>= 6.5.0~),
+               libkf6configwidgets-dev (>= 6.5.0~),
+               libkf6coreaddons-dev (>= 6.5.0~),
+               libkf6crash-dev (>= 6.5.0~),
+               libkf6dbusaddons-dev (>= 6.5.0~),
+               libkf6dnssd-dev (>= 6.5.0~),
+               libkf6doctools-dev (>= 6.5.0~),
+               libkf6globalaccel-dev (>= 6.5.0~),
+               libkf6guiaddons-dev (>= 6.5.0~),
+               libkf6i18n-dev (>= 6.5.0~),
+               libkf6iconthemes-dev (>= 6.5.0~),
+               libkf6kcmutils-dev (>= 6.5.0~),
+               libkf6kio-dev (>= 6.5.0~),
+               libkf6notifications-dev (>= 6.5.0~),
+               libkf6package-dev (>= 6.5.0~),
+               libkf6solid-dev (>= 6.5.0~),
+               libkf6statusnotifieritem-dev (>= 6.5.0~),
+               libkf6texteditor-dev (>= 6.5.0~),
+               libkf6textwidgets-dev (>= 6.5.0~),
+               libkf6threadweaver-dev (>= 6.5.0~),
+               libkf6wallet-dev,
+               libkf6widgetsaddons-dev (>= 6.5.0~),
+               libkf6windowsystem-dev (>= 6.5.0~),
+               liblastfm6-dev (>= 1.2.0~),
+               libmariadb-dev,
+               libmariadbd-dev,
+               libmtp-dev (>= 1.0.0),
+               libmygpo-qt6-dev (>= 1.2.0~),
+               libofa0-dev,
+               libtag-dev (>= 1.12~),
+               pkgconf,
+               python3:any,
+               qt6-base-dev (>= 6.7.0~),
+               qt6-declarative-dev (>= 6.7.0~),
+               qt6-svg-dev (>= 6.7.0~),
+               qt6-webengine-dev (>= 6.7.0~) [amd64 arm64 armhf i386],
+               zlib1g-dev,
+Build-Depends-Indep: mariadb-server-core,
+Standards-Version: 4.7.3
+Homepage: https://amarok.kde.org
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/amarok
+Vcs-Browser: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/amarok
+
+Package: amarok
+Architecture: any
+Depends: amarok-common (= ${source:Version}),
+         amarok-utils (= ${binary:Version}),
+         qml6-module-org-kde-kirigami,
+         qml6-module-qtqml-models,
+         qml6-module-qtquick,
+         qml6-module-qtquick-controls,
+         qml6-module-qtquick-layouts,
+         qml6-module-qtwebengine [amd64 arm64 armhf i386],
+         ${misc:Depends},
+         ${shlibs:Depends},
+Recommends: kio-audiocd,
+Suggests: amarok-doc (>= ${source:Version}),
+          libqt6sql6-mysql,
+          libqt6sql6-psql,
+          libqt6sql6-sqlite,
+          moodbar,
+Description: easy to use media player based
+ Amarok is a powerful music player with an intuitive interface. It makes
+ playing the music you love and discovering new music easier than ever before
+ and it looks good doing it! Amarok is based on the powerful Qt 6 / KDE
+ Frameworks 6 and nicely integrates with KDE Plasma desktop.
+ .
+ Much work has been invested into integrating Amarok with various Web services:
+   - Ampache
+   - Jamendo Service
+   - Last.fm
+   - Librivox
+   - MP3tunes
+   - Magnatune
+   - OPML Podcast Directory
+ .
+ Amarok comes with a lot of features including but not limited to:
+   - Scripts - enhance your Amarok experience with community developed scripts.
+   - Dynamic Playlists - create playlists that automatically update.
+   - Context View - customize interface with the Plasma powered Context View.
+   - PopUp Dropper - simplify drag&drop actions with revolutionary menu system.
+   - Multiple Language Translations
+   - Collection Management - organizing your music collection has never been
+     easier with Amarok's powerful tagging, renaming, and sorting abilities.
+   - Database Importing - import collections from Amarok 1.4 or iTunes.
+   - Scriptable Services - integrate other web services into Amarok.
+
+Package: amarok-common
+Architecture: all
+Depends: ${misc:Depends},
+Recommends: amarok (>= ${source:Version}),
+Description: architecture independent files for Amarok
+ This package contains architecture independent files needed for Amarok to run
+ properly. Therefore, unless you have 'amarok' package of the same version
+ installed, you will hardly find this package useful.
+ .
+ Amarok is a powerful music player with an intuitive interface.
+
+Package: amarok-doc
+Section: doc
+Architecture: all
+Depends: ${misc:Depends},
+Recommends: amarok (>= ${source:Version}),
+            khelpcenter,
+Description: Amarok documentation (Handbook)
+ This package contains Amarok user documentation in various languages. It can be
+ opened from the application menu Help -> Amarok Handbook.
+ .
+ Amarok is a powerful music player with an intuitive interface.
+
+Package: amarok-utils
+Section: utils
+Architecture: any
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: utilities for Amarok media player
+ This package contains command line utilities that are typically used by Amarok
+ media player but might also be useful on systems without Amarok installed.
+ They are designed to be lightweight as they do not depend on KDE Frameworks.
+ .
+ Currently the package contains the following utilities:
+   - amarokcollectionscanner - scans audio files, collects information from
+     file tags and prints it in the structured XML format.
+   - amarok_afttagger - a helper program which writes/removes custom tags
+     to/from media files required for embedded "Amarok File Tracking".

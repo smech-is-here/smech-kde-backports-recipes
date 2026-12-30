@@ -1,0 +1,7 @@
+Source: plasma-settings
+Version: 25.12.0-1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-settings/25.12.0-1~bpo24.04.2/plasma-settings_25.12.0-1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-settings/25.12.0-1~bpo24.04.2/plasma-settings_25.12.0-1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-settings/25.12.0-1~bpo24.04.2/plasma-settings_25.12.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-settings/25.12.0-1~bpo24.04.2/plasma-settings_25.12.0.orig.tar.xz.asc

@@ -1,0 +1,40 @@
+Source: alligator
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Salvo 'LtWorf' Tomaselli <ltworf@debian.org>
+Uploaders: Salvo 'LtWorf' Tomaselli <ltworf@debian.org>,
+Build-Depends: appstream,
+               cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.6.0~),
+               kirigami-addons-dev (>= 0.6~),
+               libkf6colorscheme-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6coreaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6syndication-dev (>= 6.6.0~),
+               libkirigami-dev (>= 6.6.0~),
+               libqqc2breezestyle-dev,
+               libssl-dev,
+               qt6-base-dev (>= 6.5.0~),
+               qt6-declarative-dev (>= 6.5.0~),
+               qt6-declarative-private-dev,
+               qt6-svg-dev (>= 6.5.0~),
+Standards-Version: 4.7.2
+Homepage: https://apps.kde.org/alligator/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/alligator
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/alligator
+Rules-Requires-Root: no
+
+Package: alligator
+Architecture: any
+Depends: ${misc:Depends}, ${qml6:Depends}, ${shlibs:Depends},
+Recommends: ca-certificates, kf6-breeze-icon-theme,
+Description: Kirigami-based RSS feed aggregator
+ Alligator is a convergent RSS feed aggregator.
+ It requires manual entering of the URLs
+ .
+ The GUI uses Kirigami, so it works on mobile and desktop.

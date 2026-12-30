@@ -1,0 +1,4 @@
+# I don’t understand what lintian is after here…
+calligra source: source-is-missing [filters/words/msword-odf/wv2/doc/escher/escher.html]
+calligra source: source-is-missing [filters/words/msword-odf/wv2/src/generator/generator_wword6.htm]
+calligra source: source-is-missing [plugins/colorengines/lcms2/data/elles-icc-profiles/html-README-for-elles-well-behaved-icc-profiles.html]

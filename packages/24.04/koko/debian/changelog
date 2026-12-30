@@ -1,0 +1,220 @@
+koko (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:09 +0000
+
+koko (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:55:18 +0000
+
+koko (25.12.2-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for Qt 6.10.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 15 Feb 2026 12:54:27 +0000
+
+koko (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:26:16 +0000
+
+koko (25.12.1-1ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 22:18:39 +0000
+
+koko (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 14 Jan 2026 12:21:21 +0000
+
+koko (25.12.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (25.12.0).
+  * Update build-deps and deps with the info from cmake.
+  * Standards-version 4.7.3 (drop Priority, Rules-Require-Root from d/control).
+  * d/control: explicitly depend on kquickimageeditor's binaries at least 0.6.0.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.12.1).
+  * Refresh copyright information.
+  * Switch to debian/watch format version 5.
+  * Fix library name for stricter dependency on libkquickimageeditor1.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 11 Jan 2026 22:08:35 +0100
+
+koko (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:09:03 +0000
+
+koko (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:26:35 +0000
+
+koko (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:09:27 +0000
+
+koko (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:54:07 +0000
+
+koko (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:16:21 +0000
+
+koko (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:49:53 +0100
+
+koko (25.08.1-0ubuntu2) questing; urgency=medium
+
+  * No-change rebuild for Qt 6.9.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 18 Sep 2025 00:12:45 +0100
+
+koko (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:55:33 +0100
+
+koko (25.08.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (25.08.0).
+  * Update build-deps and deps with the info from cmake.
+  * d/control: depend on libgdk-pixbuf2.0-bin (Closes: #1111079).
+  * Add/update Albert Astals Cid’s master key’s key in upstream keyring.
+  * Drop no more needed debian/patches/002_reproducible_cities1000.patch.
+  * d/rules: drop the workaround as now upstream handles those files properly.
+  * d/copyright: drop lines for non-existing files pointed out by lintian.
+
+  [ Aurélien COUDERC ]
+  * Drop extra signatures on upstream signing keys.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 16 Aug 2025 18:54:14 +0200
+
+koko (25.04.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Update project homepage.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 21:44:49 +0200
+
+koko (24.12.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (24.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Standards-version 4.7.2 (no changes needed).
+  * d/watch: set pgpsigurlmangle option for uscan to check upstream signatures.
+  * Drop d/patches/003 patch that has been applied upstream.
+  * Add/update Heiko Becker in upstream signing keys.
+
+  [ Aurélien COUDERC ]
+  * Add lintian overrides for LGPL2/2.1 using the old FSF address.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 06 Apr 2025 21:12:58 +0200
+
+koko (24.12.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (24.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Add qt6-declarative-private-dev to build-deps as workaround to #1087385.
+  * Drop libkokocommon0.0.1 after upstream changes.
+  * Backport the upstream patch about coreaddons QML import.
+
+  [ Aurélien COUDERC ]
+  * Drop repack suffix from watch file.
+  * Refresh copyright information.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 19 Jan 2025 16:05:50 +0100
+
+koko (24.08.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Change maintainer to the Qt/KDE Team.
+  * Update Vcs-* URLs to the new location in the Qt/KDE team’s GitLab
+    group.
+  * Drop workarounds for reproducibility when changing the build path
+    now that reproducible builds are done in a constant location.
+  * Reexport upstream signing keys without extra signatures.
+
+  [ Marco Mattiolo ]
+  * New upstream release
+  * Update d/rules for building on KF6 instead of KF5
+  * Drop patches that have been merged upstream
+  * Update d/control after upstream changes (Closes: #1079661)
+  * Update d/koko.install after upstream changes
+  * Update libkokocommon0.0.1.symbols after upstream changes
+  * Update d/copyright after upstream changes
+  * Standards-version 4.7.0 (no changes needed)
+  * Copy files from other source folder, no repack needed
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Tue, 17 Dec 2024 19:18:04 +0100
+
+koko (23.08.5+ds.1-2) unstable; urgency=medium
+
+  [ James Addison ]
+  * Fix build reproducibility for timestamps in zip (Closes: #1066088)
+
+  [ Marco Mattiolo ]
+  * Update d/control for build-deps after time64 transition (Closes: #1068074)
+  * Fix build reproducibility for cmake_rpath_contains_build_path
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sat, 13 Apr 2024 23:11:58 +0200
+
+koko (23.08.5+ds.1-1) unstable; urgency=medium
+
+  * New upstream release
+  * Update d/copyright after upstream changes
+  * Add test into d/rules to ensure repack has been done right
+  * Add deps into d/control that are needed for non-Plasma environments
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Tue, 20 Feb 2024 19:23:53 +0100
+
+koko (23.08.3+ds.1-2) unstable; urgency=medium
+
+  * Include debian/* paragraph into d/copyright
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sat, 25 Nov 2023 22:18:08 +0100
+
+koko (23.08.3+ds.1-1) unstable; urgency=medium
+
+  * Initial release. Closes: #1023932
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Tue, 21 Nov 2023 22:36:11 +0100

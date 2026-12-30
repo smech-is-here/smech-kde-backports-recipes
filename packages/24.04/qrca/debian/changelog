@@ -1,0 +1,145 @@
+qrca (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:15:04 +0000
+
+qrca (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 14:02:47 +0000
+
+qrca (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:33:02 +0000
+
+qrca (25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 23:13:11 +0000
+
+qrca (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:19:33 +0000
+
+qrca (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:39:00 +0000
+
+qrca (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:18:53 +0000
+
+qrca (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+  * Update build-deps and deps with the info from cmake.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:58:05 +0000
+
+qrca (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:20:48 +0000
+
+qrca (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:59:25 +0100
+
+qrca (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:59:45 +0100
+
+qrca (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:35:20 +0100
+
+qrca (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 18:03:49 +0100
+
+qrca (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+  * Drop included patches.
+  * Update build-deps and deps with the info from cmake.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:28:38 +0100
+
+qrca (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:58:20 +0100
+
+qrca (25.04.2-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 09 Jun 2025 23:37:03 +0200
+
+qrca (25.04.0-2) unstable; urgency=medium
+
+  * Patch to remember the last device used
+  * Patch to stop the camera on mobile to avoid battery drain
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sat, 10 May 2025 22:09:13 +0200
+
+qrca (25.04.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Add the configuration for the CI on salsa.
+  * Bump Standards-Version to 4.7.2, no changes required.
+  * Update the build dependencies according to the upstream build system:
+    - set the minimum version (3.16) for cmake
+    - set the minimum version (6.6.0) for the Qt packages
+    - set the minimum version (6.8.0) for the KF packages
+    - explicitly add gettext, qt6-declarative-dev, libkf6i18n-dev,
+      libkf6coreaddons-dev, and libkf6config-dev
+    - drop appstream, as it is not necessary to run the appstreamtest at build
+      time
+    - limit libkf6networkmanagerqt-dev as linux-any, as it is available only on
+      Linux
+  * Use a non-localized URL for Homepage.
+  * Stop manually passing -DCMAKE_LIBRARY_ARCHITECTURE to cmake, as it is not
+    needed.
+  * Update debian/copyright.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 26 Apr 2025 09:50:39 +0200
+
+qrca (25.03.90-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 13 Apr 2025 20:07:13 +0200
+
+qrca (25.03.70~git20250220.4ba9637f-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #1098309)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Thu, 20 Feb 2025 22:06:00 +0100

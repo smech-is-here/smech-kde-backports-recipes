@@ -1,0 +1,4 @@
+usr/lib/*/libKOpeningHours.so.*.*
+usr/lib/*/libKOpeningHours.so.1
+usr/share/locale/*/LC_MESSAGES/
+usr/share/qlogging-categories6/

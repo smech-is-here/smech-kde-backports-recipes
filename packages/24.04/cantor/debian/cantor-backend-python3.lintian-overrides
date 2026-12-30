@@ -1,0 +1,4 @@
+# private library
+cantor-backend-python3: sharedobject-in-library-directory-missing-soname [usr/lib/*/cantor_pythonbackend.so]
+# internal helper
+cantor-backend-python3: no-manual-page [usr/bin/cantor_pythonserver]

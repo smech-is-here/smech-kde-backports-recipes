@@ -1,0 +1,8 @@
+# private libraries
+calligraplan: package-name-doesnt-match-sonames
+# private library
+calligraplan: no-symbols-control-file
+# report template
+calligraplan: package-contains-documentation-outside-usr-share-doc [usr/share/calligraplan/data/*.odt]
+# report template
+calligraplan: package-contains-documentation-outside-usr-share-doc [usr/share/calligraplan/reports/*.odt]

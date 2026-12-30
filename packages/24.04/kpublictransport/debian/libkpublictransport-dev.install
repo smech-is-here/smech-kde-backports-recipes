@@ -1,0 +1,4 @@
+usr/include/KPublicTransport/*
+usr/lib/*/cmake/KPublicTransport/*
+usr/lib/*/libKPublicTransport.so
+usr/lib/*/libKPublicTransportOnboard.so

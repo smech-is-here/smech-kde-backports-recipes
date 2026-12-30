@@ -1,0 +1,4 @@
+# private library
+no-symbols-control-file *
+# private library
+package-name-doesnt-match-sonames *

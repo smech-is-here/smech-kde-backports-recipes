@@ -1,0 +1,4 @@
+version=4
+opts=pgpmode=auto,searchmode=plain \
+  https://api.github.com/repos/libass/@PACKAGE@/releases \
+  https://github.com/libass/@PACKAGE@/releases/download/(?:\d[\d.]*)/@PACKAGE@@ANY_VERSION@@ARCHIVE_EXT@

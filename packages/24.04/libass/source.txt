@@ -1,0 +1,7 @@
+Source: libass
+Version: 1:0.17.4-2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libass/1:0.17.4-2~bpo24.04.1/libass_0.17.4-2~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libass/1:0.17.4-2~bpo24.04.1/libass_0.17.4-2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libass/1:0.17.4-2~bpo24.04.1/libass_0.17.4.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libass/1:0.17.4-2~bpo24.04.1/libass_0.17.4.orig.tar.xz.asc

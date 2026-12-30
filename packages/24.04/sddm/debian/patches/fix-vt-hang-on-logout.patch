@@ -1,0 +1,56 @@
+Description: Fix VT hang on logout when session left VT in VT_PROCESS mode
+ When a Wayland user session exits, it can leave the VT in VT_PROCESS +
+ KD_GRAPHICS mode with no controlling process remaining. The fixVtMode()
+ function only handled the VT_AUTO + KD_GRAPHICS case, but not VT_PROCESS
+ with a dead controlling process. This caused VT_WAITACTIVE to hang
+ indefinitely because no process would acknowledge the VT switch via
+ VT_RELDISP. Fix by resetting VT_PROCESS to VT_AUTO and KD_GRAPHICS to
+ KD_TEXT when vt_auto is true (indicating the controlling process is gone).
+Author: Erich Eickmeyer <eeickmeyer@ubuntu.com>
+Last-Update: 2026-04-03
+---
+Index: sddm-0.21.0+git20250502.4fe234b/src/common/VirtualTerminal.cpp
+===================================================================
+--- sddm-0.21.0+git20250502.4fe234b.orig/src/common/VirtualTerminal.cpp
++++ sddm-0.21.0+git20250502.4fe234b/src/common/VirtualTerminal.cpp
+@@ -117,14 +117,37 @@ namespace SDDM {
+                 ok = false;
+             }
+ 
+-            if (getmodeReply.mode != VT_AUTO)
+-                goto out;
+-
+             if (ioctl(fd, KDGETMODE, &kernelDisplayMode) < 0) {
+                 qWarning() << "Failed to query kernel display mode:" << strerror(errno);
+                 ok = false;
+             }
+ 
++            // If vt_auto is true, the controlling process is already gone.
++            // If the VT is stuck in VT_PROCESS mode, no process can
++            // acknowledge the VT switch, causing VT_WAITACTIVE to hang.
++            // Reset to VT_AUTO so the kernel handles switching.
++            if (vt_auto && getmodeReply.mode == VT_PROCESS) {
++                vt_mode setModeRequest { };
++                setModeRequest.mode = VT_AUTO;
++                if (ioctl(fd, VT_SETMODE, &setModeRequest) < 0) {
++                    qWarning("Failed to reset VT from VT_PROCESS to VT_AUTO: %s", strerror(errno));
++                    ok = false;
++                } else {
++                    modeFixed = true;
++                }
++                // Also fix KD_GRAPHICS if set, since there's no compositor to reset it
++                if (kernelDisplayMode != KD_TEXT) {
++                    if (ioctl(fd, KDSETMODE, KD_TEXT) < 0) {
++                        qWarning("Failed to set text mode for current VT: %s", strerror(errno));
++                        ok = false;
++                    }
++                }
++                goto out;
++            }
++
++            if (getmodeReply.mode != VT_AUTO)
++                goto out;
++
+             if (kernelDisplayMode == KD_TEXT)
+                 goto out;
+ 

@@ -1,0 +1,17 @@
+--- a/tests/tests.pro
++++ b/tests/tests.pro
+@@ -8,9 +8,13 @@
+ SUBDIRS += \
+     passwordplugintest \
+     libsignon-qt-tests \
+-    signond-tests \
+     extensions
+ 
++enable-signond-tests {
++    SUBDIRS += \
++        signond-tests
++}
++
+ QMAKE_SUBSTITUTES += com.google.code.AccountsSSO.SingleSignOn.service.in
+ 
+ # copy testsession.conf to the build directory

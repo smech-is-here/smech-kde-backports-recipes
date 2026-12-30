@@ -1,0 +1,21 @@
+# SymbolsHelper-Confirmed: 6.8.2 amd64
+libQt6LabsPlatform.so.6 libqt6labsplatform6 #MINVER#
+| libqt6labsplatform6 #MINVER#, qt6-declarative-private-abi (= 6.10.2)
+* Build-Depends-Packages: qt6-declarative-dev, qt6-declarative-private-dev
+ NonQt@NonQt 6.8.2
+ Qt_6@Qt_6 6.8.2
+ (symver)Qt_6_PRIVATE_API 0 1
+ _Z35qml_register_types_Qt_labs_platformv@Qt_6 6.8.2
+ _ZGVZN9QMetaType21registerConverterImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.8.2
+ _ZGVZN9QMetaType23registerMutableViewImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.8.2
+ _ZN13QMetaSequence12MetaSequenceI5QListI4QUrlEE5valueE@Qt_6 6.8.2
+ _ZTIFP7QObjectP10QQmlEngineP9QJSEngineE@Qt_6 6.8.2
+ _ZTIPFP7QObjectP10QQmlEngineP9QJSEngineE@Qt_6 6.8.2
+ _ZTIZN9QMetaType17registerConverterI5QListI4QUrlE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.8.2
+ _ZTIZN9QMetaType19registerMutableViewI5QListI4QUrlE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.8.2
+ _ZTSFP7QObjectP10QQmlEngineP9QJSEngineE@Qt_6 6.8.2
+ _ZTSPFP7QObjectP10QQmlEngineP9QJSEngineE@Qt_6 6.8.2
+ _ZTSZN9QMetaType17registerConverterI5QListI4QUrlE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.8.2
+ _ZTSZN9QMetaType19registerMutableViewI5QListI4QUrlE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.8.2
+ (optional=templinst)_ZZN9QMetaType21registerConverterImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.8.2
+ (optional=templinst)_ZZN9QMetaType23registerMutableViewImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.8.2

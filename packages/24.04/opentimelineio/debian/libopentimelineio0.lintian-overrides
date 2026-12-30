@@ -1,0 +1,4 @@
+libopentimelineio0: package-name-doesnt-match-sonames libopentime18 libopentimelineio18
+libopentimelineio0: exit-in-shared-library [usr/lib/*/libopentimelineio.so.*]
+libopentimelineio0: no-symbols-control-file usr/lib/*/libopentime.so.*
+libopentimelineio0: no-symbols-control-file usr/lib/*/libopentimelineio.so.*

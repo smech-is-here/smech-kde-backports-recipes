@@ -1,0 +1,55 @@
+Source: plasma-dialer
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: DebianOnMobile Maintainers <debian-on-mobile-maintainers@alioth-lists.debian.net>
+Uploaders: Marco Mattiolo <marco.mattiolo@hotmail.it>,
+           Arnaud Ferraris <aferraris@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.22.0~),
+               kirigami-addons-dev (>= 1.3~),
+               libcallaudio-dev (>= 0.1.4~),
+               libkf6config-dev (>= 6.22.0~),
+               libkf6contacts-dev (>= 6.22.0~),
+               libkf6coreaddons-dev (>= 6.22.0~),
+               libkf6crash-dev (>= 6.22.0~),
+               libkf6dbusaddons-dev (>= 6.22.0~),
+               libkf6i18n-dev (>= 6.22.0~),
+               libkf6kio-dev (>= 6.22.0~),
+               libkf6modemmanagerqt-dev (>= 6.22.0~),
+               libkf6notifications-dev (>= 6.22.0~),
+               libkf6people-dev (>= 6.22.0~),
+               libkf6windowsystem-dev (>= 6.22.0~),
+               libphonenumber-dev,
+               libwayland-dev,
+               pkg-kde-tools,
+               pkgconf,
+               plasma-wayland-protocols (>= 1.8~),
+               qt6-base-dev (>= 6.10.0~),
+               qt6-base-dev-tools (>= 6.10.0~),
+               qt6-declarative-dev (>= 6.10.0~),
+               qt6-wayland-dev (>= 6.10.0~),
+               qt6-wayland-private-dev (>= 6.10.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/plasma-mobile/plasma-dialer
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/plasma-dialer
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/plasma-dialer
+Rules-Requires-Root: no
+
+Package: plasma-dialer
+Architecture: any
+Depends: callaudiod,
+         kwin-wayland (>= 4:6.2.90~),
+         qml6-module-org-kde-people,
+         qml6-module-qtquick-localstorage,
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: Dialer for Plasma Mobile
+ This application aims at enabling voice calls features inside
+ a Plasma Mobile environment.
+ .
+ It is based on Qt graphical libraries and relies on some KDE
+ Frameworks. It depends on ModemManager in order to interface
+ with the radio device, and on Callaudio to manage audio
+ profiles during voice calls.

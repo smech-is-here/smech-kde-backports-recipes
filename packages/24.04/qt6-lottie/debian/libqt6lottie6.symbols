@@ -1,0 +1,8 @@
+# SymbolsHelper-Confirmed: 6.10.2 amd64
+libQt6Lottie.so.6 libqt6lottie6 #MINVER#
+* Build-Depends-Package: qt6-lottie-dev
+ NonQt@NonQt 6.10.2
+ Qt_6@Qt_6 6.10.2
+ (symver)Qt_6_PRIVATE_API 0
+ _Z35qml_register_types_Qt_labs_lottieqtv@Qt_6 6.10.2
+ _ZN16QtPrivateLogging22lcLottieQtLottieParserEv@Qt_6 6.10.2

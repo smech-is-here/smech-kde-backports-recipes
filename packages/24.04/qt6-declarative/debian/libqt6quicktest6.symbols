@@ -1,0 +1,27 @@
+# SymbolsHelper-Confirmed: 6.10.2 amd64
+libQt6QuickTest.so.6 libqt6quicktest6 #MINVER#
+| libqt6quicktest6 #MINVER#, qt6-declarative-private-abi (= 6.10.2)
+* Build-Depends-Packages: qt6-declarative-dev, qt6-declarative-private-dev
+ NonQt@NonQt 6.7.2
+ Qt_6@Qt_6 6.6.0
+ (symver)Qt_6_PRIVATE_API 0 1
+ _Z15quick_test_mainiPPcPKcS2_@Qt_6 6.6.0
+ _Z25qml_register_types_QtTestv@Qt_6 6.6.0
+ _Z26quick_test_main_with_setupiPPcPKcS2_P7QObject@Qt_6 6.6.0
+ _ZN10QQuickTest14qWaitForPolishEPK10QQuickItemi@Qt_6 6.6.0
+ _ZN10QQuickTest14qWaitForPolishEPK12QQuickWindowi@Qt_6 6.6.0
+ _ZN10QQuickTest18qIsPolishScheduledEPK10QQuickItem@Qt_6 6.6.0
+ _ZN10QQuickTest18qIsPolishScheduledEPK12QQuickWindow@Qt_6 6.6.0
+ _ZN10QQuickTest20qWaitForItemPolishedEPK10QQuickItemi@Qt_6 6.6.0
+ _ZN10QQuickTest7Private26qActiveFocusFailureMessageEPK10QQuickItem@Qt_6 6.10.2
+ _ZN20QuickTestImageObject11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.6.0
+ _ZN20QuickTestImageObject11qt_metacastEPKc@Qt_6 6.6.0
+ _ZN20QuickTestImageObject16staticMetaObjectE@Qt_6 6.6.0
+ _ZNK20QuickTestImageObject10metaObjectEv@Qt_6 6.6.0
+ _ZTI20QuickTestImageObject@Qt_6 6.6.0
+ _ZTIFP7QObjectP10QQmlEngineP9QJSEngineE@Qt_6 6.6.0
+ _ZTIPFP7QObjectP10QQmlEngineP9QJSEngineE@Qt_6 6.6.0
+ _ZTS20QuickTestImageObject@Qt_6 6.6.0
+ _ZTSFP7QObjectP10QQmlEngineP9QJSEngineE@Qt_6 6.6.0
+ _ZTSPFP7QObjectP10QQmlEngineP9QJSEngineE@Qt_6 6.6.0
+ _ZTV20QuickTestImageObject@Qt_6 6.6.0

@@ -1,0 +1,7 @@
+Source: libei
+Version: 1.5.0-3~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libei/1.5.0-3~bpo24.04.1/libei_1.5.0-3~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libei/1.5.0-3~bpo24.04.1/libei_1.5.0-3~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libei/1.5.0-3~bpo24.04.1/libei_1.5.0.orig-munit.tar.bz2
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libei/1.5.0-3~bpo24.04.1/libei_1.5.0.orig.tar.bz2

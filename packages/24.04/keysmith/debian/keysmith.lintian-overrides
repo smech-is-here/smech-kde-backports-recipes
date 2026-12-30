@@ -1,0 +1,4 @@
+keysmith: no-manual-page [usr/bin/keysmith]
+
+# That’s the address from the license text found in /usr/share/common-licenses/LGPL-2.1…
+keysmith: old-fsf-address-in-copyright-file

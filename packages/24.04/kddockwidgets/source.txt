@@ -1,0 +1,6 @@
+Source: kddockwidgets
+Version: 2.4.0+ds-2ubuntu1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kddockwidgets/2.4.0+ds-2ubuntu1~bpo24.04.1/kddockwidgets_2.4.0+ds-2ubuntu1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kddockwidgets/2.4.0+ds-2ubuntu1~bpo24.04.1/kddockwidgets_2.4.0+ds-2ubuntu1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kddockwidgets/2.4.0+ds-2ubuntu1~bpo24.04.1/kddockwidgets_2.4.0+ds.orig.tar.xz

@@ -1,0 +1,16 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -Skf6 -- -DBUILD_TESTING=OFF -DFETCH_OTIO=OFF
+
+override_dh_install:
+	dh_install
+	rm -rf $(CURDIR)/debian/kdenlive-data/usr/share/doc/Kdenlive/
+	rm -rf $(CURDIR)/debian/kdenlive-data/usr/share/icons/breeze-dark
+
+override_dh_auto_test:

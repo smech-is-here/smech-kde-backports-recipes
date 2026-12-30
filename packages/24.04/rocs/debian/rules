@@ -1,0 +1,16 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- -DBUILD_TESTING=OFF
+
+override_dh_auto_install:
+	dh_auto_install
+	rm -rf debian/rocs/usr/include/
+	find debian/rocs -name '*.so' -type l -delete
+
+.PHONY: override_dh_auto_test

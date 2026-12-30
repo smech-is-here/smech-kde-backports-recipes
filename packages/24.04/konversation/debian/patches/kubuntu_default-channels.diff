@@ -1,0 +1,11 @@
+--- a/src/config/preferences.cpp
++++ b/src/config/preferences.cpp
+@@ -65,7 +65,7 @@
+     serverGroup->addServer(server);
+     serverGroup->setIdentityId(mIdentity->id());
+     Konversation::ChannelSettings channel;
+-    channel.setName(QStringLiteral("#konversation"));
++    channel.setName(QStringLiteral("#kubuntu"));
+     serverGroup->addChannel(channel);
+     serverGroup->setExpanded(false);
+     mServerGroupHash.insert(0, serverGroup);

@@ -1,0 +1,483 @@
+qt6-quick3d (6.10.2-1~bpo24.04.4) noble; urgency=medium
+
+  * Build changes for noble: install the *TransitiveExtras.cmake files
+    that the noble CMake generates in qt6-quick3d-dev. The
+    Qt6Quick3D*Config.cmake files include them, so dependent modules
+    (qt6-graphs, qt6-multimedia, qt6-quick3dphysics, qt6-
+    quickeffectmaker) failed to configure without them.
+
+ -- Smech <smech@smech.xyz>  Tue, 08 Dec 2026 17:15:29 +0200
+
+qt6-quick3d (6.10.2-1~bpo24.04.3) noble; urgency=medium
+
+  * Build changes for noble: documentation packages dropped and the docs
+    build skipped (the documentation tools come from qt6-tools, which
+    needs these modules first); dh_missing only lists unpackaged files
+    (the *TransitiveExtras.cmake files that the noble CMake generates
+    are not listed in the packaging).
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 07:57:46 +0200
+
+qt6-quick3d (6.10.2-1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:17:09 +0000
+
+qt6-quick3d (6.10.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.10.2).
+  * Bump Qt B-Ds to 6.10.2.
+  * Update ABI to 6.10.2.
+  * Update d/watch to format version 5.
+  * Update build-deps and deps with the info from cmake and add patch
+    for assimp.
+  * Update list of installed files and new binary package qml6-module-
+    qtquick3d-lightmapviewer.
+  * Update symbols from buildlogs.
+  * Bump Standards-Version to 4.7.3 (no changes needed).
+  * Remove Priority: optional, not needed anymore.
+  * Update lintian-overrides.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 04 Feb 2026 19:22:32 +0100
+
+qt6-quick3d (6.9.2-5) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Enable ccache only whhen build in corresponding build profile.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Nov 2025 10:39:39 +0100
+
+qt6-quick3d (6.9.2-4) unstable; urgency=medium
+
+  * Team upload.
+  * Update install files to install the embree related files also on x32.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 03 Oct 2025 22:40:41 +0200
+
+qt6-quick3d (6.9.2-3) unstable; urgency=medium
+
+  * Team upload.
+  * Drop Rules-Requires-Root: no, no more needed since Debian trixie.
+  * Backport the patch from the upstream embree issue
+    https://github.com/RenderKit/embree/issues/477 for the embedded copy of
+    embree to fix the build on x32.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 03 Oct 2025 20:42:14 +0200
+
+qt6-quick3d (6.9.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 22 Sep 2025 21:10:02 +0200
+
+qt6-quick3d (6.9.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.2).
+  * Bump Qt B-Ds to 6.9.2.
+  * Update ABI to 6.9.2.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 11 Sep 2025 19:56:36 +0200
+
+qt6-quick3d (6.9.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Do not use ccache on hurd.
+  * Replace QT_BUILD_TOOLS_WHEN_CROSSCOMPILING with QT_FORCE_BUILD_TOOLS
+    for cross-builds.
+  * Remove inactive uploaders, thank you for your work.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 25 Aug 2025 22:18:14 +0200
+
+qt6-quick3d (6.9.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.1).
+  * Bump Qt B-Ds to 6.9.1.
+  * Update list of installed files.
+  * Update ABI to 6.9.1.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 26 Jul 2025 18:19:09 +0200
+
+qt6-quick3d (6.8.2-5) unstable; urgency=medium
+
+  * Team upload.
+  * Bump Standards-Version to 4.7.2, no changes required.
+  * Enable the OpenXR bits only on architectures where it is available, i.e.
+    alpha amd64 arm64 armel armhf i386 m68k mips64el ppc64 ppc64el riscv64
+    s390x sparc64:
+    - limit the architectures of the libopenxr-dev build dependency
+    - limit the architectures of the libqt6quick3dxr6, and
+      qml6-module-qtquick3d-xr binary packages, and the dependencies on those
+    - install OpenXR files only where available
+    - run cmake with -DINPUT_openxr=system to explicitly require a system
+      version of openXR where available, and -DINPUT_openxr=no otherwise
+
+ -- Pino Toscano <pino@debian.org>  Sun, 02 Mar 2025 11:22:57 +0100
+
+qt6-quick3d (6.8.2-4) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Mar 2025 12:55:50 +0100
+
+qt6-quick3d (6.8.2-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add missing B-D libqt6quick3dglslparser6 to qt6-quick3d-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 23 Feb 2025 19:10:28 +0100
+
+qt6-quick3d (6.8.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 11 Feb 2025 19:07:15 +0100
+
+qt6-quick3d (6.8.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.8.2).
+  * Bump Qt B-Ds to 6.8.2.
+  * Update ABI to 6.8.2.
+  * Use dh-sequence-pkgkde-symbolshelper instead of --with.
+  * Add libopenxr-dev to the B-Ds.
+  * New binary packages and update list of installed files.
+  * Update symbols from buildlogs.
+  * Update lintian-overrides.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 08 Feb 2025 12:48:06 +0100
+
+qt6-quick3d (6.7.2-6) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Remove several Provides to allow co-installability (Closes:
+    #1089099).
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 05 Dec 2024 19:08:51 +0100
+
+qt6-quick3d (6.7.2-5) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Install cmake-files for QmlPlugins.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 03 Nov 2024 12:11:04 +0100
+
+qt6-quick3d (6.7.2-4) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Add qt6-shadertools-dev as a dependency to qt6-quick3d-dev.
+  * Enable dh_qmldeps for the QML modules.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 03 Nov 2024 11:52:33 +0100
+
+qt6-quick3d (6.7.2-3) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 05 Oct 2024 01:55:59 +0200
+
+qt6-quick3d (6.7.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Fix handling of private symbols.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 08 Sep 2024 15:20:00 +0200
+
+qt6-quick3d (6.7.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.7.2).
+  * Bump Qt B-Ds to 6.7.2.
+  * Update list of installed files.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 01 Sep 2024 20:19:36 +0200
+
+qt6-quick3d (6.6.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 06 Jun 2024 18:31:58 +0200
+
+qt6-quick3d (6.6.2-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Fix typo in symbols file.
+  * Mark more symbols as optional, they are gcc internal stuff.
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.2).
+  * Bump Qt B-Ds to 6.6.2.
+  * Build-depend on pkgconf instead of pkg-config as the latter has been
+    superseded by the former.
+  * Update ABI to 6.6.2.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 17 Feb 2024 13:36:38 +0100
+
+qt6-quick3d (6.6.1-4) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 09 Jan 2024 18:16:57 +0100
+
+qt6-quick3d (6.6.1-3) experimental; urgency=medium
+
+  * Team upload.
+  * Update symbols files with buildds' logs.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Sun, 31 Dec 2023 12:14:58 -0300
+
+qt6-quick3d (6.6.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 22 Dec 2023 10:12:36 +0100
+
+qt6-quick3d (6.6.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.1).
+  * Bump Qt B-Ds to 6.6.1.
+  * Update list of installed files and new binary package qml6-module-
+    qtquick3d-materialeditor.
+  * Update symbols from buildlogs.
+  * Rename QML modules.
+  * Update d/copyright.
+  * Package the private headers.
+  * Remove multiple binary packages.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 19 Dec 2023 22:35:23 +0100
+
+qt6-quick3d (6.4.2-3) unstable; urgency=medium
+
+  * Team upload ot unstable.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Tue, 01 Aug 2023 14:20:59 -0300
+
+qt6-quick3d (6.4.2-2) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Patrick Franz ]
+  * Remove build-dependency on libqt6opengl6-dev as it has been merged
+    into qt6-base-dev.
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Add documentation and examples packages (Closes: #1042357).
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Sat, 29 Jul 2023 11:42:15 -0300
+
+qt6-quick3d (6.4.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Switch to the official 6.4.2 tarball, the tarball is the same.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 29 Jan 2023 00:08:22 +0100
+
+qt6-quick3d (6.4.2~rc1-3) unstable; urgency=medium
+
+  * Team upload.
+  * Add missing dependencies to qt6-quick3d-dev, so the cmake config files work:
+    qml6-module-quick3d, qml6-module-quick3d-assetutils,
+    qml6-module-quick3d-effects, qml6-module-quick3d-helpers,
+    qml6-module-quick3d-particleeffects, qml6-module-quick3d-particles3d,
+    qt6-qmltooling-quick3dprofiler-plugin and qt6-quick3d-assetimporters-plugin.
+    (Closes: #1027475)
+
+ -- Pino Toscano <pino@debian.org>  Sun, 01 Jan 2023 14:02:35 +0100
+
+qt6-quick3d (6.4.2~rc1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 30 Dec 2022 16:58:39 +0100
+
+qt6-quick3d (6.4.2~rc1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.2).
+  * Bump Qt B-Ds to 6.4.2.
+  * Bump Standards-Version to 4.6.2 (no changes needed).
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 27 Dec 2022 22:27:12 +0100
+
+qt6-quick3d (6.4.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Adjust build-dependencies.
+  * Pass QT_HOST_PATH to cmake in cross-builds, thx to Helmut Grohne
+    (Closes: #1023187):
+    + Pass QT_HOST_PATH*.
+    + Depend on ourselves when cross compiling.
+    + Do build tools when cross compiling.
+  * Enable link time optimization (Closes: #1015622).
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 11 Dec 2022 01:48:21 +0100
+
+qt6-quick3d (6.4.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.1).
+  * Bump Qt B-Ds to 6.4.1.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 17 Nov 2022 21:51:21 +0100
+
+qt6-quick3d (6.4.0-4) experimental; urgency=medium
+
+  * Team upload.
+  * Update symbols files from the logs of buildds.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 21 Oct 2022 07:33:36 +0200
+
+qt6-quick3d (6.4.0-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add missing B-D dh-exec.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 19 Oct 2022 23:08:22 +0200
+
+qt6-quick3d (6.4.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Install files for Embree only for amd64 and arm64.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 19 Oct 2022 20:08:05 +0200
+
+qt6-quick3d (6.4.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.0).
+  * Bump Qt B-Ds to 6.4.0.
+  * Bump minimum CMake version in order to get pkg-config's .pc files.
+  * Increase CMake verbosity level.
+  * Remove patches as they have been applied upstream.
+  * Update build-deps and deps with the info from cmake.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 16 Oct 2022 01:54:27 +0200
+
+qt6-quick3d (6.3.1-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Update lintian-overrides.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 17 Aug 2022 00:29:11 +0200
+
+qt6-quick3d (6.3.1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 15 Aug 2022 19:23:07 +0200
+
+qt6-quick3d (6.3.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.1).
+  * Bump Qt B-Ds to 6.3.1.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 17 Jul 2022 21:00:02 +0200
+
+qt6-quick3d (6.3.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 07 Jul 2022 12:38:46 +0200
+
+qt6-quick3d (6.3.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.0).
+  * Bump Qt B-Ds to 6.3.0.
+  * Remove fix-assimp-compilation.patch as it is no longer needed.
+  * Update list of installed files.
+  * New binary packages libqt6quick3dglslparser6,
+    libqt6quick3dparticleeffects6, qml6-module-quick3d-particleeffects
+    and qt6-qmltooling-quick3dprofiler-plugin.
+  * Update symbols from buildlogs.
+  * Bump Standards-Version to 4.6.1 (no changes needed).
+  * Update lintian-overrides.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 05 Jul 2022 20:27:00 +0200
+
+qt6-quick3d (6.2.4-2) unstable; urgency=medium
+
+  [ Pino Toscano ]
+  * Add the qt6-quick3d-dev-tools dependency to qt6-quick3d-dev: the latter has
+    cmake config files with targets for the tools, so it makes sense to not
+    have to install tools based on which cmake target is being used.
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 22 Apr 2022 20:07:01 +0200
+
+qt6-quick3d (6.2.4-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.4).
+  * Bump Qt B-Ds to 6.2.4.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 31 Mar 2022 23:48:30 +0200
+
+qt6-quick3d (6.2.2-4) unstable; urgency=medium
+
+  [ Pino Toscano ]
+  * Switch back to arch:any for all the binaries, instead of limiting to only
+    some architectures:
+    - on some of the architectures previously mentioned with uninstallable B-Ds
+      (e.g. mips*), qt6-quick3d is buildable now
+    - other architectures already wait for qt6-declarative
+    thus there is no need add extra artificial limitations that add special
+    cases and raise the maintenance cost.
+  * Backport upstream commit 7a4403da52960fd56dff7ea9c53d2c069e85fca8 to fix
+    the build on mips* architectures; patch
+    upstream_Rename-mips-parameter-to-wantsMips.patch.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 21 Feb 2022 18:27:43 +0100
+
+qt6-quick3d (6.2.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 15 Feb 2022 22:43:22 +0100
+
+qt6-quick3d (6.2.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+  * Disable building on mips and all other architectures with
+    uninstallable B-Ds.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 14 Feb 2022 23:16:25 +0100
+
+qt6-quick3d (6.2.2-1) experimental; urgency=medium
+
+  * Initial release (Closes: #999852)
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 17 Nov 2021 21:05:24 +0100

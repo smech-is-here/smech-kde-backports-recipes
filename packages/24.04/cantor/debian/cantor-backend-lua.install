@@ -1,0 +1,4 @@
+usr/lib/*/qt6/plugins/cantor_plugins/backends/cantor_luabackend.so
+usr/share/config.kcfg/luabackend.kcfg
+usr/share/icons/hicolor/*/apps/luabackend.png
+usr/share/knsrcfiles/cantor_lua.knsrc

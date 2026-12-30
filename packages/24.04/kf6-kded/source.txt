@@ -1,0 +1,6 @@
+Source: kf6-kded
+Version: 6.24.0-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kf6-kded/6.24.0-0ubuntu1~bpo24.04.2/kf6-kded_6.24.0-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kf6-kded/6.24.0-0ubuntu1~bpo24.04.2/kf6-kded_6.24.0-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kf6-kded/6.24.0-0ubuntu1~bpo24.04.2/kf6-kded_6.24.0.orig.tar.xz

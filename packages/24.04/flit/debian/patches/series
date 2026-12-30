@@ -1,0 +1,3 @@
+debian_installer_allowed_root.patch
+build-with-local-flit_core.patch
+skip-vendored-tomli-license.patch

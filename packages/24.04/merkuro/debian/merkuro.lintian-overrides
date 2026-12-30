@@ -1,0 +1,6 @@
+merkuro: no-manual-page [usr/bin/merkuro-calendar]
+merkuro: no-manual-page [usr/bin/merkuro-contact]
+merkuro: no-manual-page [usr/bin/merkuro-mail]
+merkuro: no-symbols-control-file usr/lib/*/libMerkuroComponents.so.*
+merkuro: no-symbols-control-file usr/lib/*/libmerkuro_contact.so.*
+merkuro: package-name-doesnt-match-sonames libMerkuroComponents6 libmerkuro-contact6

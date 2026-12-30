@@ -1,0 +1,5 @@
+Version: 5
+
+Source: https://download.kde.org/stable/release-service/([\d.]+)/src/
+Matching-Pattern: libkdcraw-([\d.]+)\.tar\.xz
+Pgpsigurlmangle: s/$/.sig/

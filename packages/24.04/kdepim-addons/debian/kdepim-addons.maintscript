@@ -1,0 +1,2 @@
+rm_conffile /etc/xdg/kdepim-addons.categories 20.04.1-2~
+rm_conffile /etc/xdg/kdepim-addons.renamecategories 20.04.1-2~

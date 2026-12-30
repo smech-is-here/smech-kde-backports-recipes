@@ -1,0 +1,6 @@
+# False positive: files under JSON license are not actually present
+# (they would be at i.e. src/3rdparty/assimp/contrib/rapidjson/bin/jsonchecker/ if they were)
+qt6-3d source: license-problem-json-evil [src/3rdparty/assimp/src/contrib/rapidjson/license.txt]
+
+# to make lintian/ftp-master happy :-/
+#qt6-3d source: license-problem-json-evil src/3rdparty/assimp/src/contrib/rapidjson/license.txt

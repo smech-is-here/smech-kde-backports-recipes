@@ -1,0 +1,6 @@
+etc/xdg/autostart/org.kde.kalendarac.desktop
+usr/bin/kalendarac
+usr/share/dbus-1/services/org.kde.kalendarac.service
+usr/share/knotifications6/kalendarac.notifyrc
+usr/share/knotifications6/notification_gui.notifyrc
+usr/share/qlogging-categories6/org_kde_kalendarac.categories

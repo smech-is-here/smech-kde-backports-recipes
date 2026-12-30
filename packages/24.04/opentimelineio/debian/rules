@@ -1,0 +1,12 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@ -Scmake
+
+override_dh_auto_configure:
+	dh_auto_configure -- \
+	-DOTIO_FIND_IMATH=ON \
+	-DOTIO_AUTOMATIC_SUBMODULES=OFF \
+	-DOTIO_DEPENDENCIES_INSTALL=

@@ -1,0 +1,496 @@
+keditbookmarks (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:46 +0000
+
+keditbookmarks (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:50:37 +0000
+
+keditbookmarks (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:22:48 +0000
+
+keditbookmarks (25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 21:56:41 +0000
+
+keditbookmarks (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:03:04 +0000
+
+keditbookmarks (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:20:33 +0000
+
+keditbookmarks (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:04:49 +0000
+
+keditbookmarks (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:52:11 +0000
+
+keditbookmarks (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:14:11 +0000
+
+keditbookmarks (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:45:06 +0100
+
+keditbookmarks (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:53:39 +0100
+
+keditbookmarks (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:23:54 +0100
+
+keditbookmarks (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:45:18 +0100
+
+keditbookmarks (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:10:18 +0100
+
+keditbookmarks (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:42:54 +0100
+
+keditbookmarks (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:45:43 +0100
+
+keditbookmarks (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:06:17 +0100
+
+keditbookmarks (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:49:08 +0100
+
+keditbookmarks (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:41:32 +0000
+
+keditbookmarks (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:16:14 +0000
+
+keditbookmarks (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 14:30:33 +0000
+
+keditbookmarks (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:11:08 +0000
+
+keditbookmarks (24.11.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (RC) release (24.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 29 Nov 2024 14:07:29 +0000
+
+keditbookmarks (24.11.80-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (beta) release (24.11.80)
+  * New build depend on libkf6crash-dev
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 21 Nov 2024 08:04:43 +0000
+
+keditbookmarks (24.08.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 07 Nov 2024 11:40:01 +0000
+
+keditbookmarks (24.08.2-1ubuntu1) plucky; urgency=medium
+
+  * Merge from Debian Experimental.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 02 Nov 2024 17:54:47 -0500
+
+keditbookmarks (24.08.2-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update build dependencies and rules for KF6.
+  * Update Standards-Version to 4.7.0, no changes needed.
+
+ -- Simon Quigley <tsimonq2@debian.org>  Fri, 01 Nov 2024 22:04:23 -0500
+
+keditbookmarks (23.08.5-0ubuntu4) noble; urgency=high
+
+  * No change rebuild against libqt5core5t64, libqt5dbus5t64,
+    libqt5gui5t64, libqt5widgets5t64, libqt5xml5t64.
+
+ -- Julian Andres Klode <juliank@ubuntu.com>  Mon, 08 Apr 2024 16:41:49 +0200
+
+keditbookmarks (23.08.5-0ubuntu3) noble; urgency=medium
+
+  * No-change rebuild for CVE-2024-3094
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Sun, 31 Mar 2024 09:04:19 +0000
+
+keditbookmarks (23.08.5-0ubuntu2) noble; urgency=medium
+
+  * No-change rebuild against libqt5core5t64
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 15 Mar 2024 04:54:56 +0000
+
+keditbookmarks (23.08.5-0ubuntu1) noble; urgency=medium
+
+  * New upstream release (23.08.5)
+
+ -- Scarlett Moore <sgmoore@debian.org>  Sun, 25 Feb 2024 01:01:13 -0700
+
+keditbookmarks (23.08.4-0ubuntu1) noble; urgency=medium
+
+  * New upstream release (23.08.4)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Wed, 13 Dec 2023 10:15:02 +0000
+
+keditbookmarks (23.08.3-0ubuntu1) noble; urgency=medium
+
+  * New upstream release (23.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 09 Nov 2023 11:34:36 +0000
+
+keditbookmarks (23.08.2-0ubuntu1) noble; urgency=medium
+
+  * New upstream release (23.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 26 Oct 2023 12:30:53 +0100
+
+keditbookmarks (23.08.1-0ubuntu1) mantic; urgency=medium
+
+  * New upstream release (23.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Sep 2023 11:58:54 +0100
+
+keditbookmarks (23.08.0-0ubuntu1) mantic; urgency=medium
+
+  * New upstream release (23.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 24 Aug 2023 12:53:48 +0100
+
+keditbookmarks (23.07.90-0ubuntu1) mantic; urgency=medium
+
+  [ Rik Mills ]
+  * New upstream (beta) release (23.07.80)
+  * New upstream (RC) release (23.07.90)
+
+  [ José Manuel Santamaría Lema ]
+  * Update upstream signing key, copied from k3b
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 15 Aug 2023 02:33:37 +0100
+
+keditbookmarks (23.04.3-0ubuntu1) mantic; urgency=medium
+
+  * New upstream release (23.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Jul 2023 14:46:26 +0100
+
+keditbookmarks (23.04.2-0ubuntu1) mantic; urgency=medium
+
+  * New upstream release (23.04.1)
+  * New upstream release (23.04.2)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sat, 10 Jun 2023 11:56:43 +0100
+
+keditbookmarks (22.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 11:57:51 +0100
+
+keditbookmarks (22.12.3-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (22.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 02 Mar 2023 00:37:46 +0000
+
+keditbookmarks (22.12.2-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (22.12.2)
+
+ -- Simon Quigley <tsimonq2@kubuntu.org>  Sat, 11 Feb 2023 14:16:20 -0600
+
+keditbookmarks (22.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.1).
+  * Bump Standards-Version to 4.6.2, no change required.
+  * Add Albert Astals Cid’s master key to upstream signing keys.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 06 Jan 2023 23:05:47 +0100
+
+keditbookmarks (22.12.1-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (22.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jan 2023 11:14:37 +0000
+
+keditbookmarks (22.12.0-2ubuntu1) lunar; urgency=medium
+
+  * Kubuntu Vcs and maintainer fields.
+  * Update upstream signing key.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 29 Dec 2022 12:20:40 +0000
+
+keditbookmarks (22.12.0-2) unstable; urgency=medium
+
+  * Upload with a correctly released changelog.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 10 Dec 2022 16:04:40 +0100
+
+keditbookmarks (22.12.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.08.3).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.6.1, no change required.
+  * New upstream release (22.11.90).
+  * New upstream release (22.12.0).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 10 Dec 2022 00:12:56 +0100
+
+keditbookmarks (21.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (21.12.3).
+  * Bump Standards-Version to 4.6.0, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 06 Mar 2022 22:48:37 +0100
+
+keditbookmarks (21.08.0-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.0).
+
+ -- Norbert Preining <norbert@preining.info>  Mon, 16 Aug 2021 16:11:17 +0900
+
+keditbookmarks (21.04.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.0).
+  * Borrow minimal upstream signing key from k3b.
+  * Drop Kubuntu from maintainer name.
+  * Added myself to the uploaders.
+
+ -- Norbert Preining <norbert@preining.info>  Tue, 27 Apr 2021 23:33:37 +0900
+
+keditbookmarks (20.12.0-2) unstable; urgency=medium
+
+  [ Vagrant Cascadian ]
+  * Disable fixfilepath reproducibility feature, as it triggers build failures
+    when enabled. (Closes: #972300)
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 11 Jan 2021 17:26:33 +0100
+
+keditbookmarks (20.12.0-1) unstable; urgency=medium
+
+  * New upstream release (20.12.0).
+  * Update build dependencies according to upstream build system:
+    - Qt >= 5.12
+    - KF5 >= 5.71
+  * Refresh copyright information.
+  * Bump Standards-Version to 4.5.1, no change required.
+  * Bump debhelper compatibility level to 13.
+  * Refresh upstream metadata.
+  * Update project homepage.
+  * Remove Modestas Vainius, George Kiagiadakis, Eshat Cakar, Maximiliano
+    Curia from the uploaders, thanks for your work on the package!
+  * Add myself to the uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 20 Dec 2020 16:03:34 +0100
+
+keditbookmarks (20.04.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Explicitly add the gettext build dependency.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 02 May 2020 17:02:00 +0200
+
+keditbookmarks (19.12.2-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (18.04.1).
+  * Update Vcs links to salsa.
+  * Bump Standards-Version to 4.1.4 (No changes needed).
+  * Bump debhelper build-dep and compat to 11.
+  * Update copyright file for new upstream.
+
+  [ Aurélien COUDERC ]
+  * Switch debian/watch to new KDE release service URL.
+  * Borrow minimal upstream signing key from k3b.
+  * New upstream release (19.12.2).
+  * Update build dependencies according to upstream build system:
+    - cmake >= 3.0
+  * Switch to debhelper-compat build dependency, bump compatibility level to
+    12.
+  * Drop breaks / replaces not needed anymore after 2 stable releases.
+  * Switch from dhmk to dh --with kf5.
+  * Add hardening=+all build hardening flag.
+  * Reactivate build-time tests.
+  * Improve short and long descriptions.
+  * Bump Standards-Version to 4.5.0:
+    - Add Rules-Requires-Root: no.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 24 Feb 2020 09:02:36 +0100
+
+keditbookmarks (17.08.3-2) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+  * Bump Standards-Version to 4.1.3, no changes required.
+  * Update the kde-baseapps-bin breaks/replaces, for the removal of
+    keditbookmarks in src:kde-baseapps.
+  * Adjust l10npkgs_firstversion_ok to the version where kde-l10n will
+    drop translations.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 03 Jan 2018 12:23:38 +0100
+
+keditbookmarks (17.08.3-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Maximiliano Curia ]
+  * New upstream release (17.08.1)
+  * Bump Standards-Version to 4.1.0.
+  * Update upstream metadata
+  * Update build-deps and deps with the info from cmake
+  * Disable auto tests at build time
+  * Add missing breaks/replaces against konqueror
+  * Update uploaders list as requested by MIA team
+
+  [ Pino Toscano ]
+  * New upstream release.
+  * Simplify watch file, and switch it to https.
+  * Bump Standards-Version to 4.1.2, no changes required.
+  * Remove unused build dependencies: kded5-dev, libkf5activities-dev,
+    libkf5archive-dev, libkf5crash-dev, libkf5dbusaddons-dev,
+    libkf5kcmutils-dev, libkf5kdelibs4support-dev, libkf5khtml-dev,
+    libqt5x11extras5-dev, libx11-dev, pkg-config, and qtwebengine5-dev.
+  * Do not ship the development symlinks.
+  * Update lintian overrides.
+  * Update copyright.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 25 Dec 2017 11:29:41 +0100
+
+keditbookmarks (17.08.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Tue, 05 Sep 2017 13:59:44 +0000
+
+keditbookmarks (17.08.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 17 Aug 2017 09:35:28 +0000
+
+keditbookmarks (17.04.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 12 Jul 2017 10:20:18 +0000
+
+keditbookmarks (17.04.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 07 Jun 2017 12:21:28 +0000
+
+keditbookmarks (17.04.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 11 May 2017 18:15:30 +0000
+
+keditbookmarks (17.04.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 19 Apr 2017 13:04:02 +0000
+
+keditbookmarks (16.12.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Mar 2017 13:48:16 +0000
+
+keditbookmarks (16.12.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Feb 2017 16:58:12 +0000
+
+keditbookmarks (16.12.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 11 Jan 2017 13:18:08 +0000
+
+keditbookmarks (16.12.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 14 Dec 2016 16:26:45 +0000
+
+keditbookmarks (16.08.3-0neon) xenial; urgency=medium
+
+  * Initial release.
+
+ -- Raymond Wooninck <tittiatcoke@gmail.com>  Mon, 07 Nov 2016 18:50:18 +0100

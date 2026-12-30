@@ -1,0 +1,8 @@
+# SymbolsHelper-Confirmed: 6.8.2 amd64
+libQt6QuickVectorImage.so.6 libqt6quickvectorimage6 #MINVER#
+| libqt6quickvectorimage6 #MINVER#, qt6-declarative-private-abi (= 6.10.2)
+* Build-Depends-Packages: qt6-declarative-dev, qt6-declarative-private-dev
+ NonQt@NonQt 6.8.2
+ Qt_6@Qt_6 6.8.2
+ (symver)Qt_6_PRIVATE_API 0 1
+ _Z38qml_register_types_QtQuick_VectorImagev@Qt_6 6.8.2

@@ -1,0 +1,317 @@
+kasts (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:29 +0000
+
+kasts (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:46:46 +0000
+
+kasts (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:19:37 +0000
+
+kasts (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Add .gitattributes for changelog merge driver.
+    - Recommend kf6-breeze-icon-theme intsead of transitional package.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 19 Jan 2026 14:44:33 +0000
+
+kasts (25.12.1-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 18 Jan 2026 13:23:38 +0100
+
+kasts (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 10:59:45 +0000
+
+kasts (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:16:43 +0000
+
+kasts (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:01:15 +0000
+
+kasts (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:50:17 +0000
+
+kasts (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:11:48 +0000
+
+kasts (25.08.2-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Add .gitattributes for changelog merge driver.
+    - Recommend kf6-breeze-icon-theme intsead of the provides.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 19 Oct 2025 07:33:37 +0100
+
+kasts (25.08.2-1) unstable; urgency=medium
+
+  [ Boyuan Yang ]
+  * Team upload.
+  * New upstream release.
+  * debian/control: Drop build-dependency on transitional package
+    libtag1-dev.
+
+ -- Boyuan Yang <byang@debian.org>  Thu, 09 Oct 2025 15:08:53 -0400
+
+kasts (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:41:27 +0100
+
+kasts (25.08.1-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 03 Oct 2025 14:26:59 +0200
+
+kasts (25.08.1-0ubuntu2) questing; urgency=medium
+
+  * No-change rebuild for Qt 6.9.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 18 Sep 2025 00:11:23 +0100
+
+kasts (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:51:28 +0100
+
+kasts (25.08.0-1ubuntu1) questing; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Add .gitattributes for changelog merge driver.
+    - Recommend kf6-breeze-icon-theme intsead of the provides.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 25 Aug 2025 04:14:16 +0100
+
+kasts (25.08.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (25.08.0).
+  * Update build-deps and deps with the info from cmake.
+  * Refresh patches.
+
+  [ Aurélien COUDERC ]
+  * Drop backported upstream commits now part of the release.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 25 Aug 2025 01:30:45 +0200
+
+kasts (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:20:49 +0100
+
+kasts (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:31:20 +0100
+
+kasts (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+  * Refresh patches.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:04:59 +0100
+
+kasts (25.04.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.3).
+    - Fix mobile player buttons. (kde#505726)
+  * Backport upstream commit:
+    - Fix crash when chapters don't have a title. [94e0b70f] (kde#506430)
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 23 Jul 2025 09:29:55 +0200
+
+kasts (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:38:43 +0100
+
+kasts (25.04.2-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Point upstream source to invent git repo.
+  * New upstream release (25.04.1).
+    - Anchor header depending on qt version. (kde#503154)
+  * New upstream release (25.04.2).
+    - Translation fixes.
+  * Add missing runtime dependency on qml6-module-org-kde-
+    kirigamiaddons-settings. (Closes: #1107566)
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 09 Jun 2025 22:28:35 +0200
+
+kasts (25.04.0-3) unstable; urgency=medium
+
+  * Remove qml search override (Closes: #1104727)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Thu, 08 May 2025 22:11:33 +0200
+
+kasts (25.04.0-2) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Update build-deps and deps with the info from cmake. (Closes: #1103716)
+  * Refresh patches.
+  * Bump Standards-Version to 4.7.2, no change required.
+  * Update project homepage.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 21 Apr 2025 00:28:39 +0200
+
+kasts (25.04.0-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 20 Apr 2025 09:24:40 +0200
+
+kasts (24.12.3-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 07 Mar 2025 15:19:22 +0100
+
+kasts (24.12.2-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Thu, 27 Feb 2025 17:32:50 +0100
+
+kasts (24.12.1-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 15 Jan 2025 17:15:08 +0100
+
+kasts (24.12.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * debian/control: Update Vcs-* fields to the current repo.
+  * debian/control: Update build-dep package name:
+    + libtag1-dev => libtag-dev.
+
+ -- Boyuan Yang <byang@debian.org>  Fri, 10 Jan 2025 22:53:32 -0500
+
+kasts (24.12.0-2) unstable; urgency=medium
+
+  * Build-depend on libkf6crash-dev
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 25 Dec 2024 09:27:27 +0100
+
+kasts (24.12.0-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Tue, 24 Dec 2024 11:30:58 +0100
+
+kasts (24.08.3-2) unstable; urgency=low
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Fix and enable dh_qmldeps usage for QML dependecy detection (Closes:
+    #1089553).
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 08 Dec 2024 22:21:46 +0100
+
+kasts (24.08.3-1) unstable; urgency=low
+
+  * New upstream release
+  * Disabled dh_qmldeps step for now
+  * Build-depend on qt6-declarative-private-dev
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 27 Nov 2024 17:42:16 +0100
+
+kasts (24.08.1-2) experimental; urgency=low
+
+  * Use pkgkde-getqmldepends
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Mon, 30 Sep 2024 23:41:24 +0200
+
+kasts (24.08.1-1) experimental; urgency=low
+
+  * New upstream release
+  * Make team maintained
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Tue, 24 Sep 2024 17:37:28 +0200
+
+kasts (23.08.4-2) unstable; urgency=medium
+
+  * Replace kirigami-addons-dev with kirigami-addons5-dev (Closes: #1079470)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 23 Aug 2024 23:00:37 +0200
+
+kasts (23.08.4-1) unstable; urgency=medium
+
+  * New upstream release
+  * Switch to VLC backend (Closes: #1057922)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 10 Dec 2023 21:28:17 +0100
+
+kasts (23.08.3-1) unstable; urgency=low
+
+  * New upstream release
+  * Fix d/watch
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 12 Nov 2023 19:44:06 +0100
+
+kasts (23.08.2-1) unstable; urgency=low
+
+  * New upstream release
+  * Change my email to use the debian alias
+  * Move package inside the debian project on salsa, now that I'm a DD
+  * Add d/watch file
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 29 Oct 2023 01:15:16 +0200
+
+kasts (23.07.90-2) unstable; urgency=low
+
+  * Add runtime dependencies. Needed if a full plasma desktop is not already
+    present.
+
+ -- Salvo 'LtWorf' Tomaselli <tiposchi@tiscali.it>  Mon, 11 Sep 2023 10:42:31 +0200
+
+kasts (23.07.90-1) unstable; urgency=low
+
+  * Initial release. (Closes: #1007698)
+
+ -- Salvo 'LtWorf' Tomaselli <tiposchi@tiscali.it>  Sat, 12 Aug 2023 20:13:13 +0200

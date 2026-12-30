@@ -1,0 +1,6 @@
+usr/bin/
+usr/lib/*/libkdenliveLibplugin.a
+usr/lib/*/qt6/plugins/kf6/thumbcreator/mltpreview.so
+usr/lib/*/qt6/qml/org/kde/kdenlive/
+usr/share/applications/org.kde.kdenlive.desktop
+usr/share/metainfo/org.kde.kdenlive.appdata.xml

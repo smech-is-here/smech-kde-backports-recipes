@@ -1,0 +1,5 @@
+usr/lib/*/qt6/plugins/plasma/kcms/systemsettings_qwidgets/kcm_cddb.so
+usr/share/applications/kcm_cddb.desktop
+usr/share/config.kcfg/libkcddb5.kcfg
+usr/share/doc/HTML/*/kcontrol/cddbretrieval5/
+usr/share/locale/*/LC_MESSAGES/kcmcddb.mo

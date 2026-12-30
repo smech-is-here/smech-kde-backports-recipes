@@ -1,0 +1,8 @@
+usr/include/KOSM
+usr/include/kosm
+usr/include/KOSMIndoorMap
+usr/include/KOSMIndoorRouting
+usr/include/kosmindoormap*
+usr/include/kosmindoorrouting
+usr/lib/*/cmake/KOSMIndoorMap
+usr/lib/*/libKOSM*.so

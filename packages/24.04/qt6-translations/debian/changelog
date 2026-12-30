@@ -1,0 +1,219 @@
+qt6-translations (6.10.2-1~bpo24.04.3) noble; urgency=medium
+
+  * Build changes for noble: documentation packages dropped and the docs
+    build skipped (the documentation tools come from qt6-tools, which
+    needs these modules first); dh_missing only lists unpackaged files
+    (the *TransitiveExtras.cmake files that the noble CMake generates
+    are not listed in the packaging).
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:02:18 +0200
+
+qt6-translations (6.10.2-1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:16:40 +0000
+
+qt6-translations (6.10.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.10.2).
+  * Bump Qt B-Ds to 6.10.2.
+  * Update d/watch to format version 5.
+  * Bump Standards-Version to 4.7.3 (no changes needed).
+  * Remove Priority: optional, not needed anymore.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 08 Feb 2026 09:57:01 +0100
+
+qt6-translations (6.9.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Remove ccache as a build-dependency.
+  * Drop Rules-Requires-Root: no, not needed any more.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Nov 2025 10:43:24 +0100
+
+qt6-translations (6.9.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 22 Sep 2025 21:10:51 +0200
+
+qt6-translations (6.9.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.2).
+  * Bump Qt B-Ds to 6.9.2.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 10 Sep 2025 21:33:59 +0200
+
+qt6-translations (6.9.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.1).
+  * Bump Qt B-Ds to 6.9.1.
+  * Bump Standards-Version to 4.7.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 22 Jul 2025 16:12:19 +0200
+
+qt6-translations (6.8.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Mar 2025 13:24:26 +0100
+
+qt6-translations (6.8.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Bump Qt B-Ds to 6.8.2.
+  * Do not install the license-file into an architecture-dependent
+    location.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 09 Feb 2025 11:47:00 +0100
+
+qt6-translations (6.7.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 05 Oct 2024 02:08:58 +0200
+
+qt6-translations (6.7.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.7.2).
+  * Bump Qt B-Ds to 6.7.2.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 01 Sep 2024 19:21:10 +0200
+
+qt6-translations (6.6.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 06 Jun 2024 18:43:54 +0200
+
+qt6-translations (6.6.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.2).
+  * Bump Qt B-Ds to 6.6.2.
+  * Build-depend on pkgconf instead of pkg-config as the latter has been
+    superseded by the former.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 17 Feb 2024 16:07:25 +0100
+
+qt6-translations (6.6.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.1).
+  * Bump Qt B-Ds to 6.6.1.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 11 Dec 2023 22:13:00 +0100
+
+qt6-translations (6.6.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.0).
+  * Bump Qt B-Ds to 6.6.0.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 16 Nov 2023 22:08:40 +0100
+
+qt6-translations (6.4.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Switch to the official 6.4.2 tarball, the tarball is the same.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 24 Jan 2023 12:13:39 +0100
+
+qt6-translations (6.4.2~rc1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 30 Dec 2022 16:59:12 +0100
+
+qt6-translations (6.4.2~rc1-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * New upstream release.
+    - Bump Qt build dependencies.
+  * Bump standards version to 4.6.2, no changes required.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 27 Dec 2022 22:27:51 +0100
+
+qt6-translations (6.4.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.1).
+  * Bump Qt B-Ds to 6.4.1.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 17 Nov 2022 14:57:21 +0100
+
+qt6-translations (6.4.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.0).
+  * Bump Qt B-Ds to 6.4.0.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 13 Oct 2022 12:32:03 +0200
+
+qt6-translations (6.3.1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 15 Aug 2022 19:24:02 +0200
+
+qt6-translations (6.3.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.1).
+  * Bump Qt B-Ds to 6.3.1.
+  * Bump Standards-Version to 4.6.1 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 17 Jul 2022 18:49:02 +0200
+
+qt6-translations (6.3.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.0).
+  * Bump Qt B-Ds to 6.3.0.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 14 Jun 2022 21:07:30 +0200
+
+qt6-translations (6.2.4-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 22 Apr 2022 20:07:43 +0200
+
+qt6-translations (6.2.4-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.4).
+  * Bump Qt B-Ds to 6.2.4.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 01 Apr 2022 18:09:02 +0200
+
+qt6-translations (6.2.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 15 Feb 2022 22:26:22 +0100
+
+qt6-translations (6.2.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Source-only upload to experimental.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 30 Dec 2021 16:33:50 +0100
+
+qt6-translations (6.2.2-1) experimental; urgency=medium
+
+  * Initial release (Closes: #999896)
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 11 Dec 2021 11:19:34 +0100

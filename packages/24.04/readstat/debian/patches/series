@@ -1,0 +1,4 @@
+upstream_Fix-use-after-free-298.patch
+upstream_POR-writer-fix-GCC-warning.patch
+upstream_SAS7BCAT-writer-big-endian-architecture-fix.patch
+upstream_SAS7BCAT-writer-more-big-endian-fixes.patch

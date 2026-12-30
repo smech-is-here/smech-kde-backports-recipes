@@ -1,0 +1,75 @@
+Source: mailimporter
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadimime-dev (>= 4:25.12.3~),
+               libkf6archive-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6coreaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkmime-dev (>= 25.12.3~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               qt6-base-dev (>= 6.7.0~),
+               xauth,
+               xvfb,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/mailimporter
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/mailimporter
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/mailimporter
+Rules-Requires-Root: no
+
+Package: libmailimporter-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: KDE PIM Mail importer library - data files
+ Contains the data files for building software that uses the library for
+ importing mails into KDE applications.
+ .
+ This package is part of the KDE PIM module.
+
+Package: libmailimporter-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkf6archive-dev (>= 6.6.0~),
+         libkpim6mailimporter6 (= ${binary:Version}),
+         libkpim6mailimporterakonadi6 (= ${binary:Version}),
+         ${misc:Depends},
+Description: KDE PIM Mail importer library - development files
+ Contains development files for building software that uses the library for
+ importing mails into KDE applications.
+ .
+ This package is part of the KDE PIM module.
+
+Package: libkpim6mailimporter6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libmailimporter-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM Mail importer library
+ This package contains a library for importing mails into KDE applications.
+ .
+ This package is part of the KDE PIM module.
+
+Package: libkpim6mailimporterakonadi6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libmailimporter-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM Mail importer Akonadi library
+ This package contains a library for importing mails into Akonadi applications.
+ .
+ This package is part of the KDE PIM module.

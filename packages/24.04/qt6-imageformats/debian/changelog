@@ -1,0 +1,301 @@
+qt6-imageformats (6.10.2-1~bpo24.04.4) noble; urgency=medium
+
+  * Build change for noble: with the documentation packages dropped only
+    one binary package is left, so dh_auto_install is told to use
+    debian/tmp (where the .install files look).
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:55:16 +0200
+
+qt6-imageformats (6.10.2-1~bpo24.04.3) noble; urgency=medium
+
+  * Build changes for noble: documentation packages dropped and the docs
+    build skipped (the documentation tools come from qt6-tools, which
+    needs these modules first); dh_missing only lists unpackaged files
+    (the *TransitiveExtras.cmake files that the noble CMake generates
+    are not listed in the packaging).
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 07:55:04 +0200
+
+qt6-imageformats (6.10.2-1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:15:43 +0000
+
+qt6-imageformats (6.10.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.10.2).
+  * Bump Qt B-Ds to 6.10.2.
+  * Update d/watch to format version 5.
+  * Bump Standards-Version to 4.7.3 (no changes needed).
+  * Remove Priority: optional, not needed anymore.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 31 Jan 2026 17:20:41 +0100
+
+qt6-imageformats (6.9.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Enable ccache only whhen build in corresponding build profile.
+  * Drop Rules-Requires-Root: no, not needed any more.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 26 Oct 2025 11:03:42 +0100
+
+qt6-imageformats (6.9.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 22 Sep 2025 20:44:55 +0200
+
+qt6-imageformats (6.9.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.2).
+  * Bump Qt B-Ds to 6.9.2.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 04 Sep 2025 18:54:30 +0200
+
+qt6-imageformats (6.9.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Do not use ccache on hurd.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 17 Aug 2025 11:03:22 +0200
+
+qt6-imageformats (6.9.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.1).
+  * Remove patches that have been applied upstream.
+  * Bump Qt B-Ds to 6.9.1.
+  * Update list of installed files.
+  * Bump Standards-Version to 4.7.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 13 Jul 2025 14:12:25 +0200
+
+qt6-imageformats (6.8.2-4) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Backport patch to fix CVE-2025-5683 (Closes: #1107317).
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 06 Jun 2025 19:37:30 +0200
+
+qt6-imageformats (6.8.2-3) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Mar 2025 12:41:03 +0100
+
+qt6-imageformats (6.8.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update list of installed files.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 09 Feb 2025 10:32:34 +0100
+
+qt6-imageformats (6.8.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.8.2).
+  * Bump Qt B-Ds to 6.8.2.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 03 Feb 2025 21:18:47 +0100
+
+qt6-imageformats (6.7.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 05 Oct 2024 01:42:37 +0200
+
+qt6-imageformats (6.7.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.7.2).
+  * Bump Qt B-Ds to 6.7.2.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 29 Aug 2024 08:27:36 +0200
+
+qt6-imageformats (6.6.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 06 Jun 2024 18:24:18 +0200
+
+qt6-imageformats (6.6.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.2).
+  * Bump Qt B-Ds to 6.6.2.
+  * Build-depend on pkgconf instead of pkg-config as the latter has been
+    superseded by the former.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 16 Feb 2024 19:22:31 +0100
+
+qt6-imageformats (6.6.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.1).
+  * Bump Qt B-Ds to 6.6.1.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 10 Dec 2023 21:42:38 +0100
+
+qt6-imageformats (6.6.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.0).
+  * Bump Qt B-Ds to 6.6.0.
+  * Remove patches that have been applied upstream.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 13 Oct 2023 20:09:29 +0200
+
+qt6-imageformats (6.4.2-5) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Add patch to fix build failures when Threads::Threads was already
+    included (Closes: #1052927).
+  * Fix typo for generating the documentation.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 26 Sep 2023 19:26:23 +0200
+
+qt6-imageformats (6.4.2-4) unstable; urgency=medium
+
+  * Team upload.
+  * Add symlink to let users find the html doc in the normal Debian path.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Sun, 23 Jul 2023 09:53:21 -0300
+
+qt6-imageformats (6.4.2-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Remove build-dependency on libqt6opengl6-dev as it has been merged
+    into qt6-base-dev.
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Build documentation.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Sat, 22 Jul 2023 14:35:06 -0300
+
+qt6-imageformats (6.4.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Pass QT_HOST_PATH to cmake in cross-builds, thx to Helmut Grohne.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 16 Jun 2023 22:14:24 +0200
+
+qt6-imageformats (6.4.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Switch to the official 6.4.2 tarball, the tarball is the same.
+  * Enable link time optimization.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 22 Jan 2023 11:28:21 +0100
+
+qt6-imageformats (6.4.2~rc1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 30 Dec 2022 16:58:21 +0100
+
+qt6-imageformats (6.4.2~rc1-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * New upstream release.
+    - Bump Qt build dependencies.
+  * Bump standards version to 4.6.2, no changes required.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 27 Dec 2022 22:26:48 +0100
+
+qt6-imageformats (6.4.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.1).
+  * Bump Qt B-Ds to 6.4.1.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 15 Nov 2022 23:02:32 +0100
+
+qt6-imageformats (6.4.0-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Add debian/.gitattributes to easily merge changelogs.
+  * Move .gitignore in root dir to debian/.
+
+  [ Patrick Franz ]
+  * Increase CMake verbosity level.
+  * New upstream release (6.4.0).
+  * Bump Qt B-Ds to 6.4.0.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 05 Oct 2022 20:31:13 +0200
+
+qt6-imageformats (6.3.1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 15 Aug 2022 19:22:35 +0200
+
+qt6-imageformats (6.3.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.1).
+  * Bump Qt B-Ds to 6.3.1.
+  * Bump Standards-Version to 4.6.1 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 15 Jul 2022 20:47:13 +0200
+
+qt6-imageformats (6.3.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.0).
+  * Bump Qt B-Ds to 6.3.0.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 29 May 2022 20:15:51 +0200
+
+qt6-imageformats (6.2.4-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 22 Apr 2022 20:06:41 +0200
+
+qt6-imageformats (6.2.4-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.4).
+  * Bump Qt B-Ds to 6.2.4.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 29 Mar 2022 20:24:46 +0200
+
+qt6-imageformats (6.2.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 15 Feb 2022 22:16:52 +0100
+
+qt6-imageformats (6.2.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.2).
+  * Bump Qt B-Ds to 6.2.2.
+  * Update description.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 02 Dec 2021 09:36:51 +0100
+
+qt6-imageformats (6.2.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Source-only upload to experimental.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 21 Nov 2021 01:56:56 +0100
+
+qt6-imageformats (6.2.1-1) experimental; urgency=medium
+
+  * Initial release (Closes: #998332)
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 02 Nov 2021 16:55:14 +0100

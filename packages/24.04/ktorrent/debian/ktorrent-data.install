@@ -1,0 +1,8 @@
+usr/share/doc/HTML/*/ktorrent/
+usr/share/icons/hicolor/*
+usr/share/knotifications6/
+usr/share/ktorrent/
+usr/share/kxmlgui5/ktorrent/ktorrent_*.rc
+usr/share/kxmlgui5/ktorrent/ktorrentui.rc
+usr/share/kxmlgui5/ktorrent/kttorrentactivityui.rc
+usr/share/locale/*

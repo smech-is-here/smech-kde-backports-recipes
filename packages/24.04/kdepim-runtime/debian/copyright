@@ -1,0 +1,496 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: kdepim-runtime
+Source: https://invent.kde.org/pim/kdepim-runtime
+Upstream-Contact: kde-devel@kde.org
+
+Files: *
+Copyright: 2008, Bertjan Broeksema <b.broeksema@kdemail.org>
+           2008-2009, Bertjan Broeksema <broeksema@kde.org>
+           2013-2014, Christian Mollekopf <mollekopf@kolabsys.com>
+           2009, Constantin Berzan <exit3219@gmail.com>
+           2003, Cornelius Schumacher <schumacher@kde.org>
+           2016-2020, Daniel Vrátil <dvratil@kde.org>
+           2013-2015, Daniel Vrátil <dvratil@redhat.com>
+           2009-2020, David Jarvie <djarvie@kde.org>
+           2001-2009, Free Software Foundation, Inc
+           2020, Igor Poboiko <igor.poboiko@gmail.com>
+           2008, Ingo Klöcker <kloecker@kde.org>
+           2008, Jarosław Staniek <staniek@kde.org>
+           2009, Jonathan Armond <jon.armond@gmail.com>
+           2001, KDE Team
+           2008-2011, Kevin Krammer <kevin.krammer@gmx.at>
+           2009, Kevin Ottens <ervin@kde.org>
+           2010, Klaralvdalens Datakonsult AB, a KDAB Group company <info@kdab.com>
+           2010-2014, Klarälvdalens Datakonsult AB
+           2010, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.net>
+           2015-2017, Krzysztof Nowicki
+           2015-2018, Krzysztof Nowicki <krissn@op.pl>
+           2009-2020, Laurent Montel <montel@kde.org>
+           2010, Leo Franchi <lfranchi@kde.org>
+           2001-2003, Marc Mutz <mutz@kde.org>
+           2012, Marco Nelles <marco.nelles@credativ.com>
+           2001-2002, Meni Livne <livne@kde.org>
+           2008, Omat Holding B.V <info@omat.nl>
+           2008, Omat Holding B.V <tomalbers@kde.nl>
+           2010-2013, Rosetta Contributors and Canonical Ltd
+           2014, Sandro Knauß <knauss@kolabsys.com>
+           2009, Sebastian Sauer <sebsauer@kdab.com>
+           2009, Sebastian Sauer <sebsauer@kdab.net>
+           2016, Stefan Stäglich <sstaeglich@kdemail.net>
+           2010, Stephen Kelly <steveire@gmail.com>
+           2012, Sérgio Martins <iamsergio@gmail.com>
+           2002-2019, This_file_is_part_of_KDE
+           2006-2010, Till Adam <adam@kde.org>
+           2002-2010, Tobias Koenig <tokoe@kde.org>
+           2006-2011, Volker Krause <vkrause@kde.org>
+           author Tobias Koenig <tokoe@kdab.com>
+License: LGPL-2+
+
+Files: resources/kolab/pimkolab/*
+Copyright: <info@klaralvdalens-datakonsult.se>
+           2009, <kevin.krammer@gmx.at>
+           2004, Bo Thorsen <bo@sonofthor.dk>
+           2011-2014, Christian Mollekopf <mollekopf@kolabsys.com>
+           2017, Daniel Vrátil <dvratil@kde.org>
+           2002-2004, Klarälvdalens Datakonsult AB
+           2012, Sofia Balicka <balicka@kolabsys.com>
+License: LGPL-3+
+
+Files: po/ca/*
+       po/ca@valencia/*
+       po/uk/*
+Copyright: 2002-2020, This_file_is_part_of_KDE
+License: LGPL-2.1+3+KDEeV
+
+Files: kdepim-runtime-version.h.cmake
+       resources/dav/resource/akonadietagcache.cpp
+       resources/dav/resource/akonadietagcache.h
+       resources/dav/resource/configdialog.cpp
+       resources/dav/resource/configdialog.h
+       resources/dav/resource/ctagattribute.cpp
+       resources/dav/resource/ctagattribute.h
+       resources/dav/resource/daverror-kdepim-runtime.cpp
+       resources/dav/resource/daverror-kdepim-runtime.h
+       resources/dav/resource/davfreebusyhandler.cpp
+       resources/dav/resource/davfreebusyhandler.h
+       resources/dav/resource/davgroupwareresource.cpp
+       resources/dav/resource/davgroupwareresource.h
+       resources/dav/resource/davprotocolattribute.cpp
+       resources/dav/resource/davprotocolattribute.h
+       resources/dav/resource/searchdialog.cpp
+       resources/dav/resource/searchdialog.h
+       resources/dav/resource/settings.cpp
+       resources/dav/resource/settings.h
+       resources/dav/resource/setupwizard.cpp
+       resources/dav/resource/setupwizard.h
+       resources/dav/resource/urlconfigurationdialog.cpp
+       resources/dav/resource/urlconfigurationdialog.h
+       resources/dav/resource/utils.cpp
+       resources/dav/resource/utils.h
+       resources/imap/autotests/dummypasswordrequester.cpp
+       resources/imap/autotests/dummypasswordrequester.h
+       resources/imap/autotests/imaptestbase.cpp
+       resources/imap/autotests/imaptestbase.h
+       resources/imap/autotests/testaddcollectiontask.cpp
+       resources/imap/autotests/testadditemtask.cpp
+       resources/imap/autotests/testchangecollectiontask.cpp
+       resources/imap/autotests/testchangeitemtask.cpp
+       resources/imap/autotests/testexpungecollectiontask.cpp
+       resources/imap/autotests/testmovecollectiontask.cpp
+       resources/imap/autotests/testmoveitemstask.cpp
+       resources/imap/autotests/testremovecollectionrecursivetask.cpp
+       resources/imap/autotests/testresourcetask.cpp
+       resources/imap/autotests/testretrievecollectionmetadatatask.cpp
+       resources/imap/autotests/testretrievecollectionstask.cpp
+       resources/imap/autotests/testretrieveitemstask.cpp
+       resources/imap/autotests/testretrieveitemtask.cpp
+       resources/imap/autotests/testsessionpool.cpp
+       resources/imap/highestmodseqattribute.cpp
+       resources/imap/highestmodseqattribute.h
+       resources/imap/setupserver.cpp
+       resources/imap/setupserver.h
+       resources/imap/tests/testsubscriptiondialog.cpp
+       resources/kalarm/kalarmdir/autoqpointer.h
+       resources/kolab/autotests/imaptestbase.cpp
+       resources/kolab/autotests/imaptestbase.h
+       resources/kolab/autotests/testchangeitemstagstask.cpp
+       resources/kolab/autotests/testretrievetagstask.cpp
+       resources/mixedmaildir/kmindexreader/autotests/TestIdxReader_data.h
+       resources/mixedmaildir/kmindexreader/autotests/testidxreader.cpp
+       resources/mixedmaildir/kmindexreader/autotests/testidxreader.h
+       resources/mixedmaildir/kmindexreader/kmindexreader.cpp
+       resources/mixedmaildir/kmindexreader/kmindexreader.h
+       resources/pop3/accountwidget.cpp
+       resources/pop3/accountwidget.h
+       resources/pop3/autotests/fakeserver/*
+Copyright: 2003, Andreas Gungl <a.gungl@gmx.de>
+           2010, Casey Link <unnamedrambler@gmail.com>
+           2009, Christophe Giboudeaux <cgiboudeaux@gmail.com>
+           2000-2004, Cornelius Schumacher <schumacher@kde.org>
+           2013-2014, Daniel Vrátil <dvratil@redhat.com>
+           2009, David Jarvie <djarvie@kde.org>
+           2000, Espen Sand <espen@kde.org>
+           1989-1991, Free Software Foundation, Inc
+           2006, Frode M. Døving <frode@lnix.net>
+           2005, Gilles Caulier <caulier.gilles@free.fr>
+           2009-2015, Grégory Oestreicher <greg@kamago.net>
+           2009, Kevin Ottens <ervin@kde.org>
+           2009-2010, Klaralvdalens Datakonsult AB, a KDAB Group company <info@kdab.net>
+           2010, Klarälvdalens Datakonsult AB
+           2010, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.com>
+           2006-2008, Omat Holding B.V <info@omat.nl>
+           1998-1999, Preston Brown <pbrown@kde.org>
+           2016, Sandro Knauß <sknauss@kde.org>
+           1996-1998, Stefan Taferner <taferner@kde.org>
+           2009, Thomas McGuire <mcguire@kde.org>
+           2010, Tobias Koenig <tokoe@kde.org>
+           1301, USA
+           2008, Volker Krause <vkrause@kde.org>
+License: GPL-2+
+
+Files: resources/facebook/birthdaylistjob.cpp
+       resources/facebook/birthdaylistjob.h
+       resources/facebook/eventslistjob.cpp
+       resources/facebook/eventslistjob.h
+       resources/facebook/facebooksettingswidget.cpp
+       resources/facebook/facebooksettingswidget.h
+       resources/facebook/graph.cpp
+       resources/facebook/graph.h
+       resources/facebook/listjob.cpp
+       resources/facebook/listjob.h
+       resources/facebook/resource.cpp
+       resources/facebook/resource.h
+       resources/facebook/tokenjobs.cpp
+       resources/facebook/tokenjobs.h
+       resources/google-groupware/calendarhandler.cpp
+       resources/google-groupware/calendarhandler.h
+       resources/google-groupware/contacthandler.cpp
+       resources/google-groupware/contacthandler.h
+       resources/google-groupware/defaultreminderattribute.cpp
+       resources/google-groupware/defaultreminderattribute.h
+       resources/google-groupware/generichandler.cpp
+       resources/google-groupware/generichandler.h
+       resources/google-groupware/googleresource.cpp
+       resources/google-groupware/googleresource.h
+       resources/google-groupware/googlesettings.cpp
+       resources/google-groupware/googlesettings.h
+       resources/google-groupware/googlesettingsdialog.cpp
+       resources/google-groupware/googlesettingsdialog.h
+       resources/google-groupware/taskhandler.cpp
+       resources/google-groupware/taskhandler.h
+Copyright: 2011-2013, Dan Vratil <dan@progdan.cz>
+           2017, Daniel Vrátil <dvratil@kde.org>
+           2011-2013, Daniel Vrátil <dvratil@redhat.com>
+           2007, Free Software Foundation, Inc. <https://fsf.org/>
+           2020, Igor Poboiko <igor.poboiko@gmail.com>
+           2018-2020, Laurent Montel <montel@kde.org>
+License: GPL-3+
+
+Files: resources/tomboynotes/o2/*
+Copyright: 2012, Akos Polster
+License: BSD-2-clause
+
+Files: resources/kolab/pimkolab/kolab_export.h
+       resources/kolab/pimkolab/kolabformatV2/*
+Copyright: <info@klaralvdalens-datakonsult.se>
+           2009, <kevin.krammer@gmx.at>
+           2004, Bo Thorsen <bo@sonofthor.dk>
+           2012, Christian Mollekopf <mollekopf@kolabsys.com>
+           2017, Daniel Vrátil <dvratil@kde.org>
+           2002-2004, Klarälvdalens Datakonsult AB
+License: LGPL-2+
+
+Files: agents/migration/autotests/dummymigrator.cpp
+       agents/migration/autotests/dummymigrator.h
+       agents/migration/autotests/schedulertest.cpp
+       agents/migration/migrationagent.cpp
+       agents/migration/migrationagent.h
+       agents/migration/migrationexecutor.cpp
+       agents/migration/migrationexecutor.h
+       agents/migration/migrationscheduler.cpp
+       agents/migration/migrationscheduler.h
+       agents/migration/migrationstatuswidget.cpp
+       agents/migration/migrationstatuswidget.h
+       migration/migratorbase.cpp
+       migration/migratorbase.h
+       resources/imap/searchtask.cpp
+       resources/imap/searchtask.h
+Copyright: 2013, Christian Mollekopf <mollekopf@kolabsys.com>
+           2013, Daniel Vrátil <dvratil@redhat.com>
+License: GPL-2+3+KDEeV
+
+Files: agents/newmailnotifier/newmailnotifiershowmessagejob.cpp
+       agents/newmailnotifier/newmailnotifiershowmessagejob.h
+       agents/newmailnotifier/specialnotifierjob.cpp
+       agents/newmailnotifier/specialnotifierjob.h
+       resources/folderarchivesettings/autotests/folderarchiveaccountinfotest.cpp
+       resources/folderarchivesettings/autotests/folderarchiveaccountinfotest.h
+       resources/folderarchivesettings/folderarchiveaccountinfo.cpp
+       resources/folderarchivesettings/folderarchiveaccountinfo.h
+       resources/folderarchivesettings/folderarchivesettingpage.cpp
+       resources/folderarchivesettings/folderarchivesettingpage.h
+       resources/folderarchivesettings/folderarchiveutil.cpp
+       resources/folderarchivesettings/folderarchiveutil.h
+       resources/mbox/autotests/deleteitemsattributetest.cpp
+       resources/mbox/autotests/deleteitemsattributetest.h
+Copyright: 2013-2020, Laurent Montel <montel@kde.org>
+License: GPL-2
+
+Files: resources/pop3/autotests/pop3test.cpp
+       resources/pop3/autotests/pop3test.h
+       resources/pop3/jobs.cpp
+       resources/pop3/jobs.h
+       resources/pop3/metatype.h
+       resources/pop3/pop3config.cpp
+       resources/pop3/pop3resource.cpp
+       resources/pop3/pop3resource.h
+       resources/pop3/settings.cpp
+       resources/pop3/settings.h
+Copyright: 2018, Daniel Vrátil <dvratil@kde.org>
+           2009-2010, Thomas McGuire <mcguire@kde.org>
+License: LGPL-2+3+KDEeV
+
+Files: resources/imap/batchfetcher.cpp
+       resources/imap/batchfetcher.h
+       resources/imap/noinferiorsattribute.cpp
+       resources/imap/noinferiorsattribute.h
+       resources/maildir/libmaildir/keycache.cpp
+       resources/maildir/libmaildir/keycache.h
+Copyright: 2012, Andras Mantia <amantia@kde.org>
+           2012-2014, Christian Mollekopf <mollekopf@kolabsys.com>
+           2014, Daniel Vrátil <dvratil@redhat.com>
+License: LGPL-2.1+
+
+Files: resources/kolab/pimkolab/icalendar/*
+Copyright: 2012, Christian Mollekopf <chrigi_1@fastmail.fm>
+License: LGPL-2.1+
+
+Files: resources/tomboynotes/o2/acknowledgements.md
+       resources/tomboynotes/o2/o0simplecrypt.h
+       resources/tomboynotes/o2/o2simplecrypt.cpp
+Copyright: 2011, Andre Somers
+License: BSD-3-clause
+
+Files: kioslave/pop3/pop3.cpp
+       kioslave/pop3/pop3.h
+Copyright: 1999-2001, Alex Zepeda <zipzippy@sonic.net>
+           2001-2002, Michael Haeckel <haeckel@kde.org>
+License: BSD-2-clause
+
+Files: resources/kolab/pimkolab/kolabformat/xmlobject.cpp
+       resources/kolab/pimkolab/kolabformat/xmlobject.h
+Copyright: 2012, Christian Mollekopf <mollekopf@kolabsys.com>
+License: AGPL-3+
+
+Files: resources/maildir/libmaildir/autotests/testmaildir.cpp
+Copyright: 2013, Alejandro Fiestas Olivares <afiestas@kde.org>
+           2007, Till Adam <adam@kde.org>
+License: LGPL-2
+
+Files: debian/*
+Copyright: 2009, Sune Vuorela <debian@pusling.com>
+License: LGPL-2+
+
+License: AGPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU Affero General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU Affero General Public License for more details.
+ .
+ You should have received a copy of the GNU Affero General Public License
+ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+
+License: BSD-2-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are met:
+ .
+  * Redistributions of source code must retain the above copyright notice, this
+ list of conditions and the following disclaimer.
+ .
+  * Redistributions in binary form must reproduce the above copyright notice,
+ this list of conditions and the following disclaimer in the documentation
+ and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+ DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+ FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-3-clause
+ All rights reserved.
+ .
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are met:
+ .
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above copyright
+      notice, this list of conditions and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+    * Neither the name of the Rathenau Instituut, Andre Somers nor the
+      names of its contributors may be used to endorse or promote products
+      derived from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+ WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+ DISCLAIMED. IN NO EVENT SHALL ANDRE SOMERS BE LIABLE FOR ANY
+ DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+ (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: GPL-2
+ This program is free software; you can redistribute it and/or modify it
+ under the terms of the GNU General Public License, version 2, as
+ published by the Free Software Foundation.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+3+KDEeV
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License as
+ published by the Free Software Foundation; either version 2 of
+ the License or (at your option) version 3 or any later version
+ accepted by the membership of KDE e.V. (or its successor approved
+ by the membership of KDE e.V.), which shall act as a proxy
+ defined in Section 14 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 2
+ can be found in `/usr/share/common-licenses/GPL-2', likewise,
+ the complete text of the GNU General Public License version 3
+ can be found in `/usr/share/common-licenses/GPL-3'.
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ The complete text of the GNU General Public License version 3
+ can be found in `/usr/share/common-licenses/GPL-3'.
+
+License: LGPL-2
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License version 2 as published by the Free Software Foundation.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ The complete text of the GNU Library General Public License version 2
+ can be found in `/usr/share/common-licenses/LGPL-2'.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Library General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or (at your
+ option) any later version.
+ .
+ This library is distributed in the hope that it will be useful, but WITHOUT
+ ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Library General Public
+ License for more details.
+ .
+ The complete text of the GNU Library General Public License version 2
+ can be found in `/usr/share/common-licenses/LGPL-2'.
+
+License: LGPL-2+3+KDEeV
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License as published
+ by the Free Software Foundation; either version 2 of the License or
+ ( at your option ) version 3 or, at the discretion of KDE e.V.
+ ( which shall act as a proxy as in section 14 of the GPLv3 ), any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ The complete text of the GNU Library General Public License version 2
+ can be found in `/usr/share/common-licenses/LGPL-2', likewise,
+ the complete text of the GNU Library General Public License version 3
+ can be found in `/usr/share/common-licenses/LGPL-3'.
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ The complete text of the GNU Lesser General Public License version 2.1
+ can be found in `/usr/share/common-licenses/LGPL-2.1'.
+
+License: LGPL-2.1+3+KDEeV
+ This file is distributed under the license LGPL version 2.1 or
+ version 3 or later versions approved by the membership of KDE e.V.
+ .
+ The complete text of the GNU Lesser General Public License version 2.1
+ can be found in `/usr/share/common-licenses/LGPL-2.1'.
+ .
+ The complete text of the GNU Lesser General Public License version 3
+ can be found in `/usr/share/common-licenses/LGPL-3'.
+
+License: LGPL-3+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 3 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ The complete text of the GNU Lesser General Public License version 3
+ can be found in `/usr/share/common-licenses/LGPL-3'.

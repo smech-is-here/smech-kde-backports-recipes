@@ -1,0 +1,62 @@
+Source: kimap
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libkf6coreaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkmime-dev (>= 25.12.3~),
+               libsasl2-dev,
+               libsasl2-modules,
+               qt6-base-dev (>= 6.7.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/kimap
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kimap
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kimap
+Rules-Requires-Root: no
+
+Package: libkimap-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: library for handling IMAP data - arch independent files
+ This library provides an API for handling data received from IMAP services.
+ IMAP (Internet Message Access Protocol) is one of the two most prevalent
+ Internet standard protocols for e-mail retrieval.
+ .
+ This package contains the arch independent data for KIMAP.
+
+Package: libkimap-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkf6coreaddons-dev (>= 6.6.0~),
+         libkmime-dev (>= 25.12.3~),
+         libkpim6imap6 (= ${binary:Version}),
+         libsasl2-dev,
+         ${misc:Depends},
+Description: library for handling IMAP data - development files
+ This library provides an API for handling data received from IMAP services.
+ IMAP (Internet Message Access Protocol) is one of the two most prevalent
+ Internet standard protocols for e-mail retrieval.
+ .
+ This package contains the development files.
+
+Package: libkpim6imap6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkimap-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library for handling IMAP data
+ This library provides an API for handling data received from IMAP services.
+ IMAP (Internet Message Access Protocol) is one of the two most prevalent
+ Internet standard protocols for e-mail retrieval.

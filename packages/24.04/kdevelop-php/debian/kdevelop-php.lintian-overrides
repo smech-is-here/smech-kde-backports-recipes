@@ -1,0 +1,8 @@
+kdevelop-php: package-name-doesnt-match-sonames libkdevphpcompletion libkdevphpduchain libkdevphpparser
+kdevelop-php: shared-library-lacks-version usr/lib/*/libkdevphpduchain.so libkdevphpduchain.so
+kdevelop-php: shared-library-lacks-version usr/lib/*/libkdevphpcompletion.so libkdevphpcompletion.so
+kdevelop-php: shared-library-lacks-version usr/lib/*/libkdevphpparser.so libkdevphpparser.so
+kdevelop-php: lacks-ldconfig-trigger usr/lib/*/libkdevphpparser.so
+kdevelop-php: no-symbols-control-file usr/lib/*/libkdevphpduchain.so
+kdevelop-php: no-symbols-control-file usr/lib/*/libkdevphpcompletion.so
+kdevelop-php: no-symbols-control-file usr/lib/*/libkdevphpparser.so

@@ -1,0 +1,40 @@
+Source: zanshin
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Pino Toscano <pino@debian.org>,
+           Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadicalendar-dev (>= 4:25.12.3~),
+               libboost-dev,
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6parts-dev (>= 6.6.0~),
+               libkf6runner-dev (>= 6.6.0~),
+               libkf6windowsystem-dev (>= 6.6.0~),
+               libkontactinterface-dev (>= 25.12.3~),
+               qt6-base-dev (>= 6.5.0+dfsg~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Rules-Requires-Root: no
+Standards-Version: 4.7.0
+Homepage: https://zanshin.kde.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/zanshin
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/zanshin
+
+Package: zanshin
+Architecture: amd64 amd64v3 arm64 armhf i386
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: to-do list manager
+ Zanshin is a powerful yet simple application for managing your day to day
+ actions and notes. It helps you organize and reduce the cognitive pressure of
+ what one has to do in one's job and personal life. You'll never forget
+ anything anymore, having a "mind like water".

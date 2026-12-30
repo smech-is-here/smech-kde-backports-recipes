@@ -1,0 +1,76 @@
+Source: incidenceeditor
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.6.0~),
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadicalendar-dev (>= 4:25.12.3~),
+               libakonadimime-dev (>= 4:25.12.3~),
+               libcalendarsupport-dev (>= 4:25.12.3~),
+               libeventviews-dev (>= 4:25.12.3~),
+               libkcalendarutils-dev (>= 4:25.12.3~),
+               libkdepim-dev (>= 4:25.12.3~),
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6codecs-dev (>= 6.6.0~),
+               libkf6guiaddons-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6textwidgets-dev (>= 6.6.0~),
+               libkgantt-dev (>= 3.0.0~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libkldap-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libkpimtextedit-dev (>= 25.12.3~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               qt6-base-dev (>= 6.7.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/incidenceeditor
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/incidenceeditor
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/incidenceeditor
+Rules-Requires-Root: no
+
+Package: libincidenceeditor-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: KDE PIM incidence editor - data files
+ This library provides an incidence editor for KDE PIM.
+ .
+ This package provides the shared data shipped with the library.
+
+Package: libincidenceeditor-dev
+Section: libdevel
+Architecture: amd64 amd64v3 arm64 armhf i386
+Multi-Arch: same
+Depends: libakonadimime-dev (>= 4:25.12.3~),
+         libcalendarsupport-dev (>= 4:25.12.3~),
+         libeventviews-dev (>= 4:25.12.3~),
+         libkcalendarutils-dev (>= 4:25.12.3~),
+         libkf6calendarcore-dev (>= 6.6.0~),
+         libkmime-dev (>= 25.12.3~),
+         libkpim6incidenceeditor6 (= ${binary:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM incidence editor - development files
+ This library provides an incidence editor for KDE PIM.
+ .
+ This package provides development files.
+
+Package: libkpim6incidenceeditor6
+Provides: ${ABI:VirtualPackage},
+Architecture: amd64 amd64v3 arm64 armhf i386
+Multi-Arch: same
+Depends: libincidenceeditor-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM incidence editor - library
+ This library provides an incidence editor for KDE PIM.
+ .
+ This package provides the shared library.

@@ -1,0 +1,8 @@
+usr/bin/cvsaskpass
+usr/bin/cvsservice5
+usr/share/dbus-1/interfaces/org.kde.cervisia5.cvsjob.xml
+usr/share/dbus-1/interfaces/org.kde.cervisia5.cvsloginjob.xml
+usr/share/dbus-1/interfaces/org.kde.cervisia5.cvsservice.xml
+usr/share/dbus-1/interfaces/org.kde.cervisia5.repository.xml
+usr/share/kservices5/org.kde.cvsservice5.desktop
+usr/share/locale/*/LC_MESSAGES/cvsservice.mo

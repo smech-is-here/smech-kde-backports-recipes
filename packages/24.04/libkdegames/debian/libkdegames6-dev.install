@@ -1,0 +1,5 @@
+usr/include/KDEGames6/
+usr/lib/*/cmake/KDEGames6/
+usr/lib/*/libKDEGames6.so
+usr/lib/*/libKDEGames6Private.so
+usr/share/qlogging-categories6/libkdegames.categories

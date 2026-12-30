@@ -1,0 +1,8 @@
+# The files in testsuite are not missing, they exist in the source
+qt6-tools source: source-is-missing [src/assistant/qlitehtml/src/3rdparty/litehtml/test/render/text-justify.htm]
+qt6-tools source: source-is-missing [src/qdoc/qdoc/tests/generatedoutput/expected_output/adventures-with-non-ascii-characters.html]
+qt6-tools source: source-is-missing [src/qdoc/qdoc/tests/generatedoutput/expected_output/brief-adventures.html]
+qt6-tools source: source-is-missing [src/qdoc/qdoc/tests/generatedoutput/expected_output/qml-qdoc-test-oldtype.html]
+qt6-tools source: source-is-missing [src/qdoc/qdoc/tests/generatedoutput/expected_output/qml-qdoc-test-type.html]
+qt6-tools source: source-is-missing [src/qdoc/qdoc/tests/generatedoutput/expected_output/qml-test-nover-typenoversion.html]
+qt6-tools source: source-is-missing [src/qdoc/qdoc/tests/generatedoutput/expected_output/testqdoc-test-obsolete.html]

@@ -1,0 +1,80 @@
+klevernotes (1.2.5-1build2~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:05 +0000
+
+klevernotes (1.2.5-1build2) resolute; urgency=medium
+
+  * No-change rebuild for Qt 6.10.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 15 Feb 2026 12:54:09 +0000
+
+klevernotes (1.2.5-1build1) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 22:12:40 +0000
+
+klevernotes (1.2.5-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (1.2.5).
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 03 Dec 2025 12:27:45 +0100
+
+klevernotes (1.2.4-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Do not build on armhf any more as builds on that architecture fail
+    due to memory constraints.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 11 Oct 2025 13:44:27 +0200
+
+klevernotes (1.2.4-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (1.2.4).
+  * Update build-deps and deps with the info from cmake.
+  * Update QML-overrides.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 07 Oct 2025 23:10:33 +0200
+
+klevernotes (1.2.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (1.2.2).
+  * Update lintian-overrides.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 25 Apr 2025 22:39:18 +0200
+
+klevernotes (1.2.1-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (1.2.1).
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 21 Mar 2025 23:40:39 +0100
+
+klevernotes (1.2.0-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (1.2.0).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 19 Mar 2025 12:04:30 +0100
+
+klevernotes (1.1.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Limit the build to architectures where Qt 6 WebEngine is available.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 04 Dec 2024 23:32:37 +0100
+
+klevernotes (1.1.0-1) experimental; urgency=medium
+
+  * Initial release. (Closes: #1086664)
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 17 Nov 2024 20:20:17 +0100

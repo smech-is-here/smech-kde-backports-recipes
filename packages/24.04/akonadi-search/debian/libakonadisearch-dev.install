@@ -1,0 +1,6 @@
+usr/include/KPim6/AkonadiSearch/
+usr/lib/*/cmake/KPim6AkonadiSearch/
+usr/lib/*/libKPim6AkonadiSearchCore.so
+usr/lib/*/libKPim6AkonadiSearchDebug.so
+usr/lib/*/libKPim6AkonadiSearchPIM.so
+usr/lib/*/libKPim6AkonadiSearchXapian.so

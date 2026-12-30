@@ -1,0 +1,30 @@
+# fixed in ?
+arm64_xnnpack.diff
+
+# time_t 64 fix for zlib
+time-bits.diff
+
+# fix for ninja 1.12
+ninja.diff
+
+# remove catapult
+remove_catapult_3rdparty.patch
+remove_catapult_core.patch
+
+# reduce debugging info
+reduce_debugging_info.patch
+
+# rewrite compressing files in devtools-frontend
+compressing_files.patch
+
+# disable check for 32bit Node.js
+disable_32bit_node_check.patch
+
+# enable support for i386
+support-i386.patch
+
+# Set the Hunspell .bdic binary dictionaries path.
+hunspell-bdic.patch
+
+# fix build with ccache
+ccache.diff

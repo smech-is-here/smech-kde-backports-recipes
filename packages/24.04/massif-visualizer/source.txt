@@ -1,0 +1,6 @@
+Source: massif-visualizer
+Version: 25.12.3-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/massif-visualizer/25.12.3-0ubuntu1~bpo24.04.2/massif-visualizer_25.12.3-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/massif-visualizer/25.12.3-0ubuntu1~bpo24.04.2/massif-visualizer_25.12.3-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/massif-visualizer/25.12.3-0ubuntu1~bpo24.04.2/massif-visualizer_25.12.3.orig.tar.xz

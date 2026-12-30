@@ -1,0 +1,6 @@
+Source: opentimelineio
+Version: 0.18.1-1fakesync1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/opentimelineio/0.18.1-1fakesync1~bpo24.04.1/opentimelineio_0.18.1-1fakesync1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/opentimelineio/0.18.1-1fakesync1~bpo24.04.1/opentimelineio_0.18.1-1fakesync1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/opentimelineio/0.18.1-1fakesync1~bpo24.04.1/opentimelineio_0.18.1.orig.tar.gz

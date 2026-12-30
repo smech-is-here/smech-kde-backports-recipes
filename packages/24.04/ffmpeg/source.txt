@@ -1,0 +1,7 @@
+Source: ffmpeg
+Version: 7:8.0.1-3ubuntu2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/ffmpeg/7:8.0.1-3ubuntu2~bpo24.04.1/ffmpeg_8.0.1-3ubuntu2~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/ffmpeg/7:8.0.1-3ubuntu2~bpo24.04.1/ffmpeg_8.0.1-3ubuntu2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/ffmpeg/7:8.0.1-3ubuntu2~bpo24.04.1/ffmpeg_8.0.1.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/ffmpeg/7:8.0.1-3ubuntu2~bpo24.04.1/ffmpeg_8.0.1.orig.tar.xz.asc

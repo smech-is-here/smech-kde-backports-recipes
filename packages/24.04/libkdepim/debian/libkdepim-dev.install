@@ -1,0 +1,6 @@
+usr/include/KPim6/Libkdepim/
+usr/lib/*/cmake/KPim6Libkdepim/
+usr/lib/*/cmake/KPim6MailTransportDBusService/KPim6MailTransportDBusServiceConfig.cmake
+usr/lib/*/libKPim6Libkdepim.so
+usr/share/dbus-1/interfaces/org.kde.addressbook.service.xml
+usr/share/dbus-1/interfaces/org.kde.mailtransport.service.xml

@@ -1,0 +1,34 @@
+
+Source: meson
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Jussi Pakkanen <jpakkane@gmail.com>
+Section: devel
+Priority: optional
+Standards-Version: 4.7.2
+Homepage: https://mesonbuild.com
+X-Python3-Version: >= 3.7
+Rules-Requires-Root: no
+Build-Depends: debhelper-compat (= 13),
+ python3:any (>= 3.7),
+ dh-exec,
+ dh-python,
+ python3-setuptools,
+ ninja-build (>= 1.6),
+ bash-completion,
+ python3-all
+
+Package: meson
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ ninja-build(>=1.6),
+ python3-setuptools
+Recommends:
+ dpkg-dev,
+Replaces: meson-1.5, meson-1.7
+Description: high-productivity build system
+ Meson is a build system designed to increase programmer
+ productivity. It does this by providing a fast, simple and easy to
+ use interface for modern software development tools and practices.

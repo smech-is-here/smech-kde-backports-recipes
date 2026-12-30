@@ -1,0 +1,44 @@
+Source: kmousetool
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.3.0~),
+               libkf6dbusaddons-dev (>= 6.3.0~),
+               libkf6doctools-dev (>= 6.3.0~),
+               libkf6i18n-dev (>= 6.3.0~),
+               libkf6iconthemes-dev (>= 6.3.0~),
+               libkf6notifications-dev (>= 6.3.0~),
+               libkf6statusnotifieritem-dev (>= 6.3.0~),
+               libkf6windowsystem-dev (>= 6.3.0~),
+               libkf6xmlgui-dev (>= 6.3.0~),
+               libphonon4qt6-dev,
+               libphonon4qt6experimental-dev,
+               libx11-dev,
+               libxt-dev,
+               libxtst-dev,
+               pkg-kde-tools,
+               qt6-base-dev (>= 6.7.0~),
+               qt6-multimedia-dev (>= 6.7.0~),
+Standards-Version: 4.7.0
+Homepage: https://apps.kde.org/en/kmousetool
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kmousetool
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kmousetool
+Rules-Requires-Root: no
+
+Package: kmousetool
+Architecture: any
+Section: utils
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: mouse manipulation tool for the disabled
+ KMouseTool clicks the mouse whenever the mouse cursor pauses briefly. It was
+ designed to help those with repetitive strain injuries, for whom pressing
+ buttons hurts.
+ .
+ This package is part of the KDE accessibility module.

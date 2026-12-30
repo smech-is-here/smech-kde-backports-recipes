@@ -1,0 +1,44 @@
+zug (0.1.2-1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:25:33 +0000
+
+zug (0.1.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.7.3, no changes required.
+  * Drop Rules-Requires-Root: no, no more needed since Debian trixie.
+  * Drop Priority: optional, no more needed since dpkg 1.22.13.
+  * Update the build dependencies according to the upstream build system:
+    - bump cmake to 3.10
+
+ -- Pino Toscano <pino@debian.org>  Thu, 15 Jan 2026 06:52:58 +0100
+
+zug (0.1.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update the patches:
+    - update-catch2.diff: drop, the embedded copy of doctest was dropped
+  * Update the build dependencies according to the upstream build system:
+    - add catch2
+  * Update copyright.
+  * Pass -DDISABLE_WERROR=ON to cmake to not use -Werror when building.
+  * Disable the tests for now: they assume Catch2 v2.x, and v3 requires changes.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 15 Oct 2023 20:51:14 +0200
+
+zug (0.1.0-2) unstable; urgency=medium
+
+  * Upload to unstable.
+  * update-catch2.diff: mention https://github.com/arximboldi/zug/pull/36 that
+    will fix the issue in the long term.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 06 Aug 2023 22:04:48 +0200
+
+zug (0.1.0-1) experimental; urgency=medium
+
+  * Initial packaging.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 28 Jul 2023 13:47:27 +0200

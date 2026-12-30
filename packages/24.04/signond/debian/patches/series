@@ -1,0 +1,3 @@
+drop_qt_tags_tagfiles.diff
+2001_support-skipping-signond-tests.patch
+2002_support-enabling-disabling-signond-docs.patch

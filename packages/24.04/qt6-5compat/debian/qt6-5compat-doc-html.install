@@ -1,0 +1,10 @@
+usr/share/qt6/doc/qtcore5compat/*.html
+usr/share/qt6/doc/qtcore5compat/images
+usr/share/qt6/doc/qtcore5compat/qtcore5compat.index
+usr/share/qt6/doc/qtcore5compat/qtcore5compat.qhp
+usr/share/qt6/doc/qtcore5compat/style
+usr/share/qt6/doc/qtgraphicaleffects5compat/*.html
+usr/share/qt6/doc/qtgraphicaleffects5compat/images
+usr/share/qt6/doc/qtgraphicaleffects5compat/qtgraphicaleffects5compat.index
+usr/share/qt6/doc/qtgraphicaleffects5compat/qtgraphicaleffects5compat.qhp
+usr/share/qt6/doc/qtgraphicaleffects5compat/style

@@ -1,0 +1,4 @@
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtGraphs/6.*/QtGraphs/private/*_p.h
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtGraphsWidgets/6.*/QtGraphsWidgets/private/*.h
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_graphs_private.pri
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_graphswidgets_private.pri

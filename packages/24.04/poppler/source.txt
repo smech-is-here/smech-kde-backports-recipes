@@ -1,0 +1,7 @@
+Source: poppler
+Version: 26.01.0-2build2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/poppler/26.01.0-2build2~bpo24.04.2/poppler_26.01.0-2build2~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/poppler/26.01.0-2build2~bpo24.04.2/poppler_26.01.0-2build2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/poppler/26.01.0-2build2~bpo24.04.2/poppler_26.01.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/poppler/26.01.0-2build2~bpo24.04.2/poppler_26.01.0.orig.tar.xz.asc

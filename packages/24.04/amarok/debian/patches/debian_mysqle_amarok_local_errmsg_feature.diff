@@ -1,0 +1,57 @@
+Author: Modestas Vainius <modestas@vainius.eu>
+Author: Pino Toscano <pino@debian.org>
+Description: Make Amarok use locally installed errmsg.sys
+ This patch makes Amarok MySQLe use locally installed errmsg.sys
+ (by amarok-common package) instead of global MySQL one which
+ might not be available if mysql-server is not installed.
+ A translated errmsg.sys is loaded for the current language if present.
+Last-Update: 2024-08-03
+Forwarded: no
+
+--- a/src/core-impl/storage/sql/mysqlestorage/MySqlEmbeddedStorage.cpp
++++ b/src/core-impl/storage/sql/mysqlestorage/MySqlEmbeddedStorage.cpp
+@@ -27,6 +27,9 @@
+ #include <QVarLengthArray>
+ #include <QVector>
+ #include <QAtomicInt>
++#include <QStandardPaths>
++
++#include <KLocalizedString>
+ 
+ #include <mysql.h>
+ 
+@@ -46,6 +49,7 @@ MySqlEmbeddedStorage::init( const QStrin
+     // -- figuring out and setting the database path.
+     QString storagePath = storageLocation;
+     QString databaseDir;
++    QString languagePath;
+     // TODO: the following logic is not explained in the comments.
+     //  tests use a different directory then the real run
+     if( storagePath.isEmpty() )
+@@ -59,9 +63,15 @@ MySqlEmbeddedStorage::init( const QStrin
+         dir.mkpath( QStringLiteral(".") );  //ensure directory exists
+         databaseDir = dir.absolutePath() + QDir::separator() + QStringLiteral("mysqle");
+     }
++    languagePath = QStandardPaths::locate( QStandardPaths::GenericDataLocation, QStringLiteral( "amarok/mysqle/errmsg.sys" ) );
++    if ( !languagePath.isEmpty() )
++    {
++        languagePath = KLocalizedString::localizedFilePath( languagePath );
++    }
+ 
+     QVector<const char*> mysql_args;
+     QByteArray dataDir = QStringLiteral( "--datadir=%1" ).arg( databaseDir ).toLocal8Bit();
++    QByteArray languageDir = QStringLiteral( "--language=%1" ).arg( languagePath ).toLocal8Bit();
+     mysql_args << databaseName().toUtf8().constData()
+                << dataDir.constData()
+                // CAUTION: if we ever change the table type we will need to fix a number of MYISAM specific
+@@ -77,6 +87,10 @@ MySqlEmbeddedStorage::init( const QStrin
+                << "--key-buffer-size=16777216" // (16Mb)
+                << "--character-set-server=utf8mb4"
+                << "--collation-server=utf8mb4_bin";
++    if ( !languagePath.isEmpty() )
++    {
++        mysql_args << languageDir.constData();
++    }
+ 
+ 
+     if( !QFile::exists( databaseDir ) )

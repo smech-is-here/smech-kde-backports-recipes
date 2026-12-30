@@ -1,0 +1,6 @@
+Source: kdepim-runtime
+Version: 4:25.12.3-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kdepim-runtime/4:25.12.3-0ubuntu1~bpo24.04.2/kdepim-runtime_25.12.3-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kdepim-runtime/4:25.12.3-0ubuntu1~bpo24.04.2/kdepim-runtime_25.12.3-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kdepim-runtime/4:25.12.3-0ubuntu1~bpo24.04.2/kdepim-runtime_25.12.3.orig.tar.xz

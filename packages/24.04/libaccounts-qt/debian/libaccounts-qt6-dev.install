@@ -1,0 +1,4 @@
+usr/include/accounts-qt6/
+usr/lib/*/cmake/AccountsQt6/
+usr/lib/*/libaccounts-qt6.so
+usr/lib/*/pkgconfig/accounts-qt6.pc

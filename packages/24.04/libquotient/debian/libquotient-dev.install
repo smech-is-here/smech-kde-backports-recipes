@@ -1,0 +1,4 @@
+usr/include/libquotient/Quotient/
+usr/lib/*/cmake/QuotientQt6/
+usr/lib/*/libQuotientQt6.so
+usr/lib/*/pkgconfig/QuotientQt6.pc

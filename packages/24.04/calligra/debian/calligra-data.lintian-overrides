@@ -1,0 +1,8 @@
+# private font
+font-in-non-font-package
+# private font
+calligra-data: font-outside-font-dir
+# data file, and not documentation
+calligra-data: package-contains-documentation-outside-usr-share-doc [usr/share/calligra/thesaurus/thesaurus.txt]
+# helper desktop file mostly for khelpcenter purposes
+calligra-data: desktop-command-not-in-package khelpcenter [usr/share/applications/calligra.desktop]

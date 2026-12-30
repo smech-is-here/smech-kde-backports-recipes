@@ -1,0 +1,15 @@
+# SymbolsHelper-Confirmed: 4:24.08.2 amd64
+libkompareinterface.so.6 libkompareinterface6 #MINVER#
+* Build-Depends-Package: libkompareinterface-dev
+ _ZN16KompareInterface11setEncodingERK7QString@Base 4:24.08.2
+ _ZN16KompareInterfaceC1ERKS_@Base 4:24.08.2
+ _ZN16KompareInterfaceC1Ev@Base 4:24.08.2
+ _ZN16KompareInterfaceC2ERKS_@Base 4:24.08.2
+ _ZN16KompareInterfaceC2Ev@Base 4:24.08.2
+ _ZN16KompareInterfaceD0Ev@Base 4:24.08.2
+ _ZN16KompareInterfaceD1Ev@Base 4:24.08.2
+ _ZN16KompareInterfaceD2Ev@Base 4:24.08.2
+ _ZN16KompareInterfaceaSERKS_@Base 4:24.08.2
+ _ZTI16KompareInterface@Base 4:24.08.2
+ _ZTS16KompareInterface@Base 4:24.08.2
+ _ZTV16KompareInterface@Base 4:24.08.2

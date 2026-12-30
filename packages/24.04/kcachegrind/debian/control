@@ -1,0 +1,69 @@
+Source: kcachegrind
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.0~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libkf6archive-dev (>= 6.0.0~),
+               libkf6config-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6dbusaddons-dev (>= 6.0.0~),
+               libkf6doctools-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6kio-dev (>= 6.0.0~),
+               libkf6widgetsaddons-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               pkg-kde-tools,
+               qt6-base-dev (>= 6.5.0~),
+               qt6-tools-dev (>= 6.5.0~),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: http://www.kde.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kcachegrind
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kcachegrind
+
+Package: kcachegrind
+Architecture: any
+Section: devel
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Recommends: graphviz, valgrind,
+Suggests: kcachegrind-converters, khelpcenter,
+Description: visualisation tool for the Valgrind profiler
+ KCachegrind is a visualisation tool for the profiling data generated
+ by calltree, a memory profiling tool for valgrind.  Any executable can be
+ profiled using calltree without being recompiled, including multi-threaded
+ applications, shared libraries, and plugins.
+ .
+ For visualising the output from profiling tools other than Valgrind, several
+ converters can be found in the kcachegrind-converters package.
+ .
+ This package is part of the KDE Software Development Kit module.
+
+Package: kcachegrind-converters
+Architecture: all
+Section: devel
+Depends: php-cli, ${misc:Depends}, ${perl:Depends},
+Recommends: kcachegrind,
+Description: format converters for KCachegrind profiler visualisation tool
+ This is a collection of scripts for converting the output from several
+ different profiling tools into a format that KCachegrind can display.
+ .
+ KCachegrind is a visualisation tool for the profiling data generated
+ by calltree, a memory profiling tool for valgrind.  Executables can be
+ profiled using calltree without being recompiled, including multi-threaded
+ applications, shared libraries, and plugin architectures.
+ .
+ The included scripts are:
+ .
+   * dprof2calltree: converts the tmon.out output of Perl's Devel::DProf package
+   * memprof2calltree: converts the memory profiles of memprof
+   * op2calltree: converts the OProfile's output of "opreport -gdf" (v 0.8)
+   * pprof2calltree: converts the pprof output from APD
+ .
+ This package is part of the KDE Software Development Kit module.

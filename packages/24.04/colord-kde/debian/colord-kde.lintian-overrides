@@ -1,0 +1,2 @@
+# systemsettings executable required for the KCM is provided by the systemsettings dependency
+colord-kde: desktop-command-not-in-package systemsettings [usr/share/applications/kcm_colord.desktop]

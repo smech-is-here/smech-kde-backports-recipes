@@ -1,0 +1,52 @@
+name: Upload changed recipes to the PPA
+
+on:
+  push:
+    branches: [main]
+    paths: ["packages/**"]
+  workflow_dispatch:
+    inputs:
+      package:
+        description: Source package name
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ppa-upload
+
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install packaging tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends devscripts dpkg-dev dput lintian debhelper gnupg
+      - name: Build and upload
+        env:
+          LP_SIGNING_KEY: ${{ secrets.LP_SIGNING_KEY }}
+          BEFORE: ${{ github.event.before }}
+          PACKAGE: ${{ inputs.package }}
+        run: |
+          if [ -n "$PACKAGE" ]; then
+            dirs="packages/24.04/$PACKAGE"
+          else
+            case $BEFORE in *[!0]*) ;; *) echo "first push: nothing to compare"; exit 0 ;; esac
+            dirs=$(git diff --name-only "$BEFORE" HEAD -- packages | cut -d/ -f1-3 | sort -u)
+          fi
+          if [ "$(echo "$dirs" | wc -w)" -gt 20 ]; then
+            echo "More than 20 packages changed; run them one at a time from the Actions tab."
+            exit 1
+          fi
+          bash tools/upload.sh $dirs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: source-packages
+          path: out/
+          if-no-files-found: ignore

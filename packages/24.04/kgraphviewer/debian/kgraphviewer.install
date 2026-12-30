@@ -1,0 +1,8 @@
+usr/bin/kgraphviewer
+usr/lib/*/qt6/plugins/kf6/parts/kgraphviewerpart.so
+usr/share/applications/org.kde.kgraphviewer.desktop
+usr/share/config.kcfg/kgraphviewer*
+usr/share/icons/hicolor/*/apps/kgraphviewer.png
+usr/share/locale/
+usr/share/metainfo/org.kde.kgraphviewer.appdata.xml
+usr/share/qlogging-categories6/kgraphviewer.categories

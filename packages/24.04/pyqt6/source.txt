@@ -1,0 +1,6 @@
+Source: pyqt6
+Version: 6.10.2-2build5~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pyqt6/6.10.2-2build5~bpo24.04.1/pyqt6_6.10.2-2build5~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pyqt6/6.10.2-2build5~bpo24.04.1/pyqt6_6.10.2-2build5~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pyqt6/6.10.2-2build5~bpo24.04.1/pyqt6_6.10.2.orig.tar.gz

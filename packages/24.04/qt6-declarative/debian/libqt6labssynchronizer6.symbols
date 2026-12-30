@@ -1,0 +1,8 @@
+# SymbolsHelper-Confirmed: 6.10.2 amd64
+libQt6LabsSynchronizer.so.6 libqt6labssynchronizer6 #MINVER#
+| libqt6labssynchronizer6 #MINVER#, qt6-declarative-private-abi (= 6.10.2)
+* Build-Depends-Packages: qt6-declarative-dev, qt6-declarative-private-dev
+ NonQt@NonQt 6.10.2
+ Qt_6@Qt_6 6.10.2
+ (symver)Qt_6_PRIVATE_API 0 1
+ _Z39qml_register_types_Qt_labs_synchronizerv@Qt_6 6.10.2

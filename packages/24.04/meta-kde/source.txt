@@ -1,0 +1,5 @@
+Source: meta-kde
+Version: 5:166ubuntu2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/meta-kde/5:166ubuntu2~bpo24.04.2/meta-kde_166ubuntu2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/meta-kde/5:166ubuntu2~bpo24.04.2/meta-kde_166ubuntu2~bpo24.04.2.tar.xz

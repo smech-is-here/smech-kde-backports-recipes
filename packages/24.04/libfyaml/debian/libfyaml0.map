@@ -1,0 +1,7 @@
+{
+	global:
+		fy_*;
+	local:
+		blake3_*;
+		_blake3_*;
+};

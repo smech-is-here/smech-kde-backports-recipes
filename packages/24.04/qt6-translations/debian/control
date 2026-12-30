@@ -1,0 +1,27 @@
+Source: qt6-translations
+Section: localization
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ cmake (>= 3.24~),
+ ninja-build,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-l10n-tools (>= 6.10.2~),
+ qt6-tools-dev (>= 6.10.2~),
+ qt6-tools-dev-tools (>= 6.10.2~)
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-translations
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-translations.git
+
+Package: qt6-translations-l10n
+Architecture: all
+Depends: ${misc:Depends},
+Description: translations for Qt 6
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package provides translation files for Qt itself and some base apps,
+ such as Qt Linguist, Qt Assistant and Qt Designer.

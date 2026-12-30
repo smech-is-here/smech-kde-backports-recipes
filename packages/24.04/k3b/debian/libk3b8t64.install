@@ -1,0 +1,17 @@
+usr/lib/*/libk3bdevice.so.8
+usr/lib/*/libk3bdevice.so.8.*
+usr/lib/*/libk3blib.so.8
+usr/lib/*/libk3blib.so.8.*
+usr/lib/*/qt6/plugins/k3b_plugins/k3baudiometainforenamerplugin.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3baudioprojectcddbplugin.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3bexternalencoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3bflacdecoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3blibsndfiledecoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3bmpcdecoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3boggvorbisdecoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3boggvorbisencoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3bsoxencoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/k3bwavedecoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/kcms/kcm_k3bexternalencoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/kcms/kcm_k3boggvorbisencoder.so
+usr/lib/*/qt6/plugins/k3b_plugins/kcms/kcm_k3bsoxencoder.so

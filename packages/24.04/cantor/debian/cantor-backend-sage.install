@@ -1,0 +1,4 @@
+usr/lib/*/qt6/plugins/cantor_plugins/backends/cantor_sagebackend.so
+usr/share/config.kcfg/sagebackend.kcfg
+usr/share/icons/hicolor/*/apps/sagebackend.png
+usr/share/knsrcfiles/cantor_sage.knsrc

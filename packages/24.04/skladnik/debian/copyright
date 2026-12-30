@@ -1,0 +1,123 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Skladnik
+Source: https://invent.kde.org/games/skladnik
+Upstream-Contact: Friedrich W. H. Kossebau <kossebau@kde.org>
+
+Files: *
+Copyright: 1998-2000, Anders Widell <awl@hem.passagen.se>
+           1998-2000, Anders Widell <awl@passagen.se>
+           1998-1999, Anders Widell <d95-awi@nada.kth.se>
+           2022-2023, Friedrich W. H. Kossebau <kossebau@kde.org>
+License: GPL-2.0-or-later
+
+Files: po/*
+Copyright: 2019, Alexander Potashev <aspotashev@gmail.com>
+           Gheyret Kenji <gheyret@gmail.com>
+           1998-2000, Hans Petter Bieker <bieker@kde.org>, 1998, 1999, 2000.
+           2002, Knut Yrvin <knut.yrvin@gmail.com>, 2002.
+           2004, Jørgen Grønlund <jorgenhg@broadpark.no>, 2004.
+           2012, André Marcelo Alvarenga <alvarenga@kde.org>
+           2019-2023, Luiz Fernando Ranghetti <elchevive@opensuse.org>
+           2020-2022, Matjaž Jeran <matjaz.jeran@amis.net>
+           2013,2020-2023, Tommi Nieminen <translator@legisign.org>
+           2012,2020, Marek Laane <bald@smail.ee>
+           2013,2019, Burkhard Lück <lueck@hube-lueck.de>
+           2021-2022, Frederik Schwarzer <schwarzer@kde.org>
+           2013, Marce Villarino <mvillarino@kde-espana.es>
+           2015, Adrián Chaves Fernández <adriyetichaves@gmail.com>
+           2021-2022, Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+           2012, Kevin Scannell <kscanne@gmail.com>
+           2022-2023, Emir SARI <emir_sari@icloud.com>
+           2023, Iñigo Salvador Azurmendi <xalba@ni.eus>
+           2012,2015,2021-2023, Freek de Kruijf <freekdekruijf@kde.nl>
+           2015, Ronald Stroethoff <stroet43@zonnet.nl>
+           2019, Lo Fernchu <lofernchu@zonnet.nl>
+           2013,2019,2021-2023, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+           2013, Marta Rybczyńska <kde-i18n@rybczynska.net>
+           2012, Samir Ribic <megaribi@epn.ba>
+           2012,2022, Roman Paholik <wizzardsk@gmail.com>
+           2020, Matej Mrenica <matejm98mthw@gmail.com>
+           2012, Balázs Úr <urbalazs@gmail.com>
+           2014, Kristóf Kiszel <ulysses@kubuntu.org>
+           2012,2019,2021-2023, Stefan Asserhäll <stefan.asserhall@bredband.net>
+           2012,2014,2019,2021,2022, Vit Pelcak <vit@pelcak.org>
+           2020-2023, Vincenzo Reale <smart2128vr@gmail.com>
+           2015, Luciano Montanaro
+           2012,2013,2021,2022, Xavier Besnard <xavier.besnard@kde.org>
+           2019, Simon Depiets <sdepiets@gmail.com>
+           2023, Xavier Besnard <xavier.besnard@kde.org>
+           Sofía Priego <spriego@darksylvania.net>
+           2013, Rocio Gallego <traducciones@rociogallego.com>
+           2019,2021-2023, Eloy Cuadra <ecuadra@eloihr.net>
+           2020-2022, Shinjo Park <kde@peremen.name>
+           2013, Chetan Khona <chetan@kompkin.com>
+           2020-2022, Steve Allewell <steve.allewell@gmail.com>
+License: GPL-2.0-or-later
+
+Files: po/ca@valencia/skladnik.po
+       po/uk/skladnik.po
+       po/ca/skladnik.po
+Copyright: 2019-2021, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2021-2023, Josep M. Ferrer <txemaq@gmail.com>
+           2012,2019,2021-2023, Yuri Chornoivan <yurchor@ukr.net>
+License: LGPL-2.1 or LGPL-3
+ This file is distributed under the license LGPL version 2.1 or
+ version 3 or later versions approved by the membership of KDE e.V.
+ .
+ On Debian systems, the complete text of the GNU Lesser General Public License
+ can be found in the files:
+ /usr/share/common-licenses/LGPL-2.1
+ /usr/share/common-licenses/LGPL-3
+
+Files: cmake/FindPOVRay.cmake
+       src/CMakeLists.txt
+       src/images/CMakeLists.txt
+Copyright: 2022, Friedrich W. H. Kossebau <kossebau@kde.org>
+License: BSD-3-Clause
+
+Files: .gitlab-ci.yml
+       .kde-ci.yml
+Copyright: Friedrich W. H. Kossebau
+License: CC0-1.0
+
+Files: debian/*
+Copyright: 2024 Salvo "LtWorf" Tomaselli <ltworf@debian.org>
+License: GPL-2.0-or-later
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are met:
+ .
+ 1. Redistributions of source code must retain the above copyright notice, this
+ list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright notice,
+ this list of conditions and the following disclaimer in the documentation
+ and/or other materials provided with the distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its contributors
+ may be used to endorse or promote products derived from this software without
+ specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS “AS IS”
+ AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+ DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+ FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: GPL-2.0-or-later
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2, or (at your option)
+ any later version.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ version 2 can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: CC0-1.0
+ On Debian systems, the complete text can be found in /usr/share/common-licenses/CC0-1.0

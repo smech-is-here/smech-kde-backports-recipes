@@ -1,0 +1,193 @@
+libxlsxwriter (1.2.4-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:43:43 +0200
+
+libxlsxwriter (1.2.4-1) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Fri, 16 Jan 2026 13:51:21 -0500
+
+libxlsxwriter (1.2.4-1~exp1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * debian/control: Bump Standards-Version to 4.7.3.
+  * debian: Bump SONAME from 10 to 11.
+  * debian/libxlsxwriter11.symbols: Updated.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 13 Jan 2026 11:39:19 -0500
+
+libxlsxwriter (1.2.3-1) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 13 Aug 2025 15:18:20 -0400
+
+libxlsxwriter (1.2.3-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+  * SONAME bump: libxlsxwriter8 => libxlsxwriter10.
+  * debian/libxlsxwriter10.symbols: Updated.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 12 Aug 2025 13:34:33 -0400
+
+libxlsxwriter (1.2.1-1) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 02 Mar 2025 22:22:20 -0500
+
+libxlsxwriter (1.2.1-1~exp2) experimental; urgency=medium
+
+  * New upstream release.
+  * debian/control: Add explicit binary dep libssl-dev.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 02 Mar 2025 14:16:35 -0500
+
+libxlsxwriter (1.2.1-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+  * debian/control: Add missing build-dep pkgconf.
+  * Bump SONAME to 8 and rename packages accordingly.
+  * debian/libxlsxwriter8.symbols: Add the new symbol.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 01 Mar 2025 20:41:36 -0500
+
+libxlsxwriter (1.2.0-2) unstable; urgency=medium
+
+  * debian/copyright: Update information.
+  * debian/libxlsxwriter7.symbols: Add new symbols.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 12 Feb 2025 08:33:21 -0500
+
+libxlsxwriter (1.2.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 12 Feb 2025 08:31:20 -0500
+
+libxlsxwriter (1.1.9-1) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 30 Oct 2024 15:32:52 -0400
+
+libxlsxwriter (1.1.9-1~exp1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Boyuan Yang <byang@debian.org>  Mon, 28 Oct 2024 21:17:49 -0400
+
+libxlsxwriter (1.1.8-1~exp1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * debian/patches/: Dropped, merged upstream.
+  * Bump SONAME: 6 => 7.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 31 Jul 2024 20:18:47 -0400
+
+libxlsxwriter (1.1.7-1) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 08 May 2024 10:25:01 -0400
+
+libxlsxwriter (1.1.7-1~exp3) experimental; urgency=medium
+
+  * debian/patches/0001: Replace with upstream provided patch.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 07 May 2024 19:09:46 -0400
+
+libxlsxwriter (1.1.7-1~exp2) experimental; urgency=medium
+
+  * debian/patches/0001-Fix-int64_t-printf-portability.patch:
+    Add patch to try to fix compatibility with int64_t printf, which
+    causes test failure on 32-bit platforms.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 07 May 2024 18:22:58 -0400
+
+libxlsxwriter (1.1.7-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+  * Bump SONAME: libxlsxwriter5t64 => libxlsxwriter6.
+  * debian/copyright: Update year information.
+  * debian/libxlsxwriter6.symbols: Add new symbols.
+  * debian/control:
+    + Move package description to the source package section.
+    + Bump Standards-Version to 4.7.0.
+    + Rename library packages following SONAME bump.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 04 May 2024 23:50:20 -0400
+
+libxlsxwriter (1.1.5-1.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Rename libraries for 64-bit time_t transition.  Closes: #1062733
+
+ -- Steve Langasek <vorlon@debian.org>  Fri, 01 Mar 2024 07:18:14 +0000
+
+libxlsxwriter (1.1.5-1) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 05 Aug 2023 20:03:22 -0400
+
+libxlsxwriter (1.1.5-1~exp3) experimental; urgency=medium
+
+  * debian/patches/0003-CMakeLists.txt-Auto-detect-big-endian.patch:
+    Add patch to automatically detect big-endian environment.
+
+ -- Boyuan Yang <byang@debian.org>  Thu, 03 Aug 2023 15:32:54 -0400
+
+libxlsxwriter (1.1.5-1~exp2) experimental; urgency=medium
+
+  * Merge changes in libxlsxwriter/1.1.4-3 upload:
+  * debian/patches/:
+    + 0001-fix-cmake-zlib-minizip-ver-required.patch:
+      Apply upstream patch to fix compatibility with CMake 3.26+.
+      (Closes: #1042253)
+    + 0002-cmake-FindMINIZIP.cmake-Patch-zlib-version-parsing.patch:
+      Try to cope with the fragile logic of finding zlib/minizip
+      header version.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 02 Aug 2023 15:59:36 -0400
+
+libxlsxwriter (1.1.5-1~exp1) experimental; urgency=medium
+
+  * New upstream release.
+  * debian/: Bump SONAME: 4->5. Rename package names accordingly.
+  * debian/copyright: Refresh copyright information.
+  * debian/libxlsxwriter5.symbols: Refresh symbols.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 03 Jan 2023 16:57:38 -0500
+
+libxlsxwriter (1.1.4-2) unstable; urgency=medium
+
+  * Source-only upload.
+
+  [ Ma Aiguo ]
+  * fix lintian symbols-file-missing-build-depends-package-field.
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 30 Oct 2021 19:35:00 -0400
+
+libxlsxwriter (1.1.4-1) unstable; urgency=medium
+
+  * New upstream version 1.1.4
+  * remove soname patch
+
+ -- Ma Aiguo <imaiguo@gmail.com>  Sat, 30 Oct 2021 16:20:45 +0800
+
+libxlsxwriter (1.0.6-1) unstable; urgency=medium
+
+  * Initial package (Closes: #989211)
+
+ -- Ma Aiguo <imaiguo@gmail.com>  Sat, 29 May 2021 01:03:38 +0800

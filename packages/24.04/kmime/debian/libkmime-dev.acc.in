@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<descriptor>
+
+<version>
+    24.05.2
+</version>
+
+<headers>
+    /usr/include/KPim6/KMime/
+</headers>
+
+<skip_headers>
+    /usr/include/KPim6/KMime/KMime/NewsArticle
+    /usr/include/KPim6/KMime/kmime/kmime_newsarticle.h
+</skip_headers>
+
+<libs>
+    /usr/lib/@@DEB_HOST_MULTIARCH@@/libKPim6Mime.so
+</libs>
+
+<gcc_options>
+    -fPIC
+</gcc_options>
+
+</descriptor>

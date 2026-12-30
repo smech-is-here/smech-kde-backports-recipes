@@ -1,0 +1,2 @@
+# language data file
+khangman: package-contains-documentation-outside-usr-share-doc [usr/share/khangman/*.txt]

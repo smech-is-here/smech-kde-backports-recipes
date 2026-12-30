@@ -1,0 +1,291 @@
+phonon-backend-gstreamer (4:4.10.0-2build5~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:42 +0000
+
+phonon-backend-gstreamer (4:4.10.0-2build5) resolute; urgency=medium
+
+  * No-change mass rebuild for Ubuntu 26.04 (LP: #2132257)
+
+ -- Sebastien Bacher <seb128@debian.org>  Wed, 11 Feb 2026 23:36:26 +0100
+
+phonon-backend-gstreamer (4:4.10.0-2build4) questing; urgency=medium
+
+  * No-change rebuild for libxml2 soname change.
+
+ -- Matthias Klose <doko@ubuntu.com>  Tue, 20 May 2025 12:18:21 +0200
+
+phonon-backend-gstreamer (4:4.10.0-2build3) noble; urgency=medium
+
+  * No-change rebuild for CVE-2024-3094
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Sun, 31 Mar 2024 16:58:50 +0000
+
+phonon-backend-gstreamer (4:4.10.0-2build2) noble; urgency=medium
+
+  * No-change rebuild against libqt5core5t64
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 15 Mar 2024 06:22:50 +0000
+
+phonon-backend-gstreamer (4:4.10.0-2build1) noble; urgency=medium
+
+  * No-change rebuild against libglib2.0-0t64
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 08 Mar 2024 06:37:44 +0000
+
+phonon-backend-gstreamer (4:4.10.0-2) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Debian Janitor ]
+  * Add missing ${misc:Depends} to Depends for phonon-backend-gstreamer-
+    common.
+  * Set debhelper-compat version in Build-Depends.
+  * Set fields Upstream-Name, Upstream-Contact in debian/copyright.
+  * Remove obsolete fields Contact, Name from debian/upstream/metadata
+    (already present in machine-readable debian/copyright).
+
+  [ Pino Toscano ]
+  * Bump debhelper from old 12 to 13.
+    + debian/rules: Drop --fail-missing argument to dh_missing, which is now the
+      default.
+  * Update standards version to 4.6.2, no changes needed.
+  * Remove the explicit as-needed linking, as it is done by binutils now.
+  * Add Rules-Requires-Root: no.
+  * Replace the transitional libgl1-mesa-dev build dependency with libgl-dev.
+  * Remove inactive Uploaders.
+  * Drop from phonon-backend-gstreamer-common the suggests for backend packages:
+    other than being half-outdated, it serves no real purpose.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 07 Nov 2023 06:54:15 +0100
+
+phonon-backend-gstreamer (4:4.10.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Drop old Breaks+Replaces.
+
+  [ Pino Toscano ]
+  * New upstream release.
+  * Update the build dependencies according to the upstream build system:
+    - bump cmake to 3.5
+    - bump extra-cmake-modules to 5.60
+    - bump libphonon4qt5-dev, and libphonon4qt5experimental-dev to 4:4.10.60
+  * Drop the -DPHONON_BUILD_PHONON4QT5=ON cmake parameter, as it is no more
+    needed now.
+  * Switch from dhmk to the dh sequencer:
+    - invoke the dh sequencer using the kf5 addon
+    - explicitly link in as-needed mode
+    - call the right debhelper command instead of $(overridden_command)
+    - remove the -DPLUGIN_INSTALL_DIR cmake parameter, as the right plugin
+      directory is detected automatically now
+  * Bump Standards-Version to 4.4.1, no changes required.
+  * Add the configuration for the CI on salsa.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 06 Nov 2019 19:46:54 +0100
+
+phonon-backend-gstreamer (4:4.9.1-2) unstable; urgency=medium
+
+  * Drop Qt 4 version. Heavily based on Moritz Mühlenhoff's patch, thanks!
+    (Closes: #875087).
+  * Switch to debhelper compat 12.
+    - Override dh_missing instead of dh_install to call --fail-missing.
+  * Drop dbg migration command, it is no longer necessary.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Fri, 30 Aug 2019 15:10:32 -0300
+
+phonon-backend-gstreamer (4:4.9.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Switch Vcs-* fields to salsa.debian.org.
+  * Add the qttools5-dev build dependency, needed for translations.
+  * Update watch file to https, and version 4.
+  * Import the upstream signing key.
+  * Update install files.
+  * Bump Standards-Version to 4.4.0, no changes required.
+  * Remove trailing whitespace in changelog.
+  * Switch copyright-format to https.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 30 Jul 2019 07:37:09 +0200
+
+phonon-backend-gstreamer (4:4.9.0-1) unstable; urgency=medium
+
+  [ Maximiliano Curia ]
+  * New upstream release (4.9.0).
+  * Update watch file
+  * Drop automoc build dependency.
+    Thanks to Александр Волко for reporting (Closes: 824124)
+  * debian/control: Update Vcs-Browser and Vcs-Git fields
+  * Bump Standards-Version to 3.9.8
+  * Update build-deps and deps with the info from cmake
+  * Migrate to the automatic dbgsym packages
+  * Drop upstream applied patch: gstreamer-compatibility.patch
+  * Add missing build dependency, libqt5x11extras5-dev
+
+  [ Automatic packaging ]
+  * Update build-deps and deps with the info from cmake
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 18 May 2016 18:12:27 +0200
+
+phonon-backend-gstreamer (4:4.8.2-2) unstable; urgency=medium
+
+  * Fix Diane Trout's email address
+  * Fix ordering in copyright file.
+  * Create gstreamer-compatibility.patch (Closes: #802107)
+
+ -- Diane Trout <diane@debian.org>  Mon, 19 Oct 2015 14:40:24 -0700
+
+phonon-backend-gstreamer (4:4.8.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Make phonon4qt5-backend-gstreamer provide phonon4qt5-backend instead of
+    phonon-backend.
+  * Fix the watch file.
+  * Bump Standards-Version to 3.9.6, no changes needed.
+
+ -- Felix Geyer <fgeyer@debian.org>  Sun, 30 Aug 2015 12:19:39 +0200
+
+phonon-backend-gstreamer (4:4.8.0-3) unstable; urgency=medium
+
+  * Fix phonon-backend-gstreamer-common's Breaks and Replaces with
+    << 4:4.8.0-2~ (Closes: #763604).
+  * Update debian/copyright and switch it to format 1.0.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Wed, 01 Oct 2014 15:47:36 -0300
+
+phonon-backend-gstreamer (4:4.8.0-2) unstable; urgency=low
+
+  [ Pino Toscano ]
+  * Fix the watch file.
+
+  [ Diane Trout ]
+  * Provide Qt5 build.
+    This required creating a -common package for the icons shared between
+    the Qt4 and Qt5 versions.
+  * Add myself to uploaders.
+  * Update cmake build-depends version to 2.8.6
+  * Add gstreamer1.0-pulseaudio as one of the alternative drivers.
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Make the backend depend on both the pulseaudio and alsa/audiosink set of
+    gstreamer plugins (Closes: #762577). The footprint is small and we don't
+    force pulseaudio on our users.
+
+ -- Diane Trout <diane@ghic.org>  Sun, 28 Sep 2014 21:33:26 -0700
+
+phonon-backend-gstreamer (4:4.8.0-1) unstable; urgency=low
+
+  [ Maximiliano Curia ]
+  * New upstream release (4.8.0).
+  * Update build dependencies.
+  * Update dependencies to gst1.0.
+  * Update watch file.
+  * Update copyright file.
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 12 Sep 2014 17:39:17 +0200
+
+phonon-backend-gstreamer (4:4.7.1-1) unstable; urgency=low
+
+  * New upstream release.
+  * Drop unneeded extra 0 in version.
+  * Adjust build dependencies versions.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Mon, 09 Dec 2013 16:36:06 -0300
+
+phonon-backend-gstreamer (4:4.7.0.0-1) unstable; urgency=low
+
+  * New upstream release (4.7.0).
+  * Team upload.
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Add gstreamer0.10-audiosink as an optional depends to the ALSA sink to
+    phonon-backend-gstreamer (Closes: #680977).
+
+  [ Modestas Vainius ]
+  * Bump Standards-Version to 3.9.5: no further changes needed.
+  * Require phonon 4.7.0(.0).
+
+ -- Modestas Vainius <modax@debian.org>  Tue, 05 Nov 2013 13:18:29 +0200
+
+phonon-backend-gstreamer (4:4.6.3-1) unstable; urgency=low
+
+  * Add myself to Uploaders.
+  * New upstream release.
+  * Fix watch file:
+    - No need to use umangle anymore.
+    - The tar file is now xz compressed.
+  * Use debhelper compat 9.
+    - Bump debian/compat.
+    - Bump debhelper build dependency.
+  * Use canonical Vcs URLs.
+  * Bump Standards-Version to 3.9.4, no changes required.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Sat, 29 Jun 2013 22:56:36 -0300
+
+phonon-backend-gstreamer (4:4.6.0.0-2) unstable; urgency=low
+
+  * Team upload.
+
+  [ Felix Geyer ]
+  * Convert for multiarch.
+
+  [ Fathi Boudra ]
+  * Bump Qt build dependency to 4:4.8.1.
+  * Bump Standards-Version to 3.9.3 (no changes needed).
+  * Bump debian/compat to 8.
+
+ -- Fathi Boudra <fabo@debian.org>  Wed, 02 May 2012 15:08:02 +0300
+
+phonon-backend-gstreamer (4:4.6.0.0-1) unstable; urgency=low
+
+  * New upstream release (4.6.0):
+    - add .0 to the upstream version in order to kill "really" suffix.
+  * Require phonon 4.6.0 to build.
+
+ -- Modestas Vainius <modax@debian.org>  Sun, 19 Feb 2012 18:51:23 +0200
+
+phonon-backend-gstreamer (4:4.6.0really4.5.1-1) unstable; urgency=low
+
+  * New upstream release.
+  * Replace $(overriden_command) with $(overridden_command) in debian/rules.
+    Requires pkg-kde-tools 0.12.
+
+ -- Modestas Vainius <modax@debian.org>  Sun, 08 May 2011 00:42:42 +0300
+
+phonon-backend-gstreamer (4:4.6.0really4.5.0-1) unstable; urgency=low
+
+  * New upstream release.
+  * Drop CDBS from build depends.
+  * Require libphonon*-dev 4.5.0 for building.
+  * Bump Standards-Version to 3.9.2: no changes needed.
+
+ -- Modestas Vainius <modax@debian.org>  Fri, 22 Apr 2011 15:40:46 +0300
+
+phonon-backend-gstreamer (4:4.6.0really4.4.4-3) unstable; urgency=low
+
+  * Readd packaging copyright to debian/copyright.
+  * Fix typo in phonon-backend-gstreamer-dbg description.
+  * Set priority: extra, section: debug and add ${misc:Depends} to
+    phonon-backend-gstreamer-dbg package.
+  * Port to dhmk based qt-kde-team/2/*, require pkg-kde-tools 0.11.1.
+  * Release to unstable.
+
+ -- Modestas Vainius <modax@debian.org>  Fri, 11 Mar 2011 22:01:52 +0200
+
+phonon-backend-gstreamer (4:4.6.0really4.4.4-2) experimental; urgency=low
+
+  * Add phonon-backend-gstreamer-dbg package.
+  * Improve phonon-backend-gstreamer package description.
+
+ -- Modestas Vainius <modax@debian.org>  Sat, 05 Mar 2011 03:17:08 +0200
+
+phonon-backend-gstreamer (4:4.6.0really4.4.4-1) experimental; urgency=low
+
+  * Initial release (based on phonon 4:4.6.0really4.4.3-1).
+
+ -- Modestas Vainius <modax@debian.org>  Sat, 05 Mar 2011 02:34:41 +0200

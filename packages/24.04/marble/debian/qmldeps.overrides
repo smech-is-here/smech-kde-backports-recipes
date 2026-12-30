@@ -1,0 +1,4 @@
+org.kde.marble qml6-module-org-kde-marble 
+org.kde.marble.maps marble-maps
+org.kde.plasma.configuration
+org.kde.plasma.plasmoid

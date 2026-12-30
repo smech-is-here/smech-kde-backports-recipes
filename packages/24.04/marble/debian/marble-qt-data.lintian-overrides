@@ -1,0 +1,11 @@
+# upstream installation path
+marble-qt-data: repeated-path-segment
+# data files
+marble-qt-data: package-contains-documentation-outside-usr-share-doc [usr/share/marble/data/credits_data.html]
+marble-qt-data: package-contains-documentation-outside-usr-share-doc [usr/share/marble/data/legend.html]
+marble-qt-data: package-contains-documentation-outside-usr-share-doc [usr/share/marble/data/maps/earth/behaim1492/legend.html]
+marble-qt-data: package-contains-documentation-outside-usr-share-doc [usr/share/marble/data/maps/earth/openstreetmap/legend.html]
+marble-qt-data: package-contains-documentation-outside-usr-share-doc [usr/share/marble/data/maps/earth/schagen1689/legend.html]
+marble-qt-data: package-contains-documentation-outside-usr-share-doc [usr/share/marble/data/maps/earth/vectorosm/legend.html]
+marble-qt-data: package-contains-documentation-outside-usr-share-doc [usr/share/marble/data/maps/moon/clementine/legend.html]
+marble-qt-data: package-contains-documentation-outside-usr-share-doc [usr/share/marble/data/credits_authors.html]

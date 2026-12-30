@@ -1,0 +1,4 @@
+# their SONAMEs are synchronized, so there is not much of use in splitting them
+kdevelop64-libs: package-name-doesnt-match-sonames
+# the libraries change SONAME each minor versions, so symbols files are useless
+kdevelop64-libs: no-symbols-control-file

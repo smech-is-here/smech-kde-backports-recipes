@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<descriptor>
+
+<version>
+    0.5.0
+</version>
+
+<headers>
+    /usr/include/QAccessibilityClient6/
+</headers>
+
+<add_include_paths>
+    /usr/include/@@DEB_HOST_MULTIARCH@@/qt6/
+    /usr/include/@@DEB_HOST_MULTIARCH@@/qt6/QtCore/
+    /usr/include/@@DEB_HOST_MULTIARCH@@/qt6/QtGui/
+</add_include_paths>
+
+<libs>
+    /usr/lib/@@DEB_HOST_MULTIARCH@@/libqaccessibilityclient-qt6.so
+</libs>
+
+<gcc_options>
+    -fPIC
+    -std=c++17
+</gcc_options>
+
+</descriptor>

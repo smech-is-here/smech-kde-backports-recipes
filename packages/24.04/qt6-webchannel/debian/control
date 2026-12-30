@@ -1,0 +1,112 @@
+Source: qt6-webchannel
+Section: libs
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-pkgkde-symbolshelper,
+ dh-sequence-qmldeps,
+ cmake (>= 3.24~),
+ libgl-dev,
+ libssl-dev,
+ libvulkan-dev [linux-any],
+ libxcb-xkb-dev,
+ ninja-build,
+ pkg-kde-tools,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-base-private-dev (>= 6.10.2+dfsg~),
+ qt6-declarative-dev (>= 6.10.2+dfsg~),
+ qt6-websockets-dev (>= 6.10.2~)
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-webchannel
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-webchannel.git
+
+Package: libqt6webchannel6
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: Qt 6 WebChannel library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt WebChannel enables peer-to-peer communication between the host (QML/C++
+ application) and the client (HTML/JavaScript application). The transport
+ mechanism is supported out of the box by the two popular web engines, Qt
+ WebKit 2 and Qt WebEngine.
+ .
+ This package contains the Qt 6 WebChannel library.
+
+Package: libqt6webchannelquick6
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: Qt 6 WebChannel Quick library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt WebChannel enables peer-to-peer communication between the host (QML/C++
+ application) and the client (HTML/JavaScript application). The transport
+ mechanism is supported out of the box by the two popular web engines, Qt
+ WebKit 2 and Qt WebEngine.
+ .
+ This package contains the Qt 6 WebChannel Quick library.
+
+Package: qml6-module-qtwebchannel
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: Qt 6 WebChannel QML module
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt WebChannel enables peer-to-peer communication between the host (QML/C++
+ application) and the client (HTML/JavaScript application). The transport
+ mechanism is supported out of the box by the two popular web engines, Qt
+ WebKit 2 and Qt WebEngine.
+ .
+ This package contains the Qt WebChannel QML module.
+
+Package: qt6-webchannel-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends: libqt6webchannel6 (= ${binary:Version}),
+         libqt6webchannelquick6 (= ${binary:Version}),
+         qml6-module-qtwebchannel (= ${binary:Version}),
+         qt6-base-dev,
+         qt6-declarative-dev,
+         ${misc:Depends},
+Breaks: libqt6webchannel6-dev (<< 6.4.1-2~),
+Replaces: libqt6webchannel6-dev (<< 6.4.1-2~),
+Description: Qt 6 WebChannel library - development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt WebChannel enables peer-to-peer communication between the host (QML/C++
+ application) and the client (HTML/JavaScript application). The transport
+ mechanism is supported out of the box by the two popular web engines, Qt
+ WebKit 2 and Qt WebEngine.
+ .
+ This package contains the development files needed to build Qt 6 applications
+ using the Qt WebChannel library.
+
+Package: qt6-webchannel-examples
+Architecture: any
+Multi-Arch: same
+Section: misc
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Description: Qt 6 WebChannel examples
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the examples for the Qt WebChannel submodule.

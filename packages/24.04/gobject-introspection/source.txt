@@ -1,0 +1,7 @@
+Source: gobject-introspection
+Version: 1.80.1-1+smech1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gobject-introspection/1.80.1-1+smech1~bpo24.04.1/gobject-introspection_1.80.1-1+smech1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gobject-introspection/1.80.1-1+smech1~bpo24.04.1/gobject-introspection_1.80.1-1+smech1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gobject-introspection/1.80.1-1+smech1~bpo24.04.1/gobject-introspection_1.80.1.orig-glib.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gobject-introspection/1.80.1-1+smech1~bpo24.04.1/gobject-introspection_1.80.1.orig.tar.xz

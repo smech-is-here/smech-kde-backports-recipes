@@ -1,0 +1,2 @@
+version=4
+opts=pgpsigurlmangle=s/$/.sig/ https://download.kde.org/stable/release-service/@ANY_VERSION@/src/@PACKAGE@-@ANY_VERSION@@ARCHIVE_EXT@

@@ -1,0 +1,5 @@
+usr/lib/*/qt6/qml/org/kde/pkpass/kde-qmlmodule.version
+usr/lib/*/qt6/qml/org/kde/pkpass/kpkpassqmlplugin.qmltypes
+usr/lib/*/qt6/qml/org/kde/pkpass/libkpkpassqmlplugin.so
+usr/lib/*/qt6/qml/org/kde/pkpass/qmldir
+usr/share/mime/packages/application-vnd-apple-pkpasses.xml

@@ -1,0 +1,6 @@
+etc/xdg/amarok_homerc
+usr/share/amarok/
+usr/share/config.kcfg/
+usr/share/icons/hicolor/*
+usr/share/knotifications6/
+usr/share/locale/*/LC_MESSAGES/amarok.mo

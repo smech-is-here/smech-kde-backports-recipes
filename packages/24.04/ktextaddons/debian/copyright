@@ -1,0 +1,894 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: ktextaddons
+
+Files: *
+Copyright: 2007-2011, Aurélien Gâteau <agateau@kde.org>
+           2023, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.com>
+           2012-2026, Laurent Montel <montel@kde.org>
+           2023, Loren Burkholder <computersemiexpert@outlook.com>
+License: GPL-2+
+
+Files: textaddonswidgets/autotests/richtextquicktextformattest.cpp
+       textaddonswidgets/autotests/richtextquicktextformattest.h
+       textaddonswidgets/misc/executableutils.cpp
+       textaddonswidgets/misc/executableutils.h
+       textaddonswidgets/misc/openfilejob.cpp
+       textaddonswidgets/misc/openfilejob.h
+       textaddonswidgets/misc/savefileutils.cpp
+       textaddonswidgets/misc/savefileutils.h
+       textaddonswidgets/needupdateversion/tests/needupdateversionmainwidget.cpp
+       textaddonswidgets/needupdateversion/tests/needupdateversionmainwidget.h
+       textaddonswidgets/needupdateversion/tests/needupdateversionwidget_gui.cpp
+       textaddonswidgets/richtextquicktextformat.cpp
+       textaddonswidgets/richtextquicktextformat.h
+       textaddonswidgets/selectspecialchardialog.cpp
+       textaddonswidgets/selectspecialchardialog.h
+       textaddonswidgets/tests/richtextquicktextformatgui/richtextquicktextformatgui.cpp
+       textaddonswidgets/tests/richtextquicktextformatgui/richtextquicktextformatgui.h
+       textaddonswidgets/tests/slidecontainergui/slidecontainer_gui.cpp
+       textaddonswidgets/textaddonswidgets_private_export.h
+       textaddonswidgets/verifynewversion/verifynewversionwidget.cpp
+       textaddonswidgets/verifynewversion/verifynewversionwidget.h
+       textaddonswidgets/whatsnew/autotests/whatsnewcomboboxwidgettest.cpp
+       textaddonswidgets/whatsnew/autotests/whatsnewcomboboxwidgettest.h
+       textaddonswidgets/whatsnew/autotests/whatsnewdialogtest.cpp
+       textaddonswidgets/whatsnew/autotests/whatsnewdialogtest.h
+       textaddonswidgets/whatsnew/autotests/whatsnewinfotest.cpp
+       textaddonswidgets/whatsnew/autotests/whatsnewinfotest.h
+       textaddonswidgets/whatsnew/autotests/whatsnewmessagewidgettest.cpp
+       textaddonswidgets/whatsnew/autotests/whatsnewmessagewidgettest.h
+       textaddonswidgets/whatsnew/autotests/whatsnewwidgettest.cpp
+       textaddonswidgets/whatsnew/autotests/whatsnewwidgettest.h
+       textaddonswidgets/whatsnew/whatsnewcomboboxwidget.cpp
+       textaddonswidgets/whatsnew/whatsnewcomboboxwidget.h
+       textaddonswidgets/whatsnew/whatsnewdialog.cpp
+       textaddonswidgets/whatsnew/whatsnewdialog.h
+       textaddonswidgets/whatsnew/whatsnewinfo.cpp
+       textaddonswidgets/whatsnew/whatsnewinfo.h
+       textaddonswidgets/whatsnew/whatsnewmessagewidget.cpp
+       textaddonswidgets/whatsnew/whatsnewmessagewidget.h
+       textaddonswidgets/whatsnew/whatsnewtranslationsbase.cpp
+       textaddonswidgets/whatsnew/whatsnewtranslationsbase.h
+       textaddonswidgets/whatsnew/whatsnewwidget.cpp
+       textaddonswidgets/whatsnew/whatsnewwidget.h
+       textautocorrection/core/textautocorrectioncore_private_export.h
+       textautogeneratetext/core/autotests/textautogenerate_autotest_helper.h
+       textautogeneratetext/core/autotests/textautogenerateexportchatbasejobtest.cpp
+       textautogeneratetext/core/autotests/textautogenerateexportchatbasejobtest.h
+       textautogeneratetext/core/autotests/textautogenerateimportchatbasejobtest.cpp
+       textautogeneratetext/core/autotests/textautogenerateimportchatbasejobtest.h
+       textautogeneratetext/core/autotests/textautogeneratelocalroompendingtypedinfodatabasetest.cpp
+       textautogeneratetext/core/autotests/textautogeneratelocalroompendingtypedinfodatabasetest.h
+       textautogeneratetext/core/jobs/textautogenerateexportchatasjsonjob.cpp
+       textautogeneratetext/core/jobs/textautogenerateexportchatasjsonjob.h
+       textautogeneratetext/core/jobs/textautogenerateexportchatbasejob.cpp
+       textautogeneratetext/core/jobs/textautogenerateexportchatbasejob.h
+       textautogeneratetext/core/jobs/textautogenerateimportchatbasejob.cpp
+       textautogeneratetext/core/jobs/textautogenerateimportchatbasejob.h
+       textautogeneratetext/core/localdatabase/textautogeneratelocalroompendingtypedinfodatabase.cpp
+       textautogeneratetext/core/localdatabase/textautogeneratelocalroompendingtypedinfodatabase.h
+       textautogeneratetext/core/org.kde.textautogeneratetext.TextAutoGenerateManager.xml
+       textautogeneratetext/core/texttospeech/textautogeneratetexttospeechenqueueinfo.cpp
+       textautogeneratetext/core/texttospeech/textautogeneratetexttospeechenqueueinfo.h
+       textautogeneratetext/core/texttospeech/textautogeneratetexttospeechenqueuemanager.cpp
+       textautogeneratetext/core/texttospeech/textautogeneratetexttospeechenqueuemanager.h
+       textautogeneratetext/core/tools/textautogeneratetexttoolpluginmanager.cpp
+       textautogeneratetext/core/tools/textautogeneratetexttoolpluginmanager.h
+       textautogeneratetext/plugins/genericnetworkplugin/textautogenerategeneric_private_export.h
+       textautogeneratetext/plugins/ollama/modelsmanager/ollamamodelcategoriesmodel.cpp
+       textautogeneratetext/plugins/ollama/modelsmanager/ollamamodelcategoriesmodel.h
+       textautogeneratetext/plugins/ollama/tests/ollamamanagemodelsgui/ollamamanagemodels_gui.cpp
+       textautogeneratetext/plugins/ollama/textautogenerateollama_private_export.h
+       textautogeneratetext/tests/textautogenerateaskjobgui/texttoautogenerateaskjob_gui.cpp
+       textautogeneratetext/tests/textautogeneratequickaskgui/texttoautogeneratequickask_gui.cpp
+       textautogeneratetext/tests/textautogeneratetypingindicatorgui/texttoautogeneratetypingindicatorgui.cpp
+       textautogeneratetext/tests/textautogeneratetypingindicatorgui/texttoautogeneratetypingindicatorgui_gui.cpp
+       textautogeneratetext/tests/textautogeneratetypingindicatorgui/texttoautogeneratetypingindicatorgui.h
+       textautogeneratetext/tests/textautogeneratewidgetgui/textautogeneratewidgetgui.cpp
+       textautogeneratetext/tests/textautogeneratewidgetgui/textautogeneratewidgetgui.h
+       textautogeneratetext/tests/textautogeneratewidgetgui/texttoautogeneratewidget_gui.cpp
+       textautogeneratetext/textautogeneratetext_private_export.h
+       textautogeneratetext/widgets/autotests/textautogenerateselectedmessagebackgroundanimationtest.cpp
+       textautogeneratetext/widgets/autotests/textautogenerateselectedmessagebackgroundanimationtest.h
+       textautogeneratetext/widgets/autotests/textautogenerateshowimagedialogtest.cpp
+       textautogeneratetext/widgets/autotests/textautogenerateshowimagedialogtest.h
+       textautogeneratetext/widgets/common/textautogenerateflowlayout.cpp
+       textautogeneratetext/widgets/common/textautogenerateflowlayout.h
+       textautogeneratetext/widgets/debug/textautogeneratejsonplaintexteditwidget.cpp
+       textautogeneratetext/widgets/debug/textautogeneratejsonplaintexteditwidget.h
+       textautogeneratetext/widgets/debug/textautogenerateshowdebugdialog.cpp
+       textautogeneratetext/widgets/debug/textautogenerateshowdebugdialog.h
+       textautogeneratetext/widgets/debug/textautogenerateshowdebugwidget.cpp
+       textautogeneratetext/widgets/debug/textautogenerateshowdebugwidget.h
+       textautogeneratetext/widgets/menu/autotests/textautogeneratemenutextinfotest.cpp
+       textautogeneratetext/widgets/menu/autotests/textautogeneratemenutextinfotest.h
+       textautogeneratetext/widgets/menu/textautogeneratemenuconfiguredialog.cpp
+       textautogeneratetext/widgets/menu/textautogeneratemenuconfiguredialog.h
+       textautogeneratetext/widgets/menu/textautogeneratemenuconfigurewidget.cpp
+       textautogeneratetext/widgets/menu/textautogeneratemenuconfigurewidget.h
+       textautogeneratetext/widgets/menu/textautogeneratemenulistview.cpp
+       textautogeneratetext/widgets/menu/textautogeneratemenulistviewdelegate.cpp
+       textautogeneratetext/widgets/menu/textautogeneratemenulistviewdelegate.h
+       textautogeneratetext/widgets/menu/textautogeneratemenulistview.h
+       textautogeneratetext/widgets/menu/textautogeneratemenumodel.cpp
+       textautogeneratetext/widgets/menu/textautogeneratemenumodel.h
+       textautogeneratetext/widgets/menu/textautogeneratemenutextinfo.cpp
+       textautogeneratetext/widgets/menu/textautogeneratemenutextinfo.h
+       textautogeneratetext/widgets/menu/textautogeneratemenutextmanager.cpp
+       textautogeneratetext/widgets/menu/textautogeneratemenutextmanager.h
+       textautogeneratetext/widgets/menu/textautogeneratemenuwidget.cpp
+       textautogeneratetext/widgets/menu/textautogeneratemenuwidget.h
+       textautogeneratetext/widgets/plugintext/textautogenerateplugintextmanager.cpp
+       textautogeneratetext/widgets/plugintext/textautogenerateplugintextmanager.h
+       textautogeneratetext/widgets/textautogeneratestackwidget.cpp
+       textautogeneratetext/widgets/textautogeneratestackwidget.h
+       textautogeneratetext/widgets/view/delegate/textautogenerateattachmentdelegatehelperbase.cpp
+       textautogeneratetext/widgets/view/delegate/textautogenerateattachmentdelegatehelperbase.h
+       textautogeneratetext/widgets/view/delegate/textautogenerateattachmentdelegatehelperfile.cpp
+       textautogeneratetext/widgets/view/delegate/textautogenerateattachmentdelegatehelperfile.h
+       textautogeneratetext/widgets/view/delegate/textautogenerateattachmentdelegatehelperimage.cpp
+       textautogeneratetext/widgets/view/delegate/textautogenerateattachmentdelegatehelperimage.h
+       textautogeneratetext/widgets/view/images/textautogenerategraphicspixmapitem.cpp
+       textautogeneratetext/widgets/view/images/textautogenerategraphicspixmapitem.h
+       textautogeneratetext/widgets/view/images/textautogenerategraphicsview.cpp
+       textautogeneratetext/widgets/view/images/textautogenerategraphicsview.h
+       textautogeneratetext/widgets/view/images/textautogenerateshowimagedialog.cpp
+       textautogeneratetext/widgets/view/images/textautogenerateshowimagedialog.h
+       textautogeneratetext/widgets/view/images/textautogenerateshowimagewidget.cpp
+       textautogeneratetext/widgets/view/images/textautogenerateshowimagewidget.h
+       textautogeneratetext/widgets/view/lrucache.h
+       textautogeneratetext/widgets/view/textautogeneratebaselistview.cpp
+       textautogeneratetext/widgets/view/textautogeneratebaselistview.h
+       textautogeneratetext/widgets/view/textautogeneratechatwaitingansweranimation.cpp
+       textautogeneratetext/widgets/view/textautogeneratechatwaitingansweranimation.h
+       textautogeneratetext/widgets/view/textautogeneratelistviewtextselection.cpp
+       textautogeneratetext/widgets/view/textautogeneratelistviewtextselection.h
+       textautogeneratetext/widgets/view/textautogeneratemessagewaitingansweranimationbase.cpp
+       textautogeneratetext/widgets/view/textautogeneratemessagewaitingansweranimationbase.h
+       textautogeneratetext/widgets/view/textautogeneratemessagewaitingansweranimation.cpp
+       textautogeneratetext/widgets/view/textautogeneratemessagewaitingansweranimation.h
+       textautogeneratetext/widgets/view/textautogenerateselectedmessagebackgroundanimation.cpp
+       textautogeneratetext/widgets/view/textautogenerateselectedmessagebackgroundanimation.h
+       textcustomeditor/plaintexteditor/autotests/plaintexteditfindbartest.cpp
+       textcustomeditor/plaintexteditor/autotests/plaintexteditfindbartest.h
+       textcustomeditor/plaintexteditor/autotests/plaintexteditortest.cpp
+       textcustomeditor/plaintexteditor/autotests/plaintexteditortest.h
+       textcustomeditor/plaintexteditor/plaintexteditfindbar.cpp
+       textcustomeditor/plaintexteditor/plaintexteditfindbar.h
+       textcustomeditor/plaintexteditor/plaintexteditor.cpp
+       textcustomeditor/plaintexteditor/plaintexteditor.h
+       textcustomeditor/plaintexteditor/plaintexteditorwidget.cpp
+       textcustomeditor/plaintexteditor/plaintexteditorwidget.h
+       textcustomeditor/plaintexteditor/plaintextsyntaxspellcheckinghighlighter.cpp
+       textcustomeditor/plaintexteditor/plaintextsyntaxspellcheckinghighlighter.h
+       textcustomeditor/plaintexteditor/tests/plaintexteditor_gui.cpp
+       textcustomeditor/richtextbrowser/autotests/richtextbrowserfindbartest.cpp
+       textcustomeditor/richtextbrowser/autotests/richtextbrowserfindbartest.h
+       textcustomeditor/richtextbrowser/autotests/richtextbrowsertest.cpp
+       textcustomeditor/richtextbrowser/autotests/richtextbrowsertest.h
+       textcustomeditor/richtextbrowser/richtextbrowser.cpp
+       textcustomeditor/richtextbrowser/richtextbrowserfindbar.cpp
+       textcustomeditor/richtextbrowser/richtextbrowserfindbar.h
+       textcustomeditor/richtextbrowser/richtextbrowser.h
+       textcustomeditor/richtextbrowser/richtextbrowserwidget.cpp
+       textcustomeditor/richtextbrowser/richtextbrowserwidget.h
+       textcustomeditor/richtextbrowser/tests/richtextbrowser_gui.cpp
+       textcustomeditor/richtexteditor/autotests/richtexteditfindbartest.cpp
+       textcustomeditor/richtexteditor/autotests/richtexteditfindbartest.h
+       textcustomeditor/richtexteditor/autotests/richtexteditortest.cpp
+       textcustomeditor/richtexteditor/autotests/richtexteditortest.h
+       textcustomeditor/richtexteditor/richtexteditfindbar.cpp
+       textcustomeditor/richtexteditor/richtexteditfindbar.h
+       textcustomeditor/richtexteditor/richtexteditor.cpp
+       textcustomeditor/richtexteditor/richtexteditor.h
+       textcustomeditor/richtexteditor/richtexteditorwidget.cpp
+       textcustomeditor/richtexteditor/richtexteditorwidget.h
+       textcustomeditor/richtexteditor/tests/richtexteditor_gui.cpp
+       textcustomeditor/textcustomeditor_private_export.h
+       textcustomeditor/widgets/autotests/textfindwidgettest.cpp
+       textcustomeditor/widgets/autotests/textfindwidgettest.h
+       textcustomeditor/widgets/autotests/textgotolinewidgettest.cpp
+       textcustomeditor/widgets/autotests/textgotolinewidgettest.h
+       textcustomeditor/widgets/autotests/textreplacewidgettest.cpp
+       textcustomeditor/widgets/autotests/textreplacewidgettest.h
+       textcustomeditor/widgets/findutils.cpp
+       textcustomeditor/widgets/findutils.h
+       textcustomeditor/widgets/texteditfindbarbase.cpp
+       textcustomeditor/widgets/texteditfindbarbase.h
+       textcustomeditor/widgets/textfindreplacewidget.cpp
+       textcustomeditor/widgets/textfindreplacewidget.h
+       textcustomeditor/widgets/textgotolinewidget.cpp
+       textcustomeditor/widgets/textgotolinewidget.h
+       textcustomeditor/widgets/textmessageindicator.cpp
+       textcustomeditor/widgets/textmessageindicator.h
+       textedittexttospeech/autotests/texttospeechactionstest.cpp
+       textedittexttospeech/autotests/texttospeechactionstest.h
+       textedittexttospeech/autotests/texttospeechconfigwidgettest.cpp
+       textedittexttospeech/autotests/texttospeechconfigwidgettest.h
+       textedittexttospeech/autotests/texttospeechsliderwidgettest.cpp
+       textedittexttospeech/autotests/texttospeechsliderwidgettest.h
+       textedittexttospeech/autotests/texttospeechutiltest.cpp
+       textedittexttospeech/autotests/texttospeechutiltest.h
+       textedittexttospeech/autotests/texttospeechwidgettest.cpp
+       textedittexttospeech/autotests/texttospeechwidgettest.h
+       textedittexttospeech/kokoro/texttospeechkokoro.cpp
+       textedittexttospeech/kokoro/texttospeechkokoroengine.cpp
+       textedittexttospeech/kokoro/texttospeechkokoroengine.h
+       textedittexttospeech/kokoro/texttospeechkokoro.h
+       textedittexttospeech/kokoro/texttospeechkokoroplugin.cpp
+       textedittexttospeech/kokoro/texttospeechkokoroplugin.h
+       textedittexttospeech/tests/texttospeechconfigdialoggui.cpp
+       textedittexttospeech/tests/texttospeechconfiggui.cpp
+       textedittexttospeech/tests/texttospeechconfiggui.h
+       textedittexttospeech/tests/texttospeechcontainergui.cpp
+       textedittexttospeech/tests/texttospeechcontainergui.h
+       textedittexttospeech/tests/texttospeechgui.cpp
+       textedittexttospeech/tests/texttospeechgui.h
+       textedittexttospeech/tests/texttospeechwidget_gui.cpp
+       textedittexttospeech/textedittexttospeech_private_export.h
+       textedittexttospeech/texttospeechactions.cpp
+       textedittexttospeech/texttospeechactions.h
+       textedittexttospeech/texttospeechconfigdialog.cpp
+       textedittexttospeech/texttospeechconfigdialog.h
+       textedittexttospeech/texttospeechconfiginterface.cpp
+       textedittexttospeech/texttospeechconfiginterface.h
+       textedittexttospeech/texttospeechconfigwidget.cpp
+       textedittexttospeech/texttospeechconfigwidget.h
+       textedittexttospeech/texttospeechcontainerwidget.cpp
+       textedittexttospeech/texttospeechcontainerwidget.h
+       textedittexttospeech/texttospeech.cpp
+       textedittexttospeech/texttospeech.h
+       textedittexttospeech/texttospeechinterface.cpp
+       textedittexttospeech/texttospeechinterface.h
+       textedittexttospeech/texttospeechlanguagecombobox.cpp
+       textedittexttospeech/texttospeechlanguagecombobox.h
+       textedittexttospeech/texttospeechsliderwidget.cpp
+       textedittexttospeech/texttospeechsliderwidget.h
+       textedittexttospeech/texttospeechutil.cpp
+       textedittexttospeech/texttospeechutil.h
+       textedittexttospeech/texttospeechvoicecombobox.cpp
+       textedittexttospeech/texttospeechvoicecombobox.h
+       textedittexttospeech/texttospeechwidget.cpp
+       textedittexttospeech/texttospeechwidget.h
+       textemoticons/core/autotests/customemojiiconmanagertest.cpp
+       textemoticons/core/autotests/customemojiiconmanagertest.h
+       textemoticons/core/autotests/customemojitest.cpp
+       textemoticons/core/autotests/customemojitest.h
+       textemoticons/core/autotests/emojimodeltest.cpp
+       textemoticons/core/autotests/emojimodeltest.h
+       textemoticons/core/autotests/emojisortfilterproxymodeltest.cpp
+       textemoticons/core/autotests/emojisortfilterproxymodeltest.h
+       textemoticons/core/autotests/emoticoncategorytest.cpp
+       textemoticons/core/autotests/emoticoncategorytest.h
+       textemoticons/core/autotests/emoticonunicodeutilstest.cpp
+       textemoticons/core/autotests/emoticonunicodeutilstest.h
+       textemoticons/core/autotests/unicodeemoticonmanagertest.cpp
+       textemoticons/core/autotests/unicodeemoticonmanagertest.h
+       textemoticons/core/autotests/unicodeemoticontest.cpp
+       textemoticons/core/autotests/unicodeemoticontest.h
+       textemoticons/core/customemoji.cpp
+       textemoticons/core/customemoji.h
+       textemoticons/core/customemojiiconmanager.cpp
+       textemoticons/core/customemojiiconmanager.h
+       textemoticons/core/emojimodel.cpp
+       textemoticons/core/emojimodel.h
+       textemoticons/core/emojimodelmanager.cpp
+       textemoticons/core/emojimodelmanager.h
+       textemoticons/core/emojisortfilterproxymodel.cpp
+       textemoticons/core/emojisortfilterproxymodel.h
+       textemoticons/core/emoticoncategory.cpp
+       textemoticons/core/emoticoncategory.h
+       textemoticons/core/emoticonunicodeutils.cpp
+       textemoticons/core/emoticonunicodeutils.h
+       textemoticons/core/runninganimatedimage.cpp
+       textemoticons/core/runninganimatedimage.h
+       textemoticons/core/unicodeemoticon.cpp
+       textemoticons/core/unicodeemoticon.h
+       textemoticons/core/unicodeemoticonmanager.cpp
+       textemoticons/core/unicodeemoticonmanager.h
+       textemoticons/core/unicodeemoticonparser.cpp
+       textemoticons/core/unicodeemoticonparser.h
+       textemoticons/quick/types.h
+       textemoticons/widgets/autotests/emojicategorybuttonstest.cpp
+       textemoticons/widgets/autotests/emojicategorybuttonstest.h
+       textemoticons/widgets/autotests/emojicategorybuttontest.cpp
+       textemoticons/widgets/autotests/emojicategorybuttontest.h
+       textemoticons/widgets/autotests/emojilistviewtest.cpp
+       textemoticons/widgets/autotests/emojilistviewtest.h
+       textemoticons/widgets/autotests/emojitonecomboboxtest.cpp
+       textemoticons/widgets/autotests/emojitonecomboboxtest.h
+       textemoticons/widgets/autotests/emoticontexteditselectortest.cpp
+       textemoticons/widgets/autotests/emoticontexteditselectortest.h
+       textemoticons/widgets/emojicategorybutton.cpp
+       textemoticons/widgets/emojicategorybutton.h
+       textemoticons/widgets/emojicategorybuttons.cpp
+       textemoticons/widgets/emojicategorybuttons.h
+       textemoticons/widgets/emojiitemdelegate.cpp
+       textemoticons/widgets/emojiitemdelegate.h
+       textemoticons/widgets/emojilistview.cpp
+       textemoticons/widgets/emojilistview.h
+       textemoticons/widgets/emojitonecombobox.cpp
+       textemoticons/widgets/emojitonecombobox.h
+       textemoticons/widgets/emoticontexteditaction.cpp
+       textemoticons/widgets/emoticontexteditaction.h
+       textemoticons/widgets/emoticontexteditselector.cpp
+       textemoticons/widgets/emoticontexteditselector.h
+       textemoticons/widgets/tests/emoticontexteditselectorcustomemojigui/customemojiiconmanagerguitest.cpp
+       textemoticons/widgets/tests/emoticontexteditselectorcustomemojigui/customemojiiconmanagerguitest.h
+       textemoticons/widgets/tests/emoticontexteditselectorcustomemojigui/emoticontexteditselector_customemoji_gui.cpp
+       textemoticons/widgets/tests/emoticontexteditselectorgui/emoticontexteditselector_gui.cpp
+       textemoticons/widgets/textemoticonswidgets_private_export.h
+       textgrammarcheck/textgrammarcheckprivate_export.h
+       textspeechtotext/speechtotext/plugins/vosk/libvoskspeechtotext_private_export.h
+       textspeechtotext/speechtotext_private_export.h
+       texttranslator/texttranslator_private_export.h
+       texttranslator/translator/plugins/bergamot/libbergamot_private_export.h
+       texttranslator/translator/widgets/autotests/translatorconfigurelanguagelistwidgettest.cpp
+       texttranslator/translator/widgets/autotests/translatorconfigurelanguagelistwidgettest.h
+       texttranslator/translator/widgets/autotests/translatorconfigurelistswidgettest.cpp
+       texttranslator/translator/widgets/autotests/translatorconfigurelistswidgettest.h
+       texttranslator/translator/widgets/autotests/translatormenutest.cpp
+       texttranslator/translator/widgets/autotests/translatormenutest.h
+       texttranslator/translator/widgets/translatorconfigurecombowidget.cpp
+       texttranslator/translator/widgets/translatorconfigurecombowidget.h
+       texttranslator/translator/widgets/translatorconfigurelanguagelistwidget.cpp
+       texttranslator/translator/widgets/translatorconfigurelanguagelistwidget.h
+       texttranslator/translator/widgets/translatorconfigurelistswidget.cpp
+       texttranslator/translator/widgets/translatorconfigurelistswidget.h
+       texttranslator/translator/widgets/translatormenu.cpp
+       texttranslator/translator/widgets/translatormenu.h
+       textutils/autotests/converttexttest.cpp
+       textutils/autotests/converttexttest.h
+       textutils/cmark/textutilsblockcmarksupport.cpp
+       textutils/cmark/textutilsblockcmarksupport.h
+       textutils/colors/textutilscolorsandmessageviewstyle.cpp
+       textutils/colors/textutilscolorsandmessageviewstyle.h
+       textutils/converttext/converttext.cpp
+       textutils/converttext/converttext.h
+       textutils/syntaxhighlighting/textutilscopyblockiconcache.cpp
+       textutils/syntaxhighlighting/textutilscopyblockiconcache.h
+       textutils/syntaxhighlighting/textutilsiconnamecache.cpp
+       textutils/syntaxhighlighting/textutilsiconnamecache.h
+       textutils/syntaxhighlighting/textutilssyntaxhighlighter.cpp
+       textutils/syntaxhighlighting/textutilssyntaxhighlighter.h
+       textutils/syntaxhighlighting/textutilssyntaxhighlightingmanager.cpp
+       textutils/syntaxhighlighting/textutilssyntaxhighlightingmanager.h
+Copyright: 2007, Aurélien Gâteau <agateau@kde.org>
+           2020-2021, David Faure <faure@kde.org>
+           2020, Igor Poboiko <igor.poboiko@gmail.com>
+           2024, Joshua Goins <josh@redstrate.com>
+           2012-2026, Laurent Montel <montel@kde.org>
+           2020, Milian Wolff <mail@milianw.org>
+           2022, Nicolas Fella <nicolas.fella@gmx.de>
+License: LGPL-2+
+
+Files: cmake/Dirs.cmake
+       cmake/DownloadVosk.cmake
+       cmake/FindSlimt.cmake
+       cmake/FindVosk.cmake
+       CMakeLists.txt
+       CMakePresets.json
+       README.md
+       README-pre-commit.md
+       README-qdoc.md
+       textaddonswidgets/autotests/CMakeLists.txt
+       textaddonswidgets/CMakeLists.txt
+       textaddonswidgets/KFTextAddonsWidgetsConfig.cmake.in
+       textaddonswidgets/Messages.sh
+       textaddonswidgets/quicksearchbar/autotests/CMakeLists.txt
+       textaddonswidgets/tests/CMakeLists.txt
+       textaddonswidgets/tests/richtextquicktextformatgui/CMakeLists.txt
+       textaddonswidgets/tests/slidecontainergui/CMakeLists.txt
+       textaddonswidgets/whatsnew/autotests/CMakeLists.txt
+       textautocorrection/CMakeLists.txt
+       textautocorrection/core/autotests/CMakeLists.txt
+       textautocorrection/core/CMakeLists.txt
+       textautocorrection/core/KFTextAutoCorrectionCoreConfig.cmake.in
+       textautocorrection/Messages.sh
+       textautocorrection/widgets/autotests/CMakeLists.txt
+       textautocorrection/widgets/CMakeLists.txt
+       textautocorrection/widgets/KFTextAutoCorrectionWidgetsConfig.cmake.in
+       textautocorrection/widgets/tests/CMakeLists.txt
+       textautogeneratetext/CMakeLists.txt
+       textautogeneratetext/core/autotests/CMakeLists.txt
+       textautogeneratetext/KFTextAutoGenerateTextConfig.cmake.in
+       textautogeneratetext/Messages.sh
+       textautogeneratetext/plugins/CMakeLists.txt
+       textautogeneratetext/plugins/genericnetworkplugin/autotests/CMakeLists.txt
+       textautogeneratetext/plugins/genericnetworkplugin/CMakeLists.txt
+       textautogeneratetext/plugins/ollama/autotests/CMakeLists.txt
+       textautogeneratetext/plugins/ollama/CMakeLists.txt
+       textautogeneratetext/plugins/ollama/tests/CMakeLists.txt
+       textautogeneratetext/plugins/ollama/tests/ollamamanagemodelsgui/CMakeLists.txt
+       textautogeneratetext/tests/CMakeLists.txt
+       textautogeneratetext/tests/textautogenerateaskjobgui/CMakeLists.txt
+       textautogeneratetext/tests/textautogeneratequickaskgui/CMakeLists.txt
+       textautogeneratetext/tests/textautogeneratetypingindicatorgui/CMakeLists.txt
+       textautogeneratetext/tests/textautogeneratewidgetgui/CMakeLists.txt
+       textautogeneratetext/tools/CMakeLists.txt
+       textautogeneratetext/tools/example/CMakeLists.txt
+       textautogeneratetext/widgets/autotests/CMakeLists.txt
+       textautogeneratetext/widgets/menu/autotests/CMakeLists.txt
+       textcustomeditor/CMakeLists.txt
+       textcustomeditor/designer/CMakeLists.txt
+       textcustomeditor/KFTextCustomEditorConfig.cmake.in
+       textcustomeditor/Messages.sh
+       textcustomeditor/plaintexteditor/autotests/CMakeLists.txt
+       textcustomeditor/plaintexteditor/tests/CMakeLists.txt
+       textcustomeditor/richtextbrowser/autotests/CMakeLists.txt
+       textcustomeditor/richtextbrowser/tests/CMakeLists.txt
+       textcustomeditor/richtexteditor/autotests/CMakeLists.txt
+       textcustomeditor/richtexteditor/tests/CMakeLists.txt
+       textcustomeditor/widgets/autotests/CMakeLists.txt
+       textedittexttospeech/autotests/CMakeLists.txt
+       textedittexttospeech/CMakeLists.txt
+       textedittexttospeech/KFTextEditTextToSpeechConfig.cmake.in
+       textedittexttospeech/kokoro/CMakeLists.txt
+       textedittexttospeech/Messages.sh
+       textedittexttospeech/tests/CMakeLists.txt
+       textemoticons/CMakeLists.txt
+       textemoticons/core/autotests/CMakeLists.txt
+       textemoticons/core/CMakeLists.txt
+       textemoticons/core/KFTextEmoticonsCoreConfig.cmake.in
+       textemoticons/Messages.sh
+       textemoticons/quick/CMakeLists.txt
+       textemoticons/widgets/autotests/CMakeLists.txt
+       textemoticons/widgets/CMakeLists.txt
+       textemoticons/widgets/KFTextEmoticonsWidgetsConfig.cmake.in
+       textemoticons/widgets/tests/CMakeLists.txt
+       textemoticons/widgets/tests/emoticontexteditselectorcustomemojigui/CMakeLists.txt
+       textemoticons/widgets/tests/emoticontexteditselectorgui/CMakeLists.txt
+       textemoticons/widgets/tests/emoticonwidgetactionwidgetgui/CMakeLists.txt
+       textgrammarcheck/CMakeLists.txt
+       textgrammarcheck/common/autotests/CMakeLists.txt
+       textgrammarcheck/common/CMakeLists.txt
+       textgrammarcheck/grammalecte/autotests/CMakeLists.txt
+       textgrammarcheck/grammalecte/tests/CMakeLists.txt
+       textgrammarcheck/KFTextGrammarCheckConfig.cmake.in
+       textgrammarcheck/languagetool/autotests/CMakeLists.txt
+       textgrammarcheck/languagetool/tests/CMakeLists.txt
+       textgrammarcheck/Messages.sh
+       textspeechtotext/CMakeLists.txt
+       textspeechtotext/KFTextSpeechToTextConfig.cmake.in
+       textspeechtotext/Messages.sh
+       textspeechtotext/speechtotext/plugins/CMakeLists.txt
+       textspeechtotext/speechtotext/plugins/google/CMakeLists.txt
+       textspeechtotext/speechtotext/plugins/vosk/autotests/CMakeLists.txt
+       textspeechtotext/speechtotext/plugins/vosk/CMakeLists.txt
+       textspeechtotext/speechtotext/plugins/vosk/tests/CMakeLists.txt
+       textspeechtotext/speechtotext/plugins/whisper/CMakeLists.txt
+       textspeechtotext/speechtotext/widgets/autotests/CMakeLists.txt
+       textspeechtotext/speechtotext/widgets/tests/CMakeLists.txt
+       textspeechtotext/tests/CMakeLists.txt
+       texttranslator/CMakeLists.txt
+       texttranslator/designer/CMakeLists.txt
+       texttranslator/KFTextTranslatorConfig.cmake.in
+       texttranslator/Messages.sh
+       texttranslator/translator/autotests/CMakeLists.txt
+       texttranslator/translator/plugins/bergamot/autotests/CMakeLists.txt
+       texttranslator/translator/plugins/bergamot/CMakeLists.txt
+       texttranslator/translator/plugins/bergamot/tests/CMakeLists.txt
+       texttranslator/translator/plugins/bing/autotests/CMakeLists.txt
+       texttranslator/translator/plugins/bing/CMakeLists.txt
+       texttranslator/translator/plugins/CMakeLists.txt
+       texttranslator/translator/plugins/deepl/autotests/CMakeLists.txt
+       texttranslator/translator/plugins/deepl/CMakeLists.txt
+       texttranslator/translator/plugins/google/autotests/CMakeLists.txt
+       texttranslator/translator/plugins/google/CMakeLists.txt
+       texttranslator/translator/plugins/libretranslate/autotests/CMakeLists.txt
+       texttranslator/translator/plugins/libretranslate/CMakeLists.txt
+       texttranslator/translator/plugins/lingva/autotests/CMakeLists.txt
+       texttranslator/translator/plugins/lingva/CMakeLists.txt
+       texttranslator/translator/plugins/yandex/autotests/CMakeLists.txt
+       texttranslator/translator/plugins/yandex/CMakeLists.txt
+       texttranslator/translator/tests/CMakeLists.txt
+       texttranslator/translator/widgets/autotests/CMakeLists.txt
+       textutils/autotests/CMakeLists.txt
+       textutils/CMakeLists.txt
+       textutils/KFTextUtilsConfig.cmake.in
+Copyright: 2024, Joshua Goins <josh@redstrate.com>
+           2019-2026, Laurent Montel <montel@kde.org>
+License: BSD-3-Clause
+
+Files: .clang-format-ignore
+       .git-blame-ignore-revs
+       .gitignore
+       .gitlab-ci.yml
+       .kde-ci.yml
+       metainfo.yaml
+       .pre-commit-config.yaml
+       sanitizers.supp
+       textaddonswidgets/needupdateversion/autotests/CMakeLists.txt
+       textaddonswidgets/needupdateversion/tests/CMakeLists.txt
+       textautogeneratetext/plugins/ollama/icons/ollamamodelicons.qrc
+       textautogeneratetext/plugins/ollama/modelsmanager/ollamamodelsmanager.qrc
+       textemoticons/core/emoji.qrc
+       textemoticons/widgets/tests/emoticontexteditselectorcustomemojigui/test.qrc
+       texttranslator/translator/plugins/bergamot/README.md
+Copyright: 2022-2026, Laurent Montel <montel@kde.org>
+License: CC0-1.0
+
+Files: .clang-format-pre-commit
+Copyright: 2019, Christoph Cullmann <cullmann@kde.org>
+           2019, Gernot Gebhard <gebhard@absint.com>
+License: Expat
+
+Files: po/ar/libtextaddonswidgets.po
+       po/ar/libtextautocorrection.po
+       po/ar/libtextautogeneratetext.po
+       po/ar/libtextcustomeditor.po
+       po/ar/libtextedittexttospeech.po
+       po/ar/libtextemoticons.po
+       po/ar/libtextgrammarcheck.po
+       po/ar/libtextspeechtotext.po
+       po/ar/libtexttranslator.po
+       po/ast/libtextaddonswidgets.po
+       po/ast/libtextautocorrection.po
+       po/ast/libtextcustomeditor.po
+       po/ast/libtextedittexttospeech.po
+       po/ast/libtextemoticons.po
+       po/ast/libtextgrammarcheck.po
+       po/ast/libtextspeechtotext.po
+       po/ast/libtexttranslator.po
+       po/bg/libtextaddonswidgets.po
+       po/bg/libtextautocorrection.po
+       po/bg/libtextautogeneratetext.po
+       po/bg/libtextcustomeditor.po
+       po/bg/libtextedittexttospeech.po
+       po/bg/libtextemoticons.po
+       po/bg/libtextgrammarcheck.po
+       po/bg/libtextspeechtotext.po
+       po/bg/libtexttranslator.po
+       po/ca/libtextaddonswidgets.po
+       po/ca/libtextautocorrection.po
+       po/ca/libtextautogeneratetext.po
+       po/ca/libtextcustomeditor.po
+       po/ca/libtextedittexttospeech.po
+       po/ca/libtextemoticons.po
+       po/ca/libtextgrammarcheck.po
+       po/ca/libtextspeechtotext.po
+       po/ca/libtexttranslator.po
+       po/ca@valencia/libtextaddonswidgets.po
+       po/ca@valencia/libtextautocorrection.po
+       po/ca@valencia/libtextautogeneratetext.po
+       po/ca@valencia/libtextcustomeditor.po
+       po/ca@valencia/libtextedittexttospeech.po
+       po/ca@valencia/libtextemoticons.po
+       po/ca@valencia/libtextgrammarcheck.po
+       po/ca@valencia/libtextspeechtotext.po
+       po/ca@valencia/libtexttranslator.po
+       po/cs/libtextautocorrection.po
+       po/cs/libtextcustomeditor.po
+       po/cs/libtextedittexttospeech.po
+       po/cs/libtextemoticons.po
+       po/cs/libtextgrammarcheck.po
+       po/cs/libtextspeechtotext.po
+       po/cs/libtexttranslator.po
+       po/de/libtextaddonswidgets.po
+       po/de/libtextautocorrection.po
+       po/de/libtextedittexttospeech.po
+       po/de/libtextemoticons.po
+       po/de/libtextgrammarcheck.po
+       po/de/libtexttranslator.po
+       po/en_GB/libtextaddonswidgets.po
+       po/en_GB/libtextautocorrection.po
+       po/en_GB/libtextcustomeditor.po
+       po/en_GB/libtextedittexttospeech.po
+       po/en_GB/libtextemoticons.po
+       po/en_GB/libtextgrammarcheck.po
+       po/en_GB/libtextspeechtotext.po
+       po/en_GB/libtexttranslator.po
+       po/es/libtextaddonswidgets.po
+       po/es/libtextautocorrection.po
+       po/es/libtextautogeneratetext.po
+       po/es/libtextcustomeditor.po
+       po/es/libtextedittexttospeech.po
+       po/es/libtextemoticons.po
+       po/es/libtextgrammarcheck.po
+       po/es/libtextspeechtotext.po
+       po/es/libtexttranslator.po
+       po/eu/libtextaddonswidgets.po
+       po/eu/libtextautocorrection.po
+       po/eu/libtextautogeneratetext.po
+       po/eu/libtextcustomeditor.po
+       po/eu/libtextedittexttospeech.po
+       po/eu/libtextemoticons.po
+       po/eu/libtextgrammarcheck.po
+       po/eu/libtextspeechtotext.po
+       po/eu/libtexttranslator.po
+       po/fi/libtextaddonswidgets.po
+       po/fi/libtextautocorrection.po
+       po/fi/libtextautogeneratetext.po
+       po/fi/libtextcustomeditor.po
+       po/fi/libtextedittexttospeech.po
+       po/fi/libtextemoticons.po
+       po/fi/libtextgrammarcheck.po
+       po/fi/libtextspeechtotext.po
+       po/fi/libtexttranslator.po
+       po/fr/libtextaddonswidgets.po
+       po/fr/libtextautocorrection.po
+       po/fr/libtextautogeneratetext.po
+       po/fr/libtextcustomeditor.po
+       po/fr/libtextedittexttospeech.po
+       po/fr/libtextemoticons.po
+       po/fr/libtextgrammarcheck.po
+       po/fr/libtextspeechtotext.po
+       po/fr/libtexttranslator.po
+       po/gl/libtextaddonswidgets.po
+       po/gl/libtextautocorrection.po
+       po/gl/libtextautogeneratetext.po
+       po/gl/libtextcustomeditor.po
+       po/gl/libtextedittexttospeech.po
+       po/gl/libtextemoticons.po
+       po/gl/libtextgrammarcheck.po
+       po/gl/libtextspeechtotext.po
+       po/gl/libtexttranslator.po
+       po/he/libtextaddonswidgets.po
+       po/he/libtextautocorrection.po
+       po/he/libtextautogeneratetext.po
+       po/he/libtextcustomeditor.po
+       po/he/libtextedittexttospeech.po
+       po/he/libtextemoticons.po
+       po/he/libtextgrammarcheck.po
+       po/he/libtextspeechtotext.po
+       po/he/libtexttranslator.po
+       po/hi/libtextautocorrection.po
+       po/hi/libtextspeechtotext.po
+       po/hu/libtextaddonswidgets.po
+       po/ia/libtextaddonswidgets.po
+       po/ia/libtextautocorrection.po
+       po/ia/libtextautogeneratetext.po
+       po/ia/libtextcustomeditor.po
+       po/ia/libtextedittexttospeech.po
+       po/ia/libtextemoticons.po
+       po/ia/libtextgrammarcheck.po
+       po/ia/libtextspeechtotext.po
+       po/ia/libtexttranslator.po
+       po/it/libtextaddonswidgets.po
+       po/it/libtextautocorrection.po
+       po/it/libtextautogeneratetext.po
+       po/it/libtextcustomeditor.po
+       po/it/libtextedittexttospeech.po
+       po/it/libtextemoticons.po
+       po/it/libtextspeechtotext.po
+       po/it/libtexttranslator.po
+       po/ko/libtextaddonswidgets.po
+       po/ko/libtextautocorrection.po
+       po/ko/libtextautogeneratetext.po
+       po/ko/libtextcustomeditor.po
+       po/ko/libtextedittexttospeech.po
+       po/ko/libtextemoticons.po
+       po/ko/libtextgrammarcheck.po
+       po/ko/libtextspeechtotext.po
+       po/ko/libtexttranslator.po
+       po/nl/libtextaddonswidgets.po
+       po/nl/libtextautocorrection.po
+       po/nl/libtextautogeneratetext.po
+       po/nl/libtextcustomeditor.po
+       po/nl/libtextedittexttospeech.po
+       po/nl/libtextemoticons.po
+       po/nl/libtextgrammarcheck.po
+       po/nl/libtextspeechtotext.po
+       po/nl/libtexttranslator.po
+       po/pl/libtextaddonswidgets.po
+       po/pl/libtextautocorrection.po
+       po/pl/libtextautogeneratetext.po
+       po/pl/libtextcustomeditor.po
+       po/pl/libtextedittexttospeech.po
+       po/pl/libtextemoticons.po
+       po/pl/libtextgrammarcheck.po
+       po/pl/libtextspeechtotext.po
+       po/pl/libtexttranslator.po
+       po/pt_BR/libtextaddonswidgets.po
+       po/pt_BR/libtextautocorrection.po
+       po/pt_BR/libtextautogeneratetext.po
+       po/pt_BR/libtextcustomeditor.po
+       po/pt_BR/libtextedittexttospeech.po
+       po/pt_BR/libtextemoticons.po
+       po/pt_BR/libtextgrammarcheck.po
+       po/pt_BR/libtextspeechtotext.po
+       po/pt_BR/libtexttranslator.po
+       po/ru/libtextaddonswidgets.po
+       po/ru/libtextspeechtotext.po
+       po/ru/libtexttranslator.po
+       po/sa/libtextautocorrection.po
+       po/sa/libtextcustomeditor.po
+       po/sa/libtextgrammarcheck.po
+       po/sa/libtextspeechtotext.po
+       po/sa/libtexttranslator.po
+       po/sk/libtextaddonswidgets.po
+       po/sk/libtextcustomeditor.po
+       po/sk/libtextemoticons.po
+       po/sk/libtextspeechtotext.po
+       po/sk/libtexttranslator.po
+       po/sl/libtextaddonswidgets.po
+       po/sl/libtextautogeneratetext.po
+       po/sv/libtextaddonswidgets.po
+       po/sv/libtextautocorrection.po
+       po/sv/libtextautogeneratetext.po
+       po/sv/libtextcustomeditor.po
+       po/sv/libtextedittexttospeech.po
+       po/sv/libtextemoticons.po
+       po/sv/libtextgrammarcheck.po
+       po/sv/libtextspeechtotext.po
+       po/sv/libtexttranslator.po
+       po/ta/libtextaddonswidgets.po
+       po/ta/libtextautocorrection.po
+       po/ta/libtextcustomeditor.po
+       po/ta/libtextedittexttospeech.po
+       po/ta/libtextemoticons.po
+       po/ta/libtextgrammarcheck.po
+       po/ta/libtextspeechtotext.po
+       po/ta/libtexttranslator.po
+       po/tr/libtextaddonswidgets.po
+       po/tr/libtextautocorrection.po
+       po/tr/libtextautogeneratetext.po
+       po/tr/libtextcustomeditor.po
+       po/tr/libtextedittexttospeech.po
+       po/tr/libtextemoticons.po
+       po/tr/libtextgrammarcheck.po
+       po/tr/libtextspeechtotext.po
+       po/tr/libtexttranslator.po
+       po/zh_TW/libtextaddonswidgets.po
+       po/zh_TW/libtextautocorrection.po
+       po/zh_TW/libtextautogeneratetext.po
+       po/zh_TW/libtextcustomeditor.po
+       po/zh_TW/libtextedittexttospeech.po
+       po/zh_TW/libtextemoticons.po
+       po/zh_TW/libtextgrammarcheck.po
+       po/zh_TW/libtextspeechtotext.po
+       po/zh_TW/libtexttranslator.po
+       textcustomeditor/core/texteditorcompleter.cpp
+       textcustomeditor/core/texteditorcompleter.h
+Copyright: 2023-2025, Adrián Chaves (Gallaecio)
+           2025, Alexander Yavorskiy <kekcuha@gmail.com>
+           2024-2025, Alexander Yavorsky <kekcuha@gmail.com>
+           2025, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2019-2021, Burkhard Lück <lueck@hube-lueck.de>
+           2023-2025, Eloy Cuadra <ecuadra@eloihr.net>
+           2022-2025, Emir SARI <emir_sari@icloud.com>
+           2024, Enol P. <enolp@softastur.org>
+           2019-2023, Frederik Schwarzer <schwarzer@kde.org>
+           2023-2025, Freek de Kruijf <freekdekruijf@kde.nl>
+           2020-2025, giovanni <g.sora@tiscali.it>
+           2025, Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+           2023-2025, Iñigo Salvador Azurmendi <xalba@ni.eus>
+           2023-2026, Josep M. Ferrer <txemaq@gmail.com>
+           2024, kali <skkalwar999@gmail.com>
+           2023-2025, KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+           2023-2024, KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+           2024-2026, Kisaragi Hiu <mail@kisaragi-hiu.com>
+           2023-2025, Kishore G <kishore96@gmail.com>
+           2025, Kristof Kiszel <ulysses@fsf.hu>
+           2015-2026, Laurent Montel <montel@kde.org>
+           2025, Marcus Gama <marcus.gama@gmail.com>
+           2023-2025, Matjaž Jeran <matjaz.jeran@amis.net>
+           2022-2025, Mincho Kondarev <mkondarev@yahoo.de>
+           2023, Roman Paholik <wizzardsk@gmail.com>
+           2019-2025, Shinjo Park <kde@peremen.name>
+           2019-2025, Stefan Asserhäll <stefan.asserhall@gmail.com>
+           2019-2024, Steve Allewell <steve.allewell@gmail.com>
+           2019-2025, Tommi Nieminen <translator@legisign.org>
+           2023-2026, Vincenzo Reale <smart2128vr@gmail.com>
+           2019-2024, Vit Pelcak <vit@pelcak.org>
+           2021-2026, Xavier Besnard <xavier.besnard@kde.org>
+           2024-2026, Yaron Shahrabani <sh.yaron@gmail.com>
+           2022-2026, Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+           2019-2026, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+License: LGPL-2.1+
+
+Files: debian/*
+Copyright: 2023, José Manuel Santamaría Lema <panfaust@gmail.com>
+           2023-2026, Patrick Franz <deltaone@debian.org>
+License: LGPL-2+
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see https://www.gnu.org/licenses/.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2’.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License as
+ published by the Free Software Foundation; either version 2 of the
+ License, or (at your option)  any later version.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ You should have received a copy of the GNU Library General Public
+ License along with this library. If not, see https://www.gnu.org/licenses/.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/LGPL-2’.
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or modify
+ it under the terms of the GNU Library General Public License as
+ published by the Free Software Foundation; either version 2 of the
+ License, or (at your option)  any later version.
+ .
+ This library is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ .
+ You should have received a copy of the GNU Library General Public
+ License along with this library. If not, see https://www.gnu.org/licenses/.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/LGPL-2.1’.
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. The name of the author may not be used to endorse or promote products
+    derived from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: CC0-1.0
+ To the extent possible under law, the author(s) have dedicated all
+ copyright and related and neighboring rights to this software to the
+ public domain worldwide. This software is distributed without any
+ warranty.
+ .
+ You should have received a copy of the CC0 Public Domain Dedication
+ along with this software. If not, see
+ <https://creativecommons.org/publicdomain/zero/1.0/>.
+ .
+ On Debian systems, the complete text of the CC0 Public Domain
+ Dedication can be found in `/usr/share/common-licenses/CC0-1.0'.
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

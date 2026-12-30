@@ -1,0 +1,52 @@
+Source: qt6-serialport
+Section: libs
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ cmake (>= 3.24~),
+ libgl-dev,
+ ninja-build,
+ pkg-kde-tools,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-base-private-dev (>= 6.10.2+dfsg~)
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-serialport
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-serialport.git
+
+Package: libqt6serialport6
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 serial port support library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the library for Qt 6 Serial ports.
+
+Package: qt6-serialport-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libqt6serialport6 (= ${binary:Version}), qt6-base-dev, ${misc:Depends},
+Breaks: libqt6serialport6-dev (<< 6.4.1-2~),
+Replaces: libqt6serialport6-dev (<< 6.4.1-2~),
+Description: Qt 6 serial port development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the development headers for the serial port library.
+
+Package: qt6-serialport-examples
+Architecture: any
+Multi-Arch: same
+Section: misc
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 serial port examples
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the examples for the Qt serial port submodule.

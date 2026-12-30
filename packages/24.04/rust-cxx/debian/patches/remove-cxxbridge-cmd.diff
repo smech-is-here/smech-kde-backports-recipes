@@ -1,0 +1,11 @@
+Index: cxx/Cargo.toml
+===================================================================
+--- cxx.orig/Cargo.toml
++++ cxx/Cargo.toml
+@@ -176,6 +176,3 @@ default-features = false
+ 
+ [target."cfg(any())".build-dependencies.cxx-build]
+ version = "=1.0.192"
+-
+-[target."cfg(any())".build-dependencies.cxxbridge-cmd]
+-version = "=1.0.192"

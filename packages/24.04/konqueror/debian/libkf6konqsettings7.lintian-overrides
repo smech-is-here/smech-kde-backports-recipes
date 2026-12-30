@@ -1,0 +1,2 @@
+# private lib
+libkf6konqsettings7: no-symbols-control-file usr/lib/*/libKF6KonqSettings.so.*

@@ -1,0 +1,57 @@
+Source: ksirk
+Section: games
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Pino Toscano <pino@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libkdegames6-dev (>= 4:25.12.3~),
+               libkf6completion-dev (>= 6.0.0~),
+               libkf6config-dev (>= 6.0.0~),
+               libkf6configwidgets-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6doctools-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6kio-dev (>= 6.0.0~),
+               libkf6newstuff-dev (>= 6.0.0~),
+               libkf6wallet-dev (>= 6.0.0~),
+               libkf6widgetsaddons-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               libphonon4qt6-dev,
+               libphonon4qt6experimental-dev,
+               libqca-qt6-dev,
+               pkgconf,
+               qt6-5compat-dev (>= 6.5.0~),
+               qt6-base-dev (>= 6.5.0~),
+               qt6-multimedia-dev (>= 6.5.0~),
+               qt6-svg-dev (>= 6.5.0~),
+               zlib1g-dev,
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: http://games.kde.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/ksirk
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/ksirk
+
+Package: ksirk
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Recommends: khelpcenter,
+Description: Risk strategy game
+ KsirK is a strategy game inspired by the well known game Risk. It is a
+ multi-player network-enabled game with an AI. The goal of the game is simply
+ to conquer the World. It is done by attacking your neighbours with your
+ armies. At the beginning of the game, countries are distributed to all the
+ players. Each country contains one army represented by an infantryman. Each
+ player has some armies to distribute to his countries. On each turn, each
+ player can attack his neighbours, eventually conquering one or more countries.
+ At the end of each turn, some bonus armies are distributed to the players in
+ function of the number of countries they own. The winner is the player that
+ conquered all the world.
+ .
+ This package is part of the KDE games module.

@@ -1,0 +1,7 @@
+-rootPath
+    debian/merkuro/usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/org/kde/merkuro/components
+    debian/merkuro/usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/org/kde/merkuro/contact
+-qmlFiles
+    src/mail/qml/**/*.qml
+    debian/merkuro/usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/org/kde/merkuro/contact/private/*.qml
+    debian/merkuro/usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/org/kde/merkuro/contact/private/contact_editor/*.qml

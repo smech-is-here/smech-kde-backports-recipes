@@ -1,0 +1,12 @@
+usr/share/doc/HTML/en/k3b/*
+usr/share/icons/hicolor/*/apps/k3b.png
+usr/share/icons/hicolor/*/mimetypes/application-x-k3b.png
+usr/share/icons/hicolor/scalable/apps/k3b.svgz
+usr/share/icons/hicolor/scalable/mimetypes/application-x-k3b.svgz
+usr/share/k3b/cdi/
+usr/share/k3b/extra/
+usr/share/k3b/icons/
+usr/share/k3b/pics/quant/
+usr/share/knotifications6/k3b.notifyrc
+usr/share/mime/packages/x-k3b.xml
+usr/share/solid/

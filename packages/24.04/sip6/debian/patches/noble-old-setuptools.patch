@@ -1,0 +1,30 @@
+Description: Build with noble's setuptools 68 instead of 77 or newer
+ Use the older license table syntax (PEP 639 strings and license-files need
+ setuptools 77) and lower the setuptools minimum. Needed only for the noble backport.
+Author: Smech <smech@smech.xyz>
+Forwarded: not-needed
+
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -1,7 +1,7 @@
+ # The project configuration for sip.
+ 
+ [build-system]
+-requires = ["setuptools>=77", "setuptools_scm>=8"]
++requires = ["setuptools>=68", "setuptools_scm>=8"]
+ build-backend = "setuptools.build_meta"
+ 
+ [tool.setuptools_scm]
+@@ -12,10 +12,9 @@
+ description = "A Python bindings generator for C/C++ libraries"
+ readme = "README.md"
+ urls.homepage = "https://github.com/Python-SIP/sip"
+-dependencies = ["packaging>=24.2", "setuptools>=75.8.1", "tomli; python_version<'3.11'"]
++dependencies = ["packaging>=24.2", "setuptools>=68", "tomli; python_version<'3.11'"]
+ requires-python = ">=3.10"
+-license = "BSD-2-Clause"
+-license-files = ["LICENSE"]
++license = {text = "BSD-2-Clause"}
+ dynamic = ["version"]
+ 
+ [[project.authors]]

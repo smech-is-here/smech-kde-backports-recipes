@@ -1,0 +1,4 @@
+usr/lib/*/qt6/qml/org/kde/marble/kde-qmlmodule.version
+usr/lib/*/qt6/qml/org/kde/marble/libmarbledeclarative.so
+usr/lib/*/qt6/qml/org/kde/marble/marbledeclarative.qmltypes
+usr/lib/*/qt6/qml/org/kde/marble/qmldir

@@ -1,0 +1,6 @@
+# private library
+kdebugsettings: package-name-doesnt-match-sonames libkdebugsettings6 libkdebugsettingscore6
+# private library
+kdebugsettings: no-symbols-control-file
+# ignore
+kdebugsettings: desktop-entry-contains-unknown-key usr/share/applications/org.kde.kdebugsettings.desktop:123 SingleMainWindow

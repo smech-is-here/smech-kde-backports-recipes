@@ -1,0 +1,4 @@
+# private libraries
+kdepim-addons: package-name-doesnt-match-sonames
+# private library
+kdepim-addons: no-symbols-control-file

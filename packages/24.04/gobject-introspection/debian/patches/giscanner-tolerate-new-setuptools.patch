@@ -1,0 +1,27 @@
+Description: Tolerate setuptools without distutils.msvccompiler
+ setuptools 74 and later (the PPA ships 78) no longer provide the
+ distutils.msvccompiler module, so g-ir-scanner 1.80.1 stopped at import time:
+ "ModuleNotFoundError: No module named 'distutils.msvccompiler'".
+ The MSVC compiler class is only used to detect a Windows compiler, so a
+ placeholder class is enough when the module is missing.
+Author: Smech <smech@smech.xyz>
+Forwarded: not-needed
+Last-Update: 2026-12-06
+
+--- a/giscanner/ccompiler.py
++++ b/giscanner/ccompiler.py
+@@ -26,7 +26,13 @@
+ import sys
+ import distutils
+
+-from distutils.msvccompiler import MSVCCompiler
++try:
++    from distutils.msvccompiler import MSVCCompiler
++except ImportError:
++    # setuptools 74+ removed this module; MSVC is only used on Windows.
++    class MSVCCompiler:
++        pass
++
+ from distutils.unixccompiler import UnixCCompiler
+ from distutils.cygwinccompiler import Mingw32CCompiler
+ from distutils.sysconfig import get_config_vars

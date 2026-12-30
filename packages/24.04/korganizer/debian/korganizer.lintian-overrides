@@ -1,0 +1,4 @@
+# private libraries
+korganizer: package-name-doesnt-match-sonames libkorganizer-core6 libkorganizer-interfaces6 libkorganizerprivate6
+# private library
+korganizer: no-symbols-control-file

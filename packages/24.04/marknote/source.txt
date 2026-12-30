@@ -1,0 +1,7 @@
+Source: marknote
+Version: 1.4.1-1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/marknote/1.4.1-1~bpo24.04.2/marknote_1.4.1-1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/marknote/1.4.1-1~bpo24.04.2/marknote_1.4.1-1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/marknote/1.4.1-1~bpo24.04.2/marknote_1.4.1.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/marknote/1.4.1-1~bpo24.04.2/marknote_1.4.1.orig.tar.xz.asc

@@ -1,0 +1,7 @@
+Source: ktextaddons
+Version: 1.9.1-3~bpo24.04.3
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/ktextaddons/1.9.1-3~bpo24.04.3/ktextaddons_1.9.1-3~bpo24.04.3.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/ktextaddons/1.9.1-3~bpo24.04.3/ktextaddons_1.9.1-3~bpo24.04.3.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/ktextaddons/1.9.1-3~bpo24.04.3/ktextaddons_1.9.1.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/ktextaddons/1.9.1-3~bpo24.04.3/ktextaddons_1.9.1.orig.tar.xz.asc

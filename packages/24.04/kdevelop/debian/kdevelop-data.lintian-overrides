@@ -1,0 +1,4 @@
+# license template for the codegen plugin
+kdevelop-data: extra-license-file [usr/share/kdevcodegen/licenses/BSD]
+# there is no actual shell requirement, but just convenience shell snippets shipped
+kdevelop-data: missing-dep-for-interpreter

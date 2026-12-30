@@ -1,0 +1,6 @@
+usr/include/Analitza6/
+usr/lib/*/cmake/Analitza6
+usr/lib/*/libAnalitza.so
+usr/lib/*/libAnalitzaGui.so
+usr/lib/*/libAnalitzaPlot.so
+usr/lib/*/libAnalitzaWidgets.so

@@ -1,0 +1,15 @@
+usr/include/kdevelop/
+usr/include/kdevplatform/
+usr/lib/*/cmake/KDevPlatform/
+usr/lib/*/cmake/KDevelop/
+usr/lib/*/libKDevPlatformDebugger.so
+usr/lib/*/libKDevPlatformDocumentation.so
+usr/lib/*/libKDevPlatformInterfaces.so
+usr/lib/*/libKDevPlatformLanguage.so
+usr/lib/*/libKDevPlatformOutputView.so
+usr/lib/*/libKDevPlatformProject.so
+usr/lib/*/libKDevPlatformSerialization.so
+usr/lib/*/libKDevPlatformShell.so
+usr/lib/*/libKDevPlatformSublime.so
+usr/lib/*/libKDevPlatformUtil.so
+usr/lib/*/libKDevPlatformVcs.so

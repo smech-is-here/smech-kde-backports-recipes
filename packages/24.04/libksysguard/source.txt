@@ -1,0 +1,6 @@
+Source: libksysguard
+Version: 4:6.6.7-0ubuntu0.1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libksysguard/4:6.6.7-0ubuntu0.1~bpo24.04.2/libksysguard_6.6.7-0ubuntu0.1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libksysguard/4:6.6.7-0ubuntu0.1~bpo24.04.2/libksysguard_6.6.7-0ubuntu0.1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libksysguard/4:6.6.7-0ubuntu0.1~bpo24.04.2/libksysguard_6.6.7.orig.tar.xz

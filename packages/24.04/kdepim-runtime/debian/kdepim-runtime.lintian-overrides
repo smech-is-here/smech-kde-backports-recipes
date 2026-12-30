@@ -1,0 +1,10 @@
+# private libraries
+kdepim-runtime: package-name-doesnt-match-sonames
+# private library
+kdepim-runtime: no-symbols-control-file
+# akonadi resource, not something to be run manually by the user
+kdepim-runtime: no-manual-page [usr/bin/akonadi_*_resource]
+# akonadi agent, not something to be run manually by the user
+kdepim-runtime: no-manual-page [usr/bin/akonadi_*_agent]
+# helper migration tool
+kdepim-runtime: no-manual-page [usr/bin/gidmigrator]

@@ -1,0 +1,6 @@
+Source: assimp
+Version: 6.0.4+ds-1build1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/assimp/6.0.4+ds-1build1~bpo24.04.2/assimp_6.0.4+ds-1build1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/assimp/6.0.4+ds-1build1~bpo24.04.2/assimp_6.0.4+ds-1build1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/assimp/6.0.4+ds-1build1~bpo24.04.2/assimp_6.0.4+ds.orig.tar.xz

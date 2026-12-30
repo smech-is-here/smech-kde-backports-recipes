@@ -1,0 +1,9 @@
+usr/bin/kaddressbook
+usr/lib/*/libkaddressbookprivate.so.6
+usr/lib/*/libkaddressbookprivate.so.6.*
+usr/lib/*/qt6/plugins/
+usr/share/applications/
+usr/share/doc/
+usr/share/icons/
+usr/share/kaddressbook/
+usr/share/metainfo/

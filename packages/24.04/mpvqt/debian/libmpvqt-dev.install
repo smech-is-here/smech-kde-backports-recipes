@@ -1,0 +1,3 @@
+usr/include/MpvQt/
+usr/lib/*/cmake/MpvQt/
+usr/lib/*/libMpvQt.so

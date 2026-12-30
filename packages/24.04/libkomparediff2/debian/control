@@ -1,0 +1,67 @@
+Source: libkomparediff2
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-pkgkde-symbolshelper,
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libkf6config-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6kio-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://invent.kde.org/sdk/libkomparediff2
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libkomparediff2
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libkomparediff2
+
+Package: libkomparediff2-6
+Section: libs
+Architecture: any
+Multi-Arch: same
+Depends: libkomparediff2-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: library to compare files and strings
+ This package contains a library used to compare files and strings, and is
+ used in Kompare and KDevelop.
+ .
+ This package is part of the KDE Software Development Kit module.
+
+Package: libkomparediff2-data
+Section: libs
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Breaks: libkomparediff2-5,
+Replaces: libkomparediff2-5,
+Description: architecture-independent data files for libkomparediff2
+ This package contains a library used to compare files and strings, and is
+ used in Kompare and KDevelop.
+ .
+ This package contains the architecture-independent data files for
+ libkomparediff2.
+ .
+ This package is part of the KDE Software Development Kit module.
+
+Package: libkomparediff2-dev
+Section: libdevel
+Architecture: any
+Depends: libkomparediff2-6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.5.0~),
+         ${misc:Depends},
+Description: library to compare files and strings - development files
+ This package contains a library used to compare files and strings, and is
+ used in Kompare and KDevelop.
+ .
+ This package contains development headers for the kompare library.
+ .
+ This package is part of the KDE Software Development Kit module.

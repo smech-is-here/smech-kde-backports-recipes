@@ -1,0 +1,27 @@
+#!/usr/bin/make -f
+# -*- makefile -*-
+
+# see FEATURE AREAS in dpkg-buildflags(1)
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all, optimize=+lto
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure --builddirectory=build-qt5 -- -DBUILD_FINGERPRINT=TRUE -DBUILD_TESTS=FALSE -DCMAKE_BUILD_RPATH_USE_ORIGIN=ON -DBUILD_WITH_QT5=ON
+	dh_auto_configure --builddirectory=build-qt6 -- -DBUILD_FINGERPRINT=TRUE -DBUILD_TESTS=FALSE -DCMAKE_BUILD_RPATH_USE_ORIGIN=ON
+
+override_dh_auto_build:
+	dh_auto_build --builddirectory=build-qt5
+	dh_auto_build --builddirectory=build-qt6
+
+override_dh_auto_install:
+	dh_auto_install --builddirectory=build-qt5
+	dh_auto_install --builddirectory=build-qt6
+
+override_dh_strip:
+	dh_strip --dbgsym-migration='liblastfm5-dbg (<< 1.1.0), liblastfm-fingerprint5-dbg (<< 1.1.0)'
+
+override_dh_auto_clean:
+	dh_auto_clean --builddirectory=build-qt5
+	dh_auto_clean --builddirectory=build-qt6

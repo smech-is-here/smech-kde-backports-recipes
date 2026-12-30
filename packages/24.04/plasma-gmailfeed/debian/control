@@ -1,0 +1,41 @@
+Source: plasma-gmailfeed
+Section: kde
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Nicholas D Steeves <sten@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+               dh-sequence-qmldeps,
+               cmake (>= 3.5.0~),
+               extra-cmake-modules (>= 0.0.11~),
+               gettext,
+               intltool,
+               libaccounts-qt6-dev,
+               libappstream-dev,
+               libkaccounts6-dev,
+               libkf6i18n-dev,
+               libkf6notifications-dev,
+               libplasma-dev,
+               libsignon-qt6-dev,
+               pkgconf,
+               qml6-module-org-kde-kcmutils,
+               qt6-base-dev,
+               qt6-declarative-dev,
+Standards-Version: 4.7.3
+Homepage: https://github.com/anthon38/gmailfeed
+Vcs-Git: https://salsa.debian.org/qt-kde-team/extras/plasma-gmailfeed.git
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/extras/plasma-gmailfeed
+
+Package: plasma-gmailfeed
+Architecture: any
+Depends: ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: plasmoid that shows your Gmail feed with notifications
+ Gmail Feed is a lightweight plasmoid for Plasma 6.  It provides a
+ list of unread emails from your Gmail inbox.  It also notifies you
+ when new messages are received.
+ .
+ Essentially, it is an xbiff that uses an Atom feed rather than POP3
+ or IMAP.  At this time it exclusively supports Gmail and does not
+ support limiting the feed to labels or sections like Primary, Social,
+ Promotions, or Forums.

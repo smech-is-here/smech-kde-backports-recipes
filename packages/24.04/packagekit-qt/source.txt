@@ -1,0 +1,6 @@
+Source: packagekit-qt
+Version: 1.1.4-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/packagekit-qt/1.1.4-1~bpo24.04.1/packagekit-qt_1.1.4-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/packagekit-qt/1.1.4-1~bpo24.04.1/packagekit-qt_1.1.4-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/packagekit-qt/1.1.4-1~bpo24.04.1/packagekit-qt_1.1.4.orig.tar.xz

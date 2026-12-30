@@ -1,0 +1,190 @@
+mimetreeparser (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:36 +0000
+
+mimetreeparser (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:50:02 +0000
+
+mimetreeparser (25.12.2-0ubuntu4) resolute; urgency=medium
+
+  * No-change rebuild for gpgme1.0 2.0
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 01 Mar 2026 08:58:02 +0000
+
+mimetreeparser (25.12.2-0ubuntu3) resolute; urgency=high
+
+  * No-change rebuild for Qt 6.10.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 28 Feb 2026 13:33:23 +0000
+
+mimetreeparser (25.12.2-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for gpgme1.0 2.0
+
+ -- Ural Tunaboyu <ural.tunaboyu@canonical.com>  Mon, 23 Feb 2026 15:36:05 +0000
+
+mimetreeparser (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:44:25 +0000
+
+mimetreeparser (25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * Add amd64v3 to build architectures.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 10 Jan 2026 11:38:57 +0000
+
+mimetreeparser (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:18:14 +0000
+
+mimetreeparser (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:37:35 +0000
+
+mimetreeparser (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:17:29 +0000
+
+mimetreeparser (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 08:03:11 +0000
+
+mimetreeparser (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:29:29 +0000
+
+mimetreeparser (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:58:01 +0100
+
+mimetreeparser (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:13:39 +0100
+
+mimetreeparser (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 12:00:23 +0100
+
+mimetreeparser (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 18:01:58 +0100
+
+mimetreeparser (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+  * Add new build depends.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:45:44 +0100
+
+mimetreeparser (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:56:51 +0100
+
+mimetreeparser (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 12:02:14 +0100
+
+mimetreeparser (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:18:44 +0100
+
+mimetreeparser (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 20:04:34 +0100
+
+mimetreeparser (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 15 Mar 2025 14:15:32 -0500
+
+mimetreeparser (24.12.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.12.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 23 Feb 2025 00:07:16 +0100
+
+mimetreeparser (24.12.0-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 18 Dec 2024 22:54:31 +0100
+
+mimetreeparser (24.12.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Limit qml6-module-org-kde-mimetreeparser to architectures where Qt 6
+    WebEngine is available.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 15 Dec 2024 12:41:20 +0100
+
+mimetreeparser (24.12.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add/update Heiko Becker in upstream signing keys.
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 14 Dec 2024 15:38:19 +0100
+
+mimetreeparser (24.08.2-2) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Use dh_qmldeps to detect QML dependencies.
+  * Add qml6-module packages to -dev package for QML dependency detection.
+  * Temporarily add qt6-declarative-private-dev to workaround #1087385.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 26 Nov 2024 14:06:51 +0100
+
+mimetreeparser (24.08.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.08.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 12 Oct 2024 15:03:27 +0200
+
+mimetreeparser (24.08.0-1) experimental; urgency=medium
+
+  * Initial release. (Closes: #1080958)
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 07 Sep 2024 10:59:09 +0200

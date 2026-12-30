@@ -1,0 +1,76 @@
+Source: libkdepim
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libkf6completion-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6widgetsaddons-dev (>= 6.6.0~),
+               libxkbcommon-dev,
+               qt6-base-dev (>= 6.7.0~),
+               xauth,
+               xvfb,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/libkdepim
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libkdepim
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libkdepim
+Rules-Requires-Root: no
+
+Package: libkdepim-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: KDE PIM library - data files
+ This is the internal runtime package for applications from the KDE PIM module.
+ It contains data files used by the library.
+ .
+ This package is part of the KDE PIM module.
+
+Package: libkdepim-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkpim6libkdepim6 (= ${binary:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Breaks: libkf5libkdepim-dev,
+Replaces: libkf5libkdepim-dev,
+Description: KDE PIM library - development files
+ This is the internal runtime package for applications from the KDE PIM module.
+ It contains headers, and the libraries needed to build some of the KDE PIM
+ applications.
+ .
+ This package is part of the KDE PIM module.
+
+Package: libkdepim-plugins
+Architecture: any
+Multi-Arch: same
+Depends: libkdepim-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM library - plugins
+ This is the internal runtime package for applications from the KDE PIM module.
+ It contains plugins that are distributed with the library.
+ .
+ This package is part of the KDE PIM module.
+
+Package: libkpim6libkdepim6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libkdepim-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Recommends: libkdepim-plugins,
+Description: KDE PIM library
+ This is the internal runtime package for applications from the KDE PIM module.
+ It contains shared libraries and data which most of KDE PIM applications use.
+ .
+ This package is part of the KDE PIM module and hold the part of libkdepim
+ that do not depend on Akonadi.

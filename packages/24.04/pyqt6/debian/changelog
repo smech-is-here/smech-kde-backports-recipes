@@ -1,0 +1,219 @@
+pyqt6 (6.10.2-2build5~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:45:17 +0200
+
+pyqt6 (6.10.2-2build5) resolute; urgency=medium
+
+  * No-change rebuild with Python 3.14 as default
+
+ -- Graham Inggs <ginggs@ubuntu.com>  Sun, 01 Mar 2026 15:21:01 +0000
+
+pyqt6 (6.10.2-2build4) resolute; urgency=medium
+
+  * No-change rebuild for Qt 6.10.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 16 Feb 2026 21:19:53 +0000
+
+pyqt6 (6.10.2-2) unstable; urgency=medium
+
+  * Build-depend on qt6-base-private-dev (closes: #1127923).
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Mon, 16 Feb 2026 10:41:46 +0300
+
+pyqt6 (6.10.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Drop Revert-changes-for-createMimeDataFromSelection.patch, included in
+    the new release.
+  * Bump copyright years.
+  * Drop ‘Priority: optional’, it became default in dpkg 1.22.12.
+  * Bump Standards-Version to 4.7.3, no changes needed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Thu, 08 Jan 2026 20:29:56 +0300
+
+pyqt6 (6.10.1-2) unstable; urgency=medium
+
+  * Revert ownership changes for createMimeDataFromSelection() from 6.10.1
+    (closes: #1123850, #1123860).
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 24 Dec 2025 13:46:40 +0300
+
+pyqt6 (6.10.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump required python3-sipbuild version to 6.15.0-2.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Mon, 15 Dec 2025 23:46:31 +0300
+
+pyqt6 (6.10.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump required versions of SIP and python3-pyqtbuild.
+  * Drop ‘Rules-Requires-Root: no’, it became default in dpkg 1.22.13.
+  * Update debian/watch to version 5.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Fri, 24 Oct 2025 14:05:46 +0300
+
+pyqt6 (6.9.1-2) unstable; urgency=medium
+
+  * Upload to unstable (closes: #1116687, #1117763).
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 14 Oct 2025 09:11:05 +0300
+
+pyqt6 (6.9.1-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Drop Specify-base-class-for-enums-in-qlocale.sip.patch, included in the
+    new release.
+  * Bump required SIP to 6.12, according to pyproject.toml.
+  * Update install files to use lowercase name for the dist-info directory.
+  * Add pyqt6-*.dist-info/licenses to debian/not-installed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Fri, 13 Jun 2025 12:33:35 +0300
+
+pyqt6 (6.9.0-2) unstable; urgency=medium
+
+  * Specify base class for enums in qlocale.sip (closes: #1088101).
+    - Bump python3-sipbuild build-dependency to 6.10.0-2~ to make it work.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 25 May 2025 23:10:50 +0300
+
+pyqt6 (6.9.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.7.2, no changes needed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 09 Apr 2025 20:48:04 +0300
+
+pyqt6 (6.8.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update debian/watch to support lowercase (PEP 625) tarball names.
+  * Bump copyright years.
+  * Add python3-pyqt6.qtstatemachine package.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 08 Feb 2025 19:14:49 +0300
+
+pyqt6 (6.8.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump required SIP to 6.9 and python3-pyqtbuild to 1.17.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Fri, 13 Dec 2024 23:21:08 +0300
+
+pyqt6 (6.7.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump required SIP version to 6.8.6.
+  * Bump required python3-pyqt6.sip version to 13.8.
+  * Update debian/copyright.
+  * Export LC_ALL=C.UTF-8 to fix warnings from qmake.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 27 Jul 2024 21:34:46 +0300
+
+pyqt6 (6.7.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump required SIP version to 6.8.
+  * Update debian/copyright.
+  * Remove libqt6opengl6-dev build-dependency (merged into qt6-base-dev).
+  * Bump Standards-Version to 4.7.0, no changes needed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 04 May 2024 18:46:39 +0300
+
+pyqt6 (6.6.1-2) unstable; urgency=medium
+
+  * Do not use dh_python3 on examples (closes: #1057674).
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 09 Dec 2023 17:40:03 +0300
+
+pyqt6 (6.6.1-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 05 Dec 2023 23:28:22 +0300
+
+pyqt6 (6.6.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump python3-pyqt6.sip required version to 13.6.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 11 Nov 2023 18:52:21 +0300
+
+pyqt6 (6.5.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump python3-pyqtbuild required version to 1.15.
+  * Install PyQt6.QtSpatialAudio module in python3-pyqt6.qtmultimedia.
+  * Change shebangs to /usr/bin/python3 in examples.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 25 Jul 2023 13:37:34 +0300
+
+pyqt6 (6.4.2-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 07 Feb 2023 22:07:52 +0400
+
+pyqt6 (6.4.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump upstream copyright year.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 29 Jan 2023 19:27:41 +0400
+
+pyqt6 (6.4.0-3) unstable; urgency=medium
+
+  * Bump Standards-Version to 4.6.2, no changes needed.
+  * Upload to unstable.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 07 Jan 2023 18:04:24 +0400
+
+pyqt6 (6.4.0-2) experimental; urgency=medium
+
+  [ Pino Toscano ]
+  * Make pyqt6 buildable on non-Linux architectures:
+    - limit the qt6-connectivity-dev build dependency as linux-any, as the
+      Qt Connectivity modules are supported only on Linux (at least w.r.t.
+      Unix OSes)
+    - limit the python3-pyqt6.qtbluetooth, and python3-pyqt6.qtnfc binaries
+      as linux-any, as they use libraries of Qt Connectivity
+
+  [ Dmitry Shachnev ]
+  * Use the new names for Qt 6 -dev packages.
+  * Add packages for QtPdf and QtTextToSpeech modules (closes: #1021209).
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 03 Jan 2023 13:12:52 +0300
+
+pyqt6 (6.4.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update debian/source/lintian-overrides for Lintian pointed hints.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Fri, 14 Oct 2022 19:21:32 +0300
+
+pyqt6 (6.3.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Install upstream NEWS file in all packages.
+  * Bump python3-pyqt6.sip required version to 13.4.
+  * Bump Standards-Version to 4.6.1, no changes needed.
+  * Upload to unstable.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 21 Jun 2022 12:25:15 +0300
+
+pyqt6 (6.3.0-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Build-depend on qt6-base-dev ≥ 6.2.4+dfsg-3~ which depends on libgl-dev.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 20 Apr 2022 12:52:36 +0300
+
+pyqt6 (6.2.3-1) experimental; urgency=medium
+
+  * Initial release (closes: #1009244).
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Mon, 11 Apr 2022 14:02:57 +0300

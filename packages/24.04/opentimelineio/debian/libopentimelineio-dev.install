@@ -1,0 +1,6 @@
+usr/include/opentime/
+usr/include/opentimelineio/
+usr/lib/*/cmake/opentime/
+usr/lib/*/cmake/opentimelineio/
+usr/lib/*/libopentime.so
+usr/lib/*/libopentimelineio.so

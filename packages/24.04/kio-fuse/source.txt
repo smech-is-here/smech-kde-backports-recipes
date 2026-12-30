@@ -1,0 +1,7 @@
+Source: kio-fuse
+Version: 5.1.1-1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kio-fuse/5.1.1-1~bpo24.04.2/kio-fuse_5.1.1-1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kio-fuse/5.1.1-1~bpo24.04.2/kio-fuse_5.1.1-1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kio-fuse/5.1.1-1~bpo24.04.2/kio-fuse_5.1.1.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kio-fuse/5.1.1-1~bpo24.04.2/kio-fuse_5.1.1.orig.tar.xz.asc

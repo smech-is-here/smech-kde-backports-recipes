@@ -1,0 +1,6 @@
+Source: libquazip1-qt6
+Version: 1.5-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libquazip1-qt6/1.5-1~bpo24.04.1/libquazip1-qt6_1.5-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libquazip1-qt6/1.5-1~bpo24.04.1/libquazip1-qt6_1.5-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libquazip1-qt6/1.5-1~bpo24.04.1/libquazip1-qt6_1.5.orig.tar.gz

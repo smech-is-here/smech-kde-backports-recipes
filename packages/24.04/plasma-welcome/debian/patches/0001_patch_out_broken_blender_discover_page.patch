@@ -1,0 +1,13 @@
+diff --git a/src/qml/pages/Discover.qml b/src/qml/pages/Discover.qml
+index 657fb8c1..47fe3c4e 100644
+--- a/src/qml/pages/Discover.qml
++++ b/src/qml/pages/Discover.qml
+@@ -56,7 +56,7 @@ Welcome.Page {
+                 model: ListModel {
+                     id: appsModel
+                     ListElement { name: "Krita"; appstream: "org.kde.krita"; snap: "krita"; icon: "krita.svg" }
+-                    ListElement { name: "Blender"; appstream: "org.blender.Blender"; snap: "blender"; icon: "blender.svg" }
++                    // ListElement { name: "Blender"; appstream: "org.blender.Blender"; snap: "blender"; icon: "blender.svg" }
+                     ListElement { name: "VLC"; appstream: "org.videolan.VLC"; snap: "vlc"; icon: "vlc.png" }
+                     ListElement { name: "GIMP"; appstream: "org.gimp.GIMP"; snap: "gimp"; icon: "gimp.svg" }
+                     ListElement { name: "KStars"; appstream: "org.kde.kstars.desktop"; snap: "kstars"; icon: "kstars.svg" }

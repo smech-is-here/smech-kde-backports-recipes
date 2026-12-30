@@ -1,0 +1,3 @@
+org.kde.kamoso kamoso
+org.freedesktop.gstreamer.Qt6GLVideoItem gstreamer1.0-qt6
+QtGraphicalEffects

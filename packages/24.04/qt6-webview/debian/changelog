@@ -1,0 +1,319 @@
+qt6-webview (6.10.2-1~bpo24.04.5) noble; urgency=medium
+
+  * Drop the TransitiveExtras entries for the two Private modules, which
+    generate none.
+
+ -- Smech <smech@smech.xyz>  Wed, 30 Dec 2026 11:27:31 +0200
+
+qt6-webview (6.10.2-1~bpo24.04.4) noble; urgency=medium
+
+  * Install the *TransitiveExtras.cmake files that noble's CMake
+    generates and the CMake config includes.
+
+ -- Smech <smech@smech.xyz>  Wed, 30 Dec 2026 10:00:22 +0200
+
+qt6-webview (6.10.2-1~bpo24.04.3) noble; urgency=medium
+
+  * Build changes for noble: documentation packages dropped and the docs
+    build skipped (the documentation tools come from qt6-tools, which
+    needs these modules first); dh_missing only lists unpackaged files
+    (the *TransitiveExtras.cmake files that the noble CMake generates
+    are not listed in the packaging).
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:07:52 +0200
+
+qt6-webview (6.10.2-1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:16:55 +0000
+
+qt6-webview (6.10.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.10.2).
+  * Bump Qt B-Ds to 6.10.2.
+  * Update d/watch to format version 5.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+  * Bump Standards-Version to 4.7.3 (no changes needed).
+  * Remove Priority: optional, not needed anymore.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 08 Feb 2026 14:39:03 +0100
+
+qt6-webview (6.9.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Enable ccache only whhen build in corresponding build profile.
+  * Drop Rules-Requires-Root: no, not needed any more.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 02 Nov 2025 19:25:33 +0100
+
+qt6-webview (6.9.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 22 Sep 2025 21:15:53 +0200
+
+qt6-webview (6.9.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.2).
+  * Bump Qt B-Ds to 6.9.2.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 15 Sep 2025 19:43:30 +0200
+
+qt6-webview (6.9.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Install missing cmake-files.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 17 Aug 2025 10:47:02 +0200
+
+qt6-webview (6.9.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.1).
+  * Bump Qt B-Ds to 6.9.1.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+  * Bump Standards-Version to 4.7.2 (no changes needed).
+  * Remove inactive uploaders, thank you for your work.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 15 Aug 2025 18:18:39 +0200
+
+qt6-webview (6.8.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Mar 2025 13:34:50 +0100
+
+qt6-webview (6.8.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.8.2).
+  * Bump Qt B-Ds to 6.8.2.
+  * Update list of installed files.
+  * Fix handling of private symbols.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 13 Feb 2025 18:41:53 +0100
+
+qt6-webview (6.7.2-4) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Use dh_qmldeps to detect QML dependencies.
+  * Add qml6-module packages to -dev package for QML dependency detection.
+  * Use dh-sequence-pkgkde-symbolshelper instead of --with.
+  * Enable QML detection for examples package.
+
+  [ Patrick Franz ]
+  * Fix dependencies for the private symbols.
+  * Install cmake-files for QmlPlugins.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 22 Nov 2024 00:07:52 +0100
+
+qt6-webview (6.7.2-3) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 05 Oct 2024 02:15:16 +0200
+
+qt6-webview (6.7.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Fix handling of private symbols.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 08 Sep 2024 14:54:42 +0200
+
+qt6-webview (6.7.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.7.2).
+  * Bump Qt B-Ds to 6.7.2.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 07 Sep 2024 10:52:19 +0200
+
+qt6-webview (6.6.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 06 Jun 2024 18:48:58 +0200
+
+qt6-webview (6.6.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.2).
+  * Bump Qt B-Ds to 6.6.2.
+  * Build-depend on pkgconf instead of pkg-config as the latter has been
+    superseded by the former.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 17 Feb 2024 20:16:09 +0100
+
+qt6-webview (6.6.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.1).
+  * Bump Qt B-Ds to 6.6.1.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+  * Remove binary package libqt6webviewquick6.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 14 Dec 2023 06:48:44 +0100
+
+qt6-webview (6.4.2-6) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Limit qt6-webview-examples to architectures where it can be built.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 02 Aug 2023 15:49:23 +0200
+
+qt6-webview (6.4.2-5) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Fix build failure for arch:all.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 27 Jul 2023 22:39:06 +0200
+
+qt6-webview (6.4.2-4) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 27 Jul 2023 20:28:28 +0200
+
+qt6-webview (6.4.2-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Remove build-dependency on libqt6opengl6-dev as it has been merged
+    into qt6-base-dev.
+  * Add binary package for examples (Closes: #1042348).
+  * Add binary packages for documentation.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 26 Jul 2023 23:46:21 +0200
+
+qt6-webview (6.4.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Pass QT_HOST_PATH to cmake in cross-builds, thx to Helmut Grohne.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 15 Jun 2023 22:09:31 +0200
+
+qt6-webview (6.4.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Switch to the official 6.4.2 tarball, the tarball is the same.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 17 Jan 2023 20:14:22 +0100
+
+qt6-webview (6.4.2~rc1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 30 Dec 2022 16:59:36 +0100
+
+qt6-webview (6.4.2~rc1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.2).
+  * Bump Qt B-Ds to 6.4.2.
+  * Bump Standards-Version to 4.6.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 27 Dec 2022 22:29:44 +0100
+
+qt6-webview (6.4.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.1).
+  * Bump Qt B-Ds to 6.4.1.
+  * Enable link time optimization.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 19 Nov 2022 00:55:26 +0100
+
+qt6-webview (6.4.0-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Bump minimum CMake version in order to get pkg-config's .pc files.
+
+  [ Patrick Franz ]
+  * Increase CMake verbosity level.
+  * New upstream release (6.4.0).
+  * Bump Qt B-Ds to 6.4.0.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 13 Oct 2022 12:38:24 +0200
+
+qt6-webview (6.3.1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 15 Aug 2022 19:24:18 +0200
+
+qt6-webview (6.3.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.1).
+  * Bump Qt B-Ds to 6.3.1.
+  * Bump Standards-Version to 4.6.1 (no changes needed).
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 18 Jul 2022 19:58:31 +0200
+
+qt6-webview (6.3.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.0).
+  * Bump Qt B-Ds to 6.3.0.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 20 Jun 2022 02:39:41 +0200
+
+qt6-webview (6.2.4-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 22 Apr 2022 20:08:11 +0200
+
+qt6-webview (6.2.4-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Enable architectures armhf and i386 for qt6-webview.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 11 Apr 2022 19:06:05 +0200
+
+qt6-webview (6.2.4-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.4).
+  * Bump Qt B-Ds to 6.2.4.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 03 Apr 2022 01:48:32 +0200
+
+qt6-webview (6.2.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 15 Feb 2022 22:24:48 +0100
+
+qt6-webview (6.2.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Limit build to amd64 and arm64 as qt6-webengine is only available on
+    those architectures.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 04 Feb 2022 10:45:36 +0100
+
+qt6-webview (6.2.2-1) experimental; urgency=medium
+
+  * Initial release (Closes: #1000168)
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 18 Jan 2022 20:23:22 +0100

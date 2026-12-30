@@ -1,0 +1,3 @@
+usr/include/KPim6/KCalUtils/*
+usr/lib/*/cmake/KPim6CalendarUtils/*
+usr/lib/*/libKPim6CalendarUtils.so

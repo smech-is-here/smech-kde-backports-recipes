@@ -1,0 +1,6 @@
+usr/include/KPim6/MailImporter/
+usr/include/KPim6/MailImporterAkonadi/
+usr/lib/*/cmake/KPim6MailImporter/
+usr/lib/*/cmake/KPim6MailImporterAkonadi/
+usr/lib/*/libKPim6MailImporter.so
+usr/lib/*/libKPim6MailImporterAkonadi.so

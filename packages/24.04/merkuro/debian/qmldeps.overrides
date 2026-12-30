@@ -1,0 +1,9 @@
+org.kde.merkuro merkuro
+org.kde.merkuro.mail merkuro
+org.kde.merkuro.mail.settings merkuro
+org.kde.merkuro.mail.desktop merkuro
+org.kde.merkuro.utils merkuro
+org.kde.merkuro.calendar.private merkuro
+org.kde.merkuro.calendar merkuro
+org.kde.raven
+org.kde.akonadi

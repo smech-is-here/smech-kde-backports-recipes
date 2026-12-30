@@ -1,0 +1,51 @@
+libdisplay-info (0.3.0-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble for KWin 6.6.
+
+ -- Smech <smech@smech.xyz>  Wed, 30 Dec 2026 09:53:50 +0200
+
+libdisplay-info (0.3.0-1) unstable; urgency=medium
+
+  * New upstream release (Closes: #1116041).
+
+ -- Marc Dequènes (Duck) <Duck@DuckCorp.org>  Sat, 08 Nov 2025 18:04:57 +0900
+
+libdisplay-info (0.2.0-2) unstable; urgency=medium
+
+  * Reupload to unstable.
+
+ -- Marc Dequènes (Duck) <Duck@DuckCorp.org>  Thu, 25 Jul 2024 17:57:27 +0900
+
+libdisplay-info (0.2.0-1) experimental; urgency=medium
+
+  [ Marc Dequènes ]
+  * NUR with new SONAME.
+  * Bump Standards-Version to 4.7.0 (no changes).
+
+  [ Jeremy Bícha ]
+  * Fix watch file.
+  * Enable partial test and autopkgtests.
+
+ -- Marc Dequènes (Duck) <Duck@DuckCorp.org>  Fri, 19 Jul 2024 15:36:43 +0900
+
+libdisplay-info (0.1.1-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Marc Dequènes (Duck) <Duck@DuckCorp.org>  Sun, 09 Jul 2023 19:43:49 +0900
+
+libdisplay-info (0.1.1-1) experimental; urgency=medium
+
+  * NUR:
+    - remove obsolete shared_lib.patch
+    - pkgconfig file is now libdisplay-info.pc
+      (upstream choice now that a shared library is officially released)
+  * Fix watch file version matching.
+
+ -- Marc Dequènes (Duck) <Duck@DuckCorp.org>  Wed, 08 Mar 2023 14:48:24 +0900
+
+libdisplay-info (0.0.0+20230207+git506925a-1) unstable; urgency=medium
+
+  * Initial release.
+
+ -- Marc Dequènes (Duck) <Duck@DuckCorp.org>  Tue, 07 Feb 2023 23:36:21 +0900

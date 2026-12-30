@@ -1,0 +1,6 @@
+Source: openxr-sdk-source
+Version: 1.1.47~ds-2build1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/openxr-sdk-source/1.1.47~ds-2build1~bpo24.04.1/openxr-sdk-source_1.1.47~ds-2build1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/openxr-sdk-source/1.1.47~ds-2build1~bpo24.04.1/openxr-sdk-source_1.1.47~ds-2build1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/openxr-sdk-source/1.1.47~ds-2build1~bpo24.04.1/openxr-sdk-source_1.1.47~ds.orig.tar.xz

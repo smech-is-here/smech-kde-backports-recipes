@@ -1,0 +1,6 @@
+Source: pyqt-builder
+Version: 1.19.0+dfsg-1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pyqt-builder/1.19.0+dfsg-1~bpo24.04.2/pyqt-builder_1.19.0+dfsg-1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pyqt-builder/1.19.0+dfsg-1~bpo24.04.2/pyqt-builder_1.19.0+dfsg-1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pyqt-builder/1.19.0+dfsg-1~bpo24.04.2/pyqt-builder_1.19.0+dfsg.orig.tar.xz

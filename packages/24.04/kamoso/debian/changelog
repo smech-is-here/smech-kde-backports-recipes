@@ -1,0 +1,803 @@
+kamoso (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:27 +0000
+
+kamoso (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:46:20 +0000
+
+kamoso (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:19:11 +0000
+
+kamoso (25.12.1-0ubuntu3) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 21:46:26 +0000
+
+kamoso (25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * Rebuild for release.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 15:09:10 +0000
+
+kamoso (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 10:59:23 +0000
+
+kamoso (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:16:17 +0000
+
+kamoso (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:00:51 +0000
+
+kamoso (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+  * Update build-deps and deps with the info from cmake.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:50:06 +0000
+
+kamoso (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:11:38 +0000
+
+kamoso (25.08.2-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 25 Oct 2025 09:22:12 +0100
+
+kamoso (25.08.2-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.08.2).
+  * Build against Qt6, update build-deps and deps with the info from cmake.
+  * Refresh copyright information.
+  * Drop Rules-Requires-Root: no, not needed anymore since trixie.
+  * Replace manual QML runtime dependencies with dh_qmldeps.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 24 Oct 2025 22:29:40 +0200
+
+kamoso (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:38:16 +0100
+
+kamoso (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:39:58 +0100
+
+kamoso (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:02:36 +0100
+
+kamoso (25.04.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Bump Standards-Version to 4.7.2, no change required.
+  * Add lintian override for GUI program without command line arguments
+    not shipping a manual.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 18:57:12 +0200
+
+kamoso (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:44:06 +0100
+
+kamoso (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:37:34 +0000
+
+kamoso (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:12:10 +0000
+
+kamoso (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 14:26:41 +0000
+
+kamoso (24.12.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Update project homepage.
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 25 Dec 2024 22:33:09 +0100
+
+kamoso (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:05:57 +0000
+
+kamoso (24.11.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (RC) release (24.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 29 Nov 2024 14:03:48 +0000
+
+kamoso (24.11.80-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (beta) release (24.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 24 Nov 2024 12:34:18 +0000
+
+kamoso (24.08.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 07 Nov 2024 11:37:09 +0000
+
+kamoso (24.08.2-2ubuntu1) plucky; urgency=medium
+
+  * Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 04 Nov 2024 13:16:47 +0000
+
+kamoso (24.08.2-2) plucky; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Update project homepage.
+
+  [ Simon Quigley ]
+  * Merge from Debian Experimental.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 02 Nov 2024 17:51:54 -0500
+
+kamoso (24.08.2-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (24.08.2).
+  * Switch away from transitional pkg-config build dependency.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 14 Oct 2024 19:21:22 +0200
+
+kamoso (23.08.5-0ubuntu4) noble; urgency=medium
+
+  * No-change rebuild for CVE-2024-3094
+
+ -- William Grant <wgrant@ubuntu.com>  Mon, 01 Apr 2024 17:06:27 +1100
+
+kamoso (23.08.5-0ubuntu3) noble; urgency=medium
+
+  * No-change rebuild against libqt5core5t64
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 15 Mar 2024 04:42:24 +0000
+
+kamoso (23.08.5-0ubuntu2) noble; urgency=medium
+
+  * No-change rebuild against libglib2.0-0t64
+
+ -- Steve Langasek <steve.langasek@ubuntu.com>  Fri, 08 Mar 2024 05:13:10 +0000
+
+kamoso (23.08.5-0ubuntu1) noble; urgency=medium
+
+  * New upstream release (23.08.5)
+
+ -- Scarlett Moore <sgmoore@debian.org>  Thu, 22 Feb 2024 09:36:02 -0700
+
+kamoso (23.08.4-0ubuntu1) noble; urgency=medium
+
+  * New upstream release (23.08.4)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Wed, 13 Dec 2023 10:12:43 +0000
+
+kamoso (23.08.3-0ubuntu1) noble; urgency=medium
+
+  * New upstream release (23.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 09 Nov 2023 11:32:04 +0000
+
+kamoso (23.08.2-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Jesse Rhodes ]
+  * New upstream release (23.08.2).
+
+  [ Aurélien COUDERC ]
+  * Add/update Heiko Becker in upstream signing keys.
+
+ -- Jesse Rhodes <jesse@sney.ca>  Tue, 24 Oct 2023 16:47:50 -0400
+
+kamoso (23.08.2-0ubuntu1) noble; urgency=medium
+
+  * New upstream release (23.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 26 Oct 2023 12:28:20 +0100
+
+kamoso (23.08.1-0ubuntu1) mantic; urgency=medium
+
+  * New upstream release (23.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Sep 2023 11:56:28 +0100
+
+kamoso (23.08.0-0ubuntu1) mantic; urgency=medium
+
+  * New upstream release (23.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 24 Aug 2023 12:51:21 +0100
+
+kamoso (23.07.90-0ubuntu1) mantic; urgency=medium
+
+  * New upstream (beta) release (23.07.80)
+  * New upstream (RC) release (23.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 15 Aug 2023 02:31:19 +0100
+
+kamoso (23.04.3-0ubuntu1) mantic; urgency=medium
+
+  * New upstream release (23.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Jul 2023 14:43:43 +0100
+
+kamoso (23.04.2-0ubuntu1) mantic; urgency=medium
+
+  * New upstream release (23.04.1)
+  * New upstream release (23.04.2)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sat, 10 Jun 2023 11:54:39 +0100
+
+kamoso (22.12.3-2) unstable; urgency=medium
+
+  * Team upload.
+  * Remove inactive Uploaders.
+  * Modernize building:
+    - add the dh-sequence-kf5 build dependency to use the kf5 addon
+      automatically, removing pkg-kde-tools
+    - drop all the manually specified addons and buildsystem for dh
+  * CI: enable again blhc, as it works fine now with blhc 0.13.
+  * Re-export upstream signing key without extra signatures.
+  * Mark the xauth, and xvfb build dependencies as !nocheck, as they are needed
+    only during dh_auto_test.
+  * Add the gstreamer1.0-plugins-bad dependency, needed for at least
+    wrappercamerabinsrc. (Closes: #984705)
+
+ -- Pino Toscano <pino@debian.org>  Sun, 12 Mar 2023 07:21:23 +0100
+
+kamoso (22.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.3).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 11:57:45 +0100
+
+kamoso (22.12.3-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (22.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 02 Mar 2023 00:35:27 +0000
+
+kamoso (22.12.2-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (22.12.2)
+
+ -- Simon Quigley <tsimonq2@kubuntu.org>  Sat, 11 Feb 2023 14:12:33 -0600
+
+kamoso (22.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.1).
+  * Bump Standards-Version to 4.6.2, no change required.
+  * Add Albert Astals Cid’s master key to upstream signing keys.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 06 Jan 2023 22:33:53 +0100
+
+kamoso (22.12.1-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (22.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jan 2023 11:12:19 +0000
+
+kamoso (22.12.0-2ubuntu1) lunar; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Update upstream signing key.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 01 Jan 2023 12:41:53 +0000
+
+kamoso (22.12.0-2) unstable; urgency=medium
+
+  * Upload with a correctly released changelog.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 10 Dec 2022 16:04:29 +0100
+
+kamoso (22.12.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.08.3).
+  * Bump Standards-Version to 4.6.1, no change required.
+  * New upstream release (22.11.90).
+  * New upstream release (22.12.0).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 10 Dec 2022 00:12:50 +0100
+
+kamoso (22.12.0-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (22.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 09 Dec 2022 19:06:23 +0000
+
+kamoso (22.11.90-0ubuntu1) lunar; urgency=medium
+
+  * New upstream (RC) release (22.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Nov 2022 16:02:49 +0000
+
+kamoso (22.11.80-0ubuntu1) lunar; urgency=medium
+
+  * New upstream (beta) release (22.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Nov 2022 10:48:22 +0000
+
+kamoso (22.08.3-0ubuntu1) lunar; urgency=medium
+
+  * New upstream release (22.08.2)
+  * New upstream release (22.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 07 Nov 2022 11:06:23 +0000
+
+kamoso (22.08.1-0ubuntu1) kinetic; urgency=medium
+
+  * New upstream release (22.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Sep 2022 07:37:11 +0100
+
+kamoso (22.08.0-0ubuntu1) kinetic; urgency=medium
+
+  * New upstream release (22.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 24 Aug 2022 09:47:22 +0100
+
+kamoso (22.04.3-0ubuntu1) kinetic; urgency=medium
+
+  * New upstream release (22.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 07 Jul 2022 09:24:43 +0100
+
+kamoso (22.04.2-0ubuntu1) kinetic; urgency=medium
+
+  * New upstream release (22.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 09 Jun 2022 07:58:33 +0100
+
+kamoso (22.04.1-0ubuntu1) kinetic; urgency=medium
+
+  * New upstream release (22.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 11 May 2022 20:55:36 +0100
+
+kamoso (22.04.0-0ubuntu1) kinetic; urgency=medium
+
+  * New upstream release (22.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 02 May 2022 06:45:02 +0100
+
+kamoso (21.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (21.12.3).
+  * Bump Standards-Version to 4.6.0, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 06 Mar 2022 20:05:27 +0100
+
+kamoso (21.12.3-0ubuntu1) jammy; urgency=medium
+
+  * New upstream release (21.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Mar 2022 10:07:40 +0000
+
+kamoso (21.12.2-0ubuntu1) jammy; urgency=medium
+
+  [ José Manuel Santamaría Lema ]
+  * Update upstream signing key
+  * Add signature support to debian/watch
+
+  [ Rik Mills ]
+  * New upstream release (21.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Feb 2022 07:14:12 +0000
+
+kamoso (21.12.1-0ubuntu1) jammy; urgency=medium
+
+  * New upstream release (21.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Jan 2022 10:22:03 +0000
+
+kamoso (21.12.0-0ubuntu1) jammy; urgency=medium
+
+  * New upstream release (21.12.0)
+  * Set maintainer to Kubuntu Developers.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 09 Dec 2021 11:18:57 +0000
+
+kamoso (21.11.90-0ubuntu2) jammy; urgency=medium
+
+  * Add Kubuntu Vcs fields.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 28 Nov 2021 19:02:57 +0000
+
+kamoso (21.11.90-0ubuntu1) jammy; urgency=medium
+
+  * New upstream (RC) release (21.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 26 Nov 2021 13:14:23 +0000
+
+kamoso (21.11.80-0ubuntu1) jammy; urgency=medium
+
+  * New upstream (beta) release (21.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 21 Nov 2021 18:23:34 +0000
+
+kamoso (21.08.3-0ubuntu1) jammy; urgency=medium
+
+  [ José Manuel Santamaría Lema ]
+  * New upstream release (21.08.2)
+
+  [ Rik Mills ]
+  * New upstream release (21.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 15 Nov 2021 09:37:28 +0000
+
+kamoso (21.08.1-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (21.08.1)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Thu, 09 Sep 2021 22:31:12 +0100
+
+kamoso (21.08.0-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.0).
+
+ -- Norbert Preining <norbert@preining.info>  Mon, 16 Aug 2021 15:47:50 +0900
+
+kamoso (21.08.0-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (21.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Aug 2021 08:59:27 +0100
+
+kamoso (21.07.90-0ubuntu1) impish; urgency=medium
+
+  * New upstream (RC) release (21.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 02 Aug 2021 12:52:08 +0100
+
+kamoso (21.07.80-0ubuntu1) impish; urgency=medium
+
+  * New upstream (beta) release (21.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 18 Jul 2021 20:31:27 +0100
+
+kamoso (21.04.3-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (21.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jul 2021 11:40:17 +0100
+
+kamoso (21.04.2-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (21.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 10 Jun 2021 10:36:39 +0100
+
+kamoso (21.04.1-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (21.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 13 May 2021 09:03:26 +0100
+
+kamoso (21.04.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.0).
+  * Borrow minimal upstream signing key from k3b.
+  * Drop Kubuntu from maintainer name.
+  * Added myself to the uploaders.
+
+ -- Norbert Preining <norbert@preining.info>  Tue, 27 Apr 2021 11:19:20 +0900
+
+kamoso (21.04.0-0ubuntu1) impish; urgency=medium
+
+  * New upstream release (21.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 29 Apr 2021 01:31:45 +0100
+
+kamoso (20.12.3-0ubuntu1) hirsute; urgency=medium
+
+  * New upstream release (20.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 04 Mar 2021 15:16:48 +0000
+
+kamoso (20.12.2-0ubuntu1) hirsute; urgency=medium
+
+  * New upstream release (20.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 04 Feb 2021 09:51:12 +0000
+
+kamoso (20.12.1-1) unstable; urgency=medium
+
+  * New upstream release (20.12.1).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 07 Jan 2021 22:56:09 +0100
+
+kamoso (20.12.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Add upstream metadata.
+  * New upstream release (20.12.0).
+  * Update build dependencies according to the upstream build system:
+    - GStreamer >= 1.10
+  * Add missing QML rumtime dependencies.
+  * Refresh copyright information.
+  * Bump Standards-Version to 4.5.1, no change required.
+  * Refresh upstream metadata.
+  * Removed Maximiliano Curia from the uploaders, thanks for your work
+    on the package!
+  * Added myself to the uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 02 Jan 2021 11:56:20 +0100
+
+kamoso (20.08.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release (20.08.2).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 27 Oct 2020 00:10:56 +0100
+
+kamoso (20.08.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 03 Sep 2020 16:46:57 +0200
+
+kamoso (20.08.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update the build dependencies according to the upstream build system:
+    - bump KF packages to 5.70.0
+
+ -- Pino Toscano <pino@debian.org>  Fri, 14 Aug 2020 12:02:51 +0200
+
+kamoso (20.04.3-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Drop the Debian man page, as it is outdated, and it offers no useful
+    information.
+  * Explicitly add the gettext build dependency.
+  * Add the configuration for the CI on salsa.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 03 Aug 2020 11:46:58 +0200
+
+kamoso (20.04.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release (20.04.1).
+  * Release to unstable.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 05 Jun 2020 11:51:35 +0200
+
+kamoso (20.04.0-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (20.04.0):
+    - Bump KDE frameworks required version to 5.63 or greater.
+  * Update debian/watch to new release-service URL.
+  * Fix typo in CC0-1.0 header stanza in debian/copyright.
+  * Borrow minimal upstream signing key from k3b.
+  * Refresh and simplify copyright information.
+  * Remove explicit --as-needed from linker flags, it’s now injected by
+    default.
+  * Bump standards version to 4.5.0 (no change required).
+  * Bump debhelper compat level to 13.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 04 May 2020 15:53:42 +0200
+
+kamoso (19.08.3-2) unstable; urgency=medium
+
+  * Add missing build dependency to libkf5notifications-dev.
+  * Make build dependencies to KDE Frameworks >= 5.56 according to the
+    upstream build system.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 15 Dec 2019 00:02:14 +0100
+
+kamoso (19.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (19.08.3).
+  * Move debian/copyright to machine readable format 1.0 and complete
+    review.
+  * debian/control:
+    - move to debhelper-compat, bump version to 12
+    - set Rules-Requires-Root: no
+    - point to new Homepage URL
+  * Add hardening=+all build option.
+  * Bump standards version to 4.4.1 (no change needed).
+  * Add upstream signing key and signature check in debian/watch.
+
+  [ Maximiliano Curia ]
+  * New revision
+
+  [ John Scott ]
+  * Add qml-module-org-kde-kirigami2 dependency (Closes: #914441).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 14 Dec 2019 09:15:59 +0100
+
+kamoso (18.04.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * Make the test suite non-fatal for now, as there are failures (in LLVM?)
+    at least on armhf, and mips64el.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 22 Apr 2018 23:21:22 +0200
+
+kamoso (18.04.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Bump the libkf5purpose-dev build dependency to >= 5.44.0~, to make sure
+    to build with the Frameworks version of it.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 22 Apr 2018 11:37:59 +0200
+
+kamoso (18.04.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update watch file, as it is part of Applications now.
+  * Update the build dependencies:
+    - remove libkf5declarative-dev, libqt5gstreamer-dev, and libudev-dev:
+      no more needed
+    - add libqt5opengl5-dev, and qtdeclarative5-dev
+    - bump the version of libkf5purpose-dev to >= 5.44.0~, to make sure the
+      Frameworks version is used
+  * Switch Maintainer to Debian/Kubuntu Qt/KDE Maintainers, like the other
+    sources of Applications.
+  * Bump Priority to optional, like generally used (also extra is deprecated).
+  * Switch Vcs-* fields to salsa.debian.org.
+  * Bump the debhelper compatibility to 11:
+    - bump the debhelper build dependency to 11~
+    - bump compat to 11
+    - remove --parallel for dh, as now done by default
+  * Make sure the test suite can be run:
+    - add the xauth, and xvfb build dependencies
+    - run dh_auto_test under xvfb-run
+    - add the gstreamer1.0-plugins-base build dependency, since it contains
+      gstreamer elements used by the test suite
+  * Bump Standards-Version to 4.1.4, no changes required.
+  * Switch Homepage to https://userbase.kde.org/Kamoso.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 22 Apr 2018 08:58:46 +0200
+
+kamoso (3.2.4-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Rohan Garg ]
+  * New upstream release
+
+  [ Pino Toscano ]
+  * Update Vcs-* fields.
+  * Replace deprecated build dependencies:
+    - kdoctools-dev -> libkf5doctools-dev
+    - kio-dev -> libkf5kio-dev
+  * Remove extra shared-desktop-ontologies build dependency.
+  * Bump Standards-Version to 4.0.0, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 19 Jun 2017 21:47:04 +0200
+
+kamoso (3.2.1-1) unstable; urgency=medium
+
+  [ Pino Toscano ]
+  * New upstream release.
+
+  [ Rohan Garg ]
+  * Fix watch file to take into account the xz extension
+  * Add libkf5purpose-dev to build-depends
+  * Drop all patches, irrelevant or applied upstream
+  * Update rules
+    - No need for special case handling anymore
+  * Update Build-Depends
+  * Drop kipi-plugins from Recommends
+  * Add Depends on qml-modules-org-kde-purpose
+
+  [ Maximiliano Curia ]
+  * Set myself as uploader
+  * Bump Standards-Version to 3.9.8, no changes needed.
+
+ -- Maximiliano Curia <maxy@debian.org>  Tue, 06 Dec 2016 21:03:15 +0100
+
+kamoso (2.0.2-3.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+     Also include /usr/lib/<triplet>/gstreamer-<version>/include.
+     (Closes: #801592)
+
+ -- YunQiang Su <syq@debian.org>  Mon, 12 Oct 2015 18:11:57 +0800
+
+kamoso (2.0.2-3) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Diane Trout ]
+  * Update watch file to http://downloads.kde.org
+  * Backport upstream commit b85e8c187b4eabf9765bc05348f6232ba32c9493
+    to build against QtGstreamer 1.0 API
+  * Change qt-gstreamer build and installation depends to 1.0 API.
+  * Bump Standards-Version to 3.9.6, no changes required.
+  * Add fix-qt-gstreamer-1.0.diff to apply a few hacks to
+    get the pipeline actually open the webcam and write files.
+
+ -- Diane Trout <diane@ghic.org>  Wed, 27 May 2015 20:07:29 -0700
+
+kamoso (2.0.2-2) unstable; urgency=low
+
+  * Team upload.
+
+  [ José Manuel Santamaría Lema ]
+  * Bump debhelper compatibility level to 9. This enables the hardening flags.
+
+  [ Pino Toscano ]
+  * Fix the Vcs-* headers.
+  * Backport upstream commit d3c5946f9f48f5d7a5249995424228fc51c84b67 to
+    include a needed header; patch upstream_add-include.patch.
+  * Backport upstream commits a0aec903b36b52bda1a9a5d2e875af1063747a86 and
+    9f32257a1e930b16e64508e6fbfa9390fc0322ee to fix compatibility with libkipi
+    2.x; patch upstream_libkipi-2.x.diff.
+  * Backport part of upstream commit b8b03322d58a920deac198c2360d65deddccd610
+    to rename the youtube icon to kipiplugin_youtube; patch
+    upstream_rename-icons.diff. Since renaming sources is not viable, rename
+    the actual icons at installation time.
+  * Bump Standards-Version to 3.9.4, no changes required.
+  * Link in as-needed mode.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 19 Jul 2013 15:42:37 +0200
+
+kamoso (2.0.2-1) unstable; urgency=low
+
+  * Initial release (Closes: #577639)
+
+ -- José Manuel Santamaría Lema <panfaust@gmail.com>  Sun, 24 Jul 2011 01:20:38 +0200

@@ -1,0 +1,51 @@
+Source: kgeography
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libkf6configwidgets-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6doctools-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6iconthemes-dev (>= 6.0.0~),
+               libkf6itemviews-dev (>= 6.0.0~),
+               libkf6widgetsaddons-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               pkg-kde-tools,
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://edu.kde.org/kgeography
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kgeography
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kgeography
+
+Package: kgeography
+Architecture: any
+Depends: kgeography-data (>= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Section: misc
+Suggests: khelpcenter,
+Description: geography learning aid for KDE
+ KGeography is an aid for learning about world geography.  You can use it to
+ explore a map, show information about regions and features, and play quiz
+ games to test your geography knowledge.
+ .
+ This package is part of the KDE education module.
+
+Package: kgeography-data
+Architecture: all
+Section: misc
+Depends: ${misc:Depends},
+Description: data files for KGeography
+ This package contains architecture-independent data files for the
+ KGeography geography learning tool, including maps, capitals, and flags.
+ .
+ This package is part of the KDE education module.

@@ -1,0 +1,66 @@
+Source: qt6-networkauth
+Section: libs
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ cmake (>= 3.24~),
+ libgl-dev,
+ libssl-dev,
+ libvulkan-dev [linux-any],
+ ninja-build,
+ pkg-kde-tools,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-base-private-dev (>= 6.10.2+dfsg~)
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-networkauth
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-networkauth.git
+
+Package: libqt6networkauth6
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Pre-Depends: ${misc:Pre-Depends},
+Description: Qt 6 NetworkAuth library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt Network Authorization provides a set of APIs that enable Qt
+ applications to obtain limited access to online accounts and HTTP
+ services without exposing users' passwords.
+ .
+ This package contains the Qt 6 NetworkAuth libraries.
+
+Package: qt6-networkauth-dev
+Provides: libqt6networkauth6-dev (= ${binary:Version}),
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends: libqt6networkauth6 (= ${binary:Version}),
+         qt6-base-dev,
+         ${misc:Depends},
+Breaks: libqt6networkauth6-dev (<< 6.4.1-1~),
+Replaces: libqt6networkauth6-dev (<< 6.4.1-1~),
+Description: Qt 6 NetworkAuth - development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt Network Authorization provides a set of APIs that enable Qt
+ applications to obtain limited access to online accounts and HTTP
+ services without exposing users' passwords.
+ .
+ This package contains the development files needed to build Qt 6 applications
+ using the Qt 6 NetworkAuth library.
+
+Package: qt6-networkauth-examples
+Architecture: any
+Multi-Arch: same
+Section: misc
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 network auth examples
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the examples for the Qt network auth submodule.

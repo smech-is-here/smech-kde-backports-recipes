@@ -1,0 +1,231 @@
+kopeninghours (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:10 +0000
+
+kopeninghours (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:47:40 +0000
+
+kopeninghours (25.12.2-0ubuntu3) resolute; urgency=medium
+
+  * No-change rebuild with Python 3.14 as default
+
+ -- Graham Inggs <ginggs@ubuntu.com>  Sun, 01 Mar 2026 15:20:50 +0000
+
+kopeninghours (25.12.2-0ubuntu2) resolute; urgency=medium
+
+  * Rebuild for release.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 11 Feb 2026 23:48:49 +0000
+
+kopeninghours (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:41:56 +0000
+
+kopeninghours (25.12.1-1ubuntu3) resolute; urgency=medium
+
+  * No-change rebuild for boost 1.90.
+
+ -- Matthias Klose <doko@ubuntu.com>  Wed, 04 Feb 2026 14:20:21 +0100
+
+kopeninghours (25.12.1-1ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild with Python 3.14 as default
+
+ -- Graham Inggs <ginggs@ubuntu.com>  Thu, 22 Jan 2026 21:03:01 +0000
+
+kopeninghours (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Drop now superfluous Qt5/KF5 build deps.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 14 Jan 2026 20:54:07 +0000
+
+kopeninghours (25.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Drop Rules-Requires-Root: no, not needed anymore since trixie.
+  * Switch to debian/watch format version 5.
+  * Add/update Heiko Becker’s key in upstream keyring.
+  * Drop Multi-Arch: same from python3-kopeninghours, it’s incorrect due
+    to dh-python injecting calls top py3compile in postinst. See lintian
+    tag multi-arch-same-package-calls-pycompile for more details.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 14 Jan 2026 13:52:00 +0100
+
+kopeninghours (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:10:23 +0000
+
+kopeninghours (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:28:30 +0000
+
+kopeninghours (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:10:44 +0000
+
+kopeninghours (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:54:41 +0000
+
+kopeninghours (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:17:01 +0000
+
+kopeninghours (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:51:15 +0100
+
+kopeninghours (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:56:08 +0100
+
+kopeninghours (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:27:05 +0100
+
+kopeninghours (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:53:50 +0100
+
+kopeninghours (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:43:17 +0100
+
+kopeninghours (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:49:57 +0100
+
+kopeninghours (25.04.2-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.1).
+    - Fix behaviour change in Qt 6.10 regarding QCalendar::daysInMonth.
+  * New upstream release (25.04.2).
+    - Adapt tests to KF::Holidays sunrise computation changes.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 10 Jun 2025 00:15:58 +0200
+
+kopeninghours (25.04.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Bump Standards-Version to 4.7.2, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 21:45:16 +0200
+
+kopeninghours (24.12.0-2) unstable; urgency=medium
+
+  * Release to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 19 Dec 2024 00:09:42 +0100
+
+kopeninghours (24.12.0-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (24.12.0).
+  * Use dh_qmldeps to detect QML dependencies.
+  * Add mutli-arch hints.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 16 Dec 2024 21:55:43 +0100
+
+kopeninghours (24.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (24.08.2).
+  * Ship qml package in dev packge.
+  * Add Multi-Arch hints.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 12 Oct 2024 13:42:21 +0200
+
+kopeninghours (24.08.1-1) experimental; urgency=medium
+
+  [ Pino Toscano ]
+  * Set "import_name" in debian/tests/autopkgtest-pkg-python.conf so that
+    autodep8 knows which Python module import.
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.7.0 (No changes needed).
+  * New upstream release (24.08.1).
+  * Built with Qt/KF6.
+  * Remove QML dependencies from qml package.
+  * Use virtual package, as the library is not garanteed to be ABI
+    stable.
+  * Update copyright information.
+  * Add lintian-override for usage of virtual package.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 28 Sep 2024 22:45:52 +0200
+
+kopeninghours (22.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 11:57:57 +0100
+
+kopeninghours (22.12.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.0).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.6.2, no change required.
+  * Added myself to the uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 24 Dec 2022 00:02:21 +0100
+
+kopeninghours (22.08.2-2) unstable; urgency=medium
+
+  * Team upload.
+  * Fix Maintainer to be the canonical one.
+  * Update symbols file from the logs of buildds.
+  * Add the dh-sequence-pkgkde-symbolshelper build dependency to use
+    pkgkde-symbolshelper for the symbols file.
+  * CI: ignore reprotest build path variations.
+  * Re-export upstream signing key without extra signatures.
+  * Switch the libboost-python1.74-dev build dependency to the default
+    libboost-python-dev one.
+  * Switch the python3-dev build dependency to libpython3-dev, as only the
+    development bits of libpython are needed.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 28 Oct 2022 13:18:30 +0200
+
+kopeninghours (22.08.2-1) unstable; urgency=medium
+
+  * Initial release (Closes: #1022358).
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 23 Oct 2022 15:22:24 +0200

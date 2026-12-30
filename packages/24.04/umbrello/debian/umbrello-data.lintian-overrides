@@ -1,0 +1,6 @@
+# heading templates for new sources
+umbrello-data: incorrect-path-for-interpreter /usr/bin/env perl != /usr/bin/perl [usr/share/umbrello6/headings/heading.pm]
+# heading templates for new sources
+umbrello-data: unusual-interpreter python [usr/share/umbrello6/headings/heading.py]
+# heading templates for new sources
+umbrello-data: script-not-executable [usr/share/umbrello6/headings/heading.rb]

@@ -1,0 +1,15 @@
+usr/share/calligrasheets/
+usr/share/config.kcfg/calligrasheets.kcfg
+#usr/share/doc/HTML/*/calligrasheets/
+usr/share/doc/HTML/*/sheets/
+usr/share/icons/hicolor/*/apps/calligrasheets.png
+usr/share/icons/hicolor/scalable/apps/calligrasheets.svgz
+usr/share/icons/hicolor/scalable/apps/org.kde.calligra.sheets.svg
+usr/share/kxmlgui5/calligrasheets/calligrasheets.rc
+usr/share/kxmlgui5/calligrasheets/calligrasheets_readonly.rc
+usr/share/locale/*/LC_MESSAGES/calligra_shape_spreadsheet.mo
+usr/share/locale/*/LC_MESSAGES/calligrasheets.mo
+usr/share/locale/*/LC_MESSAGES/calligrasheets_calendar.mo
+usr/share/locale/*/LC_MESSAGES/calligrasheets_solver.mo
+usr/share/templates/.source/SpreadSheet.ods
+usr/share/templates/SpreadSheet.desktop

@@ -1,0 +1,21 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- -DBUILD_TESTING=OFF
+
+override_dh_auto_test:
+	# Disable dh_auto_test at build time
+	:
+
+execute_after_dh_auto_install:
+	# do not ship the development files for konqsidebarplugin, for now
+	rm -f debian/tmp/usr/include/KF6/konqsidebarplugin.h
+	rm -f debian/tmp/usr/lib/*/libkonqsidebarplugin.so
+	mkdir -p debian/konqueror/etc/apparmor.d
+	cp debian/konqueror-apparmor debian/konqueror/etc/apparmor.d/usr.bin.konqueror
+	dh_apparmor --profile-name=usr.bin.konqueror -pkonqueror

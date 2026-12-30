@@ -1,0 +1,31 @@
+Source: smech-kde-revert
+Section: admin
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://launchpad.net/smech-kde-revert
+
+Package: smech-kde-revert
+Architecture: all
+Depends: ${misc:Depends}, python3 (>= 3.10), apt
+Suggests: smech-kde-update
+Description: staged, recoverable way back from the Smech KDE PPA to Ubuntu's packages
+ The Smech KDE Backports PPA replaces a whole desktop (Qt 6, KDE Frameworks 6,
+ Plasma 6, KDE Gear) on a supported Ubuntu release. ppa-purge, which downgrades
+ the PPA's packages one by one, cannot reliably undo that: the Qt 6 and
+ KDE Frameworks 6 packages have no archive version to go back to, conflicts
+ appear when the packages are solved one at a time, and the PPA is removed even
+ when the downgrade fails.
+ .
+ smech-kde-revert backs up the package state and every user's KDE settings,
+ pins the PPA's packages to the archive versions, stops the display manager so
+ a failure still leaves a text console, solves the whole way back in one apt
+ transaction (downgrading what has an archive version, removing what only the
+ PPA has, never purging), removes the PPA, makes sure the archive desktop is
+ installed, and re-enables the display manager. An interrupted run resumes,
+ and --recover restores the display manager. --restore-settings puts back the
+ settings that smech-kde-update saved before the upgrade.
+ .
+ Run "sudo smech-kde-revert" from a text console, with the PPA still enabled.

@@ -1,0 +1,11 @@
+0001-test-with-current-interpreter.patch
+0002-Fix-missing-subparser-in-test-harness.patch
+0003-Add-failing-tests-to-blacklist.patch
+0004-Fix-numpy-header-detection.patch
+0005-Mark-arm64-test-failures-as-xfail-temporarily.patch
+0006-XFAIL-a-new-test-failure-with-6.7.2.patch
+0007-XFAIL-smart-smart_pointer.patch
+0008-XFAIL-QtQml-qquickitem_grabToImage.patch
+0009-Fix-python-module-paths-in-CMake.patch
+0010-Remove-dependency-from-shiboken6_generator.patch
+0011-Use-correct-Python-module-paths-in-cmake-files.patch

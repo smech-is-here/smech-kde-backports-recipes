@@ -1,0 +1,6 @@
+Source: qt6-httpserver
+Version: 6.10.2-4build1~bpo24.04.4
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-httpserver/6.10.2-4build1~bpo24.04.4/qt6-httpserver_6.10.2-4build1~bpo24.04.4.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-httpserver/6.10.2-4build1~bpo24.04.4/qt6-httpserver_6.10.2-4build1~bpo24.04.4.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qt6-httpserver/6.10.2-4build1~bpo24.04.4/qt6-httpserver_6.10.2.orig.tar.xz

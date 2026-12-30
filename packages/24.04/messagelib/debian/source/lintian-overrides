@@ -1,0 +1,12 @@
+# These are false positives, they are the source files.
+messagelib source: source-is-missing [messageviewer/src/header/autotests/data/allheaders.mbox.html]
+messagelib source: source-is-missing [messageviewer/src/header/autotests/data/bcctest.tmpl.html]
+messagelib source: source-is-missing [messageviewer/src/header/autotests/data/cctest.tmpl.html]
+messagelib source: source-is-missing [messageviewer/src/header/autotests/data/fromtest.tmpl.html]
+messagelib source: source-is-missing [messageviewer/src/header/autotests/data/replyTotest.tmpl.html]
+messagelib source: source-is-missing [messageviewer/src/header/autotests/data/resentFromtest.tmpl.html]
+messagelib source: source-is-missing [messageviewer/src/header/autotests/data/resentTotest.tmpl.html]
+messagelib source: source-is-missing [messageviewer/src/header/autotests/data/totest.tmpl.html]
+messagelib source: source-is-missing [mimetreeparser/autotests/data/details/openpgp-encoded.mbox.html]
+messagelib source: source-is-missing [mimetreeparser/autotests/data/openpgp-encoded.mbox.html]
+messagelib source: source-is-missing [mimetreeparser/autotests/data/text+html-maillinglist.mbox.html]

@@ -1,0 +1,72 @@
+Source: korganizer
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadicalendar-dev (>= 4:25.12.3~),
+               libakonadicontact-dev (>= 4:25.12.3~),
+               libcalendarsupport-dev (>= 4:25.12.3~),
+               libeventviews-dev (>= 4:25.12.3~),
+               libincidenceeditor-dev (>= 25.12.3~),
+               libkcalendarutils-dev (>= 4:25.12.3~),
+               libkdepim-dev (>= 4:25.12.3~),
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6config-dev (>= 6.6.0~),
+               libkf6configwidgets-dev (>= 6.3.0~),
+               libkf6contacts-dev (>= 6.6.0~),
+               libkf6coreaddons-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6doctools-dev (>= 6.6.0~),
+               libkf6holidays-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6itemviews-dev (>= 6.6.0~),
+               libkf6jobwidgets-dev (>= 6.6.0~),
+               libkf6kcmutils-dev (>= 6.6.0~),
+               libkf6newstuff-dev (>= 6.6.0~),
+               libkf6parts-dev (>= 6.6.0~),
+               libkf6userfeedback-dev (>= 6.6.0~),
+               libkf6widgetsaddons-dev (>= 6.6.0~),
+               libkf6windowsystem-dev (>= 6.6.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libkldap-dev (>= 25.12.3~),
+               libkmailtransport-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libkontactinterface-dev (>= 25.12.3~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               libplasmaactivities-dev (>= 6.1.0~),
+               libx11-dev,
+               pkgconf,
+               qt6-base-dev (>= 6.7.0~),
+               qt6-tools-dev (>= 6.7.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/korganizer
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/korganizer
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/korganizer
+Rules-Requires-Root: no
+
+Package: korganizer
+Architecture: amd64 amd64v3 arm64 armhf i386
+Depends: kdepim-runtime, ${misc:Depends}, ${shlibs:Depends},
+Recommends: kalendarac,
+Breaks: kdepim-addons (<< 22.12.4),
+Replaces: kdepim-addons (<< 22.12.4),
+Homepage: http://kontact.kde.org/korganizer/
+Description: calendar and personal organizer
+ This package contains KOrganizer, a calendar and scheduling program.
+ .
+ KOrganizer aims to be a complete program for organizing appointments,
+ contacts, projects, etc. KOrganizer natively supports information interchange
+ with other calendar applications, through the industry standard vCalendar
+ personal data interchange file format. This eases the move from other
+ modern PIMs to KOrganizer.

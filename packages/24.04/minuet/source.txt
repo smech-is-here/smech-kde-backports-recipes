@@ -1,0 +1,6 @@
+Source: minuet
+Version: 25.12.3-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/minuet/25.12.3-0ubuntu1~bpo24.04.2/minuet_25.12.3-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/minuet/25.12.3-0ubuntu1~bpo24.04.2/minuet_25.12.3-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/minuet/25.12.3-0ubuntu1~bpo24.04.2/minuet_25.12.3.orig.tar.xz

@@ -1,0 +1,62 @@
+mpvqt (1.1.1-2~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:44:17 +0200
+
+mpvqt (1.1.1-2) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+  * Drop Rules-Requires-Root: no, no more needed since Debian trixie.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 23 Sep 2025 07:25:55 +0200
+
+mpvqt (1.1.1-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Rename libmpvqt1 to libmpvqt2 according to the upstream SONAME bump.
+  * Update the patches:
+    - observeProperty-binary-compatibility.diff: drop, no more needed now since
+      there is a SONAME bump
+  * Minimal tweaks to install files.
+  * Mark libmpvqt2 as Multi-Arch: same.
+  * Update symbols files, mostly dropping the compatibility symbols added by
+    the dropped observeProperty-binary-compatibility.diff patch.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 26 Aug 2025 07:13:49 +0200
+
+mpvqt (1.1.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Bump Standards-Version to 4.7.2, no changes required.
+  * Restore the binary compatibility because of the modified observeProperty()
+    functions; patch observeProperty-binary-compatibility.diff.
+  * Update symbols file.
+  * Update copyright.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 09 Apr 2025 08:54:19 +0200
+
+mpvqt (1.0.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Switch Maintainer to Debian KDE Extras Team.
+  * Bump Standards-Version to 4.7.0, no changes required.
+  * Update symbols file.
+  * Update the build dependencies according to the upstream build system:
+    - bump extra-cmake-modules to 6.0.0
+  * Update/simplify copyright.
+  * Remove the unused ${shlibs:Depends} substvar from libmpvqt-dev.
+  * Ship the examples in libmpvqt-dev.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 08 Feb 2025 13:30:17 +0100
+
+mpvqt (1.0.0-1) unstable; urgency=medium
+
+  * Initial release (Closes: #1076446)
+
+ -- Scarlett Moore <sgmoore@debian.org>  Wed, 17 Jul 2024 02:36:48 -0700

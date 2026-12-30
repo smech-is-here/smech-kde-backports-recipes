@@ -1,0 +1,70 @@
+#!/usr/bin/dh-exec
+[amd64 arm64 armhf i386 mips64el] usr/bin/kcreatewebarchive
+#[amd64 arm64 armhf i386 mips64el] usr/lib/*/qt6/plugins/khtml/kpartplugins/webarchiverpluginkhtml_kpartplugins.so
+#[amd64 arm64 armhf i386 mips64el] usr/lib/*/qt6/plugins/kwebkitpart/kpartplugins/webarchiverpluginkwebkitpart_kpartplugins.so
+[amd64 arm64 armhf i386 mips64el] usr/lib/*/qt6/plugins/webarchiverplugin.so
+[amd64 arm64 armhf i386 mips64el] usr/lib/*/qt6/plugins/kf6/thumbcreator/webarchivethumbnail.so
+[amd64 arm64 armhf i386 mips64el] usr/lib/*/qt6/plugins/webenginepart/kpartplugins/webarchiverpluginwebenginepart_kpartplugins.so
+[amd64 arm64 armhf i386 mips64el] usr/lib/*/qt6/plugins/webenginepart/kpartplugins/webarchiverpluginwebenginepart_kpartplugins.so
+[amd64 arm64 armhf i386 mips64el] usr/share/config.kcfg/kcreatewebarchive.kcfg
+[amd64 arm64 armhf i386 mips64el] usr/share/icons/hicolor/*/actions/webarchiver.png
+etc/xdg/translaterc
+etc/xdg/konqautofiltersrc
+usr/bin/fsview
+usr/lib/*/qt6/plugins/akregatorkonqfeedicon.so
+usr/lib/*/qt6/plugins/autorefresh.so
+usr/lib/*/qt6/plugins/babelfishplugin.so
+usr/lib/*/qt6/plugins/dolphinpart/kpartplugins/dirfilterplugin.so
+usr/lib/*/qt6/plugins/dolphinpart/kpartplugins/kimgallery.so
+usr/lib/*/qt6/plugins/dolphinpart/kpartplugins/konq_shellcmdplugin.so
+usr/lib/*/qt6/plugins/kf6/kfileitemaction/akregatorplugin.so
+usr/lib/*/qt6/plugins/kf6/kio/bookmarks.so
+usr/lib/*/qt6/plugins/kf6/parts/fsviewpart.so
+#usr/lib/*/qt6/plugins/khtml/kpartplugins/akregatorkonqfeediconkhtml_kpartplugins.so
+#usr/lib/*/qt6/plugins/khtml/kpartplugins/autorefreshkhtml_kpartplugins.so
+#usr/lib/*/qt6/plugins/khtml/kpartplugins/babelfishpluginkhtml_kpartplugins.so
+#usr/lib/*/qt6/plugins/khtml/kpartplugins/khtmlsettingspluginkhtml_kpartplugins.so
+#usr/lib/*/qt6/plugins/khtml/kpartplugins/konqueror_kget_browser_integrationkhtml_kpartplugins.so
+#usr/lib/*/qt6/plugins/khtml/kpartplugins/uachangerpluginkhtml_kpartplugins.so
+usr/lib/*/qt6/plugins/khtmlsettingsplugin.so
+usr/lib/*/qt6/plugins/konqueror/kpartplugins/searchbarplugin.so
+usr/lib/*/qt6/plugins/konqueror_kget_browser_integration.so
+#usr/lib/*/qt6/plugins/kwebkitpart/kpartplugins/akregatorkonqfeediconkwebkitpart_kpartplugins.so
+#usr/lib/*/qt6/plugins/kwebkitpart/kpartplugins/autorefreshkwebkitpart_kpartplugins.so
+#usr/lib/*/qt6/plugins/kwebkitpart/kpartplugins/babelfishpluginkwebkitpart_kpartplugins.so
+#usr/lib/*/qt6/plugins/kwebkitpart/kpartplugins/khtmlsettingspluginkwebkitpart_kpartplugins.so
+#usr/lib/*/qt6/plugins/kwebkitpart/kpartplugins/konqueror_kget_browser_integrationkwebkitpart_kpartplugins.so
+#usr/lib/*/qt6/plugins/kwebkitpart/kpartplugins/uachangerpluginkwebkitpart_kpartplugins.so
+usr/lib/*/qt6/plugins/uachangerplugin.so
+usr/lib/*/qt6/plugins/webenginepart/kpartplugins/akregatorkonqfeediconwebenginepart_kpartplugins.so
+usr/lib/*/qt6/plugins/webenginepart/kpartplugins/autorefreshwebenginepart_kpartplugins.so
+usr/lib/*/qt6/plugins/webenginepart/kpartplugins/babelfishpluginwebenginepart_kpartplugins.so
+usr/lib/*/qt6/plugins/webenginepart/kpartplugins/khtmlsettingspluginwebenginepart_kpartplugins.so
+usr/lib/*/qt6/plugins/webenginepart/kpartplugins/konqueror_kget_browser_integrationwebenginepart_kpartplugins.so
+usr/lib/*/qt6/plugins/webenginepart/kpartplugins/uachangerpluginwebenginepart_kpartplugins.so
+#usr/lib/*/qt6/plugins/khtml/kpartplugins/temporarysavedirkhtml_kpartplugins.so
+#usr/lib/*/qt6/plugins/kwebkitpart/kpartplugins/temporarysavedirkwebkitpart_kpartplugins.so
+usr/lib/*/qt6/plugins/temporarysavedir.so
+usr/lib/*/qt6/plugins/webenginepart/kpartplugins/temporarysavedirwebenginepart_kpartplugins.so
+usr/share/akregator/pics/feed.png
+usr/share/icons/hicolor/*/actions/babelfish.png
+usr/share/icons/hicolor/*/actions/imagegallery.png
+usr/share/icons/hicolor/*/apps/fsview.png
+usr/share/kf6/kbookmark/directory_bookmarkbar.desktop
+usr/share/kio_bookmarks/kio_bookmarks.css
+usr/share/locale/*/LC_MESSAGES/akregator_konqplugin.mo
+usr/share/locale/*/LC_MESSAGES/autorefresh.mo
+usr/share/locale/*/LC_MESSAGES/babelfish.mo
+usr/share/locale/*/LC_MESSAGES/dirfilterplugin.mo
+usr/share/locale/*/LC_MESSAGES/fsview.mo
+usr/share/locale/*/LC_MESSAGES/imgalleryplugin.mo
+usr/share/locale/*/LC_MESSAGES/kgetplugin.mo
+usr/share/locale/*/LC_MESSAGES/khtmlsettingsplugin.mo
+usr/share/locale/*/LC_MESSAGES/khtmltts.mo
+usr/share/locale/*/LC_MESSAGES/kio6_bookmarks.mo
+usr/share/locale/*/LC_MESSAGES/kshellcmdplugin.mo
+usr/share/locale/*/LC_MESSAGES/searchbarplugin.mo
+usr/share/locale/*/LC_MESSAGES/uachangerplugin.mo
+usr/share/locale/*/LC_MESSAGES/webarchiver.mo
+usr/share/qlogging-categories6/akregatorplugin.categories
+usr/share/qlogging-categories6/fsview.categories

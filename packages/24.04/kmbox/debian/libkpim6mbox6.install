@@ -1,0 +1,4 @@
+usr/lib/*/libKPim6Mbox.so.6
+usr/lib/*/libKPim6Mbox.so.6.*
+usr/share/qlogging-categories6/kmbox.categories
+usr/share/qlogging-categories6/kmbox.renamecategories

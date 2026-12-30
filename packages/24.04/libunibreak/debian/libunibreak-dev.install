@@ -1,0 +1,3 @@
+usr/include/
+usr/lib/*/libunibreak.so
+usr/lib/*/pkgconfig/libunibreak.pc

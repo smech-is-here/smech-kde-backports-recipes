@@ -1,0 +1,59 @@
+Source: akregator
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Michael Meskes <meskes@debian.org>,
+           Sandro Knauß <hefee@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+           Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-apparmor,
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               libgrantleetheme-dev (>= 25.12.3~),
+               libkdepim-dev (>= 4:25.12.3~),
+               libkf6codecs-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6doctools-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6iconthemes-dev (>= 6.6.0~),
+               libkf6kcmutils-dev (>= 6.6.0~),
+               libkf6notifications-dev (>= 6.6.0~),
+               libkf6notifyconfig-dev (>= 6.6.0~),
+               libkf6parts-dev (>= 6.6.0~),
+               libkf6statusnotifieritem-dev (>= 6.6.0~),
+               libkf6syndication-dev (>= 6.6.0~),
+               libkf6textwidgets-dev (>= 6.3.0~),
+               libkf6userfeedback-dev (>= 6.6.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libkontactinterface-dev (>= 25.12.3~),
+               libktextaddons-dev (>= 1.5.4~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               libplasmaactivities-dev (>= 6.1.0~),
+               messagelib-dev (>= 4:25.12.3~),
+               pkgconf,
+               qt6-base-dev (>= 6.7.0~),
+               qt6-webengine-dev (>= 6.7.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/akregator
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/akregator
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/akregator
+Rules-Requires-Root: no
+
+Package: akregator
+Section: web
+Architecture: amd64 amd64v3 arm64 armhf i386
+Depends: libgrantleetheme-plugins, ${misc:Depends}, ${shlibs:Depends},
+Suggests: apparmor
+Homepage: http://akregator.kde.org/
+Description: RSS/Atom feed aggregator
+ Akregator is a news feed reader. It enables you to follow
+ news sites, blogs and other RSS/Atom-enabled websites without the need to
+ manually check for updates using a web browser. Akregator is designed to be
+ both easy to use and to be powerful enough to read hundreds of news sources
+ conveniently. It comes with Konqueror integration for adding news feeds and
+ with an internal browser for easy news reading.

@@ -1,0 +1,6 @@
+Source: kblocks
+Version: 4:25.12.3-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kblocks/4:25.12.3-0ubuntu1~bpo24.04.2/kblocks_25.12.3-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kblocks/4:25.12.3-0ubuntu1~bpo24.04.2/kblocks_25.12.3-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kblocks/4:25.12.3-0ubuntu1~bpo24.04.2/kblocks_25.12.3.orig.tar.xz

@@ -1,0 +1,267 @@
+pyqt-builder (1.19.0+dfsg-1~bpo24.04.2) noble; urgency=medium
+
+  * Bump to .2: the PPA already holds a different 1.19.0+dfsg-
+    1~bpo24.04.1 (setuptools >= 77 build dependency), so this version
+    could not be uploaded again. Content is unchanged from the previous
+    entry: noble-old-setuptools.patch and the python3-setuptools (>= 68)
+    build dependency.
+
+ -- Smech <smech@smech.xyz>  Sun, 13 Dec 2026 13:03:32 +0200
+
+pyqt-builder (1.19.0+dfsg-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA (needed by
+    pyqt6 6.10.2). Add noble-old-setuptools.patch (build with setuptools
+    68: old license table syntax, lower setuptools minimum) and relax
+    the python3-setuptools build dependency to (>= 68). Maintainer
+    changed to Smech.
+
+ -- Smech <smech@smech.xyz>  Sun, 13 Dec 2026 12:54:53 +0200
+
+pyqt-builder (1.19.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Drop ‘Rules-Requires-Root: no’, it became default in dpkg 1.22.13.
+  * Upload to unstable.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 11 Oct 2025 00:02:17 +0300
+
+pyqt-builder (1.18.2+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Bump required setuptools version to 77, following upstream.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Fri, 13 Jun 2025 12:58:35 +0300
+
+pyqt-builder (1.18.1+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.7.2, no changes needed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 19 Mar 2025 18:51:24 +0300
+
+pyqt-builder (1.18.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Add an autopkgtest for Python module import.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 02 Feb 2025 21:57:14 +0300
+
+pyqt-builder (1.17.2+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 29 Jan 2025 22:30:14 +0300
+
+pyqt-builder (1.17.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 08 Dec 2024 18:42:32 +0300
+
+pyqt-builder (1.16.4+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 13 Jul 2024 21:02:36 +0300
+
+pyqt-builder (1.16.3+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 23 Jun 2024 20:47:05 +0300
+
+pyqt-builder (1.16.2+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.7.0, no changes needed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 28 Apr 2024 20:54:59 +0300
+
+pyqt-builder (1.16.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Fetch original tarballs from GitHub.
+    - The latest tarball on PyPI does not have the documentation.
+  * Update debian/upstream/metadata.
+  * Update debian/copyright for upstream license change.
+  * Update build-dependencies:
+    - Bump python3-setuptools required version to 64.
+    - Depend on python3-setuptools-scm.
+    - Depend on pybuild-plugin-pyproject.
+    - Limit python3-sphinx dependency to <!nodoc>.
+    - Depend on python3-myst-parser and python3-sphinx-rtd-theme.
+  * Update the command to build the documentation.
+  * Add support for nodoc build profile.
+  * Remove debian/python3-pyqtbuild.docs, there is no NEWS file anymore.
+  * Update Homepage URL.
+  * Pass version without +dfsg suffix to setuptools-scm.
+  * Add pyqtbuild/_version.py to debian/clean.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Thu, 04 Apr 2024 15:06:53 +0300
+
+pyqt-builder (1.15.4+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 03 Dec 2023 18:50:02 +0300
+
+pyqt-builder (1.15.3+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 15 Oct 2023 23:12:11 +0300
+
+pyqt-builder (1.15.2+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Upload to unstable.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Mon, 24 Jul 2023 14:38:28 +0300
+
+pyqt-builder (1.15.1+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 31 May 2023 23:02:46 +0300
+
+pyqt-builder (1.15.0+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 21 May 2023 19:23:13 +0300
+
+pyqt-builder (1.14.1+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.6.2, no changes needed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 28 Jan 2023 22:07:34 +0400
+
+pyqt-builder (1.14.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump python3-sipbuild Build-Depends and Depends to 6.7.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Thu, 13 Oct 2022 23:57:44 +0300
+
+pyqt-builder (1.13.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump copyright years.
+  * Bump Standards-Version to 4.6.1, no changes needed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 21 Jun 2022 12:51:20 +0300
+
+pyqt-builder (1.12.2+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 30 Oct 2021 22:21:17 +0300
+
+pyqt-builder (1.12.1+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump python3-sipbuild Build-Depends and Depends to 6.3.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 17 Oct 2021 17:20:40 +0300
+
+pyqt-builder (1.11.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 06 Oct 2021 00:07:00 +0300
+
+pyqt-builder (1.10.3+dfsg-2) unstable; urgency=medium
+
+  * Bump Standards-Version to 4.6.0, no changes needed.
+  * Upload to unstable.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 21 Aug 2021 22:02:22 +0300
+
+pyqt-builder (1.10.3+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 06 Jul 2021 19:49:04 +0300
+
+pyqt-builder (1.10.1+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Make Homepage point to upstream web site, not PyPI.
+  * Update upstream metadata: use new Documentation URL, add Registry.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 15 Jun 2021 15:42:21 +0300
+
+pyqt-builder (1.10.0+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Fri, 14 May 2021 20:11:24 +0300
+
+pyqt-builder (1.9.1+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 10 Mar 2021 20:13:00 +0300
+
+pyqt-builder (1.9.0+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Wed, 24 Feb 2021 21:34:27 +0300
+
+pyqt-builder (1.8.0+dfsg-1) experimental; urgency=medium
+
+  * New upstream release.
+  * Bump years in debian/copyright.
+  * Build Sphinx documentation and ship it in pyqt-builder-doc package.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Tue, 09 Feb 2021 15:53:22 +0300
+
+pyqt-builder (1.7.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.5.1, no changes needed.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Thu, 07 Jan 2021 15:45:47 +0300
+
+pyqt-builder (1.6.0+dfsg-1) unstable; urgency=medium
+
+  [ Ondřej Nový ]
+  * d/control: Update Maintainer field with new Debian Python Team
+    contact address.
+  * d/control: Update Vcs-* fields with new Debian Python Team Salsa
+    layout.
+
+  [ Dmitry Shachnev ]
+  * New upstream release.
+  * Exclude doc/html from the repacked tarball.
+  * Update debian/copyright for upstream license change.
+  * Bump required python3-sipbuild version to 5.5.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sat, 28 Nov 2020 11:59:45 +0300
+
+pyqt-builder (1.5.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump python3-sipbuild Build-Depends and Depends to 5.4.
+  * Depend on python3-packaging.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Sun, 30 Aug 2020 11:13:52 +0300
+
+pyqt-builder (1.4.0+dfsg-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Add debian/upstream/metadata file.
+  * Depend on python3-sipbuild ≥ 5.3 (according to setup.py).
+  * Update to debhelper compat level 13.
+  * Upload to unstable.
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Mon, 08 Jun 2020 14:42:26 +0300
+
+pyqt-builder (1.3.1+dfsg-1) experimental; urgency=medium
+
+  * Initial release (closes: #953272).
+
+ -- Dmitry Shachnev <mitya57@debian.org>  Fri, 10 Apr 2020 19:11:04 +0300

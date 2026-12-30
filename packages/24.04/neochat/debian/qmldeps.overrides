@@ -1,0 +1,9 @@
+org.kde.neochat neochat, neochat
+org.kde.neochat.chatbar neochat
+org.kde.neochat.settings neochat
+org.kde.neochat.devtools neochat
+org.kde.neochat.timeline neochat
+org.kde.neochat.login neochat
+org.kde.neochat.libneochat neochat
+QtWebView
+Quotient

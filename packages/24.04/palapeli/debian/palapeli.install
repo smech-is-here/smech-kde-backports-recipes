@@ -1,0 +1,14 @@
+etc/xdg/palapeli-collectionrc
+usr/games/palapeli
+usr/lib/*/cmake/Pala/PalaConfig.cmake
+usr/lib/*/cmake/Pala/PalaConfigVersion.cmake
+usr/lib/*/cmake/Pala/PalaTargets-debian.cmake
+usr/lib/*/cmake/Pala/PalaTargets.cmake
+usr/lib/*/libpala.so.*
+usr/lib/*/qt6/plugins/kf6/thumbcreator/palathumbcreator.so
+usr/lib/*/qt6/plugins/palapelislicers/palapeli_goldbergslicer.so
+usr/lib/*/qt6/plugins/palapelislicers/palapeli_jigsawslicer.so
+usr/lib/*/qt6/plugins/palapelislicers/palapeli_rectslicer.so
+usr/share/applications/org.kde.palapeli.desktop
+usr/share/kio/servicemenus/palapeli_servicemenu.desktop
+usr/share/metainfo/org.kde.palapeli.appdata.xml

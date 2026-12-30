@@ -1,0 +1,194 @@
+libmygpo-qt (1.2.0-4~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:42:53 +0200
+
+libmygpo-qt (1.2.0-4) unstable; urgency=medium
+
+  * Team upload.
+  * Force the test suites to run with LANG=C & LC_ALL=C & TZ=UTC, as some
+    of the tests compare the string representation of values; ideally to be
+    done upstream, this should hopefully fix the build on non-English locales.
+  * Update symbols files. (Closes: #1117352)
+
+ -- Pino Toscano <pino@debian.org>  Fri, 10 Oct 2025 07:15:43 +0200
+
+libmygpo-qt (1.2.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * Update symbols files from the logs of buildds; mark more template
+    instantiations as optional. (Closes: #1114175)
+
+ -- Pino Toscano <pino@debian.org>  Mon, 22 Sep 2025 08:53:57 +0200
+
+libmygpo-qt (1.2.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Add the configuration for the CI on salsa.
+  * Update symbols files from the logs of buildds. (Closes: #1111787)
+  * Trim trailing whitespace.
+  * Add a simple debian/upstream/metadata file.
+  * Tweak and simpify the install files.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 25 Aug 2025 20:10:25 +0200
+
+libmygpo-qt (1.2.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * RIP Lunar. Adopt the package under the Debian KDE Extras Team’s
+    umbrella. Existing uploaders are welcome to continue contributing to
+    the packging !
+  * Use new git repo location in debian/watch file.
+  * Update project homepage.
+  * New upstream release (1.2.0).
+  * Update build-deps and deps with the info from cmake.
+  * Refresh patches.
+  * Drop build flag not present anymore in upstream build system.
+  * Switch to declarative dh-sequence-pkgkde-symbolshelper.
+  * Dual Qt5 / Qt6 build.
+  * Update symbols from build for 1.2.0.
+  * Add patch to fix failing test case.
+  * Build with hardening=+all build hardening flag.
+  * Fix package section.
+  * Switch build dependency to pkgconf.
+  * Bump Standards-Version to 4.7.2, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 13 Aug 2025 22:11:19 +0200
+
+libmygpo-qt (1.1.0-4.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Rebuild against Qt5 5.15.10.
+  * debian/libmygpo-qt5-1.symbols: Review symbols:
+    + Drop commented missing symbols. They are from standard c++ library and Qt5
+      library that should not be tracked here.
+    + Drop disappeared symbols in Qt 5.15.10 rebuild (Closes: #1037729). The
+      newly-disappeared symbols are all Qt5 symbols that are meaningless here.
+  * debian/patches:
+    + Re-generate patches using "gbp pq" for unified format.
+    + fix-tests-because-qt-isodate-behavior-change.patch: Fix patch format to
+      avoid dpkg-source warning "unexpected end of diff".
+
+ -- Boyuan Yang <byang@debian.org>  Sat, 05 Aug 2023 21:43:16 -0400
+
+libmygpo-qt (1.1.0-4) unstable; urgency=medium
+
+  * Bump standard version to 4.5.0, no changes needed.
+  * Update symbols files changes since GCC 10. (Closes: #957450, #964647).
+  * Set debhelper compatibility to 13 using debhelper-compat in debian/control
+    file.
+
+ -- Thomas Pierson <contact@thomaspierson.fr>  Mon, 05 Oct 2020 09:03:40 +0200
+
+libmygpo-qt (1.1.0-3) unstable; urgency=medium
+
+  * Update symbols files changes since GCC 8. (Closes: #906484)
+  * Add a patch to fix tests matching because of Qt::ISODate behavior change
+    since Qt 5.11.
+  * Update debian VCS repository urls to salsa.
+
+ -- Thomas Pierson <contact@thomaspierson.fr>  Sun, 30 Sep 2018 10:57:14 +0200
+
+libmygpo-qt (1.1.0-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Thomas Pierson <contact@thomaspierson.fr>  Thu, 17 May 2018 14:09:08 +0200
+
+libmygpo-qt (1.1.0-1) experimental; urgency=medium
+
+  * New upstream version.
+  * Set myself as co-maintainer in debian/control.
+  * Rewrite the build-depends in column and bump the standard version to
+    4.1.4.
+  * Force to build against QT5. (Closes: #875033)
+  * Rename the binary package libmygpo-qt1 to libmygpo-qt5-1 and update the
+    .install files.
+  * Add a new symbols file based on the new soname and remove the old one.
+  * Fix missing MYGPO_QT_VERSION_SUFFIX extension in fix-install-paths.patch.
+  * Remove obsolete patch fix-expected-json.patch.
+  * Replace libqt4-dev by qtbase5-dev in debian/control file.
+  * Set cmake build-dependency to 2.8.9 and above.
+  * Remove obsolete libqjson-dev build-dependency in debian/control.
+    (Closes: #875319)
+
+ -- Thomas Pierson <contact@thomaspierson.fr>  Wed, 02 May 2018 16:03:28 +0200
+
+libmygpo-qt (1.0.9-2) unstable; urgency=medium
+
+  [ Pino Toscano ]
+  * Enable parallel build. (Closes: #838227)
+  * Install missing CMake config file. (Closes: #838229)
+
+ -- Jérémy Bobbio <lunar@debian.org>  Sun, 04 Dec 2016 01:54:02 +0100
+
+libmygpo-qt (1.0.9-1) unstable; urgency=medium
+
+  * New upstream version.
+  * Bump Standards-Version, no changes required.
+
+ -- Jérémy Bobbio <lunar@debian.org>  Thu, 01 Dec 2016 14:44:15 +0100
+
+libmygpo-qt (1.0.9~git20151122-1) unstable; urgency=low
+
+  * Import package from Ubuntu. Thanks to everyone involved so far.
+  * Set myself as Maintainer for the Debian package.
+  * New upstream snapshot.
+  * Add debian/watch file.
+  * Update debian/copyright.
+  * Add Vcs-* fields to debian/control.
+  * Bump debhelper compat level.
+  * Add a patch to fix a reference string in the tests.
+  * Implement Multi-Arch support.
+  * Ship code example in dev package.
+  * Bump Standards-Version.
+
+ -- Jérémy Bobbio <lunar@debian.org>  Mon, 25 Jan 2016 22:42:46 +0100
+
+libmygpo-qt (1.0.7-0ubuntu2) saucy; urgency=low
+
+  * Fix install files to fix archive rebuild failiure
+  * Update symbols
+
+ -- Rohan Garg <rohangarg@kubuntu.org>  Fri, 04 Oct 2013 21:36:16 +0200
+
+libmygpo-qt (1.0.7-0ubuntu1) saucy; urgency=low
+
+  * New upstream release
+  * Add new symbols to libmygpo-qt1.symbols
+  * Fix copyright file syntax
+
+ -- Philip Muškovac <yofel@kubuntu.org>  Tue, 30 Apr 2013 17:20:51 +0200
+
+libmygpo-qt (1.0.6-0ubuntu1) raring; urgency=low
+
+  [ Michal Zajac ]
+  * New upstream release
+  * Updated symbols files
+
+  [ Philip Muškovac ]
+  * Use pkg-kde-tools for substition support in libmygpo-qt1.symbols
+
+ -- Michal Zajac <quintasan@kubuntu.org>  Thu, 18 Oct 2012 14:01:44 +0200
+
+libmygpo-qt (1.0.5-0ubuntu1) precise; urgency=low
+
+  * New upstream release
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 14 Nov 2011 20:42:53 +0000
+
+libmygpo-qt (1.0.3-0ubuntu1) oneiric; urgency=low
+
+  * New upstream release
+
+ -- Romain Perier <romain.perier@gmail.com>  Tue, 24 May 2011 20:19:25 +0200
+
+libmygpo-qt (1.0.2-0ubuntu1) natty; urgency=low
+
+  * Initial release, LP: #744512
+
+ -- Romain Perier <romain.perier@gmail.com>  Tue, 22 Mar 2011 09:05:06 +0100

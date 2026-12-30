@@ -1,0 +1,4 @@
+# this is a gui program, no manpage needed
+marble: no-manual-page [usr/bin/marble]
+# false positive
+marble: desktop-entry-lacks-keywords-entry [usr/share/applications/org.kde.marble.desktop]

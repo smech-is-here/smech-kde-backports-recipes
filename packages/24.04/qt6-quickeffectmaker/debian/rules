@@ -1,0 +1,23 @@
+#!/usr/bin/make -f
+export DEB_BUILD_PROFILES += nodoc
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all  optimize=+lto
+
+# enable ccache with corresponding build-profile
+ifneq ($(filter ccache,$(DEB_BUILD_PROFILES)),)
+	extra_cmake_args += -DQT_USE_CCACHE=ON
+endif
+
+%:
+	dh $@ --buildsystem=cmake+ninja
+
+override_dh_auto_configure:
+	dh_auto_configure -- \
+		--log-level=STATUS \
+		$(extra_cmake_args)
+
+override_dh_auto_build-indep:
+	@echo bootstrap build: documentation is not built
+
+override_dh_missing:
+	dh_missing --list-missing

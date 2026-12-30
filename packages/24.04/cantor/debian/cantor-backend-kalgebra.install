@@ -1,0 +1,4 @@
+usr/lib/*/qt6/plugins/cantor_plugins/backends/cantor_kalgebrabackend.so
+usr/share/config.kcfg/kalgebrabackend.kcfg
+usr/share/icons/hicolor/*/apps/kalgebrabackend.png
+usr/share/knsrcfiles/cantor_kalgebra.knsrc

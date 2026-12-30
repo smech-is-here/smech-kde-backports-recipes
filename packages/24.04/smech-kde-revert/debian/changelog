@@ -1,0 +1,7 @@
+smech-kde-revert (0.1.0) noble; urgency=medium
+
+  * Initial release: a staged, recoverable way back from ppa:smech-
+    loves-linux/smech-kde to the Ubuntu archive packages, for when ppa-
+    purge cannot do it.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 16:43:45 +0200

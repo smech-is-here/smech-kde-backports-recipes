@@ -1,0 +1,45 @@
+Source: qt6-languageserver
+Section: libs
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+           Pino Toscano <pino@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ cmake (>= 3.18~),
+ ninja-build,
+ pkg-kde-tools,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-base-private-dev (>= 6.10.2+dfsg~)
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-languageserver.git
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-languageserver
+
+Package: qt6-languageserver-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: qt6-base-dev,
+         ${misc:Depends},
+Description: Qt 6 Language Server development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the header development files for building some
+ Qt 6 applications using Qt 6 language server headers.
+
+Package: qt6-languageserver-private-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends: qt6-languageserver-dev (= ${binary:Version}),
+         ${misc:Depends},
+Description: Qt 6 Language Server private development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the private header development files for building some
+ Qt 6 applications using Qt 6 language server private headers.
+ .
+ Use at your own risk.

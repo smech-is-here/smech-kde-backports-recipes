@@ -1,0 +1,21 @@
+#!/bin/bash
+
+set -e
+
+. /usr/share/clazy/debian-$(dpkg --print-architecture).sh
+export CLANGXX="${CLANG}"
+export CLAZY_CLANG_APPLY_REPLACEMENTS="${CLANG_APPLY_REPLACEMENTS}"
+export CLANGTIDY="${CLANG_TIDY}"
+export DEBIAN_EXTRA_LIBS="${TESTS_EXTRA_LIBS}"
+
+RUN_TESTS_ARGS=()
+if [ -n "$TESTS_EXCLUDED" ]; then
+  RUN_TESTS_ARGS+=(--exclude $(echo $TESTS_EXCLUDED | sed -e "s/ /,/g"))
+fi
+
+# show some facts about clang/clang++, so it is easier to debug issues
+${CLANGXX} -E -x c - -v < /dev/null
+${CLANGXX} -E -x c++ - -v < /dev/null
+
+cd tests
+./run_tests.py --verbose --jobs 1 ${RUN_TESTS_ARGS[@]}

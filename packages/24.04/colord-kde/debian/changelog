@@ -1,0 +1,299 @@
+colord-kde (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:09 +0000
+
+colord-kde (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:43:52 +0000
+
+colord-kde (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:17:15 +0000
+
+colord-kde (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 10:56:28 +0000
+
+colord-kde (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:13:09 +0000
+
+colord-kde (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 13:58:11 +0000
+
+colord-kde (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:49:04 +0000
+
+colord-kde (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:10:29 +0000
+
+colord-kde (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:38:24 +0100
+
+colord-kde (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:50:14 +0100
+
+colord-kde (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:19:24 +0100
+
+colord-kde (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:27:18 +0100
+
+colord-kde (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:02:17 +0100
+
+colord-kde (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:35:23 +0100
+
+colord-kde (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:37:00 +0100
+
+colord-kde (25.04.1-0ubuntu2) questing; urgency=medium
+
+  * Remove runtime dependency on gnome-color-manager. (LP: #2110142)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 May 2025 12:05:41 +0100
+
+colord-kde (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:00:05 +0100
+
+colord-kde (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:40:51 +0100
+
+colord-kde (24.12.3-1ubuntu1) plucky; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 14 Mar 2025 08:38:59 +0000
+
+colord-kde (24.12.3-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.7.2, no changes required.
+  * Rename lintian-overrides to colord-kde.lintian-overrides according to the
+    package it refers to.
+  * Switch the hwdata dependency to pnp.ids, as colord-kde uses only pnp.ids.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 14 Mar 2025 05:07:59 +0100
+
+colord-kde (24.12.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+  * Release to unstable.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 23 Dec 2024 20:52:34 +0100
+
+colord-kde (24.08.2-1) experimental; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (24.08.2).
+  * Update build-deps and deps with the info from cmake.
+  * Switch to kf6 debhelper build sequence.
+  * Build with hardening=+all build hardening flag.
+  * Add dependency on systemsettings, override lintian warning for the
+    binary not being in the same package.
+  * Switch away from transitional pkg-config build dependency.
+  * Bump Standards-Version to 4.7.0, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 20 Oct 2024 09:24:05 +0200
+
+colord-kde (22.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.3).
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 11:57:43 +0100
+
+colord-kde (22.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.6.2, no change required.
+  * Added myself to the uploaders.
+  * Add Albert Astals Cid’s master key to upstream signing keys.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 06 Jan 2023 22:33:11 +0100
+
+colord-kde (22.12.0-1) unstable; urgency=medium
+
+  * Upload to unstable. (Closes: #859093)
+  * New upstream release.
+  * Set Maintainer to the canonical form.
+  * Update Vcs-* fields.
+  * Remove inactive Uploaders, adding myself as one to avoid leaving the source
+    with no human maintainers.
+  * colord-kde is now part of the KDE release service, so:
+    - switch watch file to release-service locations
+    - import release-service GPG signing key
+  * Update the build dependencies according to the upstream build system:
+    - bump cmake to 3.16
+    - bump Qt packages to 5.15.2
+    - bump KF packages to 5.91.0
+    - drop no more needed: libcolord-dev, libkf5config-dev,
+      libkf5iconthemes-dev, libkf5itemviews-dev, libkf5notifications-dev,
+      and libkf5plasma-dev
+  * Modernize building:
+    - add the dh-sequence-kf5 build dependency to use the kf5 addon
+      automatically, removing pkg-kde-tools
+    - drop all the manually specified addons and buildsystem for dh
+  * Update standards version to 4.6.1, no changes needed.
+  * Add upstream/metadata based on the other release-service modules.
+  * Small updates to copyright.
+  * Explicitly depend on colord: even if gnome-color-manager (currently a
+    dependency) depends on colord already, we do not want to rely on indirect
+    dependencies.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 11 Dec 2022 13:19:28 +0100
+
+colord-kde (0.5.0-5) experimental; urgency=medium
+
+  * Team upload.
+  * Bump the debhelper compatibility to 13:
+    - switch the debhelper-compat build dependency to 13
+  * Switch the watch file to version 4, no changes required.
+  * Bump Standards-Version to 4.5.1, no changes required.
+  * Switch Homepage to https://invent.kde.org/graphics/colord-kde.
+  * Depend on hwdata, as it can read pnp.ids.
+  * Remove the explicit as-needed linking, as it is done by binutils now.
+  * Add Rules-Requires-Root: no.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 23 Mar 2021 09:12:49 +0100
+
+colord-kde (0.5.0-4) experimental; urgency=medium
+
+  * Team upload.
+  * Add the configuration for the CI on salsa.
+  * Explicitly add needed build dependencies: libxcb-randr0-dev
+    (Closes: #947363), pkg-config, and gettext.
+  * Bump the debhelper compatibility to 12:
+    - switch the debhelper build dependency to debhelper-compat 12
+    - remove debian/compat
+  * Bump Standards-Version to 4.4.1, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 28 Dec 2019 23:22:31 +0100
+
+colord-kde (0.5.0-3) experimental; urgency=medium
+
+  * Team upload.
+  * Switch Vcs-* fields to salsa.debian.org.
+  * Switch away from (private) debian-qt-kde.mk to the dh sequencer with kf5
+    addon
+    - make sure to link in as-needed mode
+  * Drop transitional kio-dev, and plasma-framework-dev build dependencies;
+    their non-transitional counterparts are already specified.
+    (Closes: #903895)
+  * Bump the debhelper compatibility to 11:
+    - bump the debhelper build dependency to 11~
+    - bump compat to 11
+  * Bump Standards-Version to 4.1.5, no changes required.
+  * Simplify watch file, and switch it to https.
+  * Switch Format in copyright to https, and make it valid.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 22 Jul 2018 11:45:33 +0200
+
+colord-kde (0.5.0-2) experimental; urgency=medium
+
+  * Initial Debian upload.
+  * Add myself as human uploader
+  * Bump debhelper compat to 9
+  * Bump Standards-Version to 3.9.8, no changes needed.
+  * Add homepage and vcs fields
+  * Update build-deps and deps with the info from cmake
+  * Update copyright information
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 09 Nov 2016 23:26:02 +0100
+
+colord-kde (0.5.0-1) xenial; urgency=medium
+
+  * KF5 port, New upstream release.
+
+ -- Scarlett Clark <sgclark@kubuntu.org>  Tue, 25 Oct 2016 01:59:00 -0700
+
+colord-kde (0.3.0-0ubuntu3) trusty; urgency=medium
+
+  * Copy kcm_colord.desktop to XDG applications/kde4/, so it gets picked up
+    by app-install-data.
+    + Add Hidden=true to prevent it from showing up in menus etc.
+    + Add Exec=kcmshell4 colord to enablae muon-discover to run the KCM after
+      installation.
+
+ -- Harald Sitter <apachelogger@kubuntu.org>  Fri, 07 Mar 2014 15:51:22 +0100
+
+colord-kde (0.3.0-0ubuntu2) saucy; urgency=low
+
+  * Add kubuntu_01_l10n.diff to include translations
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Fri, 27 Sep 2013 13:59:12 +0100
+
+colord-kde (0.3.0-0ubuntu1) saucy; urgency=low
+
+  * New upstream release (LP: #1175575).
+  * debian/control: updated Standards-Version.
+  * debian/patches/kubuntu_01_apply_at_startup.diff: dropped, included
+    upstream.
+
+ -- Paolo Rotolo <paolorotolo@ubuntu.com>  Thu, 02 May 2013 20:23:17 +0200
+
+colord-kde (0.2.0-0ubuntu2) raring; urgency=low
+
+  * Add kubuntu_01_apply_at_startup.diff from upstream
+    Fixes LP: #1083628 settings not applied after reboot
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Tue, 27 Nov 2012 15:42:12 +0000
+
+colord-kde (0.2.0-0ubuntu1) quantal; urgency=low
+
+  * Initial package
+
+ -- Jonathan Riddell <jriddell@ubuntu.com>  Mon, 11 Jun 2012 23:31:08 +0200

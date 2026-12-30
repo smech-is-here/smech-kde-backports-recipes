@@ -1,0 +1,36 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+include /usr/share/dpkg/architecture.mk
+include /usr/share/dpkg/pkg-info.mk
+
+unstable_architectures := i386
+
+# Starting with a library package $*, remove the ABI and append a
+# -MAJOR.MINOR suffix without the third component of the upstream version.
+ABIVirtualPackage = $(shell echo $* | sed 's/abi[0-9]\+//')-$(basename $(DEB_VERSION_UPSTREAM))
+pkgs_lib = $(filter-out %-dev %-doc %-dbg %-data %-bin %-plugins,$(filter lib%,$(shell dh_listpackages)))
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -- -DBUILD_STANDALONE_APP=TRUE
+
+override_dh_auto_test:
+ifeq ($(DEB_HOST_ARCH), $(filter $(DEB_HOST_ARCH), $(unstable_architectures)))
+	- xvfb-run dh_auto_test --no-parallel
+else
+	xvfb-run dh_auto_test --no-parallel
+endif
+
+override_dh_makeshlibs: $(pkgs_lib:=-makeshlibs)
+	dh_makeshlibs --remaining-packages
+$(pkgs_lib:=-makeshlibs): %-makeshlibs:
+	dh_makeshlibs -p$* '-V$* (>= $(DEB_VERSION_EPOCH_UPSTREAM)), $(ABIVirtualPackage)'
+
+override_dh_gencontrol: $(pkgs_lib:=-gencontrol)
+	dh_gencontrol --remaining-packages
+$(pkgs_lib:=-gencontrol): %-gencontrol:
+	dh_gencontrol -p$* -- -VABI:VirtualPackage=$(ABIVirtualPackage)

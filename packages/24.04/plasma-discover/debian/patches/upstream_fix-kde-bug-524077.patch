@@ -1,0 +1,40 @@
+From 3a6080aecb513d2694f8b252c83d2711041f5a31 Mon Sep 17 00:00:00 2001
+From: Nate Graham <nate@kde.org>
+Date: Tue, 25 Aug 2026 12:36:40 -0400
+Subject: [PATCH] SnapBackend: signal completion of update check with zero
+ upgradeable snaps
+
+checkForUpdates() only marked resources contained in the refreshable
+list as Upgradeable. When no snaps were upgradeable, nothing triggered
+StandardBackendUpdater::resourcesChanged(), so refreshUpdateable() never
+ran even once, m_hasBeenPopulated stayed false forever and the Updates
+page remained stuck on "Fetching updates".
+
+Emit contentsChanged() after processing the refreshable list so the
+updater settles regardless of how many snaps are upgradeable.
+
+BUG: 524077
+
+
+(cherry picked from commit 6ec5808f937167103ccbe47a309fd38e263961c8)
+
+Co-authored-by: Dustin Trumps <trumpsdustin@outlook.com>
+---
+ libdiscover/backends/SnapBackend/SnapBackend.cpp | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/libdiscover/backends/SnapBackend/SnapBackend.cpp b/libdiscover/backends/SnapBackend/SnapBackend.cpp
+index 2cae4be2a..8425562b4 100644
+--- a/libdiscover/backends/SnapBackend/SnapBackend.cpp
++++ b/libdiscover/backends/SnapBackend/SnapBackend.cpp
+@@ -264,6 +264,7 @@ void SnapBackend::checkForUpdates()
+                 res->updateSizes();
+             }
+         }
++        Q_EMIT contentsChanged();
+     });
+ }
+ 
+-- 
+GitLab
+

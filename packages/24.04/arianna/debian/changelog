@@ -1,0 +1,190 @@
+arianna (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:00 +0000
+
+arianna (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:42:38 +0000
+
+arianna (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:16:02 +0000
+
+arianna (25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * Add amd64v3 to build architectures.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 10 Jan 2026 08:41:45 +0000
+
+arianna (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 10:55:10 +0000
+
+arianna (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:11:40 +0000
+
+arianna (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 13:56:49 +0000
+
+arianna (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:48:33 +0000
+
+arianna (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:09:58 +0000
+
+arianna (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:37:24 +0100
+
+arianna (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:49:47 +0100
+
+arianna (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:18:54 +0100
+
+arianna (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:25:50 +0100
+
+arianna (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:01:04 +0100
+
+arianna (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:34:01 +0100
+
+arianna (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:35:37 +0100
+
+arianna (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 21:59:06 +0100
+
+arianna (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+  * Update lintian overrides.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:39:26 +0100
+
+arianna (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:34:07 +0000
+
+arianna (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:09:20 +0000
+
+arianna (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+  * Limit build to architectures where QtWebEngine is available.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 14:23:22 +0000
+
+arianna (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:00:01 +0000
+
+arianna (24.11.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (RC) release (24.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 29 Nov 2024 14:00:34 +0000
+
+arianna (24.11.80-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (beta) release (24.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 19 Nov 2024 18:12:31 +0000
+
+arianna (24.08.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 07 Nov 2024 11:34:39 +0000
+
+arianna (24.08.2-1ubuntu1) plucky; urgency=medium
+
+  * Merge from Debian Experimental.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 02 Nov 2024 17:50:05 -0500
+
+arianna (24.08.2-1) experimental; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Fix kirigimiaddons runtime dependency.
+  * New upstream release (24.08.2).
+  * Update build-deps and deps with the info from cmake.
+  * Add myself to the uploaders.
+  * Replace manual QML runtime dependencies with dh_qmldeps.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 13 Oct 2024 20:05:13 +0200
+
+arianna (24.08.1-0ubuntu1) oracular; urgency=medium
+
+  * New upstream release (24.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 13 Sep 2024 06:23:20 +0100
+
+arianna (24.08.0-0ubuntu1) oracular; urgency=medium
+
+  * Merge debian experimental. 
+  * New upstream release (24.08.0). 
+  * Bump kirigami-addons requirement. 
+  * Update runtime qml. 
+
+ -- Scarlett Moore <sgmoore@debian.org>  Thu, 12 Sep 2024 20:38:39 +0100
+
+arianna (24.05.2-1) experimental; urgency=medium
+
+  * Initial release. (Closes: #1076546)
+
+ -- Scarlett Moore <sgmoore@debian.org>  Thu, 18 Jul 2024 03:44:55 -0700

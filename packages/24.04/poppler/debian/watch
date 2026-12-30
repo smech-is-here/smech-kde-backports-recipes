@@ -1,0 +1,5 @@
+Version: 5
+
+Source: https://poppler.freedesktop.org/releases.html
+Matching-Pattern: @PACKAGE@@ANY_VERSION@@ARCHIVE_EXT@
+Pgpmode: auto

@@ -1,0 +1,58 @@
+Author: Ryan Lee <ryan.lee@canonical.com>
+Subject: Adjust apparmor profiles to cope with coreutils paths
+Bug-Ubuntu: https://bugs.launchpad.net/ubuntu/+source/apparmor/+bug/2123870
+Last-Update: 2025-09-19
+
+Index: b/apparmor/mariadbd_akonadi
+===================================================================
+--- a/apparmor/mariadbd_akonadi	2025-09-18 17:20:53.951363684 -0700
++++ b/apparmor/mariadbd_akonadi	2025-09-18 17:22:49.663905572 -0700
+@@ -23,11 +23,11 @@
+   /etc/my.cnf{,.d/**} r,
+   @{sys}/devices/system/cpu/ r,
+   /{usr/,}bin/{b,d}ash mrix,
+-  /{usr/,}bin/cat mrix,
+-  /{usr/,}bin/chmod mrix,
+-  /{usr/,}bin/dirname mrix,
++  @{coreutil_dirs}cat mrix,
++  @{coreutil_dirs}chmod mrix,
++  @{coreutil_dirs}dirname mrix,
+   /{usr/,}bin/hostname mrix,
+-  /{usr/,}bin/mkdir mrix,
++  @{coreutil_dirs}mkdir mrix,
+   /{usr/,}bin/sed mrix,
+   /usr/bin/my_print_defaults mrix,
+   /usr/bin/mariadb-admin mrix,
+Index: b/apparmor/mysqld_akonadi
+===================================================================
+--- a/apparmor/mysqld_akonadi	2025-09-18 17:20:53.951488348 -0700
++++ b/apparmor/mysqld_akonadi	2025-09-18 17:23:37.027127941 -0700
+@@ -23,11 +23,11 @@
+   /etc/my.cnf{,.d/**} r,
+   @{sys}/devices/system/cpu/ r,
+   /{usr/,}bin/{b,d}ash mrix,
+-  /{usr/,}bin/cat mrix,
+-  /{usr/,}bin/chmod mrix,
+-  /{usr/,}bin/dirname mrix,
++  @{coreutil_dirs}cat mrix,
++  @{coreutil_dirs}chmod mrix,
++  @{coreutil_dirs}dirname mrix,
+   /{usr/,}bin/hostname mrix,
+-  /{usr/,}bin/mkdir mrix,
++  @{coreutil_dirs}mkdir mrix,
+   /{usr/,}bin/sed mrix,
+   /usr/bin/my_print_defaults mrix,
+   /usr/bin/mysql_install_db mrix,
+Index: b/apparmor/postgresql_akonadi
+===================================================================
+--- a/apparmor/postgresql_akonadi	2025-09-18 17:20:53.951544433 -0700
++++ b/apparmor/postgresql_akonadi	2025-09-18 17:24:22.135235310 -0700
+@@ -44,7 +44,7 @@
+   @{postgresqlpath}/bin/vacuumdb mrix,
+   @{postgresqlpath}/bin/psql mrix,
+   @{postgresqlpath}/bin/pg_restore mrix,
+-  /{usr/,}bin/cp mrix,
++  @{coreutil_dirs}cp mrix,
+ 
+   # Site-specific additions and overrides.  See local/README for details.
+   #include <local/postgresql_akonadi>

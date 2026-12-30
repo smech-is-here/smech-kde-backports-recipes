@@ -1,0 +1,54 @@
+Source: arianna
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Scarlett Moore <sgmoore@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.3.0~),
+               gettext,
+               kirigami-addons-dev (>= 1.4.0~),
+               libkf6archive-dev (>= 6.3.0~),
+               libkf6baloo-dev (>= 6.3.0~),
+               libkf6config-dev (>= 6.3.0~),
+               libkf6coreaddons-dev (>= 6.3.0~),
+               libkf6dbusaddons-dev (>= 6.3.0~),
+               libkf6filemetadata-dev (>= 6.3.0~),
+               libkf6i18n-dev (>= 6.3.0~),
+               libkf6qqc2desktopstyle-dev (>= 6.3.0~),
+               libkf6windowsystem-dev (>= 6.3.0~),
+               libkirigami-dev (>= 6.3.0~),
+               libquickcharts-dev (>= 6.3.0~),
+               libxkbcommon-dev,
+               pkgconf,
+               qml6-module-qtquick-dialogs,
+               qml6-module-qtquick-effects,
+               qml6-module-qtwebchannel,
+               qml6-module-qtwebengine,
+               qt6-base-dev (>= 6.6.0+dfsg~),
+               qt6-httpserver-dev (>= 6.6.0~),
+               qt6-svg-dev (>= 6.6.0~),
+               qt6-webengine-dev (>= 6.6.0~),
+               qt6-websockets-dev (>= 6.6.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/graphics/arianna
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/arianna
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/arianna
+Rules-Requires-Root: no
+
+Package: arianna
+Architecture: amd64 amd64v3 arm64 armhf
+Depends: qml6-module-qtqml-workerscript (>= 6.6.0~),
+         ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: Plasma EPub Reader
+ An ebook reader and library management app supporting ".epub" files.
+ Arianna discovers your books automatically, and sorts them by categories,
+ genres and authors.

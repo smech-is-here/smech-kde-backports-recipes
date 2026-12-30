@@ -1,0 +1,613 @@
+akonadi-import-wizard (4:25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:12:56 +0000
+
+akonadi-import-wizard (4:25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:44:10 +0000
+
+akonadi-import-wizard (4:25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:38:05 +0000
+
+akonadi-import-wizard (4:25.12.1-0ubuntu3) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 21:24:26 +0000
+
+akonadi-import-wizard (4:25.12.1-0ubuntu2) resolute; urgency=medium
+
+  * Add amd64v3 to build architectures.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 10 Jan 2026 11:36:50 +0000
+
+akonadi-import-wizard (4:25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 10:54:24 +0000
+
+akonadi-import-wizard (4:25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:10:35 +0000
+
+akonadi-import-wizard (4:25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 13:55:56 +0000
+
+akonadi-import-wizard (4:25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 07:51:26 +0000
+
+akonadi-import-wizard (4:25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:19:19 +0000
+
+akonadi-import-wizard (4:25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:36:30 +0100
+
+akonadi-import-wizard (4:25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:03:48 +0100
+
+akonadi-import-wizard (4:25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:47:11 +0100
+
+akonadi-import-wizard (4:25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:24:59 +0100
+
+akonadi-import-wizard (4:25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:38:54 +0100
+
+akonadi-import-wizard (4:25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:33:03 +0100
+
+akonadi-import-wizard (4:25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:34:43 +0100
+
+akonadi-import-wizard (4:25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 21:58:22 +0100
+
+akonadi-import-wizard (4:25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:38:24 +0100
+
+akonadi-import-wizard (4:24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 15 Mar 2025 14:15:28 -0500
+
+akonadi-import-wizard (4:24.12.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.12.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 23 Feb 2025 00:08:57 +0100
+
+akonadi-import-wizard (4:24.12.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 18 Dec 2024 22:52:45 +0100
+
+akonadi-import-wizard (4:24.12.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add/update Heiko Becker in upstream signing keys.
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 14 Dec 2024 15:39:52 +0100
+
+akonadi-import-wizard (4:24.08.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.08.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 12 Oct 2024 15:05:26 +0200
+
+akonadi-import-wizard (4:24.08.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Limit the build to architectutes where messagelib is available.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 28 Sep 2024 12:52:37 +0200
+
+akonadi-import-wizard (4:24.08.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.08.0).
+  * Update build-deps and deps with the info from cmake.
+  * Create new packages.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Do not rely on dpkg_late_eval any more to set the ABI-version for
+    the virtual package.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 15 Sep 2024 16:15:17 +0200
+
+akonadi-import-wizard (4:22.12.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Remove inactive uploaders, thanks for your work.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 01 Mar 2023 21:34:10 +0100
+
+akonadi-import-wizard (4:22.12.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 05 Feb 2023 00:28:57 +0100
+
+akonadi-import-wizard (4:22.12.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 04 Jan 2023 21:35:16 +0100
+
+akonadi-import-wizard (4:22.12.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.0).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.6.2 (No changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 22 Dec 2022 21:07:16 +0100
+
+akonadi-import-wizard (4:22.08.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.08.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 04 Nov 2022 21:56:01 +0100
+
+akonadi-import-wizard (4:22.08.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.08.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 29 Oct 2022 00:13:34 +0200
+
+akonadi-import-wizard (4:22.08.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 10 Sep 2022 13:12:11 +0200
+
+akonadi-import-wizard (4:22.08.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update upstream signing-key.
+  * Bump Standards-Version to 4.6.1 (No changes needed).
+  * New upstream release (22.08.0).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 31 Aug 2022 01:52:51 +0200
+
+akonadi-import-wizard (4:22.04.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 14 Jul 2022 21:59:31 +0200
+
+akonadi-import-wizard (4:22.04.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 27 Jun 2022 22:04:15 +0200
+
+akonadi-import-wizard (4:22.04.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 19 Jun 2022 02:48:54 +0200
+
+akonadi-import-wizard (4:22.04.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.1).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 26 May 2022 21:02:36 +0200
+
+akonadi-import-wizard (4:21.12.3-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 01 Apr 2022 22:11:53 +0200
+
+akonadi-import-wizard (4:21.12.3-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (21.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Add myself to Uploaders.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 24 Mar 2022 23:36:01 +0100
+
+akonadi-import-wizard (4:21.08.1-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.1).
+  * Bump Standards-Version to 4.6.0, no change required.
+
+ -- Norbert Preining <norbert@preining.info>  Sat, 11 Sep 2021 07:18:38 +0900
+
+akonadi-import-wizard (4:21.08.0-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.0).
+
+ -- Norbert Preining <norbert@preining.info>  Mon, 16 Aug 2021 15:41:18 +0900
+
+akonadi-import-wizard (4:21.04.3-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.3).
+
+ -- Norbert Preining <norbert@preining.info>  Fri, 09 Jul 2021 10:31:32 +0900
+
+akonadi-import-wizard (4:21.04.1-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.1).
+
+ -- Norbert Preining <norbert@preining.info>  Fri, 14 May 2021 06:07:50 +0900
+
+akonadi-import-wizard (4:21.04.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.0).
+  * Borrow minimal upstream signing key from k3b.
+  * Drop Kubuntu from maintainer name.
+  * Removed Eshat Cakar, George Kiagiadakis, Maximiliano Curia, Modestas
+    Vainius from the uploaders, thanks for your work on the package!
+  * Added myself to the uploaders.
+
+ -- Norbert Preining <norbert@preining.info>  Thu, 13 May 2021 09:45:52 +0900
+
+akonadi-import-wizard (4:20.08.3-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.5.1 (No changes needed).
+  * New upstream release (20.08.3).
+  * Update build-deps and deps with the info from cmake.
+  * Minimize the upstream GPG signing key.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 16 Dec 2020 01:51:23 +0100
+
+akonadi-import-wizard (4:20.08.2-2) unstable; urgency=medium
+
+  * Team upload to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 20 Oct 2020 00:10:07 +0200
+
+akonadi-import-wizard (4:20.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Switch from dhmk to the dh sequencer:
+    - invoke the dh sequencer using the kf5 addon
+    - call the right debhelper command instead of $(overridden_command)
+  * remove eplicit call of dh_makeshlibs -V, as it is Debian default.
+  * New upstream release (20.08.2).
+  * Update build-deps and deps with the info from cmake.
+  * Update Homepage link to point to new invent.kde.org
+  * Update field Source in debian/copyright to invent.kde.org move.
+  * Update repository related entries to metadata file.
+  * Remove not needed Build-Depends.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 16 Oct 2020 00:53:43 +0200
+
+akonadi-import-wizard (4:20.04.1-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (20.04.1).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 27 May 2020 00:01:17 +0200
+
+akonadi-import-wizard (4:20.04.0-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Update watch file to the new release-service location.
+  * Bump compat level to 13.
+  * Bump Standards-Version to 4.5.0 (No changes needed).
+  * Add Rules-Requires-Root field to control.
+  * New upstream release (20.04.0).
+  * Update build-deps and deps with the info from cmake.
+  * Set fields Upstream-Name, Upstream-Contact in debian/copyright.
+  * Remove obsolete fields Contact, Name from debian/upstream/metadata
+    (already present in machine-readable debian/copyright).
+  * Enable hardening all.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 13 May 2020 12:25:08 +0200
+
+akonadi-import-wizard (4:19.08.3-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (19.08.3).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 30 Nov 2019 22:56:04 +0100
+
+akonadi-import-wizard (4:19.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (19.08.2).
+  * Update build-deps and deps with the info from cmake.
+  * Remove breaks against kde-l10n packages.
+  * Remove upstream applied patches.
+  * Update install files for new upstream release.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 08 Nov 2019 10:42:28 +0100
+
+akonadi-import-wizard (4:18.08.3-4) unstable; urgency=medium
+
+    * Release to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 14 Nov 2019 23:54:56 +0100
+
+akonadi-import-wizard (4:18.08.3-3) experimental; urgency=medium
+
+  * Fix FTBS with a patch.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 08 Oct 2019 23:08:19 +0200
+
+akonadi-import-wizard (4:18.08.3-2) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.4.1 (No changes needed).
+  * Bump compat level to 12.
+  * Add myself to Uploaders.
+  * Delete not needed Breaks/Confilcts.
+  * Use virtual packages to bundle KDEPIM.
+  * Enforce depdendencies between KDEPIM packages to enable bundling.
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 06 Oct 2019 22:45:28 +0200
+
+akonadi-import-wizard (4:18.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (18.08.3).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.3.0 (No changes needed).
+  * Removed testsuite autopkgtest.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 04 Feb 2019 16:04:21 +0100
+
+akonadi-import-wizard (4:18.08.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.2.1 (No changes needed).
+  * Follow stable releases in KDE again.
+  * New upstream release (18.08.1).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 02 Oct 2018 23:21:38 +0200
+
+akonadi-import-wizard (4:18.07.90-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * Update watch file to match unstable releases, too.
+  * New upstream release (18.07.90).
+  * Bump Standards-Version to 4.2.0 (No changes needed).
+  * Update build-deps and deps with the info from cmake.
+  * Update copyright file for new upstream.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 20 Aug 2018 15:32:36 +0200
+
+akonadi-import-wizard (4:17.12.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (17.12.3).
+  * Update symbols from buildds for 4:17.12.2
+  * Update build-deps and deps with the info from cmake.
+  * use secure copyright format uri.
+  * Use secure uri in d/watch.
+  * small fixes in copyright file.
+  * Don't duplicate 'homepage' field in binary package.
+  * Update package descriptions.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 31 Mar 2018 18:21:57 +0200
+
+akonadi-import-wizard (4:17.12.2-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Sandro Knauß ]
+  * New upstream release (17.12.2).
+  * Update Vcs links to salsa.
+  * Bump Standards-Version to 4.1.3 (No changes needed).
+  * Update build-deps and deps with the info from cmake
+  * Update copyright file.
+  * binary was renamed update install file.
+  * Add symbols files for libraries.
+  * Bump debhelper build-dep and compat to 11.
+  * Mark libkpimimportwizard-dev as Multi-Arch: same.
+  * Mark libkpimimportwizard5 as Multi-Arch: same.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 09 Mar 2018 15:13:10 +0100
+
+akonadi-import-wizard (4:17.08.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Maximiliano Curia ]
+  * New revision
+  * Update uploaders list as requested by MIA team
+
+  [ Sandro Knauß ]
+  * New upstream release (17.08.3).
+  * Bump Standards-Version to 4.1.2 (No changes needed).
+  * Get rid of unnessary break/replaces of kde-l10n-(ast|eo).
+  * Bump debhelper build-dep and compat to 10.
+  * Set l10npkgs_firstversion_ok to 4:16.04.3-9~
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 21 Dec 2017 17:49:09 +0100
+
+akonadi-import-wizard (4:17.08.0-1) experimental; urgency=medium
+
+  * New upstream release (17.08.0)
+  * Bump Standards-Version to 4.1.0.
+  * Update upstream metadata
+  * Update build-deps and deps with the info from cmake
+  * Add missing breaks/replaces
+  * Update copyright file
+  * Release to experimental
+
+ -- Maximiliano Curia <maxy@debian.org>  Fri, 01 Sep 2017 22:08:03 +0200
+
+akonadi-import-wizard (4:17.08.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 17 Aug 2017 09:29:41 +0000
+
+akonadi-import-wizard (4:17.04.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 12 Jul 2017 10:17:03 +0000
+
+akonadi-import-wizard (4:17.04.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 07 Jun 2017 12:19:27 +0000
+
+akonadi-import-wizard (4:17.04.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 11 May 2017 18:07:13 +0000
+
+akonadi-import-wizard (4:17.04.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 19 Apr 2017 13:01:57 +0000
+
+akonadi-import-wizard (4:16.12.3-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Mar 2017 13:45:39 +0000
+
+akonadi-import-wizard (4:16.12.2-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 08 Feb 2017 16:54:42 +0000
+
+akonadi-import-wizard (4:16.12.1-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 11 Jan 2017 13:12:26 +0000
+
+akonadi-import-wizard (4:16.12.0-0neon) xenial; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 14 Dec 2016 22:14:21 +0000
+
+akonadi-import-wizard (4:16.11.90-0neon) xenial; urgency=medium
+
+  * Initial release based on the split of kdepim
+
+ -- Raymond Wooninck <tittiatcoke@gmail.com>  Mon, 12 Sep 2016 15:44:00 +0200
+kdepim (4:16.08.1-1~2.gbpb36d9f) UNRELEASED; urgency=medium
+
+  ** SNAPSHOT build @b36d9f5ab35ffde3ed81e8616b1f61966d87f80b **
+
+  [ Maximiliano Curia ]
+  * Add libkf5akonadisearch-plugins dependency to kmail.
+    Thanks to Maria for reporting (Closes: 830563)
+  * Add new patch: akregator_crash_on_exit.patch.
+    Thanks to Ismael Bejarano for the backtrace and Sandro Knauß for the patch
+    (Closes: 836011)
+  * Update install files
+  * Add libkf5akonadisearch-plugins dependency to kmail.
+    Thanks to Maria for reporting (Closes: 830563)
+  * Add new patch: akregator_crash_on_exit.patch.
+    Thanks to Ismael Bejarano for the backtrace and Sandro Knauß for the patch
+    (Closes: 836011)
+  * Update install files
+  * Update changelog for 4:16.04.3-2~1.gbp1d9499 release
+
+  [ Automatic packaging ]
+  * Update build-deps and deps with the info from cmake
+  * Refresh patches
+  * Update build-deps and deps with the info from cmake
+  * Refresh patches
+  * Refresh patches
+
+ -- Automatic packaging <maxy+jenkins@gnuservers.com.ar>  Fri, 09 Sep 2016 14:32:28 +0200

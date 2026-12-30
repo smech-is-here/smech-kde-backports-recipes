@@ -1,0 +1,5 @@
+usr/bin/akonadi_benchmarker
+usr/lib/*/qt6/qml/org/kde/akonadi/mime/akonadi_mime_quick_plugin.qmltypes
+usr/lib/*/qt6/qml/org/kde/akonadi/mime/kde-qmlmodule.version
+usr/lib/*/qt6/qml/org/kde/akonadi/mime/libakonadi_mime_quick_plugin.so
+usr/lib/*/qt6/qml/org/kde/akonadi/mime/qmldir

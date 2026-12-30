@@ -1,0 +1,7 @@
+Source: plasma-wayland-protocols
+Version: 1.20.0-2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-wayland-protocols/1.20.0-2~bpo24.04.2/plasma-wayland-protocols_1.20.0-2~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-wayland-protocols/1.20.0-2~bpo24.04.2/plasma-wayland-protocols_1.20.0-2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-wayland-protocols/1.20.0-2~bpo24.04.2/plasma-wayland-protocols_1.20.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/plasma-wayland-protocols/1.20.0-2~bpo24.04.2/plasma-wayland-protocols_1.20.0.orig.tar.xz.asc

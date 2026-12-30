@@ -1,0 +1,8 @@
+# private libraries
+amarok: package-name-doesnt-match-sonames
+# private library
+amarok: shared-library-lacks-version
+# private library
+amarok: no-symbols-control-file
+# shipped like this by upstream
+amarok: repeated-path-segment qml [usr/lib/*/qt6/qml/org/kde/amarok/qml/]

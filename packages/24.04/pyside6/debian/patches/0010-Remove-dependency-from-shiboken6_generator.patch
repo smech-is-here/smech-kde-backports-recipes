@@ -1,0 +1,22 @@
+From: Stuart Prescott <stuart@debian.org>
+Date: Wed, 19 Feb 2025 00:32:42 +1100
+Subject: Remove dependency from shiboken6_generator
+
+Breaks dh_python3 dependency calculation
+---
+ create_wheels.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/create_wheels.py b/create_wheels.py
+index 6f8d881..d68b4cd 100644
+--- a/create_wheels.py
++++ b/create_wheels.py
+@@ -186,7 +186,7 @@ def generate_pyproject_toml(artifacts: Path, setup: SetupData) -> str:
+         _dependencies.append(f"shiboken6=={setup.version[0]}")
+         _dependencies.append(f"PySide6_Essentials=={setup.version[0]}")
+     elif _name == "shiboken6_generator":
+-        _dependencies.append(f"shiboken6=={setup.version[0]}")
++        pass
+ 
+     with open(artifacts / "pyproject.toml.base") as f:
+         content = (

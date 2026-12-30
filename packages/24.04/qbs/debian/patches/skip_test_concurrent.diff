@@ -1,0 +1,16 @@
+Description: skip a test that hangs on some non-x86 architectures
+Author: Dmitry Shachnev <mitya57@debian.org>
+Author: Pino Toscano <pino@debian.org>
+Forwarded: no
+Last-Update: 2025-08-31
+
+--- a/tests/auto/blackbox/tst_blackboxjoblimits.cpp
++++ b/tests/auto/blackbox/tst_blackboxjoblimits.cpp
+@@ -61,6 +61,7 @@ void TestBlackboxJobLimits::initTestCase
+ 
+ void TestBlackboxJobLimits::jobLimits_data()
+ {
++    QSKIP("hangs on some architectures");
+     QTest::addColumn<int>("projectJobCount");
+     QTest::addColumn<int>("productJobCount");
+     QTest::addColumn<int>("moduleJobCount");

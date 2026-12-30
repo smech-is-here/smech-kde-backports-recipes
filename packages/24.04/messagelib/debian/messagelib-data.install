@@ -1,0 +1,11 @@
+usr/share/config.kcfg/customtemplates_kfg.kcfg
+usr/share/config.kcfg/templatesconfiguration_kfg.kcfg
+usr/share/knotifications6/messageviewer.notifyrc
+usr/share/knsrcfiles/messageviewer_header_themes.knsrc
+usr/share/libmessageviewer/
+usr/share/locale/
+usr/share/messagelist/
+usr/share/messageviewer/
+usr/share/org.kde.syntax-highlighting/syntax/kmail-template.xml
+usr/share/qlogging-categories6/messagelib.categories
+usr/share/qlogging-categories6/messagelib.renamecategories

@@ -1,0 +1,67 @@
+Source: libgravatar
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libkf6config-dev (>= 6.6.0~),
+               libkf6configwidgets-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkf6textwidgets-dev (>= 6.3.0~),
+               libkf6widgetsaddons-dev (>= 6.6.0~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               qt6-base-dev (>= 6.7.0~),
+               xauth,
+               xvfb,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/libgravatar
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libgravatar
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libgravatar
+Rules-Requires-Root: no
+
+Package: libgravatar-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: KDE PIM gravatar library - data files
+ This internal library is a brigde for using the gravatar service from KDE PIM
+ applications.
+ .
+ This package contains shared data files.
+ .
+ This package is part of the KDE PIM module.
+
+Package: libgravatar-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libkpim6gravatar6 (= ${binary:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM gravatar library - development files
+ This internal library is a brigde for using the gravatar service from KDE PIM
+ applications.
+ .
+ This package contains the development files needed to build against the
+ library.
+ .
+ This package is part of the KDE PIM module.
+
+Package: libkpim6gravatar6
+Provides: ${ABI:VirtualPackage},
+Architecture: any
+Multi-Arch: same
+Depends: libgravatar-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM gravatar library
+ This internal library is a brigde for using the gravatar service from KDE PIM
+ applications.
+ .
+ This package is part of the KDE PIM module.

@@ -1,0 +1,8 @@
+Running kbackup as root needs to be done using dbus-launch, otherwise it will
+fail.  Something like:
+
+# dbus-launch --sh-syntax kbackup --autobg [pathtoprofile].kbp
+
+is required.  See kbackup --help-all for all kbackup options.
+
+ -- Scott Kitterman <scott@kitterman.com>  Mon, 31 Jan 2011 15:51:32 -0500

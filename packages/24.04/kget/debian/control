@@ -1,0 +1,74 @@
+Source: kget
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.3.0~),
+               gettext,
+               libboost-dev,
+               libgpgme-dev,
+               libkf6completion-dev (>= 6.3.0~),
+               libkf6config-dev (>= 6.3.0~),
+               libkf6configwidgets-dev (>= 6.3.0~),
+               libkf6coreaddons-dev (>= 6.3.0~),
+               libkf6crash-dev (>= 6.3.0~),
+               libkf6dbusaddons-dev (>= 6.3.0~),
+               libkf6doctools-dev (>= 6.3.0~),
+               libkf6i18n-dev (>= 6.3.0~),
+               libkf6iconthemes-dev (>= 6.3.0~),
+               libkf6itemviews-dev (>= 6.3.0~),
+               libkf6kcmutils-dev (>= 6.3.0~),
+               libkf6kio-dev (>= 6.3.0~),
+               libkf6notifications-dev (>= 6.3.0~),
+               libkf6notifyconfig-dev (>= 6.3.0~),
+               libkf6statusnotifieritem-dev (>= 6.3.0~),
+               libkf6wallet-dev (>= 6.3.0~),
+               libkf6widgetsaddons-dev (>= 6.3.0~),
+               libkf6windowsystem-dev (>= 6.3.0~),
+               libkf6xmlgui-dev (>= 6.3.0~),
+               libktorrent-dev (>= 25.12.3~),
+               libmms-dev,
+               libqgpgmeqt6-dev (>= 1.7.0~),
+               libsqlite3-dev,
+               pkgconf,
+               qt6-5compat-dev,
+               qt6-base-dev (>= 6.5.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://apps.kde.org/kget
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kget
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kget
+
+Package: kget
+Section: net
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Recommends: kget-doc,
+Suggests: khelpcenter,
+Description: download manager
+ KGet is an advanced download manager with support for Metalink and Bittorrent.
+ Downloads are added to the list, where they can be paused, queued, or
+ scheduled for later.
+ .
+ This package is part of the KDE networking module.
+
+Package: kget-doc
+Section: doc
+Architecture: all
+Depends: ${misc:Depends},
+Breaks: kget (<< 4:24.08.2-1~),
+Replaces: kget (<< 4:24.08.2-1~),
+Description: download manager - documentation
+ KGet is an advanced download manager with support for Metalink and Bittorrent.
+ Downloads are added to the list, where they can be paused, queued, or
+ scheduled for later.
+ .
+ This package contains the user documentation for KGet.
+ .
+ This package is part of the KDE networking module.

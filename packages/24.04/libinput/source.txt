@@ -1,0 +1,6 @@
+Source: libinput
+Version: 1.31.1-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libinput/1.31.1-1~bpo24.04.1/libinput_1.31.1-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libinput/1.31.1-1~bpo24.04.1/libinput_1.31.1-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libinput/1.31.1-1~bpo24.04.1/libinput_1.31.1.orig.tar.gz

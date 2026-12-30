@@ -1,0 +1,55 @@
+Source: keysmith
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Yifei Zhan <debian@zhan.science>
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.8.0~),
+               gettext,
+               kirigami-addons-dev,
+               kirigami2-dev,
+               libkf6config-dev (>= 6.8.0~),
+               libkf6coreaddons-dev (>= 6.8.0~),
+               libkf6dbusaddons-dev (>= 6.8.0~),
+               libkf6i18n-dev (>= 6.8.0~),
+               libkf6iconthemes-dev,
+               libkf6notifications-dev,
+               libkf6qqc2desktopstyle-dev (>= 6.8.0~),
+               libkf6statusnotifieritem-dev,
+               libkf6windowsystem-dev (>= 6.8.0~),
+               libkirigami-dev (>= 6.8.0~),
+               libplasma-dev,
+               libqt6svg6-dev,
+               libsodium-dev,
+               libssl-dev,
+               qml6-module-org-kde-breeze,
+               qml6-module-org-kde-kirigami,
+               qml6-module-org-kde-kirigamiaddons-components,
+               qml6-module-org-kde-kirigamiaddons-datetime,
+               qml6-module-org-kde-kirigamiaddons-delegates,
+               qml6-module-org-kde-prison,
+               qml6-module-org-kde-quickcharts,
+               qt6-base-dev (>= 6.5.0~),
+               qt6-declarative-dev (>= 6.5.0~),
+               qt6-multimedia-dev,
+               qt6-svg-dev (>= 6.5.0~),
+               qtquickcontrols2-5-dev,
+Standards-Version: 4.7.2
+Homepage: https://apps.kde.org/keysmith
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/keysmith
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/keysmith
+Rules-Requires-Root: no
+
+Package: keysmith
+Architecture: any
+Depends: ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: OTP client for Plasma Mobile and Desktop
+ Keysmith is an application to generate two-factor authentication (2FA) tokens
+ when logging in to your (online) accounts. Currently it supports both HOTP and
+ TOTP tokens.

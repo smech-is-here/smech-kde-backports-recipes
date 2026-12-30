@@ -1,0 +1,7 @@
+Source: qca2
+Version: 2.3.10-2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qca2/2.3.10-2~bpo24.04.1/qca2_2.3.10-2~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qca2/2.3.10-2~bpo24.04.1/qca2_2.3.10-2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qca2/2.3.10-2~bpo24.04.1/qca2_2.3.10.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qca2/2.3.10-2~bpo24.04.1/qca2_2.3.10.orig.tar.xz.asc

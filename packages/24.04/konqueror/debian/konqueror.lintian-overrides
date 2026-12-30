@@ -1,0 +1,8 @@
+# kcmshell6 executable required for the KCMs is provided by the Recommends: libkf6kcmutils-bin dependency
+konqueror: desktop-command-not-in-package kcmshell6 [usr/share/applications/*.desktop]
+# private libs
+konqueror: no-symbols-control-file usr/lib/*/libkonqsidebarplugin.so.*
+konqueror: no-symbols-control-file usr/lib/*/libkonquerorprivate.so.*
+konqueror: no-symbols-control-file usr/lib/*/libkwebenginepart.so
+konqueror: package-name-doesnt-match-sonames libkonqsidebarplugin6 libkonquerorprivate5 libkwebenginepart
+konqueror: shared-library-lacks-version usr/lib/*/libkwebenginepart.so libkwebenginepart.so

@@ -1,0 +1,6 @@
+Source: baloo-widgets5
+Version: 4:24.08.1-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/baloo-widgets5/4:24.08.1-0ubuntu1~bpo24.04.2/baloo-widgets5_24.08.1-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/baloo-widgets5/4:24.08.1-0ubuntu1~bpo24.04.2/baloo-widgets5_24.08.1-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/baloo-widgets5/4:24.08.1-0ubuntu1~bpo24.04.2/baloo-widgets5_24.08.1.orig.tar.xz

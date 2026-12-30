@@ -1,0 +1,224 @@
+qt6-httpserver (6.10.2-4build1~bpo24.04.4) noble; urgency=medium
+
+  * Install the *TransitiveExtras.cmake files that noble's CMake
+    generates. The CMake config includes them, so their absence broke
+    reverse build dependencies.
+
+ -- Smech <smech@smech.xyz>  Sat, 26 Dec 2026 20:48:26 +0200
+
+qt6-httpserver (6.10.2-4build1~bpo24.04.3) noble; urgency=medium
+
+  * Build changes for noble: documentation packages dropped and the docs
+    build skipped (the documentation tools come from qt6-tools, which
+    needs these modules first); dh_missing only lists unpackaged files
+    (the *TransitiveExtras.cmake files that the noble CMake generates
+    are not listed in the packaging).
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 07:54:44 +0200
+
+qt6-httpserver (6.10.2-4build1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:15:39 +0000
+
+qt6-httpserver (6.10.2-4build1) resolute; urgency=medium
+
+  * Rebuild.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 26 Feb 2026 11:22:59 +0000
+
+qt6-httpserver (6.10.2-4) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 16 Feb 2026 22:58:44 +0100
+
+qt6-httpserver (6.10.2-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 09 Feb 2026 19:41:21 +0100
+
+qt6-httpserver (6.10.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 08 Feb 2026 15:39:02 +0100
+
+qt6-httpserver (6.10.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.10.2).
+  * Bump Qt B-Ds to 6.10.2.
+  * Update d/watch to format version 5.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+  * Bump Standards-Version to 4.7.3 (no changes needed).
+  * Remove Priority: optional, not needed anymore.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 06 Feb 2026 19:27:46 +0100
+
+qt6-httpserver (6.9.2-3) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Enable ccache only whhen build in corresponding build profile.
+  * Drop Rules-Requires-Root: no, not needed any more.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Nov 2025 10:27:31 +0100
+
+qt6-httpserver (6.9.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 22 Sep 2025 21:07:34 +0200
+
+qt6-httpserver (6.9.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.2).
+  * Bump Qt B-Ds to 6.9.2.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 12 Sep 2025 19:51:09 +0200
+
+qt6-httpserver (6.9.1-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Do not use ccache on hurd.
+  * Remove inactive uploaders, thank you for your work.
+  * Remove binary package qt6-httpserver-private-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 28 Aug 2025 19:13:38 +0200
+
+qt6-httpserver (6.9.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New binary package qt6-httpserver-private-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 30 Jul 2025 18:19:50 +0200
+
+qt6-httpserver (6.9.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.1).
+  * Bump Qt B-Ds to 6.9.1.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+  * Bump Standards-Version to 4.7.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 22 Jul 2025 11:33:44 +0200
+
+qt6-httpserver (6.8.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Mar 2025 12:39:34 +0100
+
+qt6-httpserver (6.8.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.8.2).
+  * Bump Qt B-Ds to 6.8.2.
+  * Use dh-sequence-pkgkde-symbolshelper instead of --with.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 09 Feb 2025 10:48:20 +0100
+
+qt6-httpserver (6.7.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 05 Oct 2024 01:41:38 +0200
+
+qt6-httpserver (6.7.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.7.2).
+  * Bump Qt B-Ds to 6.7.2.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 01 Sep 2024 15:27:23 +0200
+
+qt6-httpserver (6.6.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 06 Jun 2024 18:23:17 +0200
+
+qt6-httpserver (6.6.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.2).
+  * Bump Qt B-Ds to 6.6.2.
+  * Build-depend on pkgconf instead of pkg-config as the latter has been
+    superseded by the former.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 17 Feb 2024 13:46:45 +0100
+
+qt6-httpserver (6.6.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.1).
+  * Bump Qt B-Ds to 6.6.1.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 13 Dec 2023 21:50:41 +0100
+
+qt6-httpserver (6.4.2-4) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 27 Jul 2023 20:14:04 +0200
+
+qt6-httpserver (6.4.2-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add binary package for examples (Closes: #1042267).
+  * Add binary packages for documentation.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 27 Jul 2023 00:49:23 +0200
+
+qt6-httpserver (6.4.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Pass QT_HOST_PATH to cmake in cross-builds, thx to Helmut Grohne.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 22 Jun 2023 00:11:43 +0200
+
+qt6-httpserver (6.4.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Switch to the official 6.4.2 tarball, the tarball is the same.
+  * Bump Standards-Version to 4.6.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 19 Jan 2023 12:22:00 +0100
+
+qt6-httpserver (6.4.2~rc1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 30 Dec 2022 16:58:19 +0100
+
+qt6-httpserver (6.4.2~rc1-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * New upstream release.
+    - Bump Qt build dependencies.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 27 Dec 2022 22:26:44 +0100
+
+qt6-httpserver (6.4.1-1) experimental; urgency=medium
+
+  * Initial release. (Closes: #1021681)
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 24 Nov 2022 01:58:10 +0100

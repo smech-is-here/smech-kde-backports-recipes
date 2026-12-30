@@ -1,0 +1,3 @@
+usr/include/astro/
+usr/lib/*/cmake/Astro/
+usr/lib/*/libastro.so

@@ -1,0 +1,6 @@
+Source: libxlsxwriter
+Version: 1.2.4-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libxlsxwriter/1.2.4-1~bpo24.04.1/libxlsxwriter_1.2.4-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libxlsxwriter/1.2.4-1~bpo24.04.1/libxlsxwriter_1.2.4-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libxlsxwriter/1.2.4-1~bpo24.04.1/libxlsxwriter_1.2.4.orig.tar.gz

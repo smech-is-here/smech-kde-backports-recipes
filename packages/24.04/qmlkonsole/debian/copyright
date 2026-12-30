@@ -1,0 +1,234 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: qmlkonsole
+Upstream-Contact: plasma-devel@kde.org
+Source: https://invent.kde.org/plasma-mobile/qmlkonsole
+
+Files: *
+Copyright: 2019-2023 Jonah Brüchert <jbb@kaidan.im>
+           2021-2022 Devin Lin <espidev@gmail.com>
+License: GPL-2+
+
+Files: debian/*
+Copyright: 2023 Marco Mattiolo <marco.mattiolo@hotmail.it>
+License: GPL-2+
+
+Files: .git*
+       .kde-ci.yml
+       logo.png
+       org.kde.qmlkonsole.appdata.xml
+       org.kde.qmlkonsole.desktop
+       org.kde.qmlkonsole.svg
+       README.md
+Copyright: None
+License: CC0-1.0
+
+Files: .git-blame-ignore-revs
+Copyright: Carl Schwan <carl@carlschwan.eu>
+License: CC0-1.0
+
+Files: CMakeLists.txt
+Copyright: 2022 Nicolas Fella <nicolas.fella@gmx.de>
+License: GPL-2+
+
+Files: lib/BlockArray.*
+Copyright: 2000 Stephan Kulow <coolo@kde.org>
+           2008 e_k <e_k@users.sourceforge.net>
+License: GPL-2+
+
+Files: lib/Character.h
+       lib/CharacterColor.h
+       lib/Emulation.h
+       lib/Pty.h
+       lib/Screen.*       
+       lib/TerminalDisplay.*
+       lib/Vt102Emulation.*
+Copyright: 2007-2008 Robert Knight <robertknight@gmail.com>
+           1997, 1998 Lars Doelle <lars.doelle@on-line.de>
+License: GPL-2+
+
+Files: lib/Session.*
+Copyright: 2007-2008 Robert Knight <robertknight@gmail.com>
+           1997, 1998 Lars Doelle <lars.doelle@on-line.de>
+           2008 e_k <e_k@users.sourceforge.net>
+License: GPL-2+
+
+Files: lib/ColorScheme.*
+       lib/Filter.*
+       lib/KeyboardTranslator.*
+       lib/ProcessInfo.*
+       lib/ScreenWindow.*
+       lib/ShellCommand.*
+       lib/TerminalCharacterDecoder.*
+Copyright: 2007-2008 Robert Knight <robertknight@gmail.com>
+License: GPL-2+
+
+Files: lib/Emulation.cpp
+Copyright: 2007-2008 Robert Knight <robertknight@gmail.com>
+           1997, 1998 Lars Doelle <lars.doelle@on-line.de>
+           1996 Matthias Ettrich <ettrich@kde.org>
+License: GPL-2+
+
+Files: lib/History.*
+       lib/Pty.cpp
+Copyright: 1997, 1998 Lars Doelle <lars.doelle@on-line.de>
+License: GPL-2+
+
+Files: lib/HistorySearch.*
+Copyright: 2013 Christian Surlykke
+License: GPL-2+
+
+Files: lib/konsole_wcwidth.h
+Copyright: Markus Kuhn
+License: CC0-1.0
+
+Files: lib/LineFont.*
+       lib/color-schemes/*
+       lib/default.keytab
+       lib/kb-layouts/*
+Copyright: Petr Vanek <petr@scribus.info
+License: GPL-2+
+
+Files: lib/qtermwidget.h
+Copyright: 2008 e _k <e_k@users.sourceforge.net>
+License: LGPL-2+
+
+Files: lib/TerminalSession.*
+Copyright: 2013 Dmitry Zagnoyko <hiroshidi@gmail.com>
+License: GPL-2+
+
+Files: src/contents/ui/AboutPage.qml
+Copyright: 2021 Devin Lin <devin@kde.org>
+           2023 Carl Schwan <carl@carlschwan.eu>
+License: GPL-2+
+
+Files: src/contents/ui/SavedCommandsSettings.qml
+Copyright: 2020 Han Young <hanyoung@protonmail.com>
+           2022 Devin Lin <devin@kde.org>
+License: GPL-2+
+
+Files: src/contents/ui/Tabs.qml
+Copyright: 2021 Felipe Kinoshita <kinofhek@gmail.com>
+           2022 Devin Lin <devin@kde.org>
+License: GPL-2+
+
+Files: src/Messages.sh
+Copyright: 2020 Yuri Chornoivan <yurchor@ukr.net>
+License: GPL-2+
+
+Files: src/savedcommandsmodel.*
+Copyright: 2020 Han Young <hanyoung@protonmail.com>
+License: GPL-2+
+
+Files: src/shellcommand.cpp
+Copyright: 2022 Jonah Brüchert <jbb@kaidan.im>
+           2022 Harald Sitter <sitter@kde.org>
+License: GPL-2+
+
+Files: po/*
+Copyright: 2020, 2022-2024 Rroman Paholik <wizzardsk@gmail.com>
+           2020, 2022-2024 Sergiu Bivol <sergiu@cip.md>
+           2020-2021 Burkhard Lück <lueck@hube-lueck.de>
+           2020-2024 Steve Allewell <steve.allewell@gmail.com>
+           2020-2024 Eloy Cuadra <ecuadra@eloihr.net>
+           2020-2024 Freek de Kruijf <freekdekruijf@kde.nl>
+           2020-2024 Karl Ove Hufthammer <karl@huftis.org>
+           2020-2024 Iñigo Salvador Azurmendi <xalba@ni.eus>
+           2020-2024 Luiz Fernando Ranghetti <elchevive@opensuse.org>
+           2020-2024 Matjaž Jeran <matjaz.jeran@amis.net>
+           2020-2024 Shinjo Park <kde@peremen.name>
+           2020-2024 Stefan Asserhäll <stefan.asserhall@bredband.net>
+           2020-2024 Vincenzo Reale <smart2128vr@gmail.com>
+           2020-2024 Vit Pelcak <vit@pelcak.org>
+           2020-2024 Xavier Besnard <xavier.besnard@kde.org>
+           2021 Matej Mrenica <matejm98mthw@gmail.com>
+           2021 Sameer Singh <lumarzeli30@gmail.com>
+           2021-2024 A S Alam <aalam.yellow@gmail.com>
+           2021-2024 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+           2021-2024 Raghavendra Kamath <raghu@raghukamath.com>
+           2021-2024 Kristóf Kiszel <kiszel.kristof@gmail.com>
+           2022 Frank Steinmetzger <dev-kde@felsenfleischer.de>
+           2022-2023 Olesya Gerasimenko <translation-team@basealt.ru>
+           2022-2024 Alexander Yavorsky <kekcuha@gmail.com>
+           2022-2024 Emir SARI <emir_sari@icloud.com>
+           2022-2024 Guo Yunhe <i@guoyunhe.me>
+           2022-2024 José Nuno Coelho Pires <zepires@gmail.com>           
+           2022-2024 Kishore G <kishore96@gmail.com>
+           2022-2024 Temuri Doghonadze <temuri.doghonadze@gmail.com>
+           2022-2024 Tommi Nieminen <translator@legisign.org>
+           2022-2024 Tyson Tan <tds00@qq.com>
+           2023 Enol P. <enolp@softastur.org>
+           2023 Geraldo Simiao <geraldosimiao@fedoraproject.org>
+           2023 Oliver Kellogg <olivermkellogg@gmail.com>
+           2023-2024 Adrián Chaves <adrian@chaves.io>
+           2023-2024 Frederik Schwarzer <schwarzer@kde.org>
+           2023-2024 Giovanni Sora <g.sora@tiscali.it>
+           2023-2024 Kisaragi Hiu <mail@kisaragi-hiu.com>
+           2024 Yaron Shahrabani <sh.yaron@gmail.com>
+License: GPL-2+
+
+Files: po/ca*
+       po/uk/*
+Copyright: 2020-2024 Josep M. Ferrer <txemaq@gmail.com>
+           2020-2024 Yuri Chornoivan <yurchor@ukr.net>
+License: LGPL-2.1+
+
+License: CC0-1.0
+ To the extent possible under law, the author(s) have dedicated all
+ copyright and related and neighboring rights to this software to the
+ public domain worldwide. This software is distributed without any
+ warranty.
+ .
+ You should have received a copy of the CC0 Public Domain Dedication
+ along with this software. If not, see
+ <https://creativecommons.org/publicdomain/zero/1.0/>.
+ .
+ On Debian systems, the complete text of the CC0 Public Domain
+ Dedication can be found in `/usr/share/common-licenses/CC0-1.0’.
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program.  If not, see <https://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU General Public
+ License version 2 can be found in `/usr/share/common-licenses/GPL-2’.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU Library General Public License for more details.
+ .
+ You should have received a copy of the GNU Library General Public
+ License along with this library.  If not, see <https://www.gnu.org/licenses/>.
+
+License: LGPL-2.1+
+ This package is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) any later version.
+ .
+ This package is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License can be found in "/usr/share/common-licenses/LGPL-2.1".

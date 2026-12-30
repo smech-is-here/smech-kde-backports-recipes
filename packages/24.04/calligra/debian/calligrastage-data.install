@@ -1,0 +1,12 @@
+etc/xdg/calligrastagerc
+usr/share/calligrastage
+#usr/share/doc/HTML/*/calligrastage/
+usr/share/doc/HTML/*/stage/
+usr/share/icons/hicolor/*/apps/calligrastage.png
+usr/share/icons/hicolor/scalable/apps/calligrastage.svgz
+usr/share/icons/hicolor/scalable/apps/org.kde.calligra.stage.svg
+usr/share/kxmlgui5/calligrastage/calligrastage.rc
+usr/share/kxmlgui5/calligrastage/calligrastage_readonly.rc
+usr/share/locale/*/LC_MESSAGES/calligrastage.mo
+usr/share/templates/.source/Presentation.odp
+usr/share/templates/Presentation.desktop

@@ -1,0 +1,165 @@
+kunifiedpush (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:20 +0000
+
+kunifiedpush (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:59:25 +0000
+
+kunifiedpush (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:29:49 +0000
+
+kunifiedpush (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:15:01 +0000
+
+kunifiedpush (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:33:24 +0000
+
+kunifiedpush (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:14:08 +0000
+
+kunifiedpush (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+  * Update symbols.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:55:59 +0000
+
+kunifiedpush (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:18:33 +0000
+
+kunifiedpush (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:54:39 +0100
+
+kunifiedpush (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:57:39 +0100
+
+kunifiedpush (25.08.0-1ubuntu1) questing; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 25 Aug 2025 04:17:06 +0100
+
+kunifiedpush (25.08.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.08.0).
+  * Update build-deps and deps with the info from cmake.
+  * Update the list of installed files.
+  * Update symbols from build for 25.08.0.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 25 Aug 2025 01:13:54 +0200
+
+kunifiedpush (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:28:47 +0100
+
+kunifiedpush (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:57:44 +0100
+
+kunifiedpush (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+  * Update build depends.
+  * Install new systemd service files.
+  * Update symbols from build logs.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:22:40 +0100
+
+kunifiedpush (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:53:29 +0100
+
+kunifiedpush (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:57:45 +0100
+
+kunifiedpush (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:15:45 +0100
+
+kunifiedpush (25.04.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Explicitly add the dbus-daemon build dependency, needed to invoke
+    dbus-run-session during dh_auto_test.
+  * Change the section of the binary package kunifiedpush to "kde".
+
+ -- Pino Toscano <pino@debian.org>  Sun, 27 Apr 2025 08:15:58 +0200
+
+kunifiedpush (25.04.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update Vcs-* fields.
+  * Update debian/copyright.
+  * Update watch file and upstream GPG signing key as this is part of
+    release-service.
+  * ACK 25.03.90-1.1 NMU. (Closes: #1102641)
+  * Update lintian overrides.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 26 Apr 2025 09:05:57 +0200
+
+kunifiedpush (25.03.90-1.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Source-only upload.
+
+ -- Adrian Bunk <bunk@debian.org>  Fri, 11 Apr 2025 14:22:24 +0300
+
+kunifiedpush (25.03.90-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Refresh upstream metadata.
+  * Adapt watch file to kunifiedpush now being part of KDE Gear
+    releases.
+  * Add/update Albert Astals Cid’s master key’s key in upstream keyring.
+  * New upstream release (25.03.90).
+  * Update the list of installed files.
+  * Refresh copyright information.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Tue, 08 Apr 2025 19:26:26 +0200
+
+kunifiedpush (1.0.0-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #1078570)
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 06 Apr 2025 18:13:50 +0200

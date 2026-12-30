@@ -1,0 +1,20 @@
+#!/usr/bin/make -f
+# -*- makefile -*-
+
+include /usr/share/dpkg/architecture.mk
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+ifeq ($(DEB_HOST_ARCH_CPU),i386)
+  export DEB_CXXFLAGS_MAINT_APPEND += -ffloat-store -fexcess-precision=fast
+endif
+# workaround for https://gcc.gnu.org/bugzilla/show_bug.cgi?id=119015
+ifneq (,$(filter $(DEB_HOST_ARCH), armhf))
+  export DEB_CXXFLAGS_MAINT_APPEND += -Os
+endif
+
+%:
+	dh $@
+
+override_dh_auto_test:
+	-xvfb-run -a dh_auto_test

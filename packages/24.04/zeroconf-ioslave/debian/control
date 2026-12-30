@@ -1,0 +1,33 @@
+Source: zeroconf-ioslave
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 5.96.0~),
+               libkf6dbusaddons-dev (>= 5.240.0~),
+               libkf6dnssd-dev (>= 5.240.0~),
+               libkf6i18n-dev (>= 5.240.0~),
+               libkf6kio-dev (>= 5.240.0~),
+               qt6-base-dev (>= 5.15.2~),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://invent.kde.org/network/zeroconf-ioslave
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kio-zeroconf
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kio-zeroconf
+
+Package: kde-zeroconf
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: zeroconf plugins and kio slaves for KDE
+ Zeroconf is an implementation of IPv4 link-local addresses (RFC3927)
+ which can be used for ad-hoc networks.  Addresses are allocated from
+ the 169.254.0.0/16 range semi-randomly.
+ .
+ Keywords: avahi, dnssd.
+ .
+ This package is part of the KDE networking module.

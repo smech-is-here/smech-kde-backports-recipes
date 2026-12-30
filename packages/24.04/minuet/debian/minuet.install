@@ -1,0 +1,5 @@
+usr/bin/minuet
+usr/lib/*/libminuetinterfaces.so.*
+usr/lib/*/qt6/plugins/minuet/minuetfluidsynthsoundcontroller.so
+usr/share/applications/org.kde.minuet.desktop
+usr/share/metainfo/org.kde.minuet.metainfo.xml

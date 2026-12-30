@@ -1,0 +1,5 @@
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtRemoteObjects/qconnection_qnx_qiodevices.h
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtRemoteObjects/qconnection_qnx_server.h
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtRemoteObjects/QIOQnxSource
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtRemoteObjects/QQnxNativeIo
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtRemoteObjects/QQnxNativeServer

@@ -1,0 +1,3 @@
+usr/include/KF6/KContacts/
+usr/lib/*/cmake/KF6Contacts/
+usr/lib/*/libKF6Contacts.so

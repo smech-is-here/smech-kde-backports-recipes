@@ -1,0 +1,62 @@
+rust-html2text (0.12.6-3~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:40:52 +0200
+
+rust-html2text (0.12.6-3) unstable; urgency=medium
+
+  * Team upload.
+  * Package html2text 0.12.6 from crates.io using debcargo 2.7.11
+  * Relax dev-dependency on termion.
+
+ -- Peter Michael Green <plugwash@debian.org>  Wed, 17 Dec 2025 00:26:11 +0000
+
+rust-html2text (0.12.6-2) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable 
+
+ -- Matthias Geiger <werdahias@debian.org>  Fri, 28 Feb 2025 14:25:58 +0100
+
+rust-html2text (0.12.6-1) experimental; urgency=medium
+
+  * Team upload.
+  * Package html2text 0.12.6 from crates.io using debcargo 2.7.7
+  * Refresh patch; drop tests patch, applied upstream
+  * Remove unneccessary deps in debcargo.toml
+
+ -- Matthias Geiger <werdahias@debian.org>  Mon, 24 Feb 2025 15:28:25 +0100
+
+rust-html2text (0.4.5-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package html2text 0.4.5 from crates.io using debcargo 2.7.6
+  * Bump html5ever to 0.27 and xml5ever to 0.12
+
+ -- Peter Michael Green <plugwash@debian.org>  Sat, 25 Jan 2025 16:53:43 +0000
+
+rust-html2text (0.4.4-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package html2text 0.4.4 from crates.io using debcargo 2.5.0 (Closes: #985264)
+  * Disable a couple of tests when the html_trace feature is enabled to avoid
+    stack overflows.
+
+ -- Peter Michael Green <plugwash@debian.org>  Wed, 16 Nov 2022 01:15:16 +0000
+
+rust-html2text (0.2.1-2) unstable; urgency=medium
+
+  * Team upload.
+  * Source upload
+  * Package html2text 0.2.1 from crates.io using debcargo 2.4.4-alpha.0
+
+ -- Sylvestre Ledru <sylvestre@debian.org>  Thu, 14 Jan 2021 10:38:07 +0100
+
+rust-html2text (0.2.1-1) unstable; urgency=medium
+
+  * Source upload
+  * Package html2text 0.2.1 from crates.io using debcargo 2.4.3
+
+ -- Marco Villegas <marco@marvil07.net>  Mon, 30 Nov 2020 14:39:31 +0100

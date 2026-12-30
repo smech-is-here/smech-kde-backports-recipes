@@ -1,0 +1,81 @@
+Source: neochat
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Sandro Knauß <hefee@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               cmark,
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               kirigami-addons-dev (>= 1.3.0~),
+               kquickimageeditor-dev,
+               libcmark-dev,
+               libicu-dev (>= 61.0~),
+               libkf6config-dev (>= 6.0~),
+               libkf6configwidgets-dev,
+               libkf6coreaddons-dev (>= 6.0~),
+               libkf6crash-dev (>= 6.0~),
+               libkf6dbusaddons-dev (>= 6.0~),
+               libkf6doctools-dev (>= 6.0~),
+               libkf6i18n-dev (>= 6.0~),
+               libkf6iconthemes-dev (>= 6.0~),
+               libkf6itemmodels-dev (>= 6.0~),
+               libkf6kio-dev (>= 6.0~),
+               libkf6notifications-dev (>= 6.0~),
+               libkf6purpose-dev (>= 6.0~),
+               libkf6qqc2desktopstyle-dev (>= 6.0~),
+               libkf6sonnet-dev (>= 6.0~),
+               libkf6statusnotifieritem-dev (>= 6.0~),
+               libkf6syntaxhighlighting-dev (>= 6.0~),
+               libkf6windowsystem-dev (>= 6.0~),
+               libkirigami-dev (>= 6.0.0~),
+               libkunifiedpush-dev (>= 25.12.3~),
+               libqt6sql6-sqlite <!nocheck>,
+               libquotient-dev (>= 0.9.0~),
+               qcoro-qt6-dev (>= 0.4~),
+               qml6-module-org-kde-kquickimageeditor,
+               qml6-module-org-kde-notifications,
+               qml6-module-org-kde-prison,
+               qml6-module-org-kde-purpose,
+               qml6-module-org-kde-quickcharts,
+               qml6-module-org-kde-syntaxhighlighting,
+               qml6-module-qtcore,
+               qml6-module-qtlocation,
+               qml6-module-qtpositioning,
+               qml6-module-qtquick-dialogs,
+               qt6-base-dev (>= 6.5~),
+               qt6-declarative-dev (>= 6.5~),
+               qt6-httpserver-dev,
+               qt6-multimedia-dev (>= 6.5~),
+               qt6-speech-dev,
+               qt6-svg-dev (>= 6.5~),
+               qt6-webview-dev [amd64 arm64 armhf],
+               qtkeychain-qt6-dev,
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.0
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/neochat
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/neochat
+Homepage: https://apps.kde.org/neochat/
+Rules-Requires-Root: no
+
+Package: neochat
+Architecture: any
+Depends: ${qml6:Depends},
+         qml6-module-qtwebview [amd64 arm64 armhf],
+         qml6-module-qt-labs-animation,
+         qt6-location-plugins,
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: Matrix client for desktop and mobile made by KDE
+ A chat application for Matrix, a decentralized communication protocol, created
+ by the KDE community. It allows one to send text messages, videos and audio
+ files to your family, colleagues and  friends using the Matrix protocol.
+ .
+ It features an elegant and responsive user interface allows one to adapt to any
+ screen size automatically and gracefully. It works on both Desktop and Mobile.

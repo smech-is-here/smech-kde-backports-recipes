@@ -1,0 +1,46 @@
+# SymbolsHelper-Confirmed: 6.7.2 amd64
+libQt6UiTools.so.6 libqt6uitools6 #MINVER#
+| libqt6uitools6 #MINVER#, qt6-uitools-private-abi (= 6.10.2)
+* Build-Depends-Package: qt6-tools-dev
+ NonQt@NonQt 6.7.2
+ Qt_6@Qt_6 6.6.0
+ (symver)Qt_6_PRIVATE_API 0 1
+ _ZGVZN9QMetaType21registerConverterImplI5QListIP7QWidgetE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.6.0
+ _ZGVZN9QMetaType23registerMutableViewImplI5QListIP7QWidgetE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS9_EES_S_E10unregister@Qt_6 6.6.0
+ _ZN13QFormInternal12qUiItemRolesE@Qt_6 6.6.0
+ _ZN13QMetaSequence12MetaSequenceI5QListIP7QWidgetEE5valueE@Qt_6 6.6.0
+ _ZN9QUiLoader11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.6.0
+ _ZN9QUiLoader11qt_metacastEPKc@Qt_6 6.6.0
+ _ZN9QUiLoader12createActionEP7QObjectRK7QString@Qt_6 6.6.0
+ _ZN9QUiLoader12createLayoutERK7QStringP7QObjectS2_@Qt_6 6.6.0
+ _ZN9QUiLoader12createWidgetERK7QStringP7QWidgetS2_@Qt_6 6.6.0
+ _ZN9QUiLoader13addPluginPathERK7QString@Qt_6 6.6.0
+ _ZN9QUiLoader16clearPluginPathsEv@Qt_6 6.6.0
+ _ZN9QUiLoader16staticMetaObjectE@Qt_6 6.6.0
+ _ZN9QUiLoader17createActionGroupEP7QObjectRK7QString@Qt_6 6.6.0
+ _ZN9QUiLoader19setWorkingDirectoryERK4QDir@Qt_6 6.6.0
+ _ZN9QUiLoader21setTranslationEnabledEb@Qt_6 6.6.0
+ _ZN9QUiLoader24setLanguageChangeEnabledEb@Qt_6 6.6.0
+ _ZN9QUiLoader4loadEP9QIODeviceP7QWidget@Qt_6 6.6.0
+ _ZN9QUiLoaderC1EP7QObject@Qt_6 6.6.0
+ _ZN9QUiLoaderC2EP7QObject@Qt_6 6.6.0
+ _ZN9QUiLoaderD0Ev@Qt_6 6.6.0
+ _ZN9QUiLoaderD1Ev@Qt_6 6.6.0
+ _ZN9QUiLoaderD2Ev@Qt_6 6.6.0
+ _ZNK9QUiLoader10metaObjectEv@Qt_6 6.6.0
+ _ZNK9QUiLoader11errorStringEv@Qt_6 6.6.0
+ _ZNK9QUiLoader11pluginPathsEv@Qt_6 6.6.0
+ _ZNK9QUiLoader16availableLayoutsEv@Qt_6 6.6.0
+ _ZNK9QUiLoader16availableWidgetsEv@Qt_6 6.6.0
+ _ZNK9QUiLoader16workingDirectoryEv@Qt_6 6.6.0
+ _ZNK9QUiLoader20isTranslationEnabledEv@Qt_6 6.6.0
+ _ZNK9QUiLoader23isLanguageChangeEnabledEv@Qt_6 6.6.0
+ _ZTI9QUiLoader@Qt_6 6.6.0
+ _ZTIZN9QMetaType17registerConverterI5QListIP7QWidgetE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.6.0
+ _ZTIZN9QMetaType19registerMutableViewI5QListIP7QWidgetE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS4_EEEEbT1_EUlPvSC_E_@Qt_6 6.6.0
+ _ZTS9QUiLoader@Qt_6 6.6.0
+ _ZTSZN9QMetaType17registerConverterI5QListIP7QWidgetE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.6.0
+ _ZTSZN9QMetaType19registerMutableViewI5QListIP7QWidgetE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS4_EEEEbT1_EUlPvSC_E_@Qt_6 6.6.0
+ _ZTV9QUiLoader@Qt_6 6.6.0
+ (optional=templinst)_ZZN9QMetaType21registerConverterImplI5QListIP7QWidgetE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.6.0
+ (optional=templinst)_ZZN9QMetaType23registerMutableViewImplI5QListIP7QWidgetE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS9_EES_S_E10unregister@Qt_6 6.6.0

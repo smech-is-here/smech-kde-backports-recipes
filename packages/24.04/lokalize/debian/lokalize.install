@@ -1,0 +1,6 @@
+usr/bin/lokalize
+usr/share/applications/org.kde.lokalize.desktop
+usr/share/config.kcfg/lokalize.kcfg
+usr/share/knotifications6/lokalize.notifyrc
+usr/share/metainfo/org.kde.lokalize.appdata.xml
+usr/share/qlogging-categories6/lokalize.categories

@@ -1,0 +1,7 @@
+Source: gpgme1.0
+Version: 2.0.1-2build1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gpgme1.0/2.0.1-2build1~bpo24.04.1/gpgme1.0_2.0.1-2build1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gpgme1.0/2.0.1-2build1~bpo24.04.1/gpgme1.0_2.0.1-2build1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gpgme1.0/2.0.1-2build1~bpo24.04.1/gpgme1.0_2.0.1.orig.tar.bz2
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gpgme1.0/2.0.1-2build1~bpo24.04.1/gpgme1.0_2.0.1.orig.tar.bz2.asc

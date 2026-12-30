@@ -1,0 +1,4 @@
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtQuick3DPhysics/6.*/
+usr/include/${DEB_HOST_MULTIARCH}/qt6/QtQuick3DPhysicsHelpers/6.*/
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_quick3dphysicshelpers_private.pri
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/mkspecs/modules/qt_lib_quick3dphysics_private.pri

@@ -1,0 +1,6 @@
+Source: wayland
+Version: 1.24.0-2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/wayland/1.24.0-2~bpo24.04.1/wayland_1.24.0-2~bpo24.04.1.diff.gz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/wayland/1.24.0-2~bpo24.04.1/wayland_1.24.0-2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/wayland/1.24.0-2~bpo24.04.1/wayland_1.24.0.orig.tar.gz

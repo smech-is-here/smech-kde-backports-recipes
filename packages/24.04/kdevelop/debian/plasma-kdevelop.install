@@ -1,0 +1,5 @@
+usr/lib/*/libKDevelopSessionsWatch.so
+usr/lib/*/qt6/plugins/kf6/krunner/kdevelopsessions.so
+usr/lib/*/qt6/qml/org/kde/plasma/private/kdevelopsessions/
+usr/share/plasma/plasmoids/org.kde.kdevelopsessions/contents/ui/main.qml
+usr/share/plasma/plasmoids/org.kde.kdevelopsessions/metadata.json

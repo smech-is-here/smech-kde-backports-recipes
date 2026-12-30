@@ -1,0 +1,42 @@
+#!/usr/bin/make -f
+
+
+export DEB_BUILD_MAINT_OPTIONS=hardening=+all
+libpkgs_gen_strict_local_shlibs = $(libpkgs_all_packages)
+include /usr/share/pkg-kde-tools/qt-kde-team/3/library-packages.mk
+
+# workaround for https://gcc.gnu.org/bugzilla/show_bug.cgi?id=119015
+ifneq (,$(filter $(DEB_HOST_ARCH), armhf))
+  export DEB_CXXFLAGS_MAINT_APPEND += -Os
+endif
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -Skf6 -- -DWITH_DESIGNER_PLUGIN=ON \
+				 -DMARBLE_INSTALL_ANDROID_APPS=ON \
+				 -DBUILD_QT_AND_KDE=ON \
+				 -DBUILD_TOUCH=ON \
+				 -DBUILD_MARBLE_TESTS=FALSE \
+				 $(conf_args)
+
+execute_after_dh_auto_install:
+	# remove extra license files
+	rm -f debian/tmp/usr/share/marble/data/LICENSE.txt
+	rm -rf debian/tmp/usr/share/marble/data/licenses/
+	mkdir -p debian/tmp/etc/apparmor.d
+	cp debian/marble-apparmor debian/tmp/etc/apparmor.d/usr.bin.marble
+	dh_auto_install
+	dh_apparmor --profile-name=usr.bin.marble -pmarble
+
+override_dh_auto_test:
+	# Disable the auto tests at build time
+	:
+
+override_dh_clean:
+	dh_clean -Xdata/mwdbii/PISLAND.PNT.orig -Xdata/mwdbii/PLAKE.PNT.orig
+
+override_dh_gencontrol-arch: libpkgs_gen_strict_local_shlibs
+	dh_sameversiondep -a
+	dh_gencontrol -a

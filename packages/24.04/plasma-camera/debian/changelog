@@ -1,0 +1,41 @@
+plasma-camera (2.1.1-2build1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:45 +0000
+
+plasma-camera (2.1.1-2build1) resolute; urgency=medium
+
+  * No-change rebuild for libcamera0.7
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 02 Mar 2026 10:14:45 +0000
+
+plasma-camera (2.1.1-2) unstable; urgency=medium
+
+  * Team upload.
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Update project homepage.
+  * Add missing runtime dependencies on gstreamer1.0-libcamera and
+    gstreamer1.0-pipewire.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 24 Jan 2026 09:59:48 +0100
+
+plasma-camera (2.1.1-1) unstable; urgency=medium
+
+  [ Marco Mattiolo ]
+  * New upstream release (2.1.1).
+
+  [ Aurélien COUDERC ]
+  * Update build-deps and deps with the info from cmake.
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Fri, 12 Dec 2025 20:12:36 +0100
+
+plasma-camera (2.1.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * Initial release. (Closes: #1111821)
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 08 Nov 2025 20:37:19 +0100

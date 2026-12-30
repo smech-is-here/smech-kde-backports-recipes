@@ -1,0 +1,7 @@
+Source: gstreamer1.0
+Version: 1.28.2-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gstreamer1.0/1.28.2-1~bpo24.04.1/gstreamer1.0_1.28.2-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gstreamer1.0/1.28.2-1~bpo24.04.1/gstreamer1.0_1.28.2-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gstreamer1.0/1.28.2-1~bpo24.04.1/gstreamer1.0_1.28.2.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gstreamer1.0/1.28.2-1~bpo24.04.1/gstreamer1.0_1.28.2.orig.tar.xz.asc

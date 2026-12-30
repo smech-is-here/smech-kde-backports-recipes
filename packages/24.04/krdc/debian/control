@@ -1,0 +1,57 @@
+Source: krdc
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.0.0~),
+               freerdp3-dev (>= 3~),
+               gettext,
+               libkf6bookmarks-dev (>= 6.0.0~),
+               libkf6completion-dev (>= 6.0.0~),
+               libkf6config-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6dnssd-dev (>= 6.0.0~),
+               libkf6doctools-dev,
+               libkf6guiaddons-dev (>= 6.0.0~),
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6iconthemes-dev (>= 6.0.0~),
+               libkf6kcmutils-dev (>= 6.0.0~),
+               libkf6kio-dev (>= 6.0.0~),
+               libkf6notifications-dev (>= 6.0.0~),
+               libkf6notifyconfig-dev (>= 6.0.0~),
+               libkf6statusnotifieritem-dev (>= 6.0.0~),
+               libkf6wallet-dev (>= 6.0.0~),
+               libkf6widgetsaddons-dev (>= 6.0.0~),
+               libkf6windowsystem-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               libplasmaactivities-dev,
+               libssh-dev,
+               libvncserver-dev (>= 0.9.8.1),
+               libwinpr3-dev (>= 3~),
+               pkgconf,
+               qt6-base-dev (>= 6.6.0~),
+               qt6-base-private-dev,
+               qt6-wayland-dev (>= 6.6.0~),
+               shared-mime-info,
+Standards-Version: 4.7.3
+Homepage: https://apps.kde.org/krdc/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/krdc
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/krdc
+
+Package: krdc
+Section: net
+Architecture: any
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Suggests: khelpcenter,
+          krfb,
+Description: Remote Desktop Connection client
+ The KDE Remote Desktop Connection client can view and control a desktop
+ session running on another system.  It can connect to Windows Terminal Servers
+ using RDP and many other platforms using VNC/RFB.
+ .
+ This package is part of the KDE networking module.

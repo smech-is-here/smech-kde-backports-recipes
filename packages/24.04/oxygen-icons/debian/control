@@ -1,0 +1,31 @@
+Source: oxygen-icons
+Section: x11
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Patrick Franz <deltaone@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+               cmake (>= 3.16~),
+               extra-cmake-modules (>= 5.240.0~),
+               fdupes,
+               imagemagick,
+               pkg-kde-tools (>= 0.14),
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/frameworks/oxygen-icons
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/kde/oxygen-icons
+Vcs-Git: https://salsa.debian.org/qt-kde-team/kde/oxygen-icons.git
+Rules-Requires-Root: no
+
+Package: oxygen-icon-theme
+Architecture: all
+Multi-Arch: foreign
+Depends: hicolor-icon-theme, ${misc:Depends},
+Breaks: fdpowermon-icons,
+Replaces: fdpowermon-icons,
+Description: Oxygen icon theme
+ Oxygen is the standard icon theme for KDE 4, but follows the freedesktop.org
+ icon schemes, so it can be used in other desktop environments using this
+ specification.

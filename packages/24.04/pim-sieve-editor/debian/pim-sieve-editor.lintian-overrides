@@ -1,0 +1,4 @@
+# private library
+pim-sieve-editor: package-name-doesnt-match-sonames libsieveeditor6
+# private library
+pim-sieve-editor: no-symbols-control-file

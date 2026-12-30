@@ -1,0 +1,6 @@
+# SymbolsHelper-Confirmed: 6.10.2 amd64
+libQt6LottieVectorImageGenerator.so.6 libqt6lottievectorimagegenerator6 #MINVER#
+* Build-Depends-Package: qt6-lottie-dev
+ NonQt@NonQt 6.10.2
+ Qt_6@Qt_6 6.10.2
+ (symver)Qt_6_PRIVATE_API 0

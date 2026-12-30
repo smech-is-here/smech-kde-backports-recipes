@@ -1,0 +1,4 @@
+usr/lib/*/libKOSMIndoorMap.so.1
+usr/lib/*/libKOSMIndoorMap.so.2*
+usr/share/locale/*/LC_MESSAGES/kosmindoormap.mo
+usr/share/qlogging-categories6/org_kde_kosmindoormap.categories

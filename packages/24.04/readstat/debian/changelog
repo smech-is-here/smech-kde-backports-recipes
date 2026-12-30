@@ -1,0 +1,138 @@
+readstat (1.1.9-6build2~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:24:39 +0000
+
+readstat (1.1.9-6build2) resolute; urgency=medium
+
+  * No-change rebuild for libxlsxwriter11.
+
+ -- Sudip Mukherjee <sudipm.mukherjee@gmail.com>  Wed, 18 Mar 2026 15:13:13 +0000
+
+readstat (1.1.9-6build1) resolute; urgency=medium
+
+  * Rebuild against latest libxlsxwriter
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Tue, 04 Nov 2025 09:42:54 -0500
+
+readstat (1.1.9-6) unstable; urgency=medium
+
+  * Bump Standards-Version to 4.7.2, no changes required.
+  * Revert the bumps of the libxlsxwriter-dev build dependency, setting it
+    back to 1.1.9; hand-crafted transitions ought to not be made.
+  * Replace patch Fix-use-after-free.diff with the upstream commit
+    718d49155e327471ed9bf4a8c157f849f285b46c; patch
+    upstream_Fix-use-after-free-298.patch.
+  * Backport upstream commit 43d4cdec6783b29d0f1d0ae9564507739cd27567 to fix
+    a warning emitted by GCC 15 (turned into an error because of -Werror);
+    patch upstream_POR-writer-fix-GCC-warning.patch. (Closes: #1097780)
+  * Drop Rules-Requires-Root: no, no more needed since Debian trixie.
+  * Drop no more needed lintian override.
+  * Backport upstream commit 0034c8ee693563cbecae8fa8a24d3e8d5dcc6ab1 and
+    commit 29aac3db79a5da20d1d1dcbb54a587c5ba51e7b3 to fix issues on big endian
+    architectures; patches
+    upstream_SAS7BCAT-writer-big-endian-architecture-fix.patch and
+    upstream_SAS7BCAT-writer-more-big-endian-fixes.patch
+    - stop ignoring the test failures on those architectures
+
+ -- Pino Toscano <pino@debian.org>  Sat, 20 Sep 2025 07:30:27 +0200
+
+readstat (1.1.9-5) unstable; urgency=medium
+
+  * Team upload.
+  * Rebuild against libxlsxwriter 1.2.3.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 13 Aug 2025 15:27:43 -0400
+
+readstat (1.1.9-4) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 02 Mar 2025 22:26:35 -0500
+
+readstat (1.1.9-4~exp1) experimental; urgency=medium
+
+  * Team upload.
+  * Test build against libxlsxwriter 1.2.1.
+
+ -- Boyuan Yang <byang@debian.org>  Sun, 02 Mar 2025 14:47:07 -0500
+
+readstat (1.1.9-3) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+ -- Boyuan Yang <byang@debian.org>  Wed, 30 Oct 2024 15:43:06 -0400
+
+readstat (1.1.9-2.2~exp1) experimental; urgency=medium
+
+  * Team upload.
+  * Test build against libxlsxwriter 1.1.9.
+
+ -- Boyuan Yang <byang@debian.org>  Tue, 29 Oct 2024 23:12:14 -0400
+
+readstat (1.1.9-2.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Rename libraries for 64-bit time_t transition.  Closes: #1062850
+
+ -- Benjamin Drung <bdrung@debian.org>  Thu, 29 Feb 2024 22:50:24 +0000
+
+readstat (1.1.9-2) unstable; urgency=medium
+
+  * Temporarily ignore test suite failures on big endian architectures until
+    https://github.com/WizardMac/ReadStat/issues/302 is solved.
+  * Backport the upstream PR https://github.com/WizardMac/ReadStat/pull/298
+    to fix an use-after-free issue. (Closes: #1037838)
+
+ -- Pino Toscano <pino@debian.org>  Fri, 14 Jul 2023 06:30:27 +0200
+
+readstat (1.1.9-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update standards version to 4.6.2, no changes needed.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 15 Jun 2023 08:57:15 +0200
+
+readstat (1.1.8-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump Standards-Version to 4.6.1, no changes required.
+  * Update the patches:
+    - upstream_configure-link-to-m-on-any-GNU-system.patch: drop, backported
+      from upstream
+    - upstream_Fix-unicode-non-ASCII-name-check-with-unsigned-char.patch: drop,
+      backported from upstream
+  * Update the symbols file.
+  * Bump my copyright for the Debian packaging.
+  * control: move Uploaders right after Maintainer.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 20 May 2022 06:14:32 +0200
+
+readstat (1.1.7-3) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 17 Nov 2021 15:24:17 +0100
+
+readstat (1.1.7-2) experimental; urgency=medium
+
+  * Add the libxlsxwriter-dev build dependency to enable the XLSX output in the
+    'readstat' tool.
+  * Backport upstream commit b5520c24145eb56c4dd6fcc127c09d878fea1713 to link
+    with the "m" library on any GNU system; patch
+    upstream_configure-link-to-m-on-any-GNU-system.patch.
+  * Backport upstream commit 3129a92788c844cf34f47640146326686704f4c9 to fix
+    ASCII string checks on unsigned char architectures; patch
+    upstream_Fix-unicode-non-ASCII-name-check-with-unsigned-char.patch.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 17 Nov 2021 14:34:15 +0100
+
+readstat (1.1.7-1) experimental; urgency=medium
+
+  * Initial packaging.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 02 Oct 2021 23:32:47 +0200

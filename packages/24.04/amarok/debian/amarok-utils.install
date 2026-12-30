@@ -1,0 +1,4 @@
+usr/bin/amarok_afttagger
+usr/bin/amarokcollectionscanner
+usr/lib/*/libamarokshared.so.*
+usr/share/locale/*/LC_MESSAGES/amarokcollectionscanner_qt.qm

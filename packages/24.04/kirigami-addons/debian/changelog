@@ -1,0 +1,340 @@
+kirigami-addons (1.11.0-2ubuntu2~bpo24.04.3) noble; urgency=medium
+
+  * Mark C++ standard library template instantiations in the symbols
+    files as optional: noble's compiler does not emit all of them.
+
+ -- Smech <smech@smech.xyz>  Sat, 26 Dec 2026 21:16:02 +0200
+
+kirigami-addons (1.11.0-2ubuntu2~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:03 +0000
+
+kirigami-addons (1.11.0-2ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for Qt 6.10.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 11 Feb 2026 15:52:58 +0000
+
+kirigami-addons (1.11.0-2ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 14 Jan 2026 13:22:19 +0000
+
+kirigami-addons (1.11.0-2) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Add missing dep from -dev package to new libkirigamiapp6 library.
+  * Update symbols from buildds for 1.11.0.
+  * Fix arches for symbol where the automated script seems to have
+    borked the list.
+  * Add missing dh-sequence-pkgkde-symbolshelper for symbols placeholder
+    substitutions.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 14 Jan 2026 13:45:58 +0100
+
+kirigami-addons (1.11.0-1) unstable; urgency=medium
+
+  [ Matthias Geiger ]
+  * New upstream release
+  * d/u/signing-key.asc: Concatenate into single ASCII block
+  * d/watch: Convert to v5
+  * d/control: Drop Rules-Requires-Root field
+  * d/control: Bump minimum version with info for cmake
+  * d/control: Depend on new packages kf6{crash, iconthemes,
+    colorscheme}
+  * d/control: Bump Standards-Version to 4.7.2; no changes needed
+  * d/control: Add new libkirigamiapp6 package
+  * d/libkirigamiaddonsstatefulapp6.symbols: Add new symbols
+  * d/copyright: Replace FSF postal address by gnu webpage
+
+  [ Aurélien COUDERC ]
+  * New upstream release (1.11.0).
+  * Update build-deps and deps with the info from cmake.
+  * Refresh copyright information.
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Add symbols file for libkirigamiapp6.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 11 Jan 2026 17:08:08 +0100
+
+kirigami-addons (1.11.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (1.11.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 13:09:57 +0000
+
+kirigami-addons (1.10.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (1.10.0)
+  * Update build-deps and deps with the info from cmake.
+  * New library package libkirigamiapp6.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 10 Nov 2025 09:45:19 +0000
+
+kirigami-addons (1.9.0-0ubuntu2) questing; urgency=medium
+
+  * No-change rebuild for Qt 6.9.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 17 Sep 2025 06:31:49 +0100
+
+kirigami-addons (1.9.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (1.9.0)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 05 Jul 2025 18:58:55 +0100
+
+kirigami-addons (1.8.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (1.8.0)
+  * Add qml6-module-org-kde-iconthemes to build depends for qmldeps
+    detection.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 21 May 2025 09:53:01 +0100
+
+kirigami-addons (1.7.0-1build2) plucky; urgency=medium
+
+  * No-change rebuild for Qt 6.8.3 (LP: #2103945).
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 29 Mar 2025 15:13:02 -0500
+
+kirigami-addons (1.7.0-1build1) plucky; urgency=medium
+
+  * No-change rebuild for Qt 6.8.2.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Wed, 05 Feb 2025 03:42:39 -0600
+
+kirigami-addons (1.7.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (1.7.0).
+  * Update build-deps and deps with the info from cmake.
+  * Added myself to the uploaders.
+  * Review copyright information.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 23 Jan 2025 15:32:08 +0100
+
+kirigami-addons (1.6.0-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Matthias Geiger <werdahias@debian.org>  Sun, 08 Dec 2024 15:03:17 +0100
+
+kirigami-addons (1.5.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [Matthias Geiger]
+  * New upstream release
+  * d/control: Update my mail address
+  * d/control: Update B-D versions from CMakelists.txt
+  * d/kirigami-addons-data.install: Install librarymanager6 template
+
+  [ Sandro Knauß ]
+  * Use dh_qmldeps to detect QML dependencies.
+  * Update copyright information.
+  * Solve inter-package circular loop and define formcard as recommned
+    for components.
+  * Temporarily add qt6-declarative-private-dev to workaround #1087385.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 18 Nov 2024 13:30:57 +0100
+
+kirigami-addons (1.4.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Source-only upload to unstable so the package can migrate to
+    testing.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 18 Sep 2024 23:02:53 +0200
+
+kirigami-addons (1.4.0-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Team upload.
+  * New upstream release (1.4.0).
+  * Update build-deps and deps with the info from cmake.
+  * New binary packages libkirigamiaddonsstatefulapp6 & qml6-module-org-
+    kde-kirigamiaddons-statefulapp.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 16 Sep 2024 23:34:45 +0200
+
+kirigami-addons (1.3.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 10 Sep 2024 22:27:38 +0200
+
+kirigami-addons (1.3.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Team upload.
+  * New upstream release (1.3.0).
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 26 Jun 2024 18:22:19 +0200
+
+kirigami-addons (1.2.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Team upload.
+  * New upstream release (1.2.1).
+  * Update build-deps and deps with the info from cmake.
+  * Create new packages.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 21 Jun 2024 21:03:04 +0200
+
+kirigami-addons (0.11.0-2) unstable; urgency=low
+
+  * Source only upload
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 02 Jun 2024 15:29:18 +0200
+
+kirigami-addons (0.11.0-1) unstable; urgency=medium
+
+  [ Pino Toscano ]
+  * Update copyright.
+  * Add new qml-module-org-kde-kirigami-addons-components,
+    qml-module-org-kde-kirigami-addons-delegates,
+    qml-module-org-kde-kirigami-addons-formcard, and
+    qml-module-org-kde-kirigami-addons-settings packages for the new
+    QML modules.
+
+  [ Salvo 'LtWorf' Tomaselli ]
+  * New upstream release.
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Mon, 20 May 2024 00:36:10 +0200
+
+kirigami-addons (0.9.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update copyright.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 01 Jul 2023 02:08:29 +0200
+
+kirigami-addons (0.8.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+  * Switch Vcs-* fields back to the 'master' packaging branch.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 11 Jun 2023 21:13:21 +0200
+
+kirigami-addons (0.8.0-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Switch Vcs-* fields to the 'experimental' packaging branch.
+  * Update copyright.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 16 Apr 2023 09:20:55 +0200
+
+kirigami-addons (0.7.2-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 14 Mar 2023 06:32:44 +0100
+
+kirigami-addons (0.7.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 01 Feb 2023 20:07:23 +0100
+
+kirigami-addons (0.7.0-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Remove spurious "new version" entry in the changelog stanza for 0.6.2-1.
+  * Add a new qml-module-org-kde-kirigami-addons-labs-components package for
+    the new QML module.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 31 Jan 2023 00:14:26 +0100
+
+kirigami-addons (0.6.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update standards version to 4.6.2, no changes needed.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 07 Jan 2023 12:21:58 +0100
+
+kirigami-addons (0.6.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 03 Dec 2022 09:44:02 +0100
+
+kirigami-addons (0.6-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update the GPG signing key.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 01 Dec 2022 07:23:19 +0100
+
+kirigami-addons (0.5-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (0.5).
+  * Update build-deps and deps with the info from cmake.
+  * Moved from unstable -> stable.
+  * Update signing-key to match with current release.
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 23 Oct 2022 16:03:48 +0200
+
+kirigami-addons (0.3-2) unstable; urgency=medium
+
+  * Team upload.
+  * Upload to unstable.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 30 Jun 2022 04:36:34 +0200
+
+kirigami-addons (0.3-1) experimental; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update the upstream GPG signing key.
+  * Update the build dependencies according to the upstream build system:
+    - bump cmake to 3.16
+    - bump the KF packages to 5.91.0
+  * CI: sync the configuration with other KDE sources.
+  * Add new packages for the new bits available in the new version:
+    - add qml-module-org-kde-kirigami-addons-labs-mobileform, and
+      qml-module-org-kde-kirigami-addons-sounds for the new QML modules
+    - add kirigami-addons-data with the shared data (translations so far)
+      of the QML modules
+      - make all the qml-module-* packages depend on it
+    - add kirigami-addons-dev with development files
+  * The new sounds module needs the QML module of QtMultimedia, so make
+    qml-module-org-kde-kirigami-addons-sounds depend on qml-module-qtmultimedia.
+  * Update copyright.
+  * Disable the execution of the test suite at build time, as it seems it does
+    not have all the test data needed from the 'freedesktop' sound theme.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 25 Jun 2022 12:54:47 +0200
+
+kirigami-addons (0.2-2) unstable; urgency=medium
+
+  * Team upload.
+  * Bump Standards-Version to 4.6.1, no changes required.
+  * Drop the custom CFLAGS, as there are no C sources.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 31 May 2022 07:36:49 +0200
+
+kirigami-addons (0.2-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Matthias Geiger ]
+  * Initial release (Closes: #988485)
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 16 May 2022 14:35:44 +0200

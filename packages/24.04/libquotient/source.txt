@@ -1,0 +1,6 @@
+Source: libquotient
+Version: 0.9.6.1-1ubuntu1~bpo24.04.4
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libquotient/0.9.6.1-1ubuntu1~bpo24.04.4/libquotient_0.9.6.1-1ubuntu1~bpo24.04.4.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libquotient/0.9.6.1-1ubuntu1~bpo24.04.4/libquotient_0.9.6.1-1ubuntu1~bpo24.04.4.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libquotient/0.9.6.1-1ubuntu1~bpo24.04.4/libquotient_0.9.6.1.orig.tar.gz

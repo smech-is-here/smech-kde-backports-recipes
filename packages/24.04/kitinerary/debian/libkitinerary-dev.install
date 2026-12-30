@@ -1,0 +1,5 @@
+usr/include/KPim6/KItinerary/
+usr/include/KPim6/kitinerary/
+usr/include/KPim6/kitinerary_version.h
+usr/lib/*/cmake/KPim6Itinerary/
+usr/lib/*/libKPim6Itinerary.so

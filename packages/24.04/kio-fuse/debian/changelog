@@ -1,0 +1,96 @@
+kio-fuse (5.1.1-1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:02 +0000
+
+kio-fuse (5.1.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (5.1.1).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Drop Priority: optional, not needed anymore since dpkg 1.22.13.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 14 Mar 2026 22:11:32 +0100
+
+kio-fuse (5.1.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Fix upstream bugtracker URLs.
+  * Fix target of debian/watch file.
+  * New upstream release (5.1.0).
+  * Build against Qt6, update build-deps and deps with the info from cmake.
+  * Remove inactive uploaders.
+  * Add myself to the uploaders.
+  * Update the list of installed files.
+  * Switch to debian/watch format version 5.
+  * Drop Rules-Requires-Root: no, not needed anymore since trixie.
+
+  [ Pino Toscano ]
+  * Update standards version to 4.7.0, no changes needed.
+  * Rename debian/docs to debian/kio-fuse.docs, to make it clearer to which
+    package it refers to.
+  * Switch the transitional pkg-config build dependency to pkgconf.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 22 Jan 2025 22:48:54 +0100
+
+kio-fuse (5.0.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Update the patches:
+    - upstream-1ee510ba-check-return-value-of-createNodeFromUDSEntry.patch:
+      drop, backported from upstream
+    - upstream-d69959e2-uds-url-target-use.patch: drop, backported from upstream
+    - upstream-3bb07481-improve-url-logging.patch: drop, backported from
+      upstream
+    - upstream-1dfbaa6-error-out-when-ioslaves-state-that-slash-is-a-regular-file.patch:
+      drop, backported from upstream
+  * Bump Standards-Version to 4.6.0, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 21 Aug 2021 08:07:15 +0200
+
+kio-fuse (5.0.0-4) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Cherry-pick upstream fixes:
+    - Unbreak KRunner’s ability to display man: and info: URLs in your web
+      browser.
+    - Improve URL logging.
+  * Point copyright source to KDE invent repo.
+  * Build with hardening=+all build hardening flag.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 28 Feb 2021 23:05:10 +0100
+
+kio-fuse (5.0.0-3) unstable; urgency=medium
+
+  [ Pino Toscano ]
+  * Switch from dhmk to the dh sequencer:
+    - invoke the dh sequencer using the kf5 addon
+  * Add the configuration for the CI on salsa.
+  * Use the upstream Git repository as Homepage.
+  * Disable the build of unit tests, since they are not run anyway.
+  * Use https in the watch file.
+
+  [ Norbert Preining ]
+  * Cherry-pick upstream patches for critical fixes.
+    - upstream-1ee510ba-check-return-value-of-createNodeFromUDSEntry.patch
+    - upstream-d69959e2-uds-url-target-use.patch
+
+ -- Norbert Preining <norbert@preining.info>  Fri, 22 Jan 2021 10:48:21 +0900
+
+kio-fuse (5.0.0-2) unstable; urgency=medium
+
+  * Rename license tag to match content.
+
+ -- Norbert Preining <norbert@preining.info>  Wed, 13 Jan 2021 07:24:03 +0900
+
+kio-fuse (5.0.0-1) unstable; urgency=medium
+
+  * First release to Debian (Closes: #978728)
+
+ -- Norbert Preining <norbert@preining.info>  Thu, 31 Dec 2020 07:52:39 +0900

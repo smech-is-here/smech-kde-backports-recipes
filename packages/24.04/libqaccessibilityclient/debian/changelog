@@ -1,0 +1,235 @@
+libqaccessibilityclient (0.6.0-4ubuntu1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 08:43:08 +0200
+
+libqaccessibilityclient (0.6.0-4ubuntu1) resolute; urgency=medium
+
+  * Skip not useful acc test.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 25 Feb 2026 11:49:40 +0000
+
+libqaccessibilityclient (0.6.0-4) unstable; urgency=medium
+
+  * Bump Standards-Version to 4.7.2, no changes required.
+  * Drop Rules-Requires-Root: no, no more needed since Debian trixie.
+  * The Qt 5 packages are no more needed, so:
+    - drop the libqaccessibilityclient-qt5-dev, and
+      libqaccessibilityclient-qt5-0 binaries
+    - drop the qtbase5-dev build dependency
+    - drop the double build
+    - drop the Qt 5 paths exclusions from the configuration of the 'acc'
+      autopkgtest
+  * Drop the libxkbcommon-dev build dependency, not actually used.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 11 Oct 2025 18:02:07 +0200
+
+libqaccessibilityclient (0.6.0-3) unstable; urgency=medium
+
+  * Upload to unstable.
+  * Restore Qt 5 packages, to ensure to smoother switch for users of this
+    library:
+    - add back the libqaccessibilityclient-qt5-dev, and
+      libqaccessibilityclient-qt5-0 binaries
+    - perform two separate builds for Qt 5 and Qt 6 versions
+  * Fix the 'acc' autopkgtest:
+    - set -std=c++17 for the Qt 6 library, needed when using Qt 6
+    - fix the path with headers of the Qt 6 library
+    - add some hints to add & exclude include paths, so the Qt 6 headers are
+      not used for the Qt 5 library, and viceversa.
+  * Drop old breaks/replaces.
+  * Stop shipping the README.md file in libqaccessibilityclient-qt5-dev,
+    as it does not provide a lot of value.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 25 Aug 2024 07:57:07 +0200
+
+libqaccessibilityclient (0.6.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Team upload.
+  * Build against Qt 6:
+    - New binary packages libqaccessibilityclient-qt6-0 and
+      libqaccessibilityclient-qt6-dev.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Modernize building by using dh-sequence build-dependencies and
+    dropping manually specified addons and buildsystems for dh.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 18 Jun 2024 22:13:27 +0200
+
+libqaccessibilityclient (0.6.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update the upstream GPG signing key.
+  * Update install files.
+  * Update symbols file.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 09 Dec 2023 10:56:57 +0100
+
+libqaccessibilityclient (0.5.0-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Bump debhelper from old 11 to 13.
+  * Set debhelper-compat version in Build-Depends.
+  * Set field Upstream-Contact in debian/copyright.
+  * Remove obsolete fields Contact, Name from debian/upstream/metadata (already
+    present in machine-readable debian/copyright).
+  * Update standards version to 4.6.2, no changes needed.
+  * Remove inactive Uploaders, adding myself as one to avoid leaving the source
+    with no human maintainers.
+  * Bump watch file to v4, no changes required.
+  * Update the upstream GPG signing key, pointing the watch file to fetch it.
+  * Add Rules-Requires-Root: no.
+  * Add the configuration for the CI on salsa.
+  * Update the build dependencies according to the upstream build system:
+    - bump cmake to 3.16.0
+    - bump extra-cmake-modules to 5.91.0
+    - bump Qt packages to 5.15.2
+  * Update install files.
+  * Update symbols file.
+  * Update 'acc' autopkgtest to point to the new directory with headers.
+  * Switch all the upstream references to "home" and repository to
+    https://invent.kde.org/libraries/libqaccessibilityclient.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 02 Nov 2023 23:44:20 +0100
+
+libqaccessibilityclient (0.4.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Bump Standards-Version to 4.4.0, no changes required.
+  * Stop specifying LIB_INSTALL_DIR for cmake, as ECM already does that.
+  * Disable the build of tests and example (passing -DBUILD_TESTING=OFF to
+    cmake), as they are not run anyway
+    - drop debian/not-installed, no more needed now
+  * Drop the unused 'testsuite' autopkgtest.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 08 Jul 2019 21:44:16 +0200
+
+libqaccessibilityclient (0.3.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Switch watch file back to use "stable" releases, now that there are again.
+  * Update the patches:
+    - libdir.diff: drop, fixed upstream
+    - upstream_Add-missing-virtual-destructor.patch: drop, backported from
+      upstream
+    - upstream_Compile-with-clang-and-make-sure-qHash-works-with-Ac.patch:
+      drop, backported from upstream
+  * Add the new required extra-cmake-modules build dependency.
+  * Install README.md as documentation instead of README.
+  * Disable the test suite, since it needs D-Bus & AT-SPI.
+  * Update symbols file.
+  * Bump Standards-Version to 4.2.1, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 19 Nov 2018 22:00:16 +0100
+
+libqaccessibilityclient (0.2.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * Move the acc file from libqaccessibilityclient-qt5-0 to
+    libqaccessibilityclient-qt5-dev, and make it work.
+  * Bump Standards-Version to 4.2.0, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 03 Aug 2018 07:07:39 +0200
+
+libqaccessibilityclient (0.2.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Make libqaccessibilityclient-qt5-dev break/replace the old
+    libqaccessibilityclient-dev, since they have files in common.
+  * Add the allow-stderr restriction to the 'acc' autopkgtest, since it is how
+    acc works.
+  * Mark libqaccessibilityclient-qt5-dev as Multi-Arch: same.
+
+ -- Pino Toscano <pino@debian.org>  Thu, 02 Aug 2018 07:26:03 +0200
+
+libqaccessibilityclient (0.2.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Maximiliano Curia ]
+  * Update vcs and homepage fields
+
+  [ Pino Toscano ]
+  * New upstream release.
+  * Switch watch file to use "unstable" releases, even if the latest looks
+    stable.
+  * Build with Qt5 instead of Qt4: (Closes: #875035)
+    - switch libqt4-dev build & runtime dependency to qtbase5-dev
+    - adapt the names of the binaries to the new library name:
+      - libqaccessibilityclient0 -> libqaccessibilityclient-qt5-0
+      - libqaccessibilityclient-dev -> libqaccessibilityclient-qt5-dev
+    - update install files
+    - update symbols file
+  * Update the patches:
+    - upstream_qt4-link-to-QtGui.patch: drop, backported from upstream
+  * Backport upstream commit f5a27fab1eda69c6cca24463868262f487977aac to fix
+    the destructor of an internal class; patch
+    upstream_Add-missing-virtual-destructor.patch.
+  * Backport upstream commit 34f6084ff3ba1dd025cae17e5d114caff1d7fa6f to fix
+    build with newer versions of GCC/Clang; patch
+    upstream_Compile-with-clang-and-make-sure-qHash-works-with-Ac.patch.
+    (Closes: #897792)
+  * Bump the debhelper compatibility to 11:
+    - bump the debhelper build dependency to 11~
+    - bump compat to 11
+    - remove --parallel for dh, as now done by default
+  * Use https for Format in copyright.
+  * Bump Standards-Version to 4.1.5, no changes required.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 22 Jul 2018 23:04:19 +0200
+
+libqaccessibilityclient (0.1.1-5) unstable; urgency=medium
+
+  * Team upload.
+  * Hide the symbols by default; public symbols are marked as such already.
+    This should reduce the number of exported symbols, and thus our symbols
+    file can be simplified a bit.
+  * Add Build-Depends-Package in symbols file.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 21 Aug 2016 22:47:07 +0200
+
+libqaccessibilityclient (0.1.1-4) unstable; urgency=medium
+
+  * Team upload.
+  * Update symbols file. (Closes: #827152, #827153)
+
+ -- Pino Toscano <pino@debian.org>  Sun, 21 Aug 2016 18:20:54 +0200
+
+libqaccessibilityclient (0.1.1-3) unstable; urgency=medium
+
+  * Team upload.
+  * Update symbols file.
+  * Backport upstream commit 1e1c469597e0e692caea11c89f6da831ad2410b3 to
+    add missing linking to QtGui; patch upstream_qt4-link-to-QtGui.patch.
+  * Small touches to descriptions.
+  * Enable parallel build.
+
+ -- Pino Toscano <pino@debian.org>  Tue, 31 May 2016 07:43:56 +0200
+
+libqaccessibilityclient (0.1.1-2) unstable; urgency=medium
+
+  [ Maximiliano Curia ]
+  * Add upstream metadata (DEP-12)
+  * Drop XS-Testsuite field, no longer needed
+  * debian/control: Update Vcs-Browser and Vcs-Git fields
+
+  [ Automatic packaging ]
+  * Bump Standards-Version to 3.9.8
+  * Update build-deps and deps with the info from cmake
+  * Update symbols files from buildds logs (0.1.1-1).
+  * Update symbols files.
+  * Add a .gitattributes file to use dpkg-mergechangelogs
+
+ -- Maximiliano Curia <maxy@debian.org>  Wed, 04 May 2016 19:07:45 +0200
+
+libqaccessibilityclient (0.1.1-1) experimental; urgency=medium
+
+  * Initial release.
+  * New patch: libdir.diff
+
+ -- Maximiliano Curia <maxy@debian.org>  Thu, 19 Feb 2015 10:20:05 +0100

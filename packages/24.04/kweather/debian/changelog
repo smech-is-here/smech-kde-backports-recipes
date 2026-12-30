@@ -1,0 +1,250 @@
+kweather (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:22 +0000
+
+kweather (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:59:44 +0000
+
+kweather (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:30:08 +0000
+
+kweather (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:15:18 +0000
+
+kweather (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:33:51 +0000
+
+kweather (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:14:28 +0000
+
+kweather (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 08:01:51 +0000
+
+kweather (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:28:18 +0000
+
+kweather (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:54:59 +0100
+
+kweather (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:12:33 +0100
+
+kweather (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:58:38 +0100
+
+kweather (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:58:05 +0100
+
+kweather (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:23:15 +0100
+
+kweather (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:53:48 +0100
+
+kweather (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:58:10 +0100
+
+kweather (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:16:01 +0100
+
+kweather (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+  * Runtime depend on qml6-module-org-kde-weathercore.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 20:00:36 +0100
+
+kweather (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:49:05 +0000
+
+kweather (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:23:04 +0000
+
+kweather (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 14:12:31 +0000
+
+kweather (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:21:47 +0000
+
+kweather (24.11.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (RC) release (24.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 29 Nov 2024 14:15:00 +0000
+
+kweather (24.11.80-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (beta) release (24.11.80)
+  * New build depend on libkf6crash-dev
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 20 Nov 2024 09:15:53 +0000
+
+kweather (24.08.3-0ubuntu3) plucky; urgency=medium
+
+  * Update qml module depends from source code.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 11 Nov 2024 08:36:35 +0000
+
+kweather (24.08.3-0ubuntu2) plucky; urgency=medium
+
+  * For now build without using pkgkde-getqmldepends to fix build. Can
+    be re-enabled when fixed in Debian packaging.
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 09 Nov 2024 09:53:48 +0000
+
+kweather (24.08.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 07 Nov 2024 11:46:59 +0000
+
+kweather (24.08.0-1) unstable; urgency=medium
+
+  * Release initial version to Debian (Closes: #1081180).
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 24 Sep 2024 21:13:29 +0200
+
+kweather (24.05.0-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 11 Apr 2024 13:08:25 +0000
+
+kweather (24.02.1-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 20 Mar 2024 18:20:38 +0000
+
+kweather (24.02.0-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Sat, 24 Feb 2024 05:09:48 +0000
+
+kweather (23.08.5-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Mon, 19 Feb 2024 15:54:09 +0000
+
+kweather (23.08.4-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 06 Dec 2023 17:30:47 +0000
+
+kweather (23.08.3-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Fri, 10 Nov 2023 09:13:59 +0000
+
+kweather (23.08.2-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 11 Oct 2023 18:08:24 +0000
+
+kweather (23.08.1-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 14 Sep 2023 01:56:37 +0000
+
+kweather (23.08.0-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 24 Aug 2023 10:39:31 +0000
+
+kweather (23.04.3-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 07 Jun 2023 06:13:11 +0000
+
+kweather (23.04.1-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Wed, 10 May 2023 05:41:06 +0000
+
+kweather (23.04.1-0neon) jammy; urgency=medium
+
+  * New release
+
+ -- Neon CI <neon@kde.org>  Mon, 30 Jan 2023 05:41:07 +0000
+
+kweather (22.11-0neon) jammy; urgency=medium
+
+  [ Jonah Brüchert ]
+  * Initial packaging
+
+  [ Jonathan Riddell ]
+  * New release
+
+  [ Neon CI ]
+  * New release
+
+ -- Neon CI <neon@kde.org>  Thu, 01 Dec 2022 05:41:06 +0000

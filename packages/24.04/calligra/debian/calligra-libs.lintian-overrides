@@ -1,0 +1,3 @@
+# "calligra-private" library, other packages have a strict dependency on this
+no-symbols-control-file *
+package-name-doesnt-match-sonames *

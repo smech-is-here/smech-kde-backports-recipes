@@ -1,0 +1,2 @@
+# These are not documentation but data files for creating CDI images
+package-contains-documentation-outside-usr-share-doc [usr/share/k3b/cdi/*]

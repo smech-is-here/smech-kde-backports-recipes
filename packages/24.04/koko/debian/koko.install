@@ -1,0 +1,6 @@
+usr/bin/koko
+usr/share/applications/org.kde.koko.desktop
+usr/share/icons/hicolor/scalable/apps/org.kde.koko.svg
+usr/share/knotifications6/
+usr/share/locale/
+usr/share/metainfo/org.kde.koko.appdata.xml

@@ -1,0 +1,6 @@
+usr/include/KPim6/AkonadiCalendar/
+usr/include/KPim6/AkonadiCalendarCore/
+usr/lib/*/cmake/KPim6AkonadiCalendar/
+usr/lib/*/cmake/KPim6AkonadiCalendarCore/
+usr/lib/*/libKPim6AkonadiCalendar.so
+usr/lib/*/libKPim6AkonadiCalendarCore.so

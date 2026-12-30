@@ -1,0 +1,6 @@
+Source: exiv2
+Version: 0.28.8+dfsg-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/exiv2/0.28.8+dfsg-1~bpo24.04.1/exiv2_0.28.8+dfsg-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/exiv2/0.28.8+dfsg-1~bpo24.04.1/exiv2_0.28.8+dfsg-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/exiv2/0.28.8+dfsg-1~bpo24.04.1/exiv2_0.28.8+dfsg.orig.tar.xz

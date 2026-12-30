@@ -1,0 +1,38 @@
+Source: kdeedu-data
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.0~),
+               pkg-kde-tools (>= 0.12),
+               qt6-base-dev,
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://edu.kde.org/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdeedu-data
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kdeedu-data
+
+Package: kdeedu-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: data files for KDE education applications
+ This package contains the architecture-independent data files for
+ the KDE education applications.
+ .
+ This package is part of the KDE education module.
+
+Package: kdeedu-kvtml-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: KVTML files for KDE-Edu programs
+ This package contains KVTML files for several KDE-Edu applications, such as
+ KAnagram, KHangman, and KWordQuiz.
+ .
+ This package is part of the KDE education module.

@@ -1,0 +1,470 @@
+kpkpass (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:12 +0000
+
+kpkpass (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:48:17 +0000
+
+kpkpass (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:42:28 +0000
+
+kpkpass (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:10:53 +0000
+
+kpkpass (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:29:14 +0000
+
+kpkpass (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:11:14 +0000
+
+kpkpass (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+  * Update build-deps and deps with the info from cmake.
+  * Add qml6-module-org-kde-pkpass
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 15 Nov 2025 21:08:26 +0000
+
+kpkpass (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:17:12 +0000
+
+kpkpass (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:51:44 +0100
+
+kpkpass (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:56:19 +0100
+
+kpkpass (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:27:20 +0100
+
+kpkpass (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:54:26 +0100
+
+kpkpass (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:43:46 +0100
+
+kpkpass (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:50:28 +0100
+
+kpkpass (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:54:18 +0100
+
+kpkpass (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:12:52 +0100
+
+kpkpass (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:56:43 +0100
+
+kpkpass (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 15 Mar 2025 14:15:31 -0500
+
+kpkpass (24.12.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.12.2).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 23 Feb 2025 00:06:09 +0100
+
+kpkpass (24.12.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 18 Dec 2024 22:53:53 +0100
+
+kpkpass (24.12.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add/update Heiko Becker in upstream signing keys.
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 14 Dec 2024 15:37:30 +0100
+
+kpkpass (24.08.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.08.2).
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 12 Oct 2024 15:02:37 +0200
+
+kpkpass (24.08.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.08.0).
+  * Update build-deps and deps with the info from cmake and new binary
+    packages.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Do not rely on dpkg_late_eval any more to set the ABI-version for
+    the virtual package.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 25 Aug 2024 01:56:26 +0200
+
+kpkpass (24.05.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (24.05.2).
+  * Update build-deps and deps with the info from cmake.
+  * Create new packages.
+  * Update d/copyright.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 10 Jul 2024 20:29:08 +0200
+
+kpkpass (22.12.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Remove inactive uploaders, thanks for your work.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 01 Mar 2023 21:31:26 +0100
+
+kpkpass (22.12.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.2).
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 05 Feb 2023 00:24:34 +0100
+
+kpkpass (22.12.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 04 Jan 2023 21:36:17 +0100
+
+kpkpass (22.12.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.12.0).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.6.2 (No changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 22 Dec 2022 21:02:30 +0100
+
+kpkpass (22.08.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.08.3).
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 04 Nov 2022 21:53:10 +0100
+
+kpkpass (22.08.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.08.2).
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 29 Oct 2022 00:09:43 +0200
+
+kpkpass (22.08.0-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 10 Sep 2022 13:07:40 +0200
+
+kpkpass (22.08.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update upstream signing-key.
+  * Bump Standards-Version to 4.6.1 (No changes needed).
+  * New upstream release (22.08.0).
+  * Update build-deps and deps with the info from cmake.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 31 Aug 2022 01:44:28 +0200
+
+kpkpass (22.04.3-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.3).
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 14 Jul 2022 21:55:35 +0200
+
+kpkpass (22.04.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 27 Jun 2022 21:59:55 +0200
+
+kpkpass (22.04.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.2).
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 19 Jun 2022 02:46:02 +0200
+
+kpkpass (22.04.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (22.04.1).
+  * Update build-deps and deps with the info from cmake.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 25 May 2022 01:57:42 +0200
+
+kpkpass (21.12.3-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 01 Apr 2022 22:08:01 +0200
+
+kpkpass (21.12.3-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (21.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Add myself to Uploaders.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 24 Mar 2022 22:19:17 +0100
+
+kpkpass (21.08.1-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.1).
+  * Bump Standards-Version to 4.6.0, no change required.
+
+ -- Norbert Preining <norbert@preining.info>  Sat, 11 Sep 2021 07:24:30 +0900
+
+kpkpass (21.08.0-1) unstable; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.08.0).
+
+ -- Norbert Preining <norbert@preining.info>  Mon, 16 Aug 2021 16:23:36 +0900
+
+kpkpass (21.04.3-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.3).
+
+ -- Norbert Preining <norbert@preining.info>  Fri, 09 Jul 2021 10:38:26 +0900
+
+kpkpass (21.04.1-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.1).
+
+ -- Norbert Preining <norbert@preining.info>  Fri, 14 May 2021 06:13:28 +0900
+
+kpkpass (21.04.0-1) experimental; urgency=medium
+
+  [ Norbert Preining ]
+  * New upstream release (21.04.0).
+  * Borrow minimal upstream signing key from k3b.
+  * Drop Kubuntu from maintainer name.
+  * Added myself to the uploaders.
+
+ -- Norbert Preining <norbert@preining.info>  Thu, 13 May 2021 09:46:47 +0900
+
+kpkpass (20.08.3-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (20.08.3).
+  * Bump Standards-Version to 4.5.1 (No changes needed).
+  * Minimize the upstream GPG signing key.
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 16 Dec 2020 01:39:26 +0100
+
+kpkpass (20.08.2-2) unstable; urgency=medium
+
+  * Team upload to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 20 Oct 2020 00:06:39 +0200
+
+kpkpass (20.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (20.08.2).
+  * Update build-deps and deps with the info from cmake.
+  * Update Homepage link to point to new invent.kde.org
+  * Update field Source in debian/copyright to invent.kde.org move.
+  * Update repository related entries to metadata file.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 16 Oct 2020 00:52:18 +0200
+
+kpkpass (20.04.1-2) unstable; urgency=medium
+
+  * Team upload.
+  * Switch from dhmk to the dh sequencer:
+    - invoke the dh sequencer using the kf5 addon
+    - call the right debhelper command instead of $(overridden_command)
+  * Unregister the old /etc/xdg/org_kde_kpkpass.categories conffile.
+
+ -- Pino Toscano <pino@debian.org>  Sun, 23 Aug 2020 17:32:39 +0200
+
+kpkpass (20.04.1-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (20.04.1).
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 26 May 2020 23:59:28 +0200
+
+kpkpass (20.04.0-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (20.04.0).
+  * Update watch file to the new release-service location.
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.5.0 (No changes needed).
+  * Add Rules-Requires-Root field to control.
+  * Bump compat level to 13.
+  * Enable hardening all.
+  * Trim trailing whitespace.
+  * Set field Upstream-Contact in debian/copyright.
+  * Remove obsolete fields Contact, Name from debian/upstream/metadata
+    (already present in machine-readable debian/copyright).
+
+ -- Sandro Knauß <hefee@debian.org>  Wed, 13 May 2020 12:19:41 +0200
+
+kpkpass (19.08.3-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (19.08.3).
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 30 Nov 2019 22:54:03 +0100
+
+kpkpass (19.08.2-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.4.1 (No changes needed).
+  * New upstream release (19.08.2).
+  * Update build-deps and deps with the info from cmake.
+  * Update install files for new upstream release.
+  * Update libkpimpkpass-dev dependencies.
+
+ -- Sandro Knauß <hefee@debian.org>  Fri, 08 Nov 2019 10:38:59 +0100
+
+kpkpass (18.08.3-4) unstable; urgency=medium
+
+  * Release to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 14 Nov 2019 23:47:42 +0100
+
+kpkpass (18.08.3-3) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump to Compat v12 (no changes needed).
+  * Bump Standards-Version to 4.4.0 (No changes needed).
+  * Remove not needed break rules (as the versions are already in
+    stable).
+  * Use virtual packages to bundle kdepim.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 24 Sep 2019 00:21:27 +0200
+
+kpkpass (18.08.3-2) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Update symbols from buildds for 18.08.3
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 14 Feb 2019 21:07:48 +0100
+
+kpkpass (18.08.3-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (18.08.3).
+  * Bump Standards-Version to 4.3.0 (No changes needed).
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 04 Feb 2019 15:56:24 +0100
+
+kpkpass (18.08.1-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.2.1 (No changes needed).
+  * Update symbols from buildds for 18.07.90
+  * Follow stable releases in KDE again.
+  * New upstream release (18.08.1).
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 02 Oct 2018 23:17:06 +0200
+
+kpkpass (18.07.90-3) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Update symbols from buildds for 18.07.90 for all archs.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 06 Sep 2018 21:04:02 +0200
+
+kpkpass (18.07.90-2) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Update symbols from buildds for 18.07.90
+  * Update Breaks/Replaces for versions inside Debian (Closes: #908035).
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 06 Sep 2018 17:15:52 +0200
+
+kpkpass (18.07.90-1) experimental; urgency=medium
+
+  * First release in Debian.
+  * Update watch file to match unstable releases, too.
+  * New upstream release (18.07.90).
+  * Update Vcs links to salsa.
+  * Use secure copyright format uri.
+  * Bump Standards-Version to 4.2.0 (No changes needed).
+  * Bump debhelper build-dep and compat to 11.
+  * Update build-deps and deps with the info from cmake
+  * Use secure version of download url.
+  * Add myself as Uploader.
+  * Add symbols file for libkpimpkpass5.
+  * Mark libkpimpkpass-dev  as Multi-Arch: same.
+  * Make libkpimpkpass5.install more explicit.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 16 Aug 2018 10:34:12 +0200
+
+kpkpass (0.0-0neon) xenial; urgency=medium
+
+  * Initial package
+
+ -- Neon CI <neon@kde.org>  Wed, 07 Feb 2018 17:35:10 +0000

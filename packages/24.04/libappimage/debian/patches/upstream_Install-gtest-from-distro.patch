@@ -1,0 +1,119 @@
+From 7b83b7247fd2d86c330e09f534c9cec1b03f649f Mon Sep 17 00:00:00 2001
+From: TheAssassin <theassassin@assassinate-you.net>
+Date: Mon, 25 Nov 2024 05:01:02 +0100
+Subject: [PATCH] Install gtest from distro
+
+Allows us to remove the custom install scripts from CMake.
+---
+ .gitmodules                                         |  3 ---
+ CMakeLists.txt                                      |  1 -
+ ci/install-deps.sh                                  |  1 +
+ cmake/dependencies.cmake                            |  7 ++++++-
+ lib/CMakeLists.txt                                  | 13 -------------
+ lib/gtest                                           |  1 -
+ tests/libappimage/CMakeLists.txt                    |  2 +-
+ .../libappimage/desktop_integration/CMakeLists.txt  |  4 ++--
+ tests/libappimage/legacy/CMakeLists.txt             |  2 +-
+ 9 files changed, 11 insertions(+), 23 deletions(-)
+ delete mode 100644 .gitmodules
+ delete mode 100644 lib/CMakeLists.txt
+ delete mode 160000 lib/gtest
+
+--- a/.gitmodules
++++ /dev/null
+@@ -1,3 +0,0 @@
+-[submodule "lib/gtest"]
+-	path = lib/gtest
+-	url = https://github.com/google/googletest.git
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -46,7 +46,6 @@ endif()
+ # used by e.g., Debian packaging infrastructure
+ include(GNUInstallDirs)
+ 
+-add_subdirectory(lib)
+ add_subdirectory(src)
+ 
+ if(BUILD_TESTING)
+--- a/ci/install-deps.sh
++++ b/ci/install-deps.sh
+@@ -58,6 +58,7 @@ packages=(
+     cmake
+     lcov
+     gcovr
++    libgtest-dev
+ )
+ 
+ apt-get update
+--- a/cmake/dependencies.cmake
++++ b/cmake/dependencies.cmake
+@@ -1,5 +1,6 @@
+ # >= 3.2 required for ExternalProject_Add_StepDependencies
+-cmake_minimum_required(VERSION 3.2)
++# >= 3.20 for FindGTest IMPORTED target
++cmake_minimum_required(VERSION 3.20)
+ 
+ include(${CMAKE_CURRENT_LIST_DIR}/scripts.cmake)
+ 
+@@ -36,6 +37,10 @@ set(LDFLAGS ${DEPENDENCIES_LDFLAGS})
+ 
+ set(USE_SYSTEM_XZ OFF CACHE BOOL "Use system xz/liblzma instead of building our own")
+ 
++if(BUILD_TESTING)
++    find_package(GTest REQUIRED)
++endif()
++
+ if (NOT LIBAPPIMAGE_SHARED_ONLY)
+     if(NOT USE_SYSTEM_XZ)
+         message(STATUS "Downloading and building xz")
+--- a/lib/CMakeLists.txt
++++ /dev/null
+@@ -1,13 +0,0 @@
+-cmake_minimum_required(VERSION 3.0)
+-
+-include(CTest)
+-
+-if(BUILD_TESTING)
+-    if(NOT TARGET gtest)
+-        if(IS_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/gtest)
+-            add_subdirectory(gtest EXCLUDE_FROM_ALL)
+-        else()
+-            message(FATAL_ERROR "gtest submodule not found; please call git submodule update --init or disable the unit tests using -DBUILD_TESTING=OFF")
+-        endif()
+-    endif()
+-endif()
+--- a/tests/libappimage/CMakeLists.txt
++++ b/tests/libappimage/CMakeLists.txt
+@@ -23,7 +23,7 @@ if (NOT LIBAPPIMAGE_SHARED_ONLY)
+     )
+ 
+     target_include_directories(test_libappimage++ PRIVATE "${PROJECT_SOURCE_DIR}/src/libappimage")
+-    target_link_libraries(test_libappimage++ libappimage Boost::filesystem libarchive libsquashfuse XdgUtils::DesktopEntry XdgUtils::BaseDir gtest gtest_main)
++    target_link_libraries(test_libappimage++ libappimage Boost::filesystem libarchive libsquashfuse XdgUtils::DesktopEntry XdgUtils::BaseDir GTest::gtest GTest::gtest_main)
+ 
+     add_test(test_libappimage++ test_libappimage++)
+ endif()
+--- a/tests/libappimage/desktop_integration/CMakeLists.txt
++++ b/tests/libappimage/desktop_integration/CMakeLists.txt
+@@ -39,8 +39,8 @@ target_link_libraries(
+     # statically once glib is loaded.
+     PRIVATE libglib
+     PUBLIC dl
+-    PRIVATE gtest
+-    PRIVATE gtest_main
++    PRIVATE GTest::gtest
++    PRIVATE GTest::gtest_main
+     PRIVATE librsvg
+     PRIVATE libcairo
+ )
+--- a/tests/libappimage/legacy/CMakeLists.txt
++++ b/tests/libappimage/legacy/CMakeLists.txt
+@@ -4,7 +4,7 @@ set_property(TARGET fixtures PROPERTY IN
+ 
+ if (NOT LIBAPPIMAGE_SHARED_ONLY)
+     add_executable(test_libappimage test_libappimage.cpp)
+-    target_link_libraries(test_libappimage fixtures libappimage libsquashfuse libglib libgobject gtest gtest_main)
++    target_link_libraries(test_libappimage fixtures libappimage libsquashfuse libglib libgobject GTest::gtest GTest::gtest_main)
+ 
+     add_executable(test-xdg-basedir test-xdg-basedir.cpp)
+     target_link_libraries(test-xdg-basedir fixtures xdg-basedir)

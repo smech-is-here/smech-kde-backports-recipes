@@ -1,0 +1,23 @@
+Description: Force X11
+ the game displays wong if it's ran by wayland.
+ .
+ This patch just always forces it to run with X11, so that it can be
+ played even in wayland sessions.
+ .
+ Not the best solution possibly, but it does the trick.
+Author: Salvo 'LtWorf' Tomaselli <ltworf@debian.org>
+Bug: https://bugs.kde.org/show_bug.cgi?id=497856
+Forwarded: https://bugs.kde.org/show_bug.cgi?id=497856
+Last-Update: 2026-01-18
+
+--- killbots-25.12.1.orig/src/org.kde.killbots.desktop
++++ killbots-25.12.1/src/org.kde.killbots.desktop
+@@ -134,7 +134,7 @@ Comment[tr]=KDE için öldürücü robot
+ Comment[uk]=Гра KDE із роботами-вбивцями та телепортацією.
+ Comment[zh_CN]=KDE 小游戏，边传送边杀掉机器人。
+ Comment[zh_TW]=KDE 的小遊戲，殺掉機器人並傳送。
+-Exec=killbots -qwindowtitle %c
++Exec=killbots -qwindowtitle %c -platform xcb
+ Icon=killbots
+ Type=Application
+ X-DocPath=killbots/index.html

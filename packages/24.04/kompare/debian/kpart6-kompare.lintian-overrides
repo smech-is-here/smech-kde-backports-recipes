@@ -1,0 +1,4 @@
+# private library
+kpart6-kompare: package-name-doesnt-match-sonames libkomparedialogpages6
+# private library
+kpart6-kompare: no-symbols-control-file

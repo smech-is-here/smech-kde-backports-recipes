@@ -1,0 +1,4 @@
+# private library
+kalzium: package-name-doesnt-match-sonames libscience5
+# private library
+kalzium: no-symbols-control-file usr/lib/*/libscience.so.*

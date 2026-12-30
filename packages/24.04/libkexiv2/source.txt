@@ -1,0 +1,6 @@
+Source: libkexiv2
+Version: 25.12.3-0ubuntu1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libkexiv2/25.12.3-0ubuntu1~bpo24.04.2/libkexiv2_25.12.3-0ubuntu1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libkexiv2/25.12.3-0ubuntu1~bpo24.04.2/libkexiv2_25.12.3-0ubuntu1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libkexiv2/25.12.3-0ubuntu1~bpo24.04.2/libkexiv2_25.12.3.orig.tar.xz

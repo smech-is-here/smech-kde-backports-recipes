@@ -1,0 +1,3 @@
+# False positives, 3rdparty/{MathJax,react} are valid human readable vendored upstream sources
+ghostwriter source: source-is-missing [3rdparty/MathJax/*]
+ghostwriter source: source-is-missing [3rdparty/react/*]

@@ -1,0 +1,382 @@
+qt6-connectivity (6.10.2-1~bpo24.04.4) noble; urgency=medium
+
+  * Build changes for noble: the *TransitiveExtras.cmake files that the
+    noble CMake generates are now installed into the -dev package next
+    to the module's Config.cmake (without them other modules cannot
+    find_package this one).
+
+ -- Smech <smech@smech.xyz>  Mon, 07 Dec 2026 11:57:48 +0200
+
+qt6-connectivity (6.10.2-1~bpo24.04.3) noble; urgency=medium
+
+  * Build changes for noble: documentation packages dropped and the docs
+    build skipped (the documentation tools come from qt6-tools, which
+    needs these modules first); dh_missing only lists unpackaged files
+    (the *TransitiveExtras.cmake files that the noble CMake generates
+    are not listed in the packaging).
+
+ -- Smech <smech@smech.xyz>  Sun, 06 Dec 2026 07:52:01 +0200
+
+qt6-connectivity (6.10.2-1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:15:13 +0000
+
+qt6-connectivity (6.10.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.10.2).
+  * Bump Qt B-Ds to 6.10.2.
+  * Update d/watch to format version 5.
+  * Update list of installed files.
+  * Bump Standards-Version to 4.7.3 (no changes needed).
+  * Remove Priority: optional, not needed anymore.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 01 Feb 2026 23:39:45 +0100
+
+qt6-connectivity (6.9.2-4) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Enable ccache only whhen build in corresponding build profile.
+  * Use dh-sequence-pkgkde-symbolshelper instead of --with.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 28 Oct 2025 21:29:20 +0100
+
+qt6-connectivity (6.9.2-3) unstable; urgency=medium
+
+  * Team upload.
+  * Drop Rules-Requires-Root: no, no more needed since Debian trixie.
+  * Demote the neard recommend in libqt6nfc6 to suggest; while neard is no more
+    in Debian, the library can still use it. (Closes: #1115626)
+  * Exclude symbol not available on x32.
+
+ -- Pino Toscano <pino@debian.org>  Sat, 04 Oct 2025 21:58:24 +0200
+
+qt6-connectivity (6.9.2-2) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 22 Sep 2025 20:53:16 +0200
+
+qt6-connectivity (6.9.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.2).
+  * Bump Qt B-Ds to 6.9.2.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 13 Sep 2025 20:43:26 +0200
+
+qt6-connectivity (6.9.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Do not use ccache on hurd.
+  * Install missing cmake-files.
+  * Remove inactive uploaders, thank you for your work.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 23 Aug 2025 11:33:21 +0200
+
+qt6-connectivity (6.9.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.9.1).
+  * Bump Qt B-Ds to 6.9.1.
+  * Update list of installed files.
+  * Bump Standards-Version to 4.7.2 (no changes needed).
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 23 Jul 2025 10:36:32 +0200
+
+qt6-connectivity (6.8.2-3) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 01 Mar 2025 12:30:42 +0100
+
+qt6-connectivity (6.8.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 11 Feb 2025 18:52:29 +0100
+
+qt6-connectivity (6.8.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.8.2).
+  * Remove patches that have been applied upstream.
+  * Bump Qt B-Ds to 6.8.2.
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 08 Feb 2025 17:28:52 +0100
+
+qt6-connectivity (6.7.2-8) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Backport patch to fix CVE-2025-23050.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 22 Jan 2025 22:34:08 +0100
+
+qt6-connectivity (6.7.2-7) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 22 Dec 2024 10:44:49 +0100
+
+qt6-connectivity (6.7.2-6) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Add qt6-declarative-private-dev as a B-D due to #1087385 (Closes:
+    #1090289).
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 16 Dec 2024 19:11:39 +0100
+
+qt6-connectivity (6.7.2-5) unstable; urgency=medium
+
+  * Team upload.
+  * Mark a symbol as 32bit-specific.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 23 Oct 2024 19:38:32 +0200
+
+qt6-connectivity (6.7.2-4) unstable; urgency=medium
+
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 05 Oct 2024 01:36:14 +0200
+
+qt6-connectivity (6.7.2-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 05 Sep 2024 11:58:53 +0200
+
+qt6-connectivity (6.7.2-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 03 Sep 2024 21:50:05 +0200
+
+qt6-connectivity (6.7.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.7.2).
+  * Bump Qt B-Ds to 6.7.2.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 01 Sep 2024 00:24:23 +0200
+
+qt6-connectivity (6.6.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 06 Jun 2024 18:17:38 +0200
+
+qt6-connectivity (6.6.2-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.2).
+  * Bump Qt B-Ds to 6.6.2.
+  * Build-depend on pkgconf instead of pkg-config as the latter has been
+    superseded by the former.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 17 Feb 2024 10:21:51 +0100
+
+qt6-connectivity (6.6.1-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 09 Jan 2024 12:01:53 +0100
+
+qt6-connectivity (6.6.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.1).
+  * Bump Qt B-Ds to 6.6.1.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 11 Dec 2023 22:04:06 +0100
+
+qt6-connectivity (6.6.0-3) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 18 Nov 2023 10:21:46 +0100
+
+qt6-connectivity (6.6.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 17 Nov 2023 22:34:31 +0100
+
+qt6-connectivity (6.6.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.6.0).
+  * Bump Qt B-Ds to 6.6.0.
+  * Add libpcsclite-dev as a build-dependency.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 17 Nov 2023 01:12:45 +0100
+
+qt6-connectivity (6.4.2-5) unstable; urgency=medium
+
+  [ Pino Toscano ]
+  * Change the architecture of qt6-connectivity-examples to linux-any, as this
+    module is specific for Linux.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 14 Oct 2023 20:22:01 +0200
+
+qt6-connectivity (6.4.2-4) unstable; urgency=medium
+
+  * Team upload to unstable.
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Tue, 01 Aug 2023 13:27:59 -0300
+
+qt6-connectivity (6.4.2-3) experimental; urgency=medium
+
+  * Team upload to experimental.
+
+  [ Patrick Franz ]
+  * Remove build-dependency on libqt6opengl6-dev as it has been merged
+    into qt6-base-dev.
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Add documentation and examples packages (Closes: #1042273).
+
+ -- Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>  Fri, 28 Jul 2023 17:21:31 -0300
+
+qt6-connectivity (6.4.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Pass QT_HOST_PATH to cmake in cross-builds, thx to Helmut Grohne
+    (Closes: #1033647).
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 13 Jun 2023 00:38:39 +0200
+
+qt6-connectivity (6.4.2-1) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Switch to the official 6.4.2 tarball, the tarball is the same.
+  * Enable link time optimization.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 22 Jan 2023 11:20:28 +0100
+
+qt6-connectivity (6.4.2~rc1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 30 Dec 2022 16:58:12 +0100
+
+qt6-connectivity (6.4.2~rc1-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * New upstream release.
+    - Bump Qt build dependencies.
+  * Bump standards version to 4.6.2. No changes required.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 27 Dec 2022 22:26:18 +0100
+
+qt6-connectivity (6.4.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.4.1).
+  * Bump Qt B-Ds to 6.4.1.
+
+ -- Patrick Franz <deltaone@debian.org>  Thu, 17 Nov 2022 19:37:17 +0100
+
+qt6-connectivity (6.4.0-2) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 18 Oct 2022 23:42:49 +0200
+
+qt6-connectivity (6.4.0-1) experimental; urgency=medium
+
+  [ Lisandro Damián Nicanor Pérez Meyer ]
+  * Bump minimum CMake version in order to get pkg-config's .pc files.
+
+  [ Patrick Franz ]
+  * Increase CMake verbosity level.
+  * New upstream release (6.4.0).
+  * Bump Qt B-Ds to 6.4.0.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Sat, 15 Oct 2022 18:42:12 +0200
+
+qt6-connectivity (6.3.1-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 15 Aug 2022 19:22:29 +0200
+
+qt6-connectivity (6.3.1-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.1).
+  * Bump Qt B-Ds to 6.3.1.
+  * Bump Standards-Version to 4.6.1 (no changes needed).
+  * Update list of installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 17 Jul 2022 11:42:35 +0200
+
+qt6-connectivity (6.3.0-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.3.0).
+  * Bump Qt B-Ds to 6.3.0.
+  * Update list of installed files.
+  * Update symbols from buildlogs.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 15 Jun 2022 00:24:21 +0200
+
+qt6-connectivity (6.2.4-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 22 Apr 2022 20:06:29 +0200
+
+qt6-connectivity (6.2.4-1) experimental; urgency=medium
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.4).
+  * Bump Qt B-Ds to 6.2.4.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 30 Mar 2022 22:00:04 +0200
+
+qt6-connectivity (6.2.2-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Upload to unstable.
+
+ -- Patrick Franz <deltaone@debian.org>  Tue, 15 Feb 2022 22:35:59 +0100
+
+qt6-connectivity (6.2.2-1) experimental; urgency=medium
+
+  [ Lu YaNing ]
+  * Update descriptions.
+  * Update symbols.
+
+  [ Patrick Franz ]
+  * New upstream release (6.2.2).
+  * Bump Qt B-Ds to 6.2.2.
+  * Update installed files.
+
+ -- Patrick Franz <deltaone@debian.org>  Fri, 03 Dec 2021 16:55:23 +0100
+
+qt6-connectivity (6.2.1-1) experimental; urgency=medium
+
+  * Initial release (Closes: #999633)
+
+ -- Patrick Franz <deltaone@debian.org>  Sun, 14 Nov 2021 22:58:10 +0100

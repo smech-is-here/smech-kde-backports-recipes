@@ -1,0 +1,38 @@
+Source: kruler
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.1.0~),
+               gettext,
+               libkf6coreaddons-dev (>= 6.1.0~),
+               libkf6crash-dev (>= 6.1.0~),
+               libkf6doctools-dev (>= 6.1.0~),
+               libkf6i18n-dev (>= 6.1.0~),
+               libkf6notifications-dev (>= 6.1.0~),
+               libkf6statusnotifieritem-dev (>= 6.1.0~),
+               libkf6windowsystem-dev (>= 6.1.0~),
+               libkf6xmlgui-dev (>= 6.1.0~),
+               libx11-dev,
+               libxcb1-dev,
+               pkg-kde-tools,
+               pkgconf,
+               qt6-base-dev (>= 6.5.0~),
+               qt6-base-private-dev (>= 6.5.0~),
+Standards-Version: 4.7.3
+Homepage: https://apps.kde.org/kruler/
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kruler
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kruler
+
+Package: kruler
+Section: graphics
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: screen ruler
+ KRuler is a tool for measuring the size, in pixels, of items on the screen.
+ .
+ This package is part of the KDE graphics module.

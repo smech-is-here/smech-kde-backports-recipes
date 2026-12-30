@@ -1,0 +1,314 @@
+kosmindoormap (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:10 +0000
+
+kosmindoormap (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 06 Mar 2026 06:48:00 +0000
+
+kosmindoormap (25.12.2-0ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for Qt 6.10.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 15 Feb 2026 12:54:40 +0000
+
+kosmindoormap (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 08 Feb 2026 16:42:14 +0000
+
+kosmindoormap (25.12.1-2ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Bump Gear build deps to current version.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 19 Jan 2026 17:27:03 +0000
+
+kosmindoormap (25.12.1-2) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Rebuild against kopeninghours 25.12.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 15 Jan 2026 23:07:46 +0100
+
+kosmindoormap (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Bump Gear build deps to current version.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 14 Jan 2026 12:24:34 +0000
+
+kosmindoormap (25.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Drop Rules-Requires-Root: no, not needed anymore since trixie.
+  * Review copyright information.
+  * Switch to debian/watch format version 5.
+  * Add/update Heiko Becker’s key in upstream keyring.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 12 Jan 2026 22:38:23 +0100
+
+kosmindoormap (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:10:35 +0000
+
+kosmindoormap (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:28:48 +0000
+
+kosmindoormap (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:10:56 +0000
+
+kosmindoormap (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 07:59:53 +0000
+
+kosmindoormap (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:26:47 +0000
+
+kosmindoormap (25.08.2-0ubuntu2) resolute; urgency=medium
+
+  * Now change rebuild for librecast1debian0.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 03 Nov 2025 21:02:29 +0000
+
+kosmindoormap (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:51:27 +0100
+
+kosmindoormap (25.08.1-0ubuntu2) questing; urgency=medium
+
+  * No-change rebuild for Qt 6.9.2 private ABI.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 18 Sep 2025 00:13:30 +0100
+
+kosmindoormap (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:11:06 +0100
+
+kosmindoormap (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:56:42 +0100
+
+kosmindoormap (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:54:05 +0100
+
+kosmindoormap (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+  * Build depend on kirigami-addons-dev
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 14 Jul 2025 06:43:31 +0100
+
+kosmindoormap (25.04.3-2) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Team upload.
+  * Build without recastnavigation.
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 29 Sep 2025 19:18:13 +0200
+
+kosmindoormap (25.04.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.3).
+    - Be slightly more clever when fixing level tag separator errors.
+    - Also find standard-compliant free-floating platform section signs.
+    - Extend area rules for various elevator tagging schemes.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 27 Jul 2025 13:23:31 +0200
+
+kosmindoormap (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:50:10 +0100
+
+kosmindoormap (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:53:57 +0100
+
+kosmindoormap (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:12:35 +0100
+
+kosmindoormap (25.04.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.2, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 22:28:04 +0200
+
+kosmindoormap (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:56:23 +0100
+
+kosmindoormap (24.12.3-0ubuntu2) plucky; urgency=medium
+
+  * No-change rebuild for Qt 6.8.3 (LP: #2103945).
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 29 Mar 2025 15:14:02 -0500
+
+kosmindoormap (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release.
+
+ -- Simon Quigley <tsimonq2@ubuntu.com>  Sat, 15 Mar 2025 14:15:31 -0500
+
+kosmindoormap (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 23 Feb 2025 22:57:45 +0000
+
+kosmindoormap (24.12.0-4) unstable; urgency=medium
+
+  [ Patrick Franz ]
+  * Team upload.
+  * Mark tests as flaky on i386 (Closes: #1099453).
+
+ -- Patrick Franz <deltaone@debian.org>  Mon, 03 Mar 2025 20:06:01 +0100
+
+kosmindoormap (24.12.0-3) unstable; urgency=medium
+
+  * Release to unstable.
+
+ -- Sandro Knauß <hefee@debian.org>  Thu, 19 Dec 2024 00:03:27 +0100
+
+kosmindoormap (24.12.0-2) experimental; urgency=medium
+
+  * Update build dependencies to run tests successfully.
+  * Fix filtering for archs failing tests.
+  * empty list of failing archs, to check again what archs are fine.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 17 Dec 2024 00:10:51 +0100
+
+kosmindoormap (24.12.0-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * New upstream release (24.08.3).
+  * dev packages now ship the needed qml modules.
+  * Temporarily add qt6-declarative-private-dev to workaround #1087385.
+  * New upstream release (24.12.0).
+  * Bump dependecy on kopeninghours/kpublictransport.
+  * Update qmlfiles for kosmindoormap-demo.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 16 Dec 2024 22:32:24 +0100
+
+kosmindoormap (24.08.1-2) experimental; urgency=medium
+
+  * Switch to dh_qmldeps.
+  * dev package ships all qml packages for autodetection.
+  * Add Multi-Arch hints.
+
+ -- Sandro Knauß <hefee@debian.org>  Sat, 12 Oct 2024 13:27:21 +0200
+
+kosmindoormap (24.08.1-1) experimental; urgency=medium
+
+  [ Sandro Knauß ]
+  * Bump Standards-Version to 4.7.0 (No changes needed).
+  * New upstream release (24.08.1).
+  * Update build-deps and deps with the info from cmake.
+  * Update paths for Qt6 build.
+  * Add hurd-amd64 as flaky arch.
+  * Add new packages:
+    - libkosmindoorrouting1
+    - qml6-module-org-kde-kosmindoorrouting
+    - qml6-module-org-kde-osm-editorcontroller
+    - demo application
+  * Use virtual package to track rebuilds.
+  * Update copyright information.
+  * Use pkgkde-getqmldepdends for qml6-module-org-kde-kosmindoormap.
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 29 Sep 2024 04:03:58 +0200
+
+kosmindoormap (22.12.3-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (22.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Added myself to the uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 01 Mar 2023 11:58:21 +0100
+
+kosmindoormap (22.12.2-2) unstable; urgency=medium
+
+  * Make failing tests not fail the build for unstable architectures.
+
+ -- Sandro Knauß <hefee@debian.org>  Tue, 14 Feb 2023 14:02:06 +0100
+
+kosmindoormap (22.12.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Pino Toscano <pino@debian.org>  Mon, 06 Feb 2023 08:28:41 +0100
+
+kosmindoormap (22.12.1-2) unstable; urgency=medium
+
+  * Team upload.
+  * Update the symbols files from the logs of buildds.
+  * Add the dh-sequence-pkgkde-symbolshelper build dependency to use the
+    pkgkde-symbolshelper dh addon for symbols files.
+  * Use the canonical form for Maintainer.
+  * Re-export upstream signing key without extra signatures.
+  * Fix typo in the changelog stanza of 22.12.1-1.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 01 Feb 2023 00:28:31 +0100
+
+kosmindoormap (22.12.1-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update signing-key for current version..
+  * Bump Standards-Version to 4.6.2 (No changes needed).
+  * Update symbols from buildds for 22.08.2.
+  * Add optional build dependency libkopeninghours-dev.
+  * Update symbols from build for 22.12.1.
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 30 Jan 2023 19:02:28 +0100
+
+kosmindoormap (22.08.2-1) unstable; urgency=medium
+
+  * Initial release (Closes: #1022272).
+
+ -- Sandro Knauß <hefee@debian.org>  Sun, 23 Oct 2022 13:52:59 +0200

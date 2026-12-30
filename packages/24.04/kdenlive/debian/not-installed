@@ -1,0 +1,4 @@
+# docs to not ship
+usr/share/doc/Kdenlive/README.md
+usr/share/doc/Kdenlive/AUTHORS
+usr/share/doc/Kdenlive/COPYING

@@ -1,0 +1,22 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+# Uncomment this to turn on verbose mode.
+#export DH_VERBOSE=1
+
+# from kdevelop
+export KDEV_PLUGIN_VERSION=64
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -Skf6 -- -DBUILD_TESTING=OFF
+
+execute_after_dh_auto_install:
+	# do not ship the development stuff for now
+	rm -rf debian/tmp/usr/include/
+	rm -rf debian/tmp/usr/lib/*/cmake/
+
+.PHONY: override_dh_auto_test

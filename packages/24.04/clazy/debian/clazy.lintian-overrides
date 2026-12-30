@@ -1,0 +1,12 @@
+# clang-tidy plugin, and Clang plugin
+clazy: package-name-doesnt-match-sonames ClazyClangTidy ClazyPlugin
+# clang-tidy plugin
+clazy: shared-library-lacks-version usr/lib/*/ClazyClangTidy.so ClazyClangTidy.so
+# Clang plugin
+clazy: shared-library-lacks-version usr/lib/*/ClazyPlugin.so ClazyPlugin.so
+# clang-tidy plugin
+clazy: no-symbols-control-file usr/lib/*/ClazyClangTidy.so
+# Clang plugin
+clazy: no-symbols-control-file usr/lib/*/ClazyPlugin.so
+# Clang plugin
+clazy: lacks-ldconfig-trigger usr/lib/*/ClazyPlugin.so

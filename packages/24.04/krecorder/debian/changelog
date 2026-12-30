@@ -1,0 +1,174 @@
+krecorder (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:12 +0000
+
+krecorder (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:56:56 +0000
+
+krecorder (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:27:43 +0000
+
+krecorder (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Add .gitattributes for changelog merge driver.
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 20 Jan 2026 11:38:45 +0000
+
+krecorder (25.12.1-1) unstable; urgency=medium
+
+  * Removed deprecated rules-requires-root
+  * New upstream release
+  * Re-become uploader
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Mon, 19 Jan 2026 19:21:47 +0100
+
+krecorder (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:11:47 +0000
+
+krecorder (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:29:59 +0000
+
+krecorder (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:11:44 +0000
+
+krecorder (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:55:13 +0000
+
+krecorder (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:17:39 +0000
+
+krecorder (25.08.2-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 02 Nov 2025 21:16:00 +0000
+
+krecorder (25.08.2-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Switch uploader to myself on request of Salvo.
+
+  [ Salvo 'LtWorf' Tomaselli ]
+  * New upstream release
+  * Team upload
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 02 Nov 2025 13:40:53 +0100
+
+krecorder (25.04.0-2) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Update project homepage.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 25 Apr 2025 22:30:09 +0200
+
+krecorder (25.04.0-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 20 Apr 2025 12:27:20 +0200
+
+krecorder (25.03.90-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Make the Qt/KDE Team the maintainer, update Vcs-* URLs.
+  * New upstream release (25.03.90).
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.2, no change required.
+  * Switch to declarative dh-sequence-kf6 and dh-sequence-qmldeps
+    debhelper sequences.
+  * Cleanup debian/rules.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 12 Apr 2025 22:14:29 +0200
+
+krecorder (24.12.3-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 07 Mar 2025 15:26:24 +0100
+
+krecorder (24.12.2-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Thu, 27 Feb 2025 17:33:14 +0100
+
+krecorder (24.12.1-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 15 Jan 2025 23:29:08 +0100
+
+krecorder (24.12.0-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Tue, 24 Dec 2024 11:35:09 +0100
+
+krecorder (24.08.3-1) unstable; urgency=medium
+
+  * Use pkgkde-getqmldepends
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 27 Nov 2024 23:23:15 +0100
+
+krecorder (24.08.1-2) unstable; urgency=medium
+
+  * Add some qml dependencies (Closes: #1082823)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Mon, 30 Sep 2024 17:16:33 +0200
+
+krecorder (24.08.1-1) unstable; urgency=low
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Tue, 24 Sep 2024 16:47:27 +0200
+
+krecorder (23.08.3-3) unstable; urgency=medium
+
+  * Replace build-dep kirigami-addons-dev with kirigami-addons5-dev (Closes: #1079472)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 23 Aug 2024 22:51:38 +0200
+
+krecorder (23.08.3-2) unstable; urgency=low
+
+  * Manpage is forwarded upstream
+  * Added copyright information about .po files
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 24 Mar 2024 10:49:06 +0100
+
+krecorder (23.08.3-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #1067184)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sat, 23 Mar 2024 04:14:32 +0100

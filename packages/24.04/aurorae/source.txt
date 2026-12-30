@@ -1,0 +1,6 @@
+Source: aurorae
+Version: 6.6.6-0ubuntu0.1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/aurorae/6.6.6-0ubuntu0.1~bpo24.04.2/aurorae_6.6.6-0ubuntu0.1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/aurorae/6.6.6-0ubuntu0.1~bpo24.04.2/aurorae_6.6.6-0ubuntu0.1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/aurorae/6.6.6-0ubuntu0.1~bpo24.04.2/aurorae_6.6.6.orig.tar.xz

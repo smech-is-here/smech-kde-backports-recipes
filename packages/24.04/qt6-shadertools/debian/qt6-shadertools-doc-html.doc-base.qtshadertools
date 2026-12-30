@@ -1,0 +1,9 @@
+Document: qt6-shadertools-manual
+Title: Qt 6 shader tools
+Author: The Qt Company Ltd
+Abstract: This is the HTML documentation for Qt 6 shader tools
+Section: Programming/C++
+
+Format: HTML
+Index: /usr/share/doc/qt6-shadertools-doc-html/html/qtshadertools/qtshadertools.index
+Files: /usr/share/doc/qt6-shadertools-doc-html/html/qtshadertools/*.html

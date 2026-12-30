@@ -1,0 +1,12 @@
+usr/lib/*/libkookularGenerator_odt.so.*
+usr/lib/*/qt6/plugins/okular_generators/okularGenerator_doc_calligra.so
+usr/lib/*/qt6/plugins/okular_generators/okularGenerator_docx_calligra.so
+usr/lib/*/qt6/plugins/okular_generators/okularGenerator_odt_calligra.so
+usr/lib/*/qt6/plugins/okular_generators/okularGenerator_rtf_calligra.so
+usr/lib/*/qt6/plugins/okular_generators/okularGenerator_wpd_calligra.so
+usr/share/applications/okularApplication_doc_calligra.desktop
+usr/share/applications/okularApplication_docx_calligra.desktop
+usr/share/applications/okularApplication_odt_calligra.desktop
+usr/share/applications/okularApplication_rtf_calligra.desktop
+usr/share/applications/okularApplication_wpd_calligra.desktop
+usr/share/locale/*/LC_MESSAGES/okularGenerator_odt.mo

@@ -1,0 +1,1707 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Calligra
+Source: http://www.calligra-suite.org/get-calligra/
+Files-Excluded:
+ filters/libmso/generated/mso.jar
+ windows
+ winquirks
+Comment:
+ * 'windows', and 'winquirks' are dropped, as containing only material for
+    Windows
+
+Files: *
+Copyright:
+    2012      <hanna.et.scott@gmail.com>
+    2007      <hubipete@gmx.net>
+    2006-2007 Aaron J. Seigo <aseigo@kde.org>
+    2010      Adam Celarek <kdedev@xibo.at>
+    2014      Adam Pigg
+    2003-2012,2014 Adam Pigg <adam@piggz.co.uk>
+    1999      Adobe Systems Incorporated
+    2006      Adriaan de Groot <groot@kde.org>
+    2004-2007,2009-2010 Adrian Page <adrian@pagenet.plus.com>
+    2010      Ajay Pundhir <ajay.pratap@iiitb.net>
+    2002,2004 Alexander Dymo <cloudtemple@mskat.net>
+    2014      Alexander Potashev <aspotashev@gmail.com>
+    2009      Alexia Allanic <alexia_allanic@yahoo.fr>
+    2007      Alexis Ménard <darktears31@gmail.com>
+    2006-2009 Alfredo Beaumont Sainz <alfredo.beaumont@gmail.com>
+    2013      Aman Madaan <madaan.amanmadaan@gmail.com>
+    2010      Amit Aggarwal <amit.5.aggarwal@nokia.com>
+    2002      Anders Lund <anders@alweb.dk>
+    2003      Andras Mantia <amantia@kde.org>
+    2001      Andrea Rizzi <rizzi@kde.org>
+    2006      Andreas Hartmetz <ahartmetz@gmail.com>
+    2010      Ariya Hidayat <ariya.hidayat@gmail.com>
+    2002-2007 Ariya Hidayat <ariya@kde.org>
+    2002      Ariya Hidayat <ariyahidayat@yahoo.de>
+    2010-2014 Arjen Hiemstra <ahiemstra@heimr.nl>
+    2013      Arjen-Wander Hiemstra <aw.hiemstra@gmail.com>
+    2010      Artur Duque de Souza <asouzakde.org>
+    2011      Aurélien Gâteau <agateau@kde.org>
+    2004-2006,2008 Bart Coppens <kde@bartcoppens.be>
+    1994      Basil K. Malyshev
+    2011-2012 Ben Martin <monkeyiq@users.sourceforge.net>
+    2009-2010 Benjamin Port <port.benjamin@gmail.com>
+    2008      Benoit Jacob <jacob.benoit.1@gmail.com>
+    2002      Benoit Vautrin <benoit.vautrin@free.fr>
+    2001-2002 Benoît Vautrin <benoit.vautrin@free.fr>
+    2001      Bernd Gehrmann <bernd@kdevelop.org>
+    2000      Bernd Johannes Wuebben <wuebben@kde.org>
+    2000      Bernd Wuebben <wuebben@kde.org>
+    2002      Bo Thorsen <bo@sonofthor.dk>
+    1999      Boris Wedl <boris.wedl@kfunigraz.ac.at>
+    2011      Boudewijn Rempot <boud@valdyas.org>
+    2004,2009-2010 Boudewijn Rempt
+    2007-2008,2011,2014 Boudewijn Rempt <boud@kde.org>
+    2010-2012,2014 Boudewijn Rempt <boud@kogmbh.com>
+    2003-2015 Boudewijn Rempt <boud@valdyas.org>
+    2008      Boudewijn Rempt <boud@valdysa.org>
+    2004,2008,2010-2011 Brad Hards <bradh@frogmouth.net>
+    2006      Brad Hards <bradh@kde.org>
+    2005      Bram Schoenmakers <bramschoenmakers@kde.nl>
+    1998-2004 Brian Bruns
+    2011-2012 Brijesh Patel <brijesh3105@gmail.com>
+    2004-2006 Bulia Byak <buliabyak@users.sf.net>
+    2004-2015 C. Boemann <cbo@boemann.dk>
+    2010      C. Boemann <cbo@boemannn.dk>
+    2009-2012 C. Boemann <cbo@kogmbh.com>
+    2006      C. Boemann Rasmussen <cbo@boemann.dk>
+    2011      C. Boemann, KO GmbH <cbo@kogmbh.com>
+    2011-2013 C.Boemann <cbo@boemann.dk>
+    2001-2011 Calligra developers
+    2013      Camilla Boemann <cbo@boemann.dk>
+    2008-2009 Carlos Licea <carlos.licea@kdemail.net>
+    2007-2008 Carlos Licea <carlos.licea@kdemail.org>
+    2010-2011 Carlos Licea <carlos@kdab.com>
+    1999      Carsten Pfeiffer <pfeiffer@kde.org>
+    2006      Casper Boemann <cbr@boemann.dk>
+    2004-2005 Cedric Pasteur <cedric.pasteur@free.fr>
+    2010      Celarek Adam <kdedev@xibo.at>
+    2004      Christian Muehlhaeuser <chris@chris.de>
+    2006      Christian Mueller <cmueller@gmx.de>
+    2005      Christian Nitschkowski <segfault_ii@web.de>
+    2010      Christoph Cullmann <cullmann@kde.org>
+    2010      Christoph Goerlich <chgoerlich@gmx.de>
+    2007      Chusslove Illich <caslav.ilic@gmx.net>
+    2004      Clarence Dang <dang@k.org>
+    2003-2004 Clarence Dang <dang@kde.org>
+    2011      Cuong Le <metacuong@gmail.com>
+    2007      Cyrille Berger
+    2006-2008,2010 Cyrille Berger <cberger@cberger.bet>
+    2004-2011 Cyrille Berger <cberger@cberger.net>
+    2006-2009 Dag Andersen <calligra-devel@kde.org>
+    2002-2012 Dag Andersen <danders@get2net.dk>
+    2008      Dag Andersen <kplato@kde.org>
+    2011      Daker Fernandes Pinheiro <dakerfp@gmail.com>
+    2011-2014 Dan Leinir Turthra Jensen <admin@leinir.dk>
+    2000      Daniel A. Atkinson
+    2002      Daniel Herring <herring@eecs.ku.edu>
+    2003      Daniel Molkentin <molkentin@kde.org>
+    2001-2003 Daniel Naber <daniel.naber@t-online.de>
+    2012-2013 Daniel Nicoletti <dantti12@gmail.com>
+    1998-2007,2010-2011 David Faure <faure@kde.org>
+    2000-2002 David Faure <faure@kde.org> Werner Trobin <trobin@kde.org>
+    2013      David Revoy <info@davidrevoy.com>
+    2014      Denis Kuplaykov <dener.kup@gmail.com>
+    2014      Denis Kupluakov <dener.kup@gmail.com>
+    2014      Denis Kuplyakov <dener.kup@gmail.com>
+    2013      Digia Plc and/or its subsidiary(-ies)
+    2012      Dimitrios T. Tanis <dimitrios.tanis@kdemail.net>
+    2003,2006-2007 Dirk Mueller <mueller@kde.org>
+    2002      Dirk Schönberger <dirk.schoenberger@sz-online.de>
+    2009-2015 Dmitry Kazakov <dimula73@gmail.com>
+    2003      Dominik Seichter <domseichter@web.de>
+    1982-1989 Donald H. House <x@unknown.com>
+    2009-2010 Edward Apap <schumifer@hotmail.com>
+    1997      Eiichi Takamori <taka@ma1.seikyou.ne.jp>
+    2002      Ellis Whitehead <ellis@kde.org>
+    2009,2013 Elvis Stansvik <elvstone@gmail.com>
+    2009      Elvis Stansvik <elvstone@gmail.org>
+    2007-2008 Emanuele Tamponi <emanuele@valinor.it>
+    2000-2001 Enno Bartels <ebartels@nwn.de>
+    2007      Eric Lamarque <eric.lamarque@free.fr>
+    2001      Eva Brucherseifer <eva@kde.org>
+    2001      Ewald Snel <ewald@rambo.its.tudelft.nl>
+    1997      Federico Mena Quintero <federico@nuclecu.unam.mx>
+    2008      Fela Winkelmolen <fela.kde@gmail.com>
+    2007      Florian Piquemal <flotueur@yahoo.fr>
+    2006      Frans Englich <frans.englich@telia.com>
+    2002      Fred Malabre <fmalabre@yahoo.com>
+    2006-2007 Frederic BECQUIER <frederic.becquier@gmail.com>
+    2006      Frederic Coiffier <fcoiffie@gmail.com>
+    2000      Frederik Fouvry
+    2004-2006 Fredrik Edemar <f_edemar@linux.se>
+    2007      Fredrik Höglund <fredrik@kde.org>
+    2007-2009 Fredy Yanardi <fyanardi@gmail.com>
+    2008      Fredy Yanardi <fyanardi@kde.org>
+    1989,1991,1999 Free Software Foundation, Inc
+    2005      Frerich Raabe <raabe@kde.org>
+    2004-2007 Fridrich Strba <fridrich.strba@bluewin.ch>
+    2013      Friedrich W. H. Kossebau <friedrich@kogmbh.com>
+    2012-2013,2015 Friedrich W. H. Kossebau <kossebau@kde.org>
+    2005-2006 Gabor Lehel <illissius@gmail.com>
+    2009,2011 Ganesh Paramasivam <ganesh@crystalfab.com>
+    2006      Gary Cramblitt <garycramblitt@comcast.net>
+    2010-2011 Geoffry Song <goffrie@gmail.com>
+    2006-2013 Gilles Caulier <caulier.gilles@gmail.com>
+    2008      Girish Ramakrishnan <girish@forwardbias.in>
+    2010-2013 Gopalakrishna Bhat A <gopalakbhat@gmail.com>
+    2001      Graham Short <grahshrt@netscape.net>
+    2001      Graham Short. <grahshrt@netscape.net>
+    2002      GraphicsMagick Group
+    2006      Gábor Lehel <illissius@gmail.com>
+    2003,2005-2006 Hamish Rodda <rodda@kde.org>
+    2011      Hanna Skott <hannaetscott@gmail.com>
+    2008      Hans Bakker <hansmbakker@gmail.com>
+    1999-2003 Hans Petter Bieker <bieker@kde.org>
+    1999-2002 Harri Porten <porten@kde.org>
+    2001      Holger Freyther <freyther@kde.org>
+    2009-2010 Hugo Pereira Da Costa <hugo@oxygen-icons.org>
+    2008-2009 Hyves (Startphone Ltd.)
+    2006      ISaac Clerencia <isaac@warp.es>
+    2004      Ignacio Castaño <castano@ludicon.com>
+    2002      Igor Jansen <rm@kde.org>
+    2009      Ilya Portnov
+    2004-2014 Inge Wallin <inge@lysator.liu.se>
+    2007      Inge Wallin <ingwa@kde.org>
+    2011      Inge Wallin <ingwa@kogmbh.com>
+    2009      Inge Wallin <ingwa@lysator.liu.se>
+    2009      Inge wallin <inge@lysator.liu.se>
+    2006      Isaac Clerencia <isaac@warp.es>
+    2006      Jaison Lee <lee.jaison@gmail.com>
+    2008      James Hogan <james@albanarts.com>
+    2005-2012 Jan Hambrecht <jaham@gmx.net>
+    2003-2015 Jarosław Staniek <staniek@kde.org>
+    2003-2007 Jarosław Staniek <staniek@kde.org>/ OpenOffice Software
+    2003-2007 Jarosław Staniek @ OpenOffice Polska
+    2001      Jarosław Staniek, MIMUW (www.mimuw.edu.pl)
+    2010      Jean Nicolas Artaud <jean.nicolas.artaud@kogmbh.com>
+    2009-2013 Jean-Nicolas Artaud <jeannicolasartaud@gmail.com>
+    1997-2000 Jens Lautenbacher <jtl@gimp.org>
+    2009      Jens-Michael Hoffmann <jensmh@gmx.de>
+    2009      Jeremias Epperlein
+    2009      Jeremias Epperlein <jeeree@web.de>
+    2013      Jeremy Bourdiol <jerem.dante@gmail.com>
+    2010      Jeremy Lugagne <lugagne.jeremy@gmail.com>
+    2012-2013 Jigar Raisinghani <jigarraisinghani@gmail.com>
+    2011      Jignesh Kakadiya <jigneshhk1992@gmail.com>
+    2008      Jim Courtiau <jeremy.courtiau@gmail.com>
+    2009      Johann Hingue <yoan1703@hotmail.fr>
+    2005      Johannes Schaub <johannes.schaub@kdemail.net>
+    2005      Johannes Schaub <litb_devel@web.de>
+    2008      Johannes Simon <inge@lysator.liu.se>
+    2007-2010 Johannes Simon <johannes.simon@gmail.com>
+    2000-2001 John Califf <jcaliff@compuzone.net>
+    2000      John Califf <jcaliff@comuzone.net>
+    2000      John Califf <jwcaliff@compuzone.net>
+    2002-2003 John Dailey <dailey@vt.edu>
+    2007      John Marshall
+    2009-2010,2013 Jos van den Oever <jos@vandenoever.info>
+    2003      Joseph <Wenninger <jowenn@kde.org>
+    2002-2003 Joseph Wenninger <jowenn@kde.org>
+    2004-2006 Josh Andler <scislac@users.sf.net>
+    2010-2012 José Luis Vergara <pentalis@gmail.com>
+    2010-2011 José Luis Vergara Toloza <pentalis@gmail.com>
+    2011      Juan Aquino <utcl95@gmail.com>
+    2013      Juan Palacios <jpalaciosdev@gmail.com>
+    2010      Justin Noel <justin@ics.com>
+    2009      Jérémy Lugagne <jejewindsurf@hotmail.com>
+    2010      KO GmbH <ben.martin@kogmbh.com>
+    2010      KO GmbH <boud@kogbmh.com>
+    2010      KO GmbH <boud@kogmbh.com>
+    2009-2013 KO GmbH <cbo@kogmbh.com>
+    2009-2010 KO GmbH <jos.van.den.oever@kogmbh.com>
+    2012      KO GmbH. Contact: Boudewijn Rempt <boud@kogmbh.com>
+    2010      KO Gmbh <boud@kogmbh.com>
+    2010-2011 KO Gmbh <cbo@kogmbh.com>
+    1998-2004 KSpread Team <calligra-devel@kde.org>
+    1992      Karl Berry <karl@cs.umb.edu>
+    1992      Kathryn Hargreaves <letters@cs.umb.edu>
+    2007      Kenneth P. Esler, Jr
+    2003-2010 Kexi Team
+    2003-2012 Kexi Team <kexi@kde.org>
+    2011      Ko GmbH <cbo@kogmbh.com>
+    2010-2011 Ko Gmbh <cbo@kogmbh.com>
+    2000      Kurt Granroth <granroth@kde.org>
+    2002      Lars Siebold <khandha5@gmx.net>
+    2014      Lassi Nieminen <lassniem@gmail.com>
+    2002-2003 Laurent Montel <lmontel@mandrakesoft.com>
+    1999-2006 Laurent Montel <montel@kde.org>
+    2001-2003 Lennart Kudling <kudling@kde.org>
+    2008      Long Huynh Huu <long.upcase@googlemail.com>
+    2002-2003 Lucijan Busch <lucijan@gmx.at>
+    2003-2004 Lucijan Busch <lucijan@kde.org>
+    2002-2003 Lukas Tinkl <lukas.tinkl@suse.cz>
+    2002-2003 Lukas Tinkl <lukas@kde.org>
+    2006,2008-2009 Lukas Tvrdy <lukast.dev@gmail.com>
+    2013      Luke De Mouy <lukewolf101010devel@gmail.com>
+    2003      Lukáš Tinkl <lukas@kde.org>
+    2009-2011 Lukáš Tvrdý <LukasT.dev@gmail.com>
+    2011      Lukáš Tvrdý <lukas.tvrdy@ixonos.com>
+    2006,2008-2015 Lukáš Tvrdý <lukast.dev@gmail.com>
+    1998-2002 Maksym Polyakov
+    2014      Manuel Riecke <spell1337@gmail.com>
+    2010      Marc Pegon <pe.marc@free.fr>
+    2006-2009 Marco Gulino <marco.gulino@gmail.com>
+    2006-2012 Marijn Kruisselbrink <mkruisselbrink@kde.org>
+    2008-2009 Mark Kretschmann <kretschmann@kde.org>
+    1998-2001 Marti Maria
+    2005      Martin Ellis <kde@martinellis.co.uk>
+    2004      Martin Ellis <m.a.ellis@ncl.ac.uk>
+    2004-2006 Martin Ellis <martin.ellis@kdemail.net>
+    2006-2008 Martin Pfeiffer <hubipete@gmx.net>
+    2008      Martin Renold <martinxyz@gmx.ch>
+    2009      Matthew Woehlke
+    2007,2009 Matthew Woehlke <mw_triad@users.sourceforge.net>
+    1999-2000 Matthias Elter <elter@kde.org>
+    1999-2000 Matthias Elter <me@kde.org>
+    1997-1999 Matthias Kalle Dalheimer <kalle@kde.org>
+    2007      Matthias Kretz <kretz@kde.org>
+    2011      Matus Hanzes <matus.hanzes@ixonos.com>
+    2010      Matus Talcik <matus.talcik@gmail.com>
+    2011-2012 Matus Uzak <matus.uzak@gmail.com>
+    2010-2012 Matus Uzak <matus.uzak@ixonos.com>
+    2004-2005 Max Howell <max.howell@methylblue.com>
+    2006-2007 Menard Alexis <danders@get2net.dk>
+    2003-2005 Meni Livne <livne@kde.org>
+    2015      Michael Abrahams <miabraha@gmail.com>
+    2000      Michael Johnson <mikej@xnet.com>
+    1999-2000 Michael Koch <koch@kde.org>
+    1999      Michael Reiher <michael.reiher@gmx.de>
+    2005      Michael Thaler
+    2004      Michael Thaler <michael <Thaler@physik.tu-muenchen.de>
+    2004-2006 Michael Thaler <michael.thaler@physik.tu-muenchen.de>
+    2004      Michael Thaler <michael.thaler@physik.tu-muenchen.de> filters
+    2014      Michał Poteralski <michalpoteralskikde@gmail.com>
+    1998-2001 Mirko Boehm
+    1998-2001 Mirko Boehm <mirko@kde.org>
+    2012-2013 Mohammed Nafees <nafees.technocool@gmail.com>
+    2012,2014 Mohit Goyal <mohit.bits2011@gmail.com>
+    2011-2013 Mojtaba Shahi Senobari <mojtaba.shahi3000@gmail.com>
+    2001-2003,2006 Montel Laurent <lmontel@mandrakesoft.com>
+    2004,2007 Montel Laurent <montel@kde.org>
+    2015      Moritz Molch <kde@moritzmolch.de>
+    2010      Nandita Suri <suri.nandita@gmail.com>
+    2001-2004 Nicolas GOUTTE <goutte@kde.org>
+    2004      Nicolas Goutte <goutte@kde.org>
+    2002-2004 Nicolas Goutte <nicolasg@snafu.de>
+    2000      Nicolas Hadacek <haadcek@kde.org>
+    2010      Nokia
+    2009-2011 Nokia Corporation and/or its subsidiary(-ies)
+    2010      Nokia, Matus Hanzes
+    2003      Norbert <Andres <nandres@web.de>
+    2000,2002-2003 Norbert Andres <nandres@web.de>
+    2012-2013 Oleg Kukharchuk <oleg.kuh@gmail.com>
+    2012      Oleg Kukharchuk <oleg.kuh@gmail.org>
+    2001-2012 OpenMFG, LLC
+    2001-2007 OpenMFG, LLC <info@openmfg.com>
+    2003      OpenOffice Polska
+    2003-2006 OpenOffice Software
+    2005      Packwood Software
+    2002-2003 Patrick Julien <freak@codepimps.org>
+    2008      Patrick Spendrin <ps_ml@gmx.de>
+    2011-2012 Paul Mendez <paulestebanms@gmail.com>
+    2011      Pavol Korinek <pavol.korinek@ixonos.com>
+    2008      Peter Penz <peter.penz19@gmail.com>
+    2006-2009 Peter Simonsson <peter.simonsson@gmail.com>
+    2002-2006 Peter Simonsson <psn@linux.se>
+    2012      Philip Van Hoof <philip@codeminded.be>
+    2001-2003 Philipp Mueller <philipp.mueller@gmx.de>
+    2003      Philipp Müller <philipp.mueller@gmx.de>
+    2002      Phillip Mueller <philipp.mueller@gmx.de>
+    2007-2011 Pierre Ducroquet <pinaraf@gmail.com>
+    2007-2011 Pierre Ducroquet <pinaraf@pinaraf.info>
+    2008      Pierre Stirnweiss <\pierre.stirnweiss_calligra@gadz.org>
+    2010      Pierre Stirnweiss <\pstirnweiss@googlemail.com>
+    2008      Pierre Stirnweiss <pierre.stirnweiss_calligra@gadz.org>
+    2008-2012 Pierre Stirnweiss <pstirnweiss@googlemail.com>
+    2008,2011-2012 Pierre Stirnweiss <pstirnweiss@googlemail.org>
+    1999      Preston Brown <pbrown@kde.org>
+    2011-2015 Radoslaw Wicik <radoslaw@wicik.pl>
+    2011      Radoslaw Wicik <rockford@wicik.pl>
+    2011,2015 Radosław Wicik <radoslaw@wicik.pl>
+    2005-2006 Raphael Langerhorst <raphael.langerhorst@kdemail.net>
+    2009      Red Hat, Inc
+    1998-2001 Reginald Stadlbauer <reggie@kde.org>
+    2003      Reinhart Geiser <geiseri@kde.org>
+    2010      Ricardo Cabello <hello@mrdoob.com>
+    2001-2008 Rob Buis <buis@kde.org>
+    1989      Robert Allen <x@unknown.com>
+    2000-2003 Robert JACOLIN
+    2000,2002-2003 Robert JACOLIN <rjacolin@ifrance.com>
+    2006      Robert Knight <robertknight@gmail.com>
+    2011      Robert Mathias Marmorstein <robert@narnia.homeunix.com>
+    2014      Roman Shtemberko <shtemberko@gmail.com>
+    2008      Roopesh Chander <roop@forwardbias.in>
+    2000      S.R.Haque <shaheedhaque@hotmail.com>
+    2013      Sahil Nagpal <nagpal.sahil01@gmail.com>
+    2013      Sahil Nagpal <nagpal.sahil@gmail.com>
+    2013      Sascha Suelzer <s.suelzer@gmail.com>
+    2004-2006 Seb Ruiz <ruiz@kde.org>
+    2011      Sebastian Kügler <sebas@kde.org>
+    2004-2011 Sebastian Sauer <mail@dipe.org>
+    2011      Sebastian Sauer <sebastian.sauer@kdab.com>
+    2009-2011 Sebastian Sauer <sebsauer@kdab.com>
+    2011-2012 Shantanu Tushar <shaan7in@gmail.com>
+    2013      Shantanu Tushar <shantanu@kde.org>
+    2006-2008 Sharan Rao <sharanrao@gmail.com>
+    2012      Shreya <Pandit <shreya@shreyapandit.com>
+    2011-2012 Shreya Pandit <shreya@shreyapandit.com>
+    2011      Siddharth Sharma <siddharth.kde@gmail.com>
+    2008,2011-2012 Silvio Heinrich <plassy@web.de>
+    2011      Silvio Heinrich <plassyqweb.de>
+    1999-2001,2006 Simon Hausmann <hausmann@kde.org>
+    2002      Simon MacMullen <calligra@babysimon.co.uk>
+    1998-2002 Skåne Sjælland Linux User Group <bestyrelsen@sslug.dk>
+    2011      Smit Patel <smitpatel24@gmail.com>
+    2015      Soma Schliszka <soma.schliszka@gmail.com>
+    2013      Somsubhra Bairi <somsubhra.bairi@gmail.com>
+    2011      Srikanth Tiyyagura <srikanth.tulasiram@gmail.com>
+    2003      Stefan Hetzl <shetzl@chello.at>
+    2005-2010 Stefan Nikolaus <stefan.nikolaus@kdemail.net>
+    1998      Stefan Taferner
+    2015      Stefano Bonicatti <smjert@gmail.com>
+    2002-2006 Stephan Binner <binner@kde.org>
+    1998-2000,2002-2003,2006-2007 Stephan Kulow <coolo@kde.org>
+    2011      Stuart Dickson <stuart@furkinfantasic.net>
+    2011      Stuart Dickson <stuart@furkinfantastic.net>
+    2014      Stuart Dickson <stuartmd@kogmbh.com>
+    2012      Sujith H <sujith.h@gmail.com>
+    2011-2013 Sujith Haridasan <sujith.h@gmail.com>
+    2012      Sujith Haridasan <sujith.haridasan@kdemail.net>
+    2000      Sun Microsystems, Inc
+    2010,2012 Sven Langkamp
+    2004-2014 Sven Langkamp <sven.langkamp@gmail.com>
+    2005-2006 Sven Lüppken <sven@kde.org>
+    2000      Sven Neumann <sven@gimp.org>
+    2006      Thomas Braxton <brax108@cox.net>
+    2002      Thomas Franke and Andreas Pietzowski <andreas@pietzowski.de>
+    2003      Thomas Nagy <tnagyemail-mail@yahoo.fr>
+    2006      Thomas Schaap <thomas.schaap@kdemail.net>
+    2001-2002,2005-2011 Thomas Zander <zander@kde.org>
+    2001,2007,2009 Thomas zander <zander@kde.org>
+    2007      Thorsten Zach3n <zachmann@kde.org>
+    2006-2008,2010-2011 Thorsten Zachmann <t.zachmann@zagge.de>
+    2011      Thorsten Zachmann <zachmann@kde.com>
+    2007      Thorsten Zachmann <zachmann@kde.okde.org>
+    2006-2013,2015 Thorsten Zachmann <zachmann@kde.org>
+    2002      Till Busch <till@bux.at>
+    2005-2006 Tim Beaulen <tbscope@gmail.com>
+    2005      Tim Beaulen <tbscope@gmail.org>
+    1997      Tim D. Gilman
+    1997      Tim D. Gilman <tdgilman@best.org>
+    2008      Timothe Lacroix <dakeyras.khan@gmail.com>
+    2007      Timothee Lacroix <dakeyras.khan@gmail.com>
+    2008      Timothée Lacroix <dakeyras.khan@gmail.com>
+    2005      Tom Albers <tomalbers@kde.nl>
+    2004-2007 Tomas Mecir <mecirt@gmail.com>
+    2001      Tomasz Grobelny <grotk@poczta.onet.pl>
+    2002-2003,2005 Tomislav Lukman <tomislav.lukman@ck.t-com.hr>
+    1998-2000 Torben Weis <weis@kde.org>
+    2011      Torio Mlshi <mlshi@lavabit.com>
+    2007      Torsten Rahn <tackat@kde.org>
+    2003      Ulrich Kuettler <ulrich.kuettler@gmx.de>
+    2001      Ulrich Kuettler <ulrich.kuettler@mailbox.tu-dresden.de>
+    2010      Valek Filippov <frob@gnome.org>
+    2014      Victor Lafon <metabolic.ewilan@hotmail.fr>
+    2010      Vidhyapria Arunkumar <vidhyapria.arunkumar@nokia.com>
+    2010      Vidhyapria arunkumar <vidhyapria.arunkumar@nokia.com>
+    2004      Waldo Bastian <bastian@kde.org>
+    2000-2002 Werner Trobin <trobin@kde.org>
+    2000      Wilco Greven <greven@kde.org>
+    2002-2004 William Lachance <wrlach@gmail.com>
+    2014      Wojciech Kosowicz <pcellix@gmail.com>
+    2014      Wolthera van Hövell <griffinvalley@gmail.com>
+    2014-2015 Wolthera van Hövell tot Westerflier <griffinvalley@gmail.com>
+    2005      Yann Bodson <yann.bodson@online.fr>
+    2009      Yannick Motta <yannick.motta@gmail.com>
+    2005      Yolla Indria <yolla.indria@gmail.com>
+    2010-2014 Yue Liu <yue.liu@mail.com>
+    2002      patrick julien <freak@codepimps.org>
+    1999-2007 the KSpread Team <calligra-devel@kde.org>
+    2001-2013 the Karbon Developers
+    2003      the Kexi Team
+    2002      the calligra team <calligra@kde.org>
+    2002-2003 thierry lorthiois
+License: GPL-2+__and__LGPL-2+__and__LGPL-2.1__and__LGPL-2.1+
+ These files are licensed under a variety of GNU licenses. For details
+ check file's headers and corresponding license paragraphs:
+  * GPL-2+
+  * LGPL-2+
+  * LGPL-2.1
+  * LGPL-2.1+
+Comment:
+ Over 13_000 Calligra source files are licensed with one of those licenses.
+ Files are grouped in one paragraph because they are mixed within the same
+ folders and share copyrights of the same authors. Separate paragraphs
+ would be too long to maintain.
+
+Files:
+    libs/kundo2/kundo2model.cpp
+    libs/kundo2/kundo2model.h
+    libs/kundo2/kundo2view.cpp
+    libs/kundo2/kundo2view.h
+Copyright:
+    2010      Matus Talcik <matus.talcik@gmail.com>
+    2010      Nokia Corporation and/or its subsidiary(-ies)
+License: LGPL-2+ or LGPL-2.1 and exception-LGPL-Nokia-QT-1.1
+
+Files:
+    libs/kundo2/kundo2group.cpp
+    libs/kundo2/kundo2group.h
+    libs/kundo2/kundo2stack_p.h
+Copyright:
+    2011      Nokia Corporation and/or its subsidiary(-ies)
+License: LGPL-2.1 and exception-LGPL-Nokia-QT-1.1
+
+Files:
+    libs/kundo2/kundo2stack.cpp
+    libs/kundo2/kundo2stack.h
+Copyright:
+    2014      Dmitry Kazakov <dimula73@gmail.com>
+    2014      Mohit Goyal <mohit.bits2011@gmail.com>
+    2011      Nokia Corporation and/or its subsidiary(-ies)
+License: LGPL-2.1+ and exception-LGPL-Nokia-QT-1.1
+
+Files:
+    gemini/themes/default/fonts/PermanentMarker.ttf
+Copyright:
+    2010      Font Diner, Inc
+License: Apache-2.0
+
+Files:
+    filters/words/rtf/import/3rdparty/rtf-qt/src/controlword.cpp
+    filters/words/rtf/import/3rdparty/rtf-qt/src/controlword.h
+Copyright:
+    2008,2011 Brad Hards <bradh@frogmouth.net>
+License: BSD-2-Clause
+
+Files:
+    filters/libmso/pole.cpp
+    filters/libmso/pole.h
+    filters/libmsooxml/ooxml_pole.cpp
+    filters/libmsooxml/ooxml_pole.h
+    filters/outputhelper/FemtoZip.cxx
+    filters/outputhelper/FemtoZip.hxx
+    gemini/qml/components/Page.qml
+    gemini/qml/components/PageStack.js
+    gemini/qml/components/PageStack.qml
+    libs/pigment/lut.h
+    sheets/plugins/scripting/scripts/rpyfunctions.py
+    sheets/plugins/scripting/scripts/yfinance.py
+    sheets/plugins/scripting/scripts/yweather.py
+Copyright:
+    2002-2006 Ariya Hidayat <ariya@kde.org>
+    2010      Cyrille Berger <cberger@cberger.net>
+    2011      Marco Martin <mart@kde.org>
+    2011-2012 Matus Uzak <matus.uzak@ixonos.com>
+    2011      Nokia Corporation and/or its subsidiary(-ies)
+    2007      Sebastian Sauer <mail@dipe.org>
+License: BSD-3-Clause
+
+Files:
+    cmake/*
+Copyright:
+    2008      Adrian Page <adrian@pagenet.plus.com>
+    2006-2009 Alexander Neundorf <neundorf@kde.org>
+    2007      Ariya Hidayat <ariya@kde.org>
+    2012      Benjamin Eikel
+    2012      Boudewijn Rempt <boud@valdyas.org>
+    2009-2011 Cyrille Berger <cberger@cberger.net>
+    2014      Dan Leinir Turthra Jensen <admin@leinir.dk>
+    2013-2014 Friedrich W. H. Kossebau <kossebau@kde.org>
+    2008,2010-2014 Gilles Caulier <caulier.gilles@gmail.com>
+    2010-2013 Jarosław Staniek <staniek@kde.org>
+    2010      KO GmbH <jos.van.den.oever@kogmbh.com>
+    2001-2009 Kitware, Inc
+    2006,2007 Laurent Montel <montel@kde.org>
+    2009-2011 Mathieu Malaterre <mathieu.malaterre@gmail.com>
+    2007,2009-2012 Matthias Kretz <kretz@kde.org>
+    2006-2010 Pino Toscano <pino@kde.org>
+    2013      Yue Liu <yue.liu@mail.com>
+License: BSD-3-Clause
+Comment:
+ COPYING-CMAKE-SCRIPTS
+
+Files:
+    cmake/modules/FindEigen3.cmake
+Copyright:
+    2009      Benoit Jacob <jacob.benoit.1@gmail.com>
+    2008-2009 Gael Guennebaud <g.gael@free.fr>
+    2006-2007 Montel Laurent <montel@kde.org>
+License: BSD-2-Clause
+
+Files:
+    cmake/modules/GetGitRevisionDescription.cmake
+    cmake/modules/GetGitRevisionDescription.cmake.in
+Copyright:
+    2009-2010 Iowa State University
+License: BSL-1.0
+
+Files:
+    plugins/formulashape/fonts/LICENSE.BAKOMA
+    plugins/formulashape/fonts/cmex10.ttf
+Copyright:
+    1994-1995 Basil K. Malyshev
+License: Bakoma
+Comment: "fonts-lyx"
+
+Files:
+    plugins/formulashape/fonts/LICENSE.AREV
+Copyright:
+    2006      Tavmjong Bah
+License: Bitstream-Arev
+
+Files:
+    plugins/formulashape/fonts/Arev.ttf
+    plugins/formulashape/fonts/ArevBI.ttf
+    plugins/formulashape/fonts/ArevBd.ttf
+    plugins/formulashape/fonts/ArevIt.ttf
+    plugins/formulashape/fonts/LICENSE.BITSTREAM
+Copyright:
+    2003      Bitstream, Inc
+License: Bitstream-Vera
+
+Files:
+    braindump/data/org.kde.braindump.appdata.xml
+    flow/part/org.kde.calligraflow.appdata.xml
+    karbon/data/org.kde.karbon.appdata.xml
+    sheets/org.kde.calligrasheets.appdata.xml
+    stage/app/org.kde.calligrastage.appdata.xml
+    words/app/org.kde.calligrawords.appdata.xml
+Copyright:
+    Not-Applicable
+License: CC0-1.0
+
+Files:
+    sheets/3rdparty/mdds/*
+    sheets/plugins/calendar/CalendarToolWidget.cpp
+    sheets/plugins/calendar/CalendarToolWidget.h
+Copyright:
+    2010      BetterInbox <contact@betterinbox.com>
+    2008-2010 Kohei Yoshida
+    2011      Marco Martin <mart@kde.org>
+    1998-2004 Marti Maria <x@uknown.com>
+    1998-2004 Marti Maria <x@unknown.com>
+    2005      Martin Ellis <martin.ellis@kdemail.net>
+    2005      Raphael Langerhorst <raphael-langerhorst@gmx.at>
+License: Expat
+
+Files:
+    doc/*
+Copyright:
+    2005      Anne-Marie.Mahfouf
+    2000      Frederik Fouvry
+    2006      Gary Cramblitt
+    1999-2000 Krishna Tateneni
+    2000-2002 Neil Lucock
+    1998-2000 Reginald Stadlbauer
+    2006      Thomas Zander <zander@kde.org>
+License: GFDL-1.2+
+Comment:
+ COPYING.DOC
+
+Files:
+    pics/hicolor/sc-actions-table.svgz
+    stage/part/tests/ModelTest.cpp
+    stage/part/tests/ModelTest.h
+Copyright:
+    2007      Trolltech ASA
+License: GPL-2
+
+Files:
+    gemini/CloudAccountsModel.cpp
+    gemini/CloudAccountsModel.h
+    gemini/ParagraphStylesModel.cpp
+    gemini/ParagraphStylesModel.h
+    gemini/ScribbleArea.cpp
+    gemini/ScribbleArea.h
+    gemini/ThumbnailHelperImpl.cpp
+    gemini/ThumbnailHelperImpl.h
+    gemini/cloud/git/checkoutcreator.cpp
+    gemini/cloud/git/checkoutcreator.h
+    gemini/cloud/git/documentlistmodel.cpp
+    gemini/cloud/git/documentlistmodel.h
+    gemini/cloud/git/gitcontroller.cpp
+    gemini/cloud/git/gitcontroller.h
+    gemini/cloud/git/gitlogmodel.cpp
+    gemini/cloud/git/gitlogmodel.h
+    gemini/cloud/git/gitplugin.cpp
+    gemini/cloud/git/gitplugin.h
+    gemini/desktopviewproxy.cpp
+    gemini/desktopviewproxy.h
+    qtquick/CQTextDocumentNotesModel.cpp
+    qtquick/CQTextDocumentNotesModel.h
+Copyright:
+    2013-2014 Dan Leinir Turthra Jensen <admin@leinir.dk>
+License: GPL-2 or GPL-3+KDE
+
+Files:
+    plugins/textediting/thesaurus/extract.pl
+Copyright:
+    2001      Daniel Naber <daniel.naber@t-online.de>
+    2001      Princeton University
+License: GPL-2+ and WordNet
+
+Files:
+    gemini/cloud/dropbox/3rdparty/json.cc
+    gemini/cloud/dropbox/3rdparty/json.h
+    plugins/formulashape/3rdparty/itexToMML/y.tab.c
+    plugins/formulashape/3rdparty/itexToMML/y.tab.h
+Copyright:
+    2010      Eeli Reilin <eeli@nilier.org>
+    1984,1989-1990,2000-2015 Free Software Foundation, Inc
+    2010      Mikko Ahonen <mikko.j.ahonen@jyu.fi>
+License: GPL-3+
+
+Files:
+    filters/karbon/wmf/WmfExport.cpp
+    filters/karbon/wmf/WmfExport.h
+    filters/karbon/wmf/WmfImportParser.cpp
+    filters/karbon/wmf/WmfImportParser.h
+    filters/words/msword-odf/wv2/src/annotations.cpp
+    filters/words/msword-odf/wv2/src/annotations.h
+    filters/words/msword-odf/wv2/src/associatedstrings.cpp
+    filters/words/msword-odf/wv2/src/bookmark.cpp
+    filters/words/msword-odf/wv2/src/bookmark.h
+    filters/words/msword-odf/wv2/src/convert.cpp
+    filters/words/msword-odf/wv2/src/convert.h
+    filters/words/msword-odf/wv2/src/fields.cpp
+    filters/words/msword-odf/wv2/src/fields.h
+    filters/words/msword-odf/wv2/src/fonts.cpp
+    filters/words/msword-odf/wv2/src/fonts.h
+    filters/words/msword-odf/wv2/src/footnotes97.cpp
+    filters/words/msword-odf/wv2/src/footnotes97.h
+    filters/words/msword-odf/wv2/src/functor.cpp
+    filters/words/msword-odf/wv2/src/functor.h
+    filters/words/msword-odf/wv2/src/functordata.cpp
+    filters/words/msword-odf/wv2/src/functordata.h
+    filters/words/msword-odf/wv2/src/generator/converter.pl
+    filters/words/msword-odf/wv2/src/generator/generate.pl
+    filters/words/msword-odf/wv2/src/generator/template-Word95.cpp
+    filters/words/msword-odf/wv2/src/generator/template-Word95.h
+    filters/words/msword-odf/wv2/src/generator/template-Word97.cpp
+    filters/words/msword-odf/wv2/src/generator/template-Word97.h
+    filters/words/msword-odf/wv2/src/generator/template-conv.cpp
+    filters/words/msword-odf/wv2/src/generator/template-conv.h
+    filters/words/msword-odf/wv2/src/global.cpp
+    filters/words/msword-odf/wv2/src/global.h
+    filters/words/msword-odf/wv2/src/graphics.cpp
+    filters/words/msword-odf/wv2/src/graphics.h
+    filters/words/msword-odf/wv2/src/handlers.cpp
+    filters/words/msword-odf/wv2/src/handlers.h
+    filters/words/msword-odf/wv2/src/headers.cpp
+    filters/words/msword-odf/wv2/src/headers.h
+    filters/words/msword-odf/wv2/src/headers95.cpp
+    filters/words/msword-odf/wv2/src/headers95.h
+    filters/words/msword-odf/wv2/src/headers97.cpp
+    filters/words/msword-odf/wv2/src/headers97.h
+    filters/words/msword-odf/wv2/src/lists.cpp
+    filters/words/msword-odf/wv2/src/lists.h
+    filters/words/msword-odf/wv2/src/olestorage.cpp
+    filters/words/msword-odf/wv2/src/olestorage.h
+    filters/words/msword-odf/wv2/src/olestream.cpp
+    filters/words/msword-odf/wv2/src/olestream.h
+    filters/words/msword-odf/wv2/src/paragraphproperties.cpp
+    filters/words/msword-odf/wv2/src/paragraphproperties.h
+    filters/words/msword-odf/wv2/src/parser.h
+    filters/words/msword-odf/wv2/src/parser95.cpp
+    filters/words/msword-odf/wv2/src/parser95.h
+    filters/words/msword-odf/wv2/src/parser97.cpp
+    filters/words/msword-odf/wv2/src/parser97.h
+    filters/words/msword-odf/wv2/src/parser9x.h
+    filters/words/msword-odf/wv2/src/parserfactory.cpp
+    filters/words/msword-odf/wv2/src/parserfactory.h
+    filters/words/msword-odf/wv2/src/properties97.h
+    filters/words/msword-odf/wv2/src/sharedptr.h
+    filters/words/msword-odf/wv2/src/styles.h
+    filters/words/msword-odf/wv2/src/textconverter.h
+    filters/words/msword-odf/wv2/src/utilities.h
+    filters/words/msword-odf/wv2/src/word95_generated.h
+    filters/words/msword-odf/wv2/src/word95_helper.h
+    filters/words/msword-odf/wv2/src/word97_generated.h
+    filters/words/msword-odf/wv2/src/word97_helper.h
+    filters/words/msword-odf/wv2/src/word_helper.h
+    filters/words/msword-odf/wv2/src/wv2version.h
+    filters/words/msword-odf/wv2/src/wvlog.h
+    interfaces/KoChartInterface.h
+    interfaces/KoChartModel.h
+    interfaces/SimpleTextShapeInterface.h
+    libs/main/KoApplicationAdaptor.cpp
+    libs/main/KoApplicationAdaptor.h
+    libs/main/KoPartAdaptor.cpp
+    libs/main/KoPartAdaptor.h
+    libs/main/KoStandardAction.cpp
+    libs/main/KoStandardAction.h
+    libs/main/PriorityQueue_p.h
+    libs/odf/KoGenStyles.cpp
+    libs/odf/KoOdfLineNumberingConfiguration.cpp
+    libs/odf/KoOdfLineNumberingConfiguration.h
+    libs/odf/KoOdfNotesConfiguration.cpp
+    libs/odf/KoOdfNotesConfiguration.h
+    libs/odf/KoOdfNumberDefinition.cpp
+    libs/odf/KoOdfNumberDefinition.h
+    libs/odf/KoOdfNumberStyles.cpp
+    libs/odf/KoOdfNumberStyles.h
+    libs/odf/KoOdfStylesReader.cpp
+    libs/odf/KoOdfStylesReader.h
+    libs/odf/tests/TestKoGenStyles.h
+    libs/odf/tests/TestKoOdfLoadingContext.cpp
+    libs/odf/tests/TestKoOdfLoadingContext.h
+    libs/vectorimage/libwmf/WmfAbstractBackend.cpp
+    libs/vectorimage/libwmf/WmfAbstractBackend.h
+    libs/vectorimage/libwmf/WmfPainterBackend.cpp
+    libs/vectorimage/libwmf/WmfPainterBackend.h
+    libs/vectorimage/libwmf/WmfParser.cpp
+    libs/vectorimage/libwmf/WmfParser.h
+    libs/vectorimage/libwmf/WmfStack.cpp
+    libs/vectorimage/libwmf/WmfStack.h
+    libs/vectorimage/libwmf/WmfWriter.cpp
+    libs/vectorimage/libwmf/WmfWriter.h
+    libs/vectorimage/libwmf/metafuncs.h
+    libs/vectorimage/libwmf/wmfstruct.h
+    libs/widgets/KoDualColorButton.cpp
+    libs/widgets/KoDualColorButton.h
+    libs/widgets/KoZoomAction.cpp
+    libs/widgets/KoZoomAction.h
+    libs/widgets/KoZoomWidget.cpp
+    libs/widgets/KoZoomWidget.h
+    libs/widgetutils/KoGroupButton.cpp
+    libs/widgetutils/KoGroupButton.h
+    plugins/formulashape/tests/TestCursor.cpp
+    plugins/formulashape/tests/TestCursor.h
+    plugins/formulashape/tests/TestLayout.cpp
+    plugins/formulashape/tests/TestLayout.h
+    plugins/formulashape/tests/TestLoad.cpp
+    plugins/formulashape/tests/TestLoad.h
+    plugins/formulashape/tests/TestLoadAndSave.cpp
+    plugins/formulashape/tests/TestLoadAndSave.h
+    plugins/textshape/FontFamilyAction.cpp
+    plugins/textshape/FontFamilyAction.h
+    plugins/textshape/FontSizeAction.cpp
+    sheets/Damages.cpp
+    sheets/Damages.h
+    sheets/Formula.cpp
+    sheets/Formula.h
+    sheets/Function.cpp
+    sheets/Function.h
+    sheets/FunctionDescription.cpp
+    sheets/FunctionDescription.h
+    sheets/FunctionRepository.cpp
+    sheets/FunctionRepository.h
+    sheets/Number.cpp
+    sheets/Number.h
+    sheets/RecalcManager.cpp
+    sheets/Value.cpp
+    sheets/Value.h
+    sheets/commands/DataManipulators.cpp
+    sheets/commands/DataManipulators.h
+    sheets/commands/SortManipulator.cpp
+    sheets/commands/SortManipulator.h
+    sheets/functions/bitops.cpp
+    sheets/functions/conversion.cpp
+    sheets/functions/database.cpp
+    sheets/functions/datetime.cpp
+    sheets/functions/engineering.cpp
+    sheets/functions/financial.cpp
+    sheets/functions/helper.cpp
+    sheets/functions/helper.h
+    sheets/functions/information.cpp
+    sheets/functions/logic.cpp
+    sheets/functions/math.cpp
+    sheets/functions/reference.cpp
+    sheets/functions/statistical.cpp
+    sheets/functions/text.cpp
+    sheets/functions/trig.cpp
+    sheets/tests/TestBitopsFunctions.cpp
+    sheets/tests/TestBitopsFunctions.h
+    sheets/tests/TestDatabaseFunctions.cpp
+    sheets/tests/TestDatabaseFunctions.h
+    sheets/tests/TestDatetimeFunctions.cpp
+    sheets/tests/TestDatetimeFunctions.h
+    sheets/tests/TestDependencies.cpp
+    sheets/tests/TestDependencies.h
+    sheets/tests/TestEngineeringFunctions.cpp
+    sheets/tests/TestEngineeringFunctions.h
+    sheets/tests/TestFinancialFunctions.cpp
+    sheets/tests/TestFinancialFunctions.h
+    sheets/tests/TestFormula.cpp
+    sheets/tests/TestFormula.h
+    sheets/tests/TestInformationFunctions.cpp
+    sheets/tests/TestInformationFunctions.h
+    sheets/tests/TestKspreadCommon.h
+    sheets/tests/TestLogicFunctions.cpp
+    sheets/tests/TestLogicFunctions.h
+    sheets/tests/TestMathFunctions.cpp
+    sheets/tests/TestMathFunctions.h
+    sheets/tests/TestOpenFormula.cpp
+    sheets/tests/TestOpenFormula.h
+    sheets/tests/TestPasteCommand.cpp
+    sheets/tests/TestRegion.cpp
+    sheets/tests/TestRegion.h
+    sheets/tests/TestStatisticalFunctions.cpp
+    sheets/tests/TestStatisticalFunctions.h
+    sheets/tests/TestStyleStorage.cpp
+    sheets/tests/TestStyleStorage.h
+    sheets/tests/TestTextFunctions.cpp
+    sheets/tests/TestTextFunctions.h
+    sheets/tests/TestTrigFunctions.cpp
+    sheets/tests/TestTrigFunctions.h
+    sheets/tests/TestUtil.cpp
+    sheets/tests/TestUtil.h
+    sheets/tests/TestValue.cpp
+    sheets/tests/TestValue.h
+    sheets/tests/TestValueFormatter.cpp
+    sheets/tests/TestValueFormatter.h
+    sheets/tests/inspector.cpp
+    sheets/tests/inspector.h
+    sheets/ui/CellView.cpp
+    sheets/ui/CellView.h
+Copyright:
+    2009-2011 Adam Pigg <adam@piggz.co.uk>
+    2007-2009 Alfredo Beaumont Sainz <alfredo.beaumont@gmail.com>
+    2003      Andras Mantia <amantia@kde.org>
+    2002-2007 Ariya Hidayat <ariya@kde.org>
+    2007      Aurélien Gâteau <agateau@kde.org>
+    2000      Bernd Wuebben <wuebben@kde.org>
+    1999      Boris Wedl <boris.wedl@kfunigraz.ac.at>
+    2010      Boudewijn Rempt
+    2013      Boudewijn Rempt <boud@valdyas.org>
+    2006-2007 Brad Hards <bradh@frogmouth.net>
+    2006-2007 C. Boemann <cbo@boemann.dk>
+    2003      Calligra Team
+    2010      Carlos Licea <carlos@kdab.com>
+    2004      Cedric Pasteur <cedric.pasteur@free.fr>
+    2007      Clarence Dang <dang@kde.org>
+    2007      Cyrille Berger <cberger@cberger.net>
+    2004-2007,2010 Dag Andersen <danders@get2net.dk>
+    2014      Dan Leinir Turthra Jensen
+    2014      Dan Leinir Turthra Jensen <admin@leinir.dk>
+    1999      Daniel M. Duley <mosfet@kde.org>
+    1999-2002,2004-2006 David Faure <faure@kde.org>
+    2000      Dawit Alemayehu <adawit@kde.org>
+    2002      Ellis Whitehead <ellis@kde.org>
+    2006      Fredrik Edemar <f_edemar@linux.se>
+    2008      Girish Ramakrishnan <girish@forwardbias.in>
+    2005-2006 Hamish Rodda <rodda@kde.org>
+    1999,2002 Harri Porten <porten@kde.org>
+    2001      Holger Freyther <freyther@kde.org>
+    2004-2006,2009-2011 Inge Wallin <inge@lysator.liu.se>
+    2010      Inge wallin <inge@lysator.liu.se>
+    2007-2011 Jan Hambrecht <jaham@gmx.net>
+    2003-2004,2009-2014 Jarosław Staniek <staniek@kde.org>
+    2012      Jean-Nicolas Artaud <jeannicolasartaud@gmail.com>
+    2009      Jeremias Epperlein <jeeree@web.de>
+    2008      Johannes Simon <Johannes.simon@gmail.com>
+    2008      Johannes Simon <johannes.simon@gmail.com>
+    2002      John Dailey <dailey@vt.edu>
+    1999-2000 Jonathan Singer <jsinger@genome.wi.mit.edu>
+    2002      Joseph Wenninger <jowenn@kde.org>
+    2010      KO GmbH <boud@kogmbh.com>
+    2002-2003 KO GmbH <jean.nicolas.artaud@kogmbh.>
+    2010      KO GmbH <jos.van.den.oever@kogmbh.com>
+    2000-2002 Kalle Dalheimer <kalle@kde.org>
+    2000      Kurt Granroth <granroth@kde.org>
+    1999-2002,2004-2005 Laurent Montel <montel@kde.org>
+    2002-2003 Lucijan Busch <lucijan@gmx.at>
+    2008-2010,2012 Marijn Kruisselbrink <mkruisselbrink@kde.org>
+    2010-2011 Matus Uzak <matus.uzak@ixonos.com>
+    2003-2005 Meni Livne <livne@kde.org>
+    2000      Michael Koch <koch@kde.org>
+    1999      Michael Reiher <michael.reiher@gmx.de>
+    2011      Mojtaba Shahi Senobari <mojtaba.shahi3000@gmail.com>
+    2000      Nicolas Hadacek <haadcek@kde.org>
+    2010      Nokia Corporation and/or its subsidiary(-ies)
+    2002-2003 Norbert Andres <nandres@web.de>
+    2007      Olivier Goffart <ogoffart@kde.org>
+    2006      Peter Simonsson <peter.simonsson@gmail.com>
+    2003      Peter Simonsson <psn@linux.se>
+    2001-2003 Philipp Mueller <philipp.mueller@gmx.de>
+    2005      Raphael Langerhorst <raphael.langerhorst@kdemail.net>
+    1998-1999 Reginald Stadlbauer <reggie@kde.org>
+    2003      Reinhart Geiser <geiseri@kde.org>
+    2001      S.R.Haque <srhaque@iee.org>
+    2007      Sascha Pfau <MrPeacock@gmail.com>
+    2007      Sascha Pfau <MrPeacock@web.de>
+    1999-2000 Simon Hausmann <hausmann@kde.org>
+    2003      Stefan Hetzl <shetzl@chello.at>
+    2006-2007 Stefan Nikolaus <stefan.nikolaus@kdemail.net>
+    1998      Stefan Taferner
+    2003      Stefan Taferner <taferner@kde.org>
+    1999      Stephan Kulow <coolo@kde.org>
+    2011,2014 Sven Langkamp <sven.langkamp@gmail.com>
+    2003      Thierry Lorthiois <lorthioist@wanadoo.fr>
+    2009      Thomas Zander <zander@kde.org>
+    2007-2008,2011 Thorsten Zachmann <zachmann@kde.org>
+    2006      Tobias Koenig <tokoe@kde.org>
+    2004-2007 Tomas Mecir <mecirt@gmail.com>
+    1998-2000 Torben Weis <weis@kde.org>
+    2009      Vera Lukman <shicmap@gmail.com>
+    1999      Waldo Bastian <bastian@kde.org>
+    2000-2003 Werner Trobin <trobin@kde.org>
+    1998-2003 the KSpread Team <calligra-devel@kde.org>
+    2003      thierry lorthiois <lorthioist@wanadoo.fr>
+License: LGPL-2
+
+Files:
+    filters/libmso/msodraw.h
+    filters/libmso/msoleps.h
+    filters/words/msword-odf/conversion.cpp
+    filters/words/msword-odf/conversion.h
+    filters/words/msword-odf/document.cpp
+    filters/words/msword-odf/document.h
+    filters/words/msword-odf/drawclient.cpp
+    filters/words/msword-odf/exceptions.h
+    filters/words/msword-odf/graphicshandler.cpp
+    filters/words/msword-odf/graphicshandler.h
+    filters/words/msword-odf/msdoc.h
+    filters/words/msword-odf/mswordodfimport.cpp
+    filters/words/msword-odf/mswordodfimport.h
+    filters/words/msword-odf/paragraph.cpp
+    filters/words/msword-odf/paragraph.h
+    filters/words/msword-odf/tablehandler.cpp
+    filters/words/msword-odf/tablehandler.h
+    filters/words/msword-odf/texthandler.cpp
+    filters/words/msword-odf/texthandler.h
+    filters/words/msword-odf/versionmagic.h
+    filters/words/msword-odf/wv2/src/associatedstrings.h
+    filters/words/msword-odf/wv2/src/parser.cpp
+    filters/words/msword-odf/wv2/src/parser9x.cpp
+    filters/words/msword-odf/wv2/src/properties97.cpp
+    filters/words/msword-odf/wv2/src/styles.cpp
+    filters/words/msword-odf/wv2/src/textconverter.cpp
+    filters/words/msword-odf/wv2/src/ustring.cpp
+    filters/words/msword-odf/wv2/src/utilities.cpp
+    filters/words/msword-odf/wv2/src/word95_generated.cpp
+    filters/words/msword-odf/wv2/src/word95_helper.cpp
+    filters/words/msword-odf/wv2/src/word97_generated.cpp
+    filters/words/msword-odf/wv2/src/word97_helper.cpp
+    filters/words/msword-odf/wv2/src/word_helper.cpp
+    filters/words/msword-odf/wv2/src/wv2version.cpp
+Copyright:
+    2008-2009 Benjamin Cail <cricketc@gmail.com>
+    2010      Boudewijn Rempt <boud@kogmbh.com>
+    2003      Calligra Team
+    2002-2003 David Faure <faure@kde.org>
+    2009      Inge Wallin <inge@lysator.liu.se>
+    2010      KO GmbH <jos.van.den.oever@kogmbh.com>
+    2010-2011 Matus Hanzes <matus.hanzes@ixonos.com>
+    2010-2013 Matus Uzak <matus.uzak@gmail.com>
+    2010-2011 Matus Uzak <matus.uzak@ixonos.com>
+    2001      S.R.Haque <srhaque@iee.org>
+    2001-2003 Werner Trobin <trobin@kde.org>
+License: LGPL-2 or LGPL-3+KDE
+
+Files:
+    sheets/plugins/scripting/scripts/consoledocker.py
+    sheets/plugins/scripting/scripts/csvexport.py
+    sheets/plugins/scripting/scripts/csvimport.py
+    sheets/plugins/scripting/scripts/functions.py
+    sheets/plugins/scripting/scripts/htmlexport.py
+    sheets/plugins/scripting/scripts/odfpyexport.py
+    sheets/plugins/scripting/scripts/vcardimport.py
+    words/plugins/scripting/scripts/ooimport.py
+    words/plugins/scripting/scripts/oouno.py
+Copyright:
+    2006-2007 Sebastian Sauer <mail@dipe.org>
+License: LGPL-2+ or BSD-3-Clause
+
+Files:
+    filters/outputhelper/OutputFileHelper.cxx
+    filters/outputhelper/OutputFileHelper.hxx
+    filters/outputhelper/StringDocumentHandler.cxx
+    filters/outputhelper/StringDocumentHandler.hxx
+    filters/outputhelper/writerperfect_utils.hxx
+Copyright:
+    2004-2007 Fridrich Strba <fridrich.strba@bluewin.ch>
+    2002-2004 William Lachance <wrlach@gmail.com>
+License: MPL-2.0
+
+Files:
+    devtools/scripts/OpenDocument-manifest-schema-v1.0-os.rng
+    devtools/scripts/OpenDocument-manifest-schema-v1.1.rng
+    devtools/scripts/OpenDocument-schema-v1.0-os.rng
+    devtools/scripts/OpenDocument-schema-v1.1.rng
+    devtools/scripts/OpenDocument-strict-schema-v1.0-os.rng
+    devtools/scripts/OpenDocument-strict-schema-v1.1.rng
+    devtools/scripts/OpenDocument-v1.2-cs01-manifest-schema.rng
+    devtools/scripts/OpenDocument-v1.2-cs01-schema-calligra.rng
+    libs/text/styles/tests/specs/*
+Copyright:
+    2002-2011 OASIS Open
+    1999-2007 Sun Microsystems, Inc
+License: OASIS
+
+Files:
+    words/templates/Wordprocessing/colorful.png
+    words/templates/Wordprocessing/fax.png
+Copyright:
+    Not-Applicable
+License: Public-Domain
+
+Files:
+    filters/words/msword-odf/wv2/doc/Steely
+Copyright:
+    1998      W3C (mit, inria, Keio)
+License: W3C-Software-20150513 and W3C-Doc-2015
+
+Files:
+    plugins/textediting/thesaurus/thesaurus.txt
+Copyright:
+    2001      Princeton University
+License: WordNet
+
+Files:
+    sheets/functions/functions.xsd
+Copyright:
+    2006      Stefan Nikolaus <stefan.nikolaus@kdemail.net>
+License: XML-Schema
+
+License: Apache-2.0
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+ ․
+    http://www.apache.org/licenses/LICENSE-2.0
+ ․
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+ ․
+ On Debian systems, the complete text of the Apache License,
+ Version 2.0 can be found in "/usr/share/common-licenses/Apache-2.0".
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are met:
+ ․
+  1. Redistributions of source code must retain the above copyright notice,
+     this list of conditions and the following disclaimer.
+ ․
+  2. Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in the
+     documentation and/or other materials provided with the distribution.
+ ․
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+ LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+ CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+ SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+ INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+ CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are met:
+ ․
+  1. Redistributions of source code must retain the above copyright notice,
+     this list of conditions and the following disclaimer.
+ ․
+  2. Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in the
+     documentation and/or other materials provided with the distribution.
+ ․
+  3. Neither the name of the copyright holder nor the names of its
+     contributors may be used to endorse or promote products derived from
+     this software without specific prior written permission.
+ ․
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+ LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+ CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+ SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+ INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+ CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+ POSSIBILITY OF SUCH DAMAGE.
+
+License: BSL-1.0
+ Permission is hereby granted, free of charge, to any person or organization
+ obtaining a copy of the software and accompanying documentation covered by
+ this license (the "Software") to use, reproduce, display, distribute,
+ execute, and transmit the Software, and to prepare derivative works of the
+ Software, and to permit third-parties to whom the Software is furnished to
+ do so, all subject to the following:
+ ․
+ The copyright notices in the Software and this entire statement, including
+ the above license grant, this restriction and the following disclaimer,
+ must be included in all copies of the Software, in whole or in part, and
+ all derivative works of the Software, unless such copies or derivative
+ works are solely in the form of machine-executable object code generated by
+ a source language processor.
+ ․
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT
+ SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE
+ FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ DEALINGS IN THE SOFTWARE.
+
+License: Bakoma
+ Permission to copy and distribute these fonts for any purpose is
+ hereby granted without fee, provided that the above copyright notice,
+ author statement and this permission notice appear in all copies of
+ these fonts and related documentation.
+ ․
+ Permission to modify and distribute modified fonts for any purpose is
+ hereby granted without fee, provided that the copyright notice,
+ author statement, this permission notice and location of original
+ fonts (http://www.ctan.org/tex-archive/fonts/cm/ps-type1/bakoma)
+ appear in all copies of modified fonts and related documentation.
+ ․
+ Permission to use these fonts (embedding into PostScript, PDF, SVG
+ and printing by using any software) is hereby granted without fee.
+ It is not required to provide any notices about using these fonts.
+
+License: Bitstream-Arev
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of the fonts accompanying this license ("Fonts") and
+ associated documentation files (the "Font Software"), to reproduce
+ and distribute the modifications to the Bitstream Vera Font Software,
+ including without limitation the rights to use, copy, merge, publish,
+ distribute, and/or sell copies of the Font Software, and to permit
+ persons to whom the Font Software is furnished to do so, subject to
+ the following conditions:
+ ․
+ The above copyright and trademark notices and this permission notice
+ shall be included in all copies of one or more of the Font Software
+ typefaces.
+ ․
+ The Font Software may be modified, altered, or added to, and in
+ particular the designs of glyphs or characters in the Fonts may be
+ modified and additional glyphs or characters may be added to the
+ Fonts, only if the fonts are renamed to names not containing either
+ the words "Tavmjong Bah" or the word "Arev".
+ ․
+ This License becomes null and void to the extent applicable to Fonts
+ or Font Software that has been modified and is distributed under the
+ "Tavmjong Bah Arev" names.
+ ․
+ The Font Software may be sold as part of a larger software package but
+ no copy of one or more of the Font Software typefaces may be sold by
+ itself.
+ ․
+ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL
+ TAVMJONG BAH BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+ OTHER DEALINGS IN THE FONT SOFTWARE.
+ ․
+ Except as contained in this notice, the name of Tavmjong Bah shall not
+ be used in advertising or otherwise to promote the sale, use or other
+ dealings in this Font Software without prior written authorization
+ from Tavmjong Bah. For further information, contact: <tavmjong@free.fr>.
+
+License: Bitstream-Vera
+ Bitstream Vera License
+ ․
+ Bitstream Vera Fonts Copyright
+ ․
+ The fonts have a generous copyright, allowing derivative works (as
+ long as “Bitstream” or “Vera” are not in the names), and full
+ redistribution (so long as they are not *sold* by themselves). They
+ can be bundled, redistributed and sold with any software.
+ ․
+ The fonts are distributed under the following copyright:
+ ․
+ Copyright
+ =========
+ ․
+ Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream
+ Vera is a trademark of Bitstream, Inc.
+ ․
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of the fonts accompanying this license (“Fonts”) and associated
+ documentation files (the “Font Software”), to reproduce and distribute
+ the Font Software, including without limitation the rights to use,
+ copy, merge, publish, distribute, and/or sell copies of the Font
+ Software, and to permit persons to whom the Font Software is furnished
+ to do so, subject to the following conditions:
+ ․
+ The above copyright and trademark notices and this permission notice
+ shall be included in all copies of one or more of the Font Software
+ typefaces.
+ ․
+ The Font Software may be modified, altered, or added to, and in
+ particular the designs of glyphs or characters in the Fonts may be
+ modified and additional glyphs or characters may be added to the
+ Fonts, only if the fonts are renamed to names not containing either
+ the words “Bitstream” or the word “Vera”.
+ ․
+ This License becomes null and void to the extent applicable to Fonts
+ or Font Software that has been modified and is distributed under the
+ “Bitstream Vera” names.
+ ․
+ The Font Software may be sold as part of a larger software package but
+ no copy of one or more of the Font Software typefaces may be sold by
+ itself.
+ ․
+ THE FONT SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL
+ BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR
+ OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL,
+ OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+ OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT
+ SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+ ․
+ Except as contained in this notice, the names of Gnome, the Gnome
+ Foundation, and Bitstream Inc., shall not be used in advertising or
+ otherwise to promote the sale, use or other dealings in this Font
+ Software without prior written authorization from the Gnome Foundation
+ or Bitstream Inc., respectively. For further information, contact:
+ fonts at gnome dot org.
+ ․
+ Copyright FAQ
+ =============
+ ․
+  1. I don’t understand the resale restriction… What gives?
+ ․
+    Bitstream is giving away these fonts, but wishes to ensure its
+    competitors can’t just drop the fonts as is into a font sale system
+    and sell them as is. It seems fair that if Bitstream can’t make money
+    from the Bitstream Vera fonts, their competitors should not be able to
+    do so either. You can sell the fonts as part of any software package,
+    however.
+ ․
+  2. I want to package these fonts separately for distribution and
+    sale as part of a larger software package or system.  Can I do so?
+ ․
+    Yes. A RPM or Debian package is a “larger software package” to begin
+    with, and you aren’t selling them independently by themselves.
+    See 1. above.
+ ․
+  3. Are derivative works allowed?
+    Yes!
+ ․
+  4. Can I change or add to the font(s)?
+    Yes, but you must change the name(s) of the font(s).
+ ․
+  5. Under what terms are derivative works allowed?
+ ․
+    You must change the name(s) of the fonts. This is to ensure the
+    quality of the fonts, both to protect Bitstream and Gnome. We want to
+    ensure that if an application has opened a font specifically of these
+    names, it gets what it expects (though of course, using fontconfig,
+    substitutions could still could have occurred during font
+    opening). You must include the Bitstream copyright. Additional
+    copyrights can be added, as per copyright law. Happy Font Hacking!
+ ․
+  6. If I have improvements for Bitstream Vera, is it possible they might get
+    adopted in future versions?
+ ․
+    Yes. The contract between the Gnome Foundation and Bitstream has
+    provisions for working with Bitstream to ensure quality additions to
+    the Bitstream Vera font family. Please contact us if you have such
+    additions. Note, that in general, we will want such additions for the
+    entire family, not just a single font, and that you’ll have to keep
+    both Gnome and Jim Lyles, Vera’s designer, happy! To make sense to add
+    glyphs to the font, they must be stylistically in keeping with Vera’s
+    design. Vera cannot become a “ransom note” font. Jim Lyles will be
+    providing a document describing the design elements used in Vera, as a
+    guide and aid for people interested in contributing to Vera.
+ ․
+  7. I want to sell a software package that uses these fonts: Can I do so?
+ ․
+    Sure. Bundle the fonts with your software and sell your software
+    with the fonts. That is the intent of the copyright.
+ ․
+  8. If applications have built the names “Bitstream Vera” into them,
+    can I override this somehow to use fonts of my choosing?
+ ․
+    This depends on exact details of the software. Most open source
+    systems and software (e.g., Gnome, KDE, etc.) are now converting to
+    use fontconfig (see http://www.fontconfig.org) to handle font configuration,
+    selection and substitution; it has provisions for overriding font
+    names and subsituting alternatives. An example is provided by the
+    supplied local.conf file, which chooses the family Bitstream Vera for
+    “sans”, “serif” and “monospace”.  Other software (e.g., the XFree86
+    core server) has other mechanisms for font substitution.
+
+License: CC0-1.0
+ On Debian systems, the complete text of the Creative Commons CC0 1.0
+ Universal license (CC0-1.0) can be found in
+ "/usr/share/common-licenses/CC0-1.0".
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ ․
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+ ․
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ THE SOFTWARE.
+
+License: GFDL-1.2+
+ Permission is granted to copy, distribute and/or modify this document
+ under the terms of the GNU Free Documentation License, Version 1.2
+ or any later version published by the Free Software Foundation;
+ with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+ A copy of the license is included in the section entitled "GNU
+ Free Documentation License".
+ ․
+ On Debian systems, the complete text of the GNU Free Documentation License
+ Version 1.2 can be found in "/usr/share/common-licenses/GFDL-1.2".
+
+License: GPL-2
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; version 2.
+ ․
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ ․
+ On Debian systems, the complete text of the GNU General Public
+ License Version 2 can be found in "/usr/share/common-licenses/GPL-2".
+
+License: GPL-3+KDE
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License as
+ published by the Free Software Foundation; either version 2 of
+ the License or (at your option) version 3 or any later version
+ accepted by the membership of KDE e.V. (or its successor approved
+ by the membership of KDE e.V.), which shall act as a proxy
+ defined in Section 14 of version 3 of the license.
+ ․
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ ․
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ ․
+ On Debian systems, the complete text of the GNU General Public
+ License Version 2 can be found in "/usr/share/common-licenses/GPL-2".
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ ․
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ ․
+ On Debian systems, the complete text of the GNU General Public
+ License Version 3 can be found in "/usr/share/common-licenses/GPL-3".
+
+License: LGPL-2
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation;
+ version 2 of the License.
+ ․
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ ․
+ On Debian systems, the complete text of the GNU Library General Public
+ License Version 2 can be found in "/usr/share/common-licenses/LGPL-2".
+
+License: LGPL-3+KDE
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the Library GNU General Public
+ version 2 of the License, or (at your option) version 3 or,
+ at the discretion of KDE e.V (which shall act as a proxy as in
+ section 14 of the GPLv3), any later version.
+ ․
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+
+License: LGPL-2+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ ․
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Library General Public License for more details.
+ ․
+ On Debian systems, the complete text of the GNU Library General Public
+ License Version 2 can be found in "/usr/share/common-licenses/LGPL-2".
+
+License: LGPL-2.1
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation;
+ version 2.1 of the License.
+ ․
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ ․
+ On Debian systems, the complete text of the GNU Lesser General Public
+ License Version 2.1 can be found in "/usr/share/common-licenses/LGPL-2.1".
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) any later version.
+ ․
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ ․
+ On Debian systems, the complete text of the GNU Lesser General Public
+ License Version 2.1 can be found in "/usr/share/common-licenses/LGPL-2.1".
+
+License: MPL-2.0
+ On Debian systems, the complete text of the Mozilla Public License
+ Version 2.0 can be found in "/usr/share/common-licenses/MPL-2.0".
+
+License: OASIS
+ All capitalized terms in the following text have the meanings assigned to them
+ in the OASIS Intellectual Property Rights Policy (the "OASIS IPR Policy"). The
+ full Policy may be found at the OASIS website.
+ ․
+ This document and translations of it may be copied and furnished to others, and
+ derivative works that comment on or otherwise explain it or assist in its
+ implementation may be prepared, copied, published, and distributed, in whole or
+ in part, without restriction of any kind, provided that the above copyright
+ notice and this section are included on all such copies and derivative works.
+ However, this document itself may not be modified in any way, including by
+ removing the copyright notice or references to OASIS, except as needed for the
+ purpose of developing any document or deliverable produced by an OASIS
+ Technical Committee (in which case the rules applicable to copyrights, as set
+ forth in the OASIS IPR Policy, must be followed) or as required to translate it
+ into languages other than English.
+ ․
+ The limited permissions granted above are perpetual and will not be revoked by
+ OASIS or its successors or assigns.
+ ․
+ This document and the information contained herein is provided on an "AS IS"
+ basis and OASIS DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+ LIMITED TO ANY WARRANTY THAT THE USE OF THE INFORMATION HEREIN WILL NOT
+ INFRINGE ANY OWNERSHIP RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR
+ FITNESS FOR A PARTICULAR PURPOSE.
+
+License: Public-Domain
+ No copyright is claimed.
+ This code is in the public domain; do with it what you wish.
+
+License: W3C-Doc-2015
+ By using and/or copying this document, or the W3C document from which this
+ statement is linked, you (the licensee) agree that you have read,
+ understood, and will comply with the following terms and conditions:
+ ․
+ Permission to copy, and distribute the contents of this document, or the
+ W3C document from which this statement is linked, in any medium for any
+ purpose and without fee or royalty is hereby granted, provided that you
+ include the following on ALL copies of the document, or portions thereof,
+ that you use:
+ ․
+    A link or URL to the original W3C document.
+ ․
+    The pre-existing copyright notice of the original author, or if it
+    doesn't exist, a notice (hypertext is preferred, but a textual
+    representation is permitted) of the form: "Copyright ©
+    [$date-of-document] World Wide Web Consortium, (MIT, ERCIM, Keio,
+    Beihang). http://www.w3.org/Consortium/Legal/2015/doc-license"
+ ․
+    If it exists, the STATUS of the W3C document.
+ ․
+ When space permits, inclusion of the full text of this NOTICE should be
+ provided. We request that authorship attribution be provided in any
+ software, documents, or other items or products that you create pursuant
+ to the implementation of the contents of this document, or any portion
+ thereof.
+ ․
+ No right to create modifications or derivatives of W3C documents is
+ granted pursuant to this license, except as follows: To facilitate
+ implementation of the technical specifications set forth in this document,
+ anyone may prepare and distribute derivative works and portions of this
+ document in software, in supporting materials accompanying software, and
+ in documentation of software, PROVIDED that all such works include the
+ notice below. HOWEVER, the publication of derivative works of this
+ document for use as a technical specification is expressly prohibited.
+ ․
+ In addition, "Code Components" —Web IDL in sections clearly marked as Web
+ IDL; and W3C-defined markup (HTML, CSS, etc.) and computer programming
+ language code clearly marked as code examples— are licensed under the W3C
+ Software License.
+ ․
+ The notice is:
+ ․
+    "Copyright © 2015 W3C® (MIT, ERCIM, Keio, Beihang). This software or
+    document includes material copied from or derived from [title and URI
+    of the W3C document]."
+ ․
+ Disclaimers
+ ․
+ THIS DOCUMENT IS PROVIDED "AS IS," AND COPYRIGHT HOLDERS MAKE NO
+ REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING, BUT NOT
+ LIMITED TO, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+ PURPOSE, NON-INFRINGEMENT, OR TITLE; THAT THE CONTENTS OF THE DOCUMENT ARE
+ SUITABLE FOR ANY PURPOSE; NOR THAT THE IMPLEMENTATION OF SUCH CONTENTS
+ WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER
+ RIGHTS.
+ ․
+ COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR
+ CONSEQUENTIAL DAMAGES ARISING OUT OF ANY USE OF THE DOCUMENT OR THE
+ PERFORMANCE OR IMPLEMENTATION OF THE CONTENTS THEREOF.
+ ․
+ The name and trademarks of copyright holders may NOT be used in
+ advertising or publicity pertaining to this document or its contents
+ without specific, written prior permission. Title to copyright in this
+ document will at all times remain with copyright holders.
+ ․
+ Notes
+ ․
+    This version: https://www.w3.org/Consortium/Legal/2015/doc-license
+    Latest version: https://www.w3.org/Consortium/Legal/copyright-documents
+    Previous version: http://www.w3.org/Consortium/Legal/2002/copyright-documents-20021231
+ ․
+ Changes since the previous Document License
+ ․
+    This version grants limited permission to create and distribute
+    derivative works except for use as technical specifications.
+ ․
+    This version licenses Code Components under the W3C Software License.
+
+License: W3C-Software-20150513
+ By obtaining and/or copying this work, you (the licensee) agree that you
+ have read, understood, and will comply with the following terms and
+ conditions.
+ ․
+ Permission to copy, modify, and distribute this work, with or without
+ modification, for any purpose and without fee or royalty is hereby granted,
+ provided that you include the following on ALL copies of the work or
+ portions thereof, including modifications:
+ ․
+  * The full text of this NOTICE in a location viewable to users of the
+    redistributed or derivative work.
+ ․
+  * Any pre-existing intellectual property disclaimers, notices, or terms
+    and conditions. If none exist, the W3C Software and Document Short Notice
+    should be included.
+ ․
+  * Notice of any changes or modifications, through a copyright statement
+    on the new code or document such as "This software or document includes
+    material copied from or derived from [title and URI of the W3C document].
+    Copyright © [YEAR] W3C® (MIT, ERCIM, Keio, Beihang)."
+ ․
+ Disclaimers
+ ․
+ THIS WORK IS PROVIDED "AS IS," AND COPYRIGHT HOLDERS MAKE NO
+ REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+ LIMITED TO, WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR
+ PURPOSE OR THAT THE USE OF THE SOFTWARE OR DOCUMENT WILL NOT INFRINGE ANY
+ THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+ ․
+ COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR
+ CONSEQUENTIAL DAMAGES ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENT.
+ ․
+ The name and trademarks of copyright holders may NOT be used in advertising
+ or publicity pertaining to the work without specific, written prior
+ permission. Title to copyright in this work will at all times remain with
+ copyright holders.
+
+License: WordNet
+ This software and database is being provided to you, the LICENSEE, by
+ Princeton University under the following license. By obtaining, using
+ and/or copying this software and database, you agree that you have read,
+ understood, and will comply with these terms and conditions.:
+ ․
+ Permission to use, copy, modify and distribute this software and database
+ and its documentation for any purpose and without fee or royalty is hereby
+ granted, provided that you agree to comply with the following copyright
+ notice and statements, including the disclaimer, and that the same appear
+ on ALL copies of the software, database and documentation, including
+ modifications that you make for internal use or for distribution.
+ ․
+ THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON UNIVERSITY
+ MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED. BY WAY OF
+ EXAMPLE, BUT NOT LIMITATION, PRINCETON UNIVERSITY MAKES NO REPRESENTATIONS
+ OR WARRANTIES OF MERCHANT- ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR
+ THAT THE USE OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT
+ INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+ ․
+ The name of Princeton University or Princeton may not be used in
+ advertising or publicity pertaining to distribution of the software and/or
+ database. Title to copyright in this software, database and any associated
+ documentation shall at all times remain with Princeton University and
+ LICENSEE agrees to preserve same.
+
+License: XML-Schema
+ Permission to use, copy, modify and distribute this XML schema
+ and its accompanying documentation for any purpose and without fee
+ is hereby granted in perpetuity, provided that the above copyright
+ notice and this paragraph appear in all copies.  The copyright
+ holders make no representation about the suitability of the DTD for
+ any purpose. It is provided "as is" without expressed or implied
+ warranty.
+
+License: exception-LGPL-Nokia-QT-1.1
+ As an additional permission to the GNU Lesser General Public License
+ version 2.1, the object code form of a ""work that uses the Library"" may
+ incorporate material from a header file that is part of the Library. You
+ may distribute such object code under terms of your choice, provided that:
+ ․
+ (i) the header files of the Library have not been modified; and
+ ․
+ (ii) the incorporated material is limited to numerical parameters, data
+ structure layouts, accessors, macros, inline functions and templates; and
+ ․
+ (iii) you comply with the terms of Section 6 of the GNU Lesser General
+ Public License version 2.1.
+ ․
+ Moreover, you may apply this exception to a modified version of the
+ Library, provided that such modification does not involve copying material
+ from the Library into the modified Library's header files unless such
+ material is limited to
+ ․
+ (i) numerical parameters;
+ (ii) data structure layouts;
+ (iii) accessors; and
+ (iv) small macros, templates and inline functions of five lines or less in
+ length.
+ ․
+ Furthermore, you are not required to apply this additional permission to a
+ modified version of the Library.
+

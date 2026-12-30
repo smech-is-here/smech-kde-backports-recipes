@@ -1,0 +1,52 @@
+Source: rocs
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Pino Toscano <pino@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libboost-dev (>= 1.49~),
+               libboost-graph-dev,
+               libkf6archive-dev (>= 6.0.0~),
+               libkf6config-dev (>= 6.0.0~),
+               libkf6coreaddons-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6doctools-dev,
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6itemviews-dev (>= 6.0.0~),
+               libkf6texteditor-dev (>= 6.0.0~),
+               libkf6texttemplate-dev (>= 6.0.0~),
+               libkf6textwidgets-dev (>= 6.0.0~),
+               libkf6xmlgui-dev (>= 6.0.0~),
+               qt6-base-dev (>= 6.7.0~),
+               qt6-declarative-dev (>= 6.7.0~),
+               qt6-svg-dev (>= 6.7.0~),
+Standards-Version: 4.7.3
+Rules-Requires-Root: no
+Homepage: https://edu.kde.org/rocs/
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/rocs
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/rocs
+
+Package: rocs
+Architecture: any
+Section: math
+Depends: qml6-module-qtquick,
+         qml6-module-qtquick-controls,
+         qml6-module-qtquick-layouts,
+         qml6-module-qtqml-statemachine,
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: graph theory IDE
+ Rocs aims to be a Graph Theory IDE for helping professors to show the results
+ of a graph algorithm and also helping students to do the algorithms.
+ .
+ Rocs has a scripting module, done in Qt Script, that interacts with the drawn
+ graph and every change in the graph with the script is reflected on the drawn
+ one.
+ .
+ This package is part of the KDE education module.

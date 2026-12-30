@@ -1,0 +1,7 @@
+Source: kapidox
+Version: 5.116.0-1build1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kapidox/5.116.0-1build1~bpo24.04.2/kapidox_5.116.0-1build1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kapidox/5.116.0-1build1~bpo24.04.2/kapidox_5.116.0-1build1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kapidox/5.116.0-1build1~bpo24.04.2/kapidox_5.116.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/kapidox/5.116.0-1build1~bpo24.04.2/kapidox_5.116.0.orig.tar.xz.asc

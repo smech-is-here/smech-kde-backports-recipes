@@ -1,0 +1,6 @@
+Source: mlt
+Version: 7.36.1-1ubuntu3~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/mlt/7.36.1-1ubuntu3~bpo24.04.1/mlt_7.36.1-1ubuntu3~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/mlt/7.36.1-1ubuntu3~bpo24.04.1/mlt_7.36.1-1ubuntu3~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/mlt/7.36.1-1ubuntu3~bpo24.04.1/mlt_7.36.1.orig.tar.gz

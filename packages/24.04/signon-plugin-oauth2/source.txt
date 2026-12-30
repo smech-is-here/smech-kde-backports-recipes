@@ -1,0 +1,6 @@
+Source: signon-plugin-oauth2
+Version: 0.25+git20231015.fab69886-3build1~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/signon-plugin-oauth2/0.25+git20231015.fab69886-3build1~bpo24.04.2/signon-plugin-oauth2_0.25+git20231015.fab69886-3build1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/signon-plugin-oauth2/0.25+git20231015.fab69886-3build1~bpo24.04.2/signon-plugin-oauth2_0.25+git20231015.fab69886-3build1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/signon-plugin-oauth2/0.25+git20231015.fab69886-3build1~bpo24.04.2/signon-plugin-oauth2_0.25+git20231015.fab69886.orig.tar.bz2

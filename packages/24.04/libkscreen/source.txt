@@ -1,0 +1,6 @@
+Source: libkscreen
+Version: 4:6.6.4-0ubuntu1~bpo24.04.4
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libkscreen/4:6.6.4-0ubuntu1~bpo24.04.4/libkscreen_6.6.4-0ubuntu1~bpo24.04.4.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libkscreen/4:6.6.4-0ubuntu1~bpo24.04.4/libkscreen_6.6.4-0ubuntu1~bpo24.04.4.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libkscreen/4:6.6.4-0ubuntu1~bpo24.04.4/libkscreen_6.6.4.orig.tar.xz

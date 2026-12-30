@@ -1,0 +1,39 @@
+Source: kmag
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Lisandro Damián Nicanor Pérez Meyer <lisandro@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.3.0~),
+               gettext,
+               libkf6crash-dev,
+               libkf6doctools-dev (>= 6.3.0~),
+               libkf6i18n-dev (>= 6.3.0~),
+               libkf6kio-dev (>= 6.3.0~),
+               libkf6xmlgui-dev (>= 6.3.0~),
+               libqaccessibilityclient-qt6-dev (>= 0.4~),
+               qt6-base-dev (>= 6.5.0+dfsg~),
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://apps.kde.org/en/kmag
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kmag
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kmag
+
+Package: kmag
+Architecture: any
+Section: utils
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: screen magnifier tool
+ KDE's screen magnifier tool.
+ .
+ You can use KMagnifier to magnify a part of the screen just as you would use
+ a lens to magnify a newspaper fine-print or a photograph.  This application is
+ useful for a variety of people: from researchers to artists to web-designers to
+ people with low vision.
+ .
+ This package is part of the KDE accessibility module.

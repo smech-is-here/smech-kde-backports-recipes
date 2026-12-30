@@ -1,0 +1,8 @@
+usr/lib/*/libKF6TextAutoGenerateText.so.1
+usr/lib/*/libKF6TextAutoGenerateText.so.1.*
+usr/lib/*/libtextautogenerategenericnetwork.so.1
+usr/lib/*/libtextautogenerategenericnetwork.so.1.*
+usr/lib/*/libtextautogenerateollama.so.1
+usr/lib/*/libtextautogenerateollama.so.1.*
+usr/lib/*/qt6/plugins/kf6/textautogeneratetext/autogeneratetext_genericnetwork.so
+usr/lib/*/qt6/plugins/kf6/textautogeneratetext/autogeneratetext_ollama.so

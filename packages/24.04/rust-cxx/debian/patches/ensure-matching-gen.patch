@@ -1,0 +1,21 @@
+Description: Force identical cxx-gen patch version for dev dependency
+Author: Michał Sawicz <michal.sawicz@canonical.com>
+Origin: backport, https://github.com/dtolnay/cxx/compare/0d80b35...f41788a2
+Forwarded: not-needed
+Applied-Upstream: https://github.com/dtolnay/cxx/commit/f41788a2
+Last-Update: 2025-12-18
+---
+This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
+Index: cxx/Cargo.toml
+===================================================================
+--- cxx.orig/Cargo.toml
++++ cxx/Cargo.toml
+@@ -133,7 +133,7 @@ version = "1.0.101"
+ version = "1"
+ 
+ [dev-dependencies.cxx-gen]
+-version = "0.7"
++version = "=0.7.192"
+ 
+ [dev-dependencies.indoc]
+ version = "2"

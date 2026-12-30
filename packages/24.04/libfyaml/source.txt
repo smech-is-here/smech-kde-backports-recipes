@@ -1,0 +1,6 @@
+Source: libfyaml
+Version: 0.9.4-1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libfyaml/0.9.4-1~bpo24.04.1/libfyaml_0.9.4-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libfyaml/0.9.4-1~bpo24.04.1/libfyaml_0.9.4-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libfyaml/0.9.4-1~bpo24.04.1/libfyaml_0.9.4.orig.tar.gz

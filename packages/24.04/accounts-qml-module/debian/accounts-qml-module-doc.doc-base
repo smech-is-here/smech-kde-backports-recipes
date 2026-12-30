@@ -1,0 +1,9 @@
+Document: accounts-qml-module-doc
+Title: Online Accounts QML API Documentation
+Author: Canonical Ltd.
+Abstract: This document describes the Online Accounts QML API
+Section: Programming/C++
+
+Format: HTML
+Index: /usr/share/doc/accounts-qml-module/html/sso-onlineaccounts-qmlmodule.html
+Files: /usr/share/doc/accounts-qml-module/html/*

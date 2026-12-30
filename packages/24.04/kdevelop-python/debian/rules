@@ -1,0 +1,18 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+# from kdevelop
+export KDEV_PLUGIN_VERSION=64
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -Skf6 -- -DBUILD_TESTING=OFF
+
+execute_after_dh_auto_install:
+	# remove extra "license" files
+	find debian/tmp -name COPYING -print -delete
+
+.PHONY: override_dh_auto_test

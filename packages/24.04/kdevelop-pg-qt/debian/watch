@@ -1,0 +1,3 @@
+version=4
+
+https://download.kde.org/stable/kdevelop-pg-qt/([\d.]+)/src/kdevelop-pg-qt-([\d.]+)\.tar\.xz

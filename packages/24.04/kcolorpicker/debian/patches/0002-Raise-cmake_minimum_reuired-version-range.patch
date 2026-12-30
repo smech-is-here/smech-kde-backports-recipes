@@ -1,0 +1,19 @@
+From: Boyuan Yang <byang@debian.org>
+Date: Wed, 31 Dec 2025 14:33:53 -0500
+Subject: Raise cmake_minimum_reuired version range
+
+Applied-Upstream: https://github.com/ksnip/kColorPicker/commit/b86e5963ee345159cb6782a4524eed710f18c966
+---
+ CMakeLists.txt | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index cd61fd8..9dba8b5 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1,4 +1,4 @@
+-cmake_minimum_required(VERSION 3.5)
++cmake_minimum_required(VERSION 3.10...3.31)
+ project(kColorPicker LANGUAGES CXX VERSION 0.3.1)
+ 
+ set(QT_MIN_VERSION 5.15.2)

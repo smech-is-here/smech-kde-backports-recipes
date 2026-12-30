@@ -1,0 +1,47 @@
+Source: artikulate
+Section: education
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+Build-Depends: cmake (>= 3.16.0~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               dh-sequence-qmldeps,
+               extra-cmake-modules (>= 6.0.0~),
+               gettext,
+               libkf6archive-dev (>= 6.0.0~),
+               libkf6config-dev (>= 6.0.0~),
+               libkf6crash-dev (>= 6.0.0~),
+               libkf6doctools-dev,
+               libkf6i18n-dev (>= 6.0.0~),
+               libkf6itemmodels-dev (>= 6.0.0~),
+               libkf6newstuff-dev (>= 6.0.0~),
+               libkirigami-dev (>= 6.0.0~),
+               libqt6sql6-sqlite (>= 6.0.0~) <!nocheck>,
+               libxml2-dev,
+               qml6-module-org-kde-kirigamiaddons-formcard,
+               qml6-module-qtquick-controls,
+               qt6-base-dev (>= 6.8.0~),
+               qt6-declarative-dev (>= 6.8.0~),
+               qt6-multimedia-dev (>= 6.8.0~),
+               xauth <!nocheck>,
+               xvfb <!nocheck>,
+Standards-Version: 4.7.3
+Homepage: https://edu.kde.org/artikulate
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/artikulate
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/artikulate
+
+Package: artikulate
+Architecture: any
+Depends: kio,
+         libqt6sql6-sqlite,
+         ${misc:Depends},
+         ${qml6:Depends},
+         ${shlibs:Depends},
+Description: Language learning application
+ Artikulate is a language learning application that helps improving
+ pronunciation skills for various languages. This is included in the
+ KDE Education project.
+ .
+ This package contains the main application for Artikulate.

@@ -1,0 +1,6 @@
+Source: qcoro
+Version: 0.13.0-1ubuntu2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qcoro/0.13.0-1ubuntu2~bpo24.04.1/qcoro_0.13.0-1ubuntu2~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qcoro/0.13.0-1ubuntu2~bpo24.04.1/qcoro_0.13.0-1ubuntu2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/qcoro/0.13.0-1ubuntu2~bpo24.04.1/qcoro_0.13.0.orig.tar.gz

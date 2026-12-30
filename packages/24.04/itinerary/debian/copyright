@@ -1,0 +1,201 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: itinerary
+Source: https://invent.kde.org/pim/itinerary
+Upstream-Contact: vkrause@kde.org
+
+Files: *
+Copyright: 2023-2024, Adrián Chaves (Gallaecio)
+           2021-2024, Alexander Yavorsky <kekcuha@gmail.com>
+           2021-2024, Alois Spitzbart <spitz234@hotmail.com>
+           2021, Carl Schwan <carlschwan@kde.org>
+           2013-2019, David Edmundson <davidedmundson@kde.org>
+           2019, Dimitris Kardarakos <dimkard@posteo.net>
+           2019-2024, Eloy Cuadra <ecuadra@eloihr.net>
+           2022-2024, Emir SARI <emir_sari@icloud.com>
+           2023, Enol P <enolp@softastur.org>
+           2024, Flori G <Renner03@protonmail.com>
+           2023, Free Software Foundation, Inc
+           2019-2024, Freek de Kruijf <freekdekruijf@kde.nl>
+           2020-2024, Giovanni Sora <g.sora@tiscali.it>
+           2023-2024, KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+           2021-2022, Kai Uwe Broulik <kde@broulik.de>
+           2024, Kimmo Kujansuu <mrkujansuu@gmail.com>
+           2023-2024, Kisaragi Hiu <mail@kisaragi-hiu.com>
+           2024, Kristof Kiszel <ulysses@fsf.hu>
+           2012, Marco Martin <mart@kde.org>
+           Mathis Brüchert <mbb-mail@gmx.de>
+           2020-2024, Matjaž Jeran <matjaz.jeran@amis.net>
+           2018-2020, Nicolas Fella <nicolas.fella@gmx.de>
+           2016, Red Hat Inc
+           2019-2024, Shinjo Park <kde@peremen.name>
+           2019-2024, Stefan Asserhäll <stefan.asserhall@gmail.com>
+           2019-2024, Steve Allewell <steve.allewell@gmail.com>
+           2019-2024, Vincenzo Reale <smart2128vr@gmail.com>
+           2012, Viranch Mehta <viranch.mehta@gmail.com>
+           2019-2024, Vit Pelcak <vit@pelcak.org>
+           2018-2022, Volker Krause <vkrause@kde.org>
+           2020-2024, Xavier Besnard <xavier.besnard@kde.org>
+           2024, Yaron Shahrabani <sh.yaron@gmail.com>
+           2024, cahfofpai <cahfofpai@magenta.de>
+           2019-2024, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+License: LGPL-2.0-or-later
+
+Files: .clang-tidy
+       .craft.ini
+       .craftignore
+       .gitlab-ci.yml
+       .kateconfig
+       .kde-ci.yml
+       README.md
+       StaticMessages.sh
+       autotests/data/*.ics
+       autotests/data/*.json
+       autotests/data/*.model
+       autotests/data/*.pkpass
+       autotests/data/*.xml
+       autotests/data/timeline/*
+       autotests/data/tripgroup/*.json
+       autotests/data/tripgroupproxy/*.model
+       autotests/data/publictransport/*.json
+       autotests/data/*.itinerary
+       flatpak/*
+       snapcraft.yaml
+       src/app/android/AndroidManifest.xml
+       src/app/android/res/drawable/splash.xml
+       src/app/android/res/mipmap-anydpi-v26/*
+       src/app/android/res/values/*
+       src/app/android/res/xml/*
+       src/app/images/*
+       src/app/itinerary.notifyrc
+       src/app/itinerary_version_detailed.h.cmake
+       src/app/notifyrc.qrc
+       src/app/org.kde.itinerary.appdata.xml
+       src/app/org.kde.itinerary.desktop
+       src/app/qml.qrc
+       src/calendarextras/*
+       src/kandroidextras/*
+       src/kandroidextras/README.md
+       src/metadataextractor/*
+       src/metadataextractor/itineraryextractor.json
+       src/solidextras/*
+       src/solidextras/qml/qmldir
+       src/thumbnailer/itinerarythumbnail.json
+       tests/*
+Copyright: 2020, Gabriel Souza Franco <gabrielfrancosouza@gmail.com>
+           2019, Nicolas Fella <nicolas.fella@gmx.de>
+           2018-2022, Volker Krause <vkrause@kde.org>
+License: CC0-1.0
+
+Files: CMakeLists.txt
+       CMakePresets.json
+       autotests/CMakeLists.txt
+       cmake/*
+       src/CMakeLists.txt
+       src/Messages.sh
+       src/app/CMakeLists.txt
+       src/app/android/build.gradle
+       src/app/android/gradle.properties
+       src/app/android/version.gradle.in
+       src/calendarextras/CMakeLists.txt
+       src/calendarextras/android/CMakeLists.txt
+       src/calendarextras/android/build.gradle
+       src/gpx/*
+       src/kandroidextras/CMakeLists.txt
+       src/matrix/CMakeLists.txt
+       src/metadataextractor/CMakeLists.txt
+       src/solidextras/CMakeLists.txt
+       src/solidextras/android/CMakeLists.txt
+       src/solidextras/android/build.gradle
+       src/solidextras/qml/CMakeLists.txt
+       src/thumbnailer/CMakeLists.txt
+       src/weather/*
+       tests/CMakeLists.txt
+Copyright: 2008-2010, Allen Winter <winter@kde.org>
+           2020, Gabriel Souza Franco <gabrielfrancosouza@gmail.com>
+           2021-2022, Kai Uwe Broulik <kde@broulik.de>
+           2021-2022, Laurent Montel <montel@kde.org>
+           2019, Nicolas Fella <nicolas.fella@gmx.de>
+           2018-2022, Volker Krause <vkrause@kde.org>
+License: BSD-3-Clause
+
+Files: po/ca/*
+       po/ca@valencia/*
+       po/uk/*
+Copyright: 2019-2024, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2019-2024, Josep M. Ferrer <txemaq@gmail.com>
+           2019-2024, This_file_is_part_of_KDE
+License: LGPL-2.1+3+KDEeV
+
+Files: autotests/data/health-certificates/full-vaccination.txt
+       autotests/data/health-certificates/negative-pcr-test-fr.pdf
+Copyright: https://github.com/eu-digital-green-certificates/dgc-testdata
+License: Apache-2.0
+
+Files: debian/*
+Copyright: 2018, Scarlett Moore <sgclark@kde.org>
+           2022-2024, Sandro Knauß <hefee@debian.org>
+License: LGPL-2.0-or-later
+
+License: Apache-2.0
+ On Debian systems, the complete text of the Apache License 2.0 can be found in
+ `/usr/share/common-licenses/Apache-2.0'.
+
+License: BSD-3-Clause
+ Redistribution and use in source and binary forms, with or without modification,
+ are permitted provided that the following conditions are met:
+ .
+ 1. Redistributions of source code must retain the above copyright notice,
+ this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright notice,
+ this list of conditions and the following disclaimer in the documentation
+ and/or other materials provided with the distribution.
+ .
+ 3. Neither the name of the copyright holder nor the names of its contributors
+ may be used to endorse or promote products derived from this software without
+ specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+ LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE
+ USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: CC0-1.0
+ On Debian systems, the complete text of the Create Commons License 1.0 can be
+ found in `/usr/share/common-licenses/CC0-1.0'.
+
+License: LGPL-2.0-or-later
+ This program is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Lesser General Public License as published by the
+ Free Software Foundation; version 2 or ny later version of the License.
+ .
+ On Debian systems, the complete text of the GNU Lesser General Public License
+ 2 can be found in `/usr/share/common-licenses/LGPL-2'.
+
+License: LGPL-2.1+3+KDEeV
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) version 3, or any
+ later version accepted by the membership of KDE e.V. (or its
+ successor approved by the membership of KDE e.V.), which shall
+ act as a proxy defined in Section 6 of version 3 of the license.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ You should have received a copy of the GNU Lesser General Public
+ License along with this library.  If not, see <http://www.gnu.org/licenses/>.
+ -
+ On Debian systems, the complete text of the GNU Lesser General Public License
+ version 2.1 can be found in `/usr/share/common-licenses/LGPL-2.1', likewise,
+ the complete text of the GNU Lesser General Public Licens version 3 can be
+ found in `/usr/share/common-licenses/LGPL-3'.

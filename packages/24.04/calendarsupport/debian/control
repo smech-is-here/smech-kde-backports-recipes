@@ -1,0 +1,67 @@
+Source: calendarsupport
+Section: libs
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Sandro Knauß <hefee@debian.org>, Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libakonadi-dev (>= 4:25.12.3~),
+               libakonadicalendar-dev (>= 4:25.12.3~),
+               libkcalendarutils-dev (>= 4:25.12.3~),
+               libkf6calendarcore-dev (>= 6.6.0~),
+               libkf6codecs-dev (>= 6.6.0~),
+               libkf6guiaddons-dev (>= 6.6.0~),
+               libkf6holidays-dev (>= 6.6.0~),
+               libkf6i18n-dev (>= 6.6.0~),
+               libkf6kio-dev (>= 6.6.0~),
+               libkidentitymanagement-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libktextaddons-dev (>= 1.5.4~),
+               qt6-base-dev (>= 6.7.0~),
+               xauth,
+               xvfb,
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/calendarsupport
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/calendarsupport
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/calendarsupport
+Rules-Requires-Root: no
+
+Package: libcalendarsupport-data
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+Description: KDE PIM Calendar support - data files
+ This library provides calendar support for KDE PIM.
+ .
+ This package provides data files used by the library.
+
+Package: libcalendarsupport-dev
+Section: libdevel
+Architecture: amd64 amd64v3 arm64 armhf i386
+Multi-Arch: same
+Depends: libakonadicalendar-dev (>= 4:25.12.3~),
+         libkidentitymanagement-dev (>= 25.12.3~),
+         libkmime-dev (>= 25.12.3~),
+         libkpim6calendarsupport6 (= ${binary:Version}),
+         qt6-base-dev (>= 6.7.0~),
+         ${misc:Depends},
+Description: KDE PIM Calendar support - development files
+ This library provides calendar support for KDE PIM.
+ .
+ This package provides development files.
+
+Package: libkpim6calendarsupport6
+Provides: ${ABI:VirtualPackage},
+Architecture: amd64 amd64v3 arm64 armhf i386
+Multi-Arch: same
+Depends: libcalendarsupport-data (= ${source:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: KDE PIM Calendar support - library
+ This library provides calendar support for KDE PIM.
+ .
+ This package provides the shared libraries.

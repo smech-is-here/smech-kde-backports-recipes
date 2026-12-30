@@ -1,0 +1,4 @@
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/Qt/labs/assetdownloader/libqmlassetdownloaderplugin.a
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/Qt/labs/assetdownloader/libqmlassetdownloaderplugin.prl
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/Qt/labs/assetdownloader/plugins.qmltypes
+usr/lib/${DEB_HOST_MULTIARCH}/qt6/qml/Qt/labs/assetdownloader/qmldir

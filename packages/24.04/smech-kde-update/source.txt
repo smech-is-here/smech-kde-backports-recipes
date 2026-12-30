@@ -1,0 +1,5 @@
+Source: smech-kde-update
+Version: 0.2.4
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/smech-kde-update/0.2.4/smech-kde-update_0.2.4.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/smech-kde-update/0.2.4/smech-kde-update_0.2.4.tar.xz

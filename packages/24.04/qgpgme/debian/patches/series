@@ -1,0 +1,5 @@
+0001-build-Fix-logic-for-CONFIGURE_FOR_DISTRIBUTION.patch
+0002-Fix-typo-in-outputIsBase64Encoded.patch
+0003-Fix-parsing-DNs-that-end-with-a-hex-string.patch
+0004-Improve-the-fix-for-the-DN-parser.patch
+10_debian_default_is_openpgp.diff

@@ -1,0 +1,47 @@
+From: Dmitry Shachnev <mitya57@debian.org>
+Date: Wed, 20 Dec 2023 21:52:02 +0300
+Subject: Use system ply module instead of the bundled one
+
+Also, pass write_tables=False because we generate parsetab.py during build.
+
+Forwarded: not-needed
+---
+ sipbuild/generator/parser/parser_manager.py | 4 ++--
+ sipbuild/generator/parser/tokens.py         | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/sipbuild/generator/parser/parser_manager.py b/sipbuild/generator/parser/parser_manager.py
+index f94fca6..b014e86 100644
+--- a/sipbuild/generator/parser/parser_manager.py
++++ b/sipbuild/generator/parser/parser_manager.py
+@@ -29,7 +29,7 @@ from ..utils import (argument_as_str, cached_name, find_iface_file,
+ from . import rules
+ from . import tokens
+ from .annotations import InvalidAnnotation, validate_annotation_value
+-from .ply import lex, yacc
++from ply import lex, yacc
+ 
+ 
+ class ParserManager:
+@@ -47,7 +47,7 @@ class ParserManager:
+         self._lexer.pm = self
+ 
+         # Create the parser.
+-        self._parser = yacc.yacc(module=rules, debug=False)
++        self._parser = yacc.yacc(module=rules, debug=False, write_tables=False)
+         self._parser.pm = self
+ 
+         # This is a hack to give p_error() access to the current parser object.
+diff --git a/sipbuild/generator/parser/tokens.py b/sipbuild/generator/parser/tokens.py
+index e7c3dc6..6a2eb1d 100644
+--- a/sipbuild/generator/parser/tokens.py
++++ b/sipbuild/generator/parser/tokens.py
+@@ -5,7 +5,7 @@
+ 
+ from ..specification import CodeBlock
+ 
+-from .ply.lex import TOKEN
++from ply.lex import TOKEN
+ 
+ 
+ # The lexer states.

@@ -1,0 +1,230 @@
+kalk (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:13:25 +0000
+
+kalk (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:46:01 +0000
+
+kalk (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:18:51 +0000
+
+kalk (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 14 Jan 2026 12:16:13 +0000
+
+kalk (25.12.1-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (25.12.0).
+  * Migrate to debian/watch version 5 syntax.
+  * d/control: drop redundant Rules-Requires-Root.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.12.1).
+  * Bump Standards-Version to 4.7.3, no change required.
+  * Refresh copyright information.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 11 Jan 2026 22:29:24 +0100
+
+kalk (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 10:59:04 +0000
+
+kalk (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:15:53 +0000
+
+kalk (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:00:32 +0000
+
+kalk (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:49:48 +0000
+
+kalk (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:11:21 +0000
+
+kalk (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:40:47 +0100
+
+kalk (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:51:03 +0100
+
+kalk (25.08.0-1ubuntu1) questing; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Keep extra signatures in upstream signing key.
+    - Add .gitattributes for changelog merge driver.
+    - Add .gitignore
+    - Remove gbp.conf
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 18 Aug 2025 07:43:03 +0100
+
+kalk (25.08.0-1) unstable; urgency=medium
+
+  [ Marco Mattiolo ]
+  * New upstream release (25.08.0).
+  * Update build-deps and deps with the info from cmake.
+  * Add/update Albert Astals Cid’s master key’s key in upstream keyring.
+
+  [ Aurélien COUDERC ]
+  * Drop extra signatures on upstream signing keys.
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Fri, 15 Aug 2025 08:55:59 +0200
+
+kalk (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:20:19 +0100
+
+kalk (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:30:20 +0100
+
+kalk (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:04:05 +0100
+
+kalk (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:37:53 +0100
+
+kalk (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:39:33 +0100
+
+kalk (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:02:18 +0100
+
+kalk (25.04.0-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Update build-deps and deps with the info from cmake.
+  * Update project homepage.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Thu, 17 Apr 2025 18:56:12 +0200
+
+kalk (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 19:43:39 +0100
+
+kalk (24.12.3-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Marco Mattiolo ]
+  * New upstream release (24.12.3).
+  * Update build-deps and deps with the info from cmake.
+  * Standards-version 4.7.2 (no changes needed).
+  * d/watch: set pgpsigurlmangle option for uscan to check upstream signatures.
+  * Add/update Heiko Becker in upstream signing keys.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 06 Apr 2025 21:38:27 +0200
+
+kalk (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:37:07 +0000
+
+kalk (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:11:48 +0000
+
+kalk (24.12.1-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * Change maintainer to the Qt/KDE Team.
+  * Update Vcs-* URLs to the new location in the Qt/KDE team’s GitLab
+    group.
+  * Review copyright information.
+
+  [ Marco Mattiolo ]
+  * New upstream release (24.12.1).
+  * Update build-deps and deps with the info from cmake.
+  * Drop gbp.conf
+  * Simplify packaging by using dh-* build-deps.
+  * Add qt6-declarative-private-dev to build-deps as workaround to #1087385.
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sat, 11 Jan 2025 18:08:28 +0100
+
+kalk (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 14:26:14 +0000
+
+kalk (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:05:20 +0000
+
+kalk (24.08.3-1) unstable; urgency=medium
+
+  * New upstream release
+  * Update d/rules for building on KF6 instead of KF5
+  * Update d/control after upstream changes
+  * Standards-version 4.7.0 (no changes needed)
+  * Drop d/p/001 as knumbertest has been dropped upstream
+  * Update d/copyright after upstream changes
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Wed, 04 Dec 2024 22:14:54 +0100
+
+kalk (23.08.3-1) unstable; urgency=medium
+
+  * Initial release. Closes: #987751
+
+ -- Marco Mattiolo <marco.mattiolo@hotmail.it>  Sun, 26 Nov 2023 09:39:41 +0100

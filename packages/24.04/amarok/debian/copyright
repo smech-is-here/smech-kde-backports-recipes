@@ -1,0 +1,753 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: amarok
+Source: https://download.kde.org/stable/amarok/
+
+Files: *
+Copyright: 2002, 2005-2006, Gabor Lehel <illissius@gmail.com>
+           2002-2005, Max Howell <max.howell@methylblue.com>
+           2002-2013, Mark Kretschmann <kretschmann@kde.org>
+           2003, Scott Wheeler <wheeler@kde.org>
+           2003, Stanislav Karchebny <berkus@users.sf.net>
+           2004, David Hammerton <david@crazney.net>
+           2004, Enrico Ros <eros.kde@email.it>
+           2004, Frederik Holljen <fh@ez.no>
+           2004, Pierpaolo Di Panfilo <pippo_dp@libero.it>
+           2004, Shintaro Matsuoka <shin@shoegazed.org>
+           2004, Stefan Bogner <bochi@online.ms>
+           2004-2007, Christian Muehlhaeuser, Last.fm Ltd <chris@last.fm>
+           2005, 2007-2010, Leo Franchi <lfranchi@kde.org>
+           2005, Eyal Lotem <eyal.lotem@gmail.com>
+           2005, Gav Wood <gav@kde.org>
+           2005, Isaiah Damron <xepo@trifault.net>
+           2005-2006, 2010, Martin Aumueller <aumueller@reserv.at>
+           2005-2006, Mike Diehl <madpenguin8@yahoo.com>
+           2005-2007, Alexandre Oliveira <aleprj@gmail.com>
+           2005-2009, Jeff Mitchell <kde-dev@emailgoeshere.com> <mitchell@kde.org>
+           2006, 2008, Ian Monroe <imonroe@kde.org>
+           2006, Aaron Seigo <aseigo@kde.org>
+           2006, Giovanni Venturi <giovanni@kde-it.org>
+           2006, Joseph Rabinoff <rabinoff@post.harvard.edu>
+           2006, Martin Ellis <martin.ellis@kdemail.net>
+           2006, Mattias Fliesberg <mattias.fliesberg@gmail.com>
+           2006, Peter Penz <peter.penz@gmx.at>
+           2006-2009, Maximilian Kossick <maximilian.kossick@googlemail.com>
+           2006-2012, Bart Cerneels <bart.cerneels@kde.org>
+           2007, Adam Pigg <adam@piggz.co.uk>
+           2007, Benjamin Reed <ranger@befunk.com>
+           2007, David Faure <faure@kde.org>
+           2007, Henry de Valence <hdevalence@gmail.com>
+           2007, Trolltech ASA <copyright@trolltech.com>
+           2007-2008, Shane King <kde@dontletsstart.com>
+           2007-2008, Urs Wolfer <uwolfer@kde.org>
+           2007-2009, 2014, Dan Meltzer <parallelgrapefruit@gmail.com>
+           2007-2010, Casey Link <unnamedrambler@gmail.com>
+           2007-2010, Nikolaj Hald Nielsen <nhnFreespirit@gmail.com> <nhn@kde.org>
+           2008, 2012, Edward Toroshchin <edward.hades@gmail.com> <amarok@hades.name>
+           2008, Andreas Muetzel <andreas.muetzel@gmx.net>
+           2008, Bonne Eggleston <b.eggleston@gmail.com>
+           2008, Daniel Caleb Jones <danielcjones@gmail.com>
+           2008, Daniel Winter <dw@danielwinter.de>
+           2008, Friedrich W. H. Kossebau <kossebau@kde.org>
+           2008, Jason A. Donenfeld <Jason@zx2c4.com>
+           2008, Peter ZHOU <peterzhoulei@gmail.com>
+           2008, Sebastian Trueg <trueg@kde.org>
+           2008, William Viana Soares <vianasw@gmail.com>
+           2008-2009, Alejandro Wainzinger <aikawarazuni@gmail.com>
+           2008-2009, Seb Ruiz <ruiz@kde.org>
+           2008-2010, Téo Mrnjavac <teo@kde.org>
+           2008-2012, Soren Harward <stharward@gmail.com>
+           2009, 2011, Sven Krohlas <sven@asbest-online.de>
+           2009, Alex Merry <alex.merry@kdemail.net>
+           2009, Artur Szymiec <artur.szymiec@gmail.com>
+           2009, Daniel Dewald <Daniel.Dewald@time-shift.de>
+           2009, Frank Meerkoetter <frank@meerkoetter.org>
+           2009, Jakob Kummerow <jakob.kummerow@gmail.com>
+           2009, John Atkinson <john@fauxnetic.co.uk>
+           2009, Manuel Campomanes <campomanes.manuel@gmail.com>
+           2009, Martin Sandsmark <martin.sandsmark@kde.org>
+           2009, Mathias Panzenböck <grosser.meister.morti@gmx.net>
+           2009, Pascal Pollet <pascal@bongosoft.de>
+           2009, Patrick Spendrin <ps_ml@gmx.de>
+           2009, Pierre Dumuid <pmdumuid@gmail.com>
+           2009, Pino Toscano <pino@kde.org>
+           2009, Roman Jarosz <kedgedev@gmail.com>
+           2009, Simon Bühler <simon@aktionspotenzial.de>
+           2009, Simon Esneault <simon.esneault@gmail.com>
+           2009, Thomas Lübking <thomas.luebking@web.de>
+           2009-2010, Joffrey Clavel <jclavel@clabert.info>
+           2009-2010, Nathan Sala <sala.nathan@gmail.com>
+           2009-2010, Oleksandr Khayrullin <saniokh@gmail.com>
+           2009-2010, Richard J. Moore <rich@kde.org>
+           2009-2010, Rick W. Chen <stuffcorpse@archlinux.us>
+           2009-2011, Kevin Funk <krf@electrostorm.net>
+           2010, 2012, Patrick von Reth <vonreth@kde.org>
+           2010, Alexandre Mendes <alex.mendes1988@gmail.com>
+           2010, Andrew Coder <andrew.coder@gmail.com>
+           2010, Daniel Faust <hessijames@gmail.com>
+           2010, Nanno Langstraat <langstr@gmail.com>
+           2010, Rainer Sigle <rainer.sigle@web.de>
+           2010-2011, Christian Wagner <christian.wagner86@gmx.at>
+           2010-2011, Sergey Ivanov <123kash@gmail.com>
+           2010-2011, Stefan Derkits <stefan@derkits.at>
+           2010-2014, Ralf Engels <ralf-engels@gmx.de>
+           2011, Felix Winter <ixos01@gmail.com>
+           2011, Lucas Lira Gomes <x8lucas8x@gmail.com>
+           2011, Peter C. Ndikuwera <pndiku@gmail.com>
+           2011, Sandeep Raghuraman <sandy.8925@gmail.com>
+           2012, Andrzej J. R. Hunt <andrzej@ahunt.org>
+           2012, Jasneet Singh Bhatti <jazneetbhatti@gmail.com>
+           2012, Lachlan Dufton <dufton@gmail.com>
+           2012, Ryan McCoskrie <ryan.mccoskrie@gmail.com>
+           2012-2013, Matěj Laitl <matej@laitl.cz>
+           2013, Alberto Villa <avilla@FreeBSD.org>
+           2013, Konrad Zemek <konrad.zemek@gmail.com>
+           2013, Martin Brodbeck <martin@brodbeck-online.de>
+           2013, Tatjana Gornak <t.gornak@gmail.com>
+           2013, Vedant Agarwala <vedant.kota@gmail.com>
+           2013-2014, Anmol Ahuja <darthcodus@gmail.com>
+           2014, Matej Repinc <mrepinc@gmail.com>
+           2017, Malte Veerman <malte.veerman@gmail.com>
+           2024-2025, Tuomas Nurmi <tuomas@norsumanageri.org>
+License: GPL-2+
+
+Files: .gitlab-ci.yml
+       .kde-ci.yml
+       src/org.kde.amarok.appdata.xml
+Copyright: none
+License: CC0-1.0
+
+Files: cmake/modules/*
+Copyright: 2006, Laurent Montel, <montel@kde.org>
+           2006, Matthias Kretz <kretz@kde.org>
+           2006, Pino Toscano <toscano.pino@tiscali.it>
+           2006-2018, Jarosław Staniek <staniek@kde.org>
+           2008, Alexander Neundorf <neundorf@kde.org>
+           2008, Modestas Vainius <modestas@vainius.eu>
+           2010, Emmanuel Wagner <manu.wagner@sfr.fr>
+           2011, Michael Jansen <kde@michael-jansen.biz>
+License: BSD-3-clause
+
+Files: doc/*
+Copyright: Abhishek Rane <abhishektux@gmail.com>
+           Adrián Chaves Fernández <adriyetichaves@gmail.com>
+           Caleb Bryant <c.bryant.30@gmail.com>
+           Daniel Marth <danielmarth@gmx.at>
+           Dima Panov <fluffy@freebsd.org>
+           Dion Moult
+           Emilio Castro González <periliocastrol@gmail.com>
+           Geoffry Song <goffrie@gmail.com>
+           Jeff Mitchell <mitchell@kde.org>
+           José Antonio Rey <joseeantonior@ubuntu.com>
+           Lydia Pintscher <lydia@kde.org>
+           Mayank Madan <mayankmadan@live.com>
+           Myriam Schweingruber <myriam@kde.org>
+           Nick Adams <runey676@gmail.com>
+           Paul Ivan <bit.alex001@gmail.com>
+           Pedro Raimundo <pedrooraimundo@gmail.com>
+           Pete Daniels <pete@guerrillatechsupport.com>
+           Salma Sultana <salma4534@yahoo.com>
+           Sash Karttunen <sasu.karttunen@tpnet.fi>
+           Valorie Zimmerman <valorie.zimmerman@gmail.com>
+           Walter P. Little <walterplittle@gmail.com>
+           Willem Ferguson <willemferguson@zoology.up.ac.za>
+           eqisow
+           tris r
+License: GFDL-NIV-1.2+
+
+Files: release_scripts/bump_plugin_version.rb
+       release_scripts/generate_changelog.rb
+       supplementary_scripts/databasescripts/backupDatabase.rb
+       supplementary_scripts/databasescripts/databaseScripts.rb
+       supplementary_scripts/databasescripts/staleImages.rb
+       supplementary_scripts/databasescripts/staleStatistics.rb
+Copyright: 2005-2006, 2009, Ian Monroe <ian@monroe.nu>
+           2005-2006, 2009, Magnus Bergmark <magnus.bergmark@gmail.com>
+           2005-2007, Seb Ruiz <ruiz@kde.org>
+           2005-2010, Mark Kretschmann <kretschmann@kde.org>
+           2006, Roland Gigler <rolandg@web.de>
+License: GPL-2
+
+Files: src/browsers/CollectionTreeView.cpp
+       src/browsers/collectionbrowser/CollectionWidget.cpp
+       src/browsers/collectionbrowser/CollectionWidget.h
+       src/context/applets/analyzer/plugin/AnalyzerPlugin.cpp
+       src/context/applets/analyzer/plugin/AnalyzerWorker.cpp
+       src/context/applets/analyzer/plugin/AnalyzerWorker.h
+       src/context/applets/analyzer/plugin/BlockRenderer.h
+       src/context/applets/analyzer/plugin/BlockWorker.cpp
+       src/context/applets/currenttrack/plugin/CurrentPlugin.cpp
+       src/context/applets/info/plugin/InfoPlugin.cpp
+       src/context/applets/lyrics/plugin/LyricsPlugin.cpp
+       src/context/applets/photos/plugin/PhotosPlugin.cpp
+       src/context/applets/wikipedia/plugin/WikipediaPlugin.cpp
+       src/context/qml_plugin/src/PixmapItem.cpp
+       src/context/qml_plugin/src/PixmapItem.h
+       src/context/qml_plugin/src/Plugin.cpp
+       src/core-impl/collections/daap/daapreader/Reader.h
+       src/core-impl/collections/daap/daapreader/authentication/contentfetcher.cpp
+       src/core-impl/collections/daap/daapreader/authentication/contentfetcher.h
+       src/core-impl/collections/mtpcollection/handler/MtpHandler.cpp
+       src/core-impl/collections/mtpcollection/handler/MtpHandler.h
+       src/core-impl/logger/DebugLogger.cpp
+       src/core-impl/logger/DebugLogger.h
+       src/core-impl/playlists/types/file/PlaylistFileSupport.cpp
+       src/core-impl/support/TrackLoader.cpp
+       src/core-impl/support/TrackLoader.h
+       src/core/playlists/PlaylistFormat.cpp
+       src/dbus/mpris2/DBusAmarokApp.cpp
+       src/dbus/mpris2/DBusAmarokApp.h
+       src/dbus/mpris2/MediaPlayer2.cpp
+       src/dbus/mpris2/MediaPlayer2.h
+       src/dbus/mpris2/MediaPlayer2AmarokExtensions.cpp
+       src/dbus/mpris2/MediaPlayer2AmarokExtensions.h
+       src/dbus/mpris2/MediaPlayer2Player.cpp
+       src/dbus/mpris2/MediaPlayer2Player.h
+       src/dbus/mpris2/Mpris2.cpp
+       src/dbus/mpris2/Mpris2.h
+       src/dynamic/Bias.cpp
+       src/dynamic/Bias.h
+       src/dynamic/BiasFactory.h
+       src/dynamic/BiasSolver.cpp
+       src/dynamic/BiasSolver.h
+       src/dynamic/BiasedPlaylist.cpp
+       src/dynamic/BiasedPlaylist.h
+       src/dynamic/DynamicPlaylist.cpp
+       src/dynamic/DynamicPlaylist.h
+       src/dynamic/TrackSet.cpp
+       src/dynamic/TrackSet.h
+       src/dynamic/biases/AlbumPlayBias.cpp
+       src/dynamic/biases/AlbumPlayBias.h
+       src/dynamic/biases/IfElseBias.cpp
+       src/dynamic/biases/IfElseBias.h
+       src/dynamic/biases/PartBias.cpp
+       src/dynamic/biases/PartBias.h
+       src/dynamic/biases/QuizPlayBias.cpp
+       src/dynamic/biases/QuizPlayBias.h
+       src/dynamic/biases/SearchQueryBias.cpp
+       src/dynamic/biases/SearchQueryBias.h
+       src/dynamic/biases/TagMatchBias.cpp
+       src/dynamic/biases/TagMatchBias.h
+       src/playlist/PlaylistActions.cpp
+       src/playlist/PlaylistActions.h
+       src/playlist/PlaylistController.cpp
+       src/playlist/PlaylistController.h
+       src/playlist/PlaylistDefines.cpp
+       src/playlist/PlaylistDock.cpp
+       src/playlist/PlaylistDock.h
+       src/playlist/PlaylistItem.cpp
+       src/playlist/PlaylistItem.h
+       src/playlist/PlaylistModel.cpp
+       src/playlist/PlaylistModel.h
+       src/playlist/PlaylistQueueEditor.cpp
+       src/playlist/PlaylistQueueEditor.h
+       src/playlist/PlaylistToolBar.cpp
+       src/playlist/UndoCommands.cpp
+       src/playlist/UndoCommands.h
+       src/playlist/navigators/DynamicTrackNavigator.cpp
+       src/playlist/navigators/DynamicTrackNavigator.h
+       src/playlist/navigators/FavoredRandomTrackNavigator.cpp
+       src/playlist/navigators/FavoredRandomTrackNavigator.h
+       src/playlist/navigators/NonlinearTrackNavigator.cpp
+       src/playlist/navigators/NonlinearTrackNavigator.h
+       src/playlist/navigators/RandomAlbumNavigator.cpp
+       src/playlist/navigators/RandomAlbumNavigator.h
+       src/playlist/navigators/RandomTrackNavigator.cpp
+       src/playlist/navigators/RandomTrackNavigator.h
+       src/playlist/navigators/RepeatAlbumNavigator.cpp
+       src/playlist/navigators/RepeatAlbumNavigator.h
+       src/playlist/navigators/StandardTrackNavigator.cpp
+       src/playlist/navigators/StandardTrackNavigator.h
+       src/playlist/navigators/TrackNavigator.cpp
+       src/playlist/navigators/TrackNavigator.h
+       src/playlist/proxymodels/GroupingProxy.cpp
+       src/playlist/proxymodels/GroupingProxy.h
+       src/playlist/view/PlaylistViewCommon.cpp
+       src/playlist/view/PlaylistViewCommon.h
+       src/playlist/view/listview/PrettyItemDelegate.cpp
+       src/playlist/view/listview/PrettyItemDelegate.h
+       src/playlist/view/listview/PrettyListView.cpp
+       src/playlist/view/listview/PrettyListView.h
+       src/scripting/scriptengine/AmarokInfoScript.cpp
+       src/scripting/scriptengine/AmarokInfoScript.h
+       src/scripting/scripts/webcontrol/main.js
+       src/services/ampache/AddServerDialog.cpp
+       src/services/ampache/AddServerDialog.h
+       src/services/ampache/AmpacheAccountLogin.cpp
+       src/services/ampache/AmpacheAccountLogin.h
+       src/services/magnatune/MagnatuneConfig.cpp
+       src/services/magnatune/MagnatuneConfig.h
+       src/services/magnatune/MagnatuneSettingsModule.cpp
+Copyright: 2003-2005 Max Howell <max.howell@methylblue.com>
+           2004, Michael Pyne <michael.pyne@kdemail.net>
+           2005-2013 Mark Kretschmann <kretschmann@kde.org>
+           2006, Andy Kelk <andy@mopoke.co.uk>
+           2006-2008, 2010, Ian Monroe <ian@monroe.nu>
+           2007, Alexandre Pereira de Oliveira <aleprj@gmail.com>
+           2007-2009, Nikolaj Hald Nielsen <nhn@kde.org>
+           2008, Alejandro Wainzinger <aikawarazuni@gmail.com>
+           2008, Bonne Eggleston <b.eggleston@gmail.com>
+           2008, Daniel Jones <danielcjones@gmail.com>
+           2008, Seb Ruiz <ruiz@kde.org>
+           2008, Soren Harward <stharward@gmail.com>
+           2008-2009, Dan Meltzer <parallelgrapefruit@gmail.com>
+           2009, Edward Toroshchin <edward.hades@gmail.com>
+           2009, John Atkinson <john@fauxnetic.co.uk>
+           2009, Leo Franchi <lfranchi@kde.org>
+           2009, Louis Bayle <louis.bayle@gmail.com>
+           2009-2011, Téo Mrnjavac <teo@kde.org>
+           2010, Alexander Potashev <aspotashev@gmail.com>
+           2010, Andreas Hartmetz <ahartmetz@gmail.com>
+           2010, Canonical Ltd
+           2010, Dennis Francis <dennisfrancis.in@gmail.com>
+           2010, Jeff Mitchell <mitchell@kde.org>
+           2010, Nanno Langstraat <langstr@gmail.com>
+           2010-2013, Ralf Engels <ralf-engels@gmx.de>
+           2011, Sandeep Raghuraman <sandy.8925@gmail.com>
+           2012, Alex Merry <alex.merry@kdemail.net>
+           2012, Eike Hein <hein@kde.org>
+           2013, Daniel Schmitz <daniel.schmitz@gmx.info>
+           2013, Matěj Laitl <matej@laitl.cz>
+           2017-2018, Malte Veerman <malte.veerman@gmail.com>
+License: GPL-2+3+KDEeV
+
+Files: src/core-impl/collections/daap/daapreader/authentication/hasher.c
+       src/core-impl/collections/daap/daapreader/authentication/md5.c
+Copyright: 2004, David Hammerton <david@crazney.net>
+License: Expat
+
+Files: src/dbus/mpris2/DBusAbstractAdaptor.cpp
+       src/dbus/mpris2/DBusAbstractAdaptor.h
+Copyright: 2012, Alex Merry <alex.merry@kdemail.net>
+License: BSD-2-clause
+
+Files: src/scripting/scriptengine/qtbindings/CoreByteArray.cpp
+       src/scripting/scriptengine/qtbindings/CoreByteArray.h
+       src/scripting/scriptengine/qtbindings/CoreCoreApplication.cpp
+       src/scripting/scriptengine/qtbindings/CoreCoreApplication.h
+       src/scripting/scriptengine/qtbindings/CoreDir.cpp
+       src/scripting/scriptengine/qtbindings/CoreDir.h
+       src/scripting/scriptengine/qtbindings/CoreFile.cpp
+       src/scripting/scriptengine/qtbindings/CoreFile.h
+       src/scripting/scriptengine/qtbindings/CoreFileInfo.cpp
+       src/scripting/scriptengine/qtbindings/CoreFileInfo.h
+       src/scripting/scriptengine/qtbindings/Core.h
+       src/scripting/scriptengine/qtbindings/CoreIODevice.cpp
+       src/scripting/scriptengine/qtbindings/CoreIODevice.h
+       src/scripting/scriptengine/qtbindings/CoreLocale.cpp
+       src/scripting/scriptengine/qtbindings/CoreLocale.h
+       src/scripting/scriptengine/qtbindings/CoreResource.cpp
+       src/scripting/scriptengine/qtbindings/CoreResource.h
+       src/scripting/scriptengine/qtbindings/CoreTextStream.cpp
+       src/scripting/scriptengine/qtbindings/CoreTextStream.h
+       src/scripting/scriptengine/qtbindings/CoreTranslator.cpp
+       src/scripting/scriptengine/qtbindings/CoreTranslator.h
+       src/scripting/scriptengine/qtbindings/CoreUrl.cpp
+       src/scripting/scriptengine/qtbindings/CoreUrl.h
+       src/scripting/scriptengine/qtbindings/GuiCheckBox.cpp
+       src/scripting/scriptengine/qtbindings/GuiCheckBox.h
+       src/scripting/scriptengine/qtbindings/GuiDialogButtonBox.cpp
+       src/scripting/scriptengine/qtbindings/GuiDialogButtonBox.h
+       src/scripting/scriptengine/qtbindings/Gui.h
+       src/scripting/scriptengine/qtbindings/GuiLabel.cpp
+       src/scripting/scriptengine/qtbindings/GuiLabel.h
+       src/scripting/scriptengine/qtbindings/QtBinding.h
+       src/scripting/scriptengine/qtbindings/Sql.h
+       src/scripting/scriptengine/qtbindings/SqlSqlQuery.cpp
+       src/scripting/scriptengine/qtbindings/SqlSqlQuery.h
+       src/scripting/scriptengine/qtbindings/UiTools.h
+       src/scripting/scriptengine/qtbindings/UiToolsUiLoader.cpp
+       src/scripting/scriptengine/qtbindings/UiToolsUiLoader.h
+Copyright: 2020, Pedro de Carvalho Gomes <pedro.gomes@ipsoft.com>
+License: GPL-3+
+
+Files: src/services/mp3tunes/libmp3tunes/*
+Copyright: 2008, MP3tunes, LLC <copyright@mp3tunes.com>
+License: LGPL-2.1+
+
+Files: src/services/mp3tunes/libmp3tunes/md5.h
+Copyright: 1995-1996, Free Software Foundation Inc. <info@fsf.org>
+License: GPL-2+
+
+Files: supplementary_scripts/nowplaying/xchat-nowplaying.py
+Copyright: 2010-2011, Sam Lade
+License: public-domain
+ From the header of the script:
+ # XChat now playing script for Amarok 2
+ # by Sam Lade, 2010-2011
+ # This script is public domain.
+
+Files: po/*
+       poqm/*
+Copyright:
+           2001, 2004-2009 Free Software Foundation, Inc
+           2003, Daniel S Carvalho <danielscarvalho@netscape.net>
+           2003, Paulo Henrique Alkmin da Costa <phalkmin@yahoo.com.br> <webmaster@lmfarma.com.br>
+           2004, 2007, 2009-2010, Arpad Biro <biro_arpad@yahoo.com> <biro.arpad gmail>
+           2004, 2012, Diego Iastrubni <elcuco@kde.org>
+           2004, Caio Begotti <caio1982@gmail.com>
+           2004, Igal <koala@linux.net>
+           2004, Lisiane Sztoltz Teixeira <lisiane@conectiva.com.br> <lisiane@kdemail.net>
+           2004, Moritz Moeller-Herrmann <mmh@gmx.net>
+           2004, S. Alp �NYER <ssenyer@linux-sevenler.org>
+           2004, Stefan Bogner <bochi@online.ms>
+           2004, Tamas Szanto <tszanto@mol.hu>
+           2004-2005, Adem Alp Yıldız <ademalp@linux-sevenler.org> <ademalp@kde.org.tr>
+           2004-2005, Carlo Maria Laorenza <carlo@relazioninet.it>
+           2004-2005, Cezary Morga <cezarym@pf.pl>
+           2004-2005, Görkem Çetin <gorkem@kde.org> <gorkem@kde.org.tr>
+           2004-2005, Michal Rudolf <mrudolf@kdewebdev.org>
+           2004-2005, Shintaro Matsuoka <shin@shoegazed.org>
+           2004-2006, Matthieu Robin <kde@macolu.org>
+           2004-2007, 2009-2017, Chusslove Illich <caslav.ilic@gmx.net>
+           2004-2007, Yannick TORRES <yannick.torres@keliglia.com>
+           2004-2008, 2010, Rinse de Vries <rinsedevries@kde.nl>
+           2004-2009, Thomas Reitelbach <tr@erdfunkstelle.de>
+           2004-2013, 2019-2020, Marek Laane <bald@smail.ee>
+           2005, 2008, Slobodan Simic <slsimic@gmail.com>
+           2005, Arnar Leosson <leosson@frisurf.no>
+           2005, Arne <arne@videomobil.de>
+           2005, Assaf Gillat <gillata@gmail.com>
+           2005, Gökçen Eraslan <gokcene@anadolu.edu.tr>
+           2005, Harald Sitter <sitter.harald@gmail.com>
+           2005, Henrique Pinto <henrique.pinto@kdemail.net>
+           2005, Ilkka Pirskanen <ilkka.pirskanen@kolumbus.fi>
+           2005, Kenichiro Takahashi <kenta@goodjobjapan.org>
+           2005, Pau Capdevila Pujol <pau.capdevila@estudiant.upc.edu>
+           2005, Pau Rul·lan Ferragut <paurullan@bulma.net>
+           2005, Sander Koning <sanderkoning@kde.nl>
+           2005, Tom Albers <tomalbers@kde.nl>
+           2005, Yann Verley <yann.verley@free.fr>
+           2005-2006, 2009, Bram Schoenmakers <bramschoenmakers@kde.nl>
+           2005-2006, Niklas Laxström <niklas.laxstrom+kdetrans@gmail.com>
+           2005-2007, Donatas Glodenis <dgvirtual@akl.lt>
+           2005-2007, Krzysztof Lichota <lichota@mimuw.edu.pl>
+           2005-2007, Sahachart Anukulkitch <drrider@gmail.com>
+           2005-2008, Dovydas Sankauskas <laisve@gmail.com>
+           2005-2008, Spiros Georgaras <sng@hellug.gr> <sngeorgaras@otenet.gr>
+           2005-2009, Toussis Manolis <manolis@koppermind.homelinux.org>
+           2005-2009, Zlatko Popov <zlatkopopov@fsa-bg.org>
+           2005-2009, Łukasz Derkacz <lukasz@derkacz.eu>
+           2005-2010, Doutor.Zero <doutor.zero@gmail.com>
+           2005-2015, 2018-2022, 2024, Vincenzo Reale <smart2128vr@gmail.com>
+           2006, 2008-2014, Frank Weng (a.k.a. Franklin) <franklin@goodhorse.idv.tw>
+           2006, 2009, 2011, Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>
+           2006, 2010, Rosetta Contributors and Canonical Ltd
+           2006, 2011, Agron Selimaj <agron@7kosova.com> <as9902613@gmail.com> <linuxmaster@verizon.net>
+           2006, Arnar Leósson <leosson@frisurf.no>
+           2006, Chen Levy <contrib@chenlevy.com>
+           2006, Engin Çağatay <engincagatay@yahoo.com>
+           2006, Felipe M. J. Arruda <felipe@conectiva.com.br>
+           2006, Jozef Káčer <quickparser@gmail.com> - imported from launchpad.net
+           2006, Robert Gomulka <rgom@o2.pl>
+           2006, Tomas Srnka <toms@linuxos.sk>
+           2006, Volkan Güney <volkan.guney@boun.edu.tr>
+           2006-2007, 2009, Richard Fric <Richard.Fric@kdemail.net>
+           2006-2007, Cho Sung Jae <cho.sungjae@gmail.com>
+           2006-2007, Frikkie Thirion <frixmail@gmail.com> <kde.afrikaans@gmail.com>
+           2006-2007, Jozef Riha <jose1711@gmail.com>
+           2006-2007, Pau Tallada Crespí <pau_tallada@telefonica.net>
+           2006-2007, Stanley Wong <stanley18fan0k@yahoo.com.hk>
+           2006-2009, 2012, Serdar Soytetir <tulliana@gmail.com>
+           2006-2009, 2014, Sönke Dibbern <s_dibbern@web.de>
+           2007, Ahmad Farghal <ahmad.farghal@gmail.com>
+           2007, Atilla Aktuna <aktuna@gmail.com>
+           2007, Cho Sangjin <sangjin3901@chol.com>
+           2007, Ishwor Sharma <sharmabeeshwar@gmail.com>
+           2007, Janis Ancans <jancans@inbox.lv>
+           2007, Ludovic Grossard <grossard@kde.org>
+           2007, Mikko Piippo <piippo@cc.helsinki.fi>
+           2007, Nabin Gautam <nabin@mpp.org.np>
+           2007, Nils Kristian Tomren <slx@nilsk.net>
+           2007, Stéphane Fillod <f8cfe@free.fr>
+           2007, Ville-Pekka Vainio <vpivaini@cs.helsinki.fi>
+           2007, Xabi G. Feal <xabigf@gmx.net>
+           2007, shyam krishna bal <shyamkrishna_bal@yahoo.com>
+           2007-2008, Darafei Praliaskouski <komzpa@licei2.com> <komzpa@gmail.com>
+           2007-2008, Pierre-Marie Pédrot <pedrotpmx@wanadoo.fr>
+           2007-2008, Yannig Marchegay (Kokoyaya) <yannig@marchegay.org>
+           2007-2008, Youssef Chahibi <chahibi@gmail.com>
+           2007-2009, 2011-2014, 2018-2020, Karl Ove Hufthammer <karl@huftis.org>
+           2007-2009, 2012-2013, Marce Villarino <mvillarino@users.sourceforge.net> <mvillarino@kde-espana.es>
+           2007-2009, Michôł Òstrowsczi <michol@linuxcsb.org>
+           2007-2010, 2012-2013, Maris Nartiss <maris.kde@gmail.com>
+           2007-2010, 2015, 2019-2023, Shinjo Park <kde@peremen.name>
+           2007-2010, 2018, Stefan Asserhäll <stefan.asserhall@bredband.net>
+           2007-2011, Marta Rybczyńska <kde-i18n@rybczynska.net>
+           2007-2012, Manfred Wiese <m.j.wiese@web.de>
+           2007-2013, Amanpreet Singh Alam <aalam@users.sf.net>
+           2007-2024, Josep M. Ferrer <txemaq@gmail.com>
+           2008, 2010, Børre Gaup <boerre@skolelinux.no>
+           2008, Albert R. Valiev <darkstar@altlinux.ru>
+           2008, Jesse P Francis <gtalkjesse@gmail.com>
+           2008, Mickael Sibelle <kimael@gmail.com>
+           2008, Viesturs Zarins <viesturs.zarins@mii.lu.lv>
+           2008, marcos <marcos@euskalgnu.org>
+           2008-2009, 2011-2021, Burkhard Lück <lueck@hube-lueck.de>
+           2008-2009, Auk Piseth <piseth_dv@khmeros.info>
+           2008-2009, Bjørn Kvisli <bjorn.kvisli@gmail.com>
+           2008-2009, Kristof Bal <kristof.bal@gmail.com>
+           2008-2009, Nick Shaforostoff <shaforostoff@kde.ru>
+           2008-2009, Viesturs Zariņš <viesturs.zarins@algorego.com> <viesturs.zarins@mii.lu.lv>
+           2008-2009, Yukiko Bando <ybando@k6.dion.ne.jp>
+           2008-2009, tahmar1900 <tahmar1900@gmail.com>
+           2008-2010, 2012, Khoem Sokhem <khoemsokhem@khmeros.info>
+           2008-2010, 2012, Sébastien Renard <Sebastien.Renard@digitalfox.org> <Sebastien.Renard@NewArch.fr> <Sebastien.Renard@Solucom.fr>
+           2008-2010, Thanomsub Noppaburana <donga.nb@gmail.com>
+           2008-2011, 2015, 2017, 2020, Sveinn í Felli <sveinki@nett.is>
+           2008-2011, Jure Repinc <jlp@holodeck1.com>
+           2008-2011, Mathieu Schopfer <mat.schopfer@bluewin.ch> <mathieu.schopfer@gmail.com>
+           2008-2012, 2016-2021, Luiz Fernando Ranghetti <elchevive@opensuse.org>
+           2008-2013, 2020-2023, Sergiu Bivol <sergiu@cip.md>
+           2008-2013, Bjørn Steensrud <bjornst@skogkatt.homelinux.org>
+           2008-2015, 2020-2021, Martin Schlander <mschlander@opensuse.org>
+           2008-2024, Freek de Kruijf <freekdekruijf@kde.nl>
+           2009, 2013, Marta Rybczynska <kde-i18n@rybczynska.net>
+           2009, Abhishek Jacob <abhishekjacob123@gmail.com>
+           2009, Andrey Cherepanov <skull@kde.ru>
+           2009, Anton Michael Havelund Rasmussen <anton_rasmussen@yahoo.dk>
+           2009, Axel Rousseau <axel@esperanto-jeunes.org>
+           2009, Bruno Léon <bruno.leon@nividic.org>
+           2009, Danishka Navin <danishka@gmail.com>
+           2009, Eirik U. Birkeland <eirbir@gmail.com>
+           2009, Esneault <simon.esneault@gmail.com>
+           2009, Julen Landa Alustiza <julen@mundurat.net>
+           2009, Kevin Scannell <kscanne@gmail.com>
+           2009, Mark Kwidzińśczi <mark@linuxcsb.org>
+           2009, Michał Smoczyk <msmoczyk@wp.pl>
+           2009, Mikael Lammentausta <mikael.lammentausta+kdetrans@gmail.com>
+           2009, Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>
+           2009, Slobodan Terzic <githzerai06@gmail.com>
+           2009, Zarko Pintar <zarko.pintar@gmail.com>
+           2009, Øyvind A. Holm <sunny@sunbase.org>
+           2009-2010, Andrej Dundovic <adundovi@gmail.com>
+           2009-2010, Andrej Dundović <adundovi@gmail.com>
+           2009-2010, Andrius Štikonas <andrius@stikonas.eu>
+           2009-2010, Artem Sereda <overmind88@gmail.com>
+           2009-2010, Emile Joubert <emile.joubert@gmail.com>
+           2009-2010, Maciej Wikło <maciej.wiklo@wp.pl>
+           2009-2010, Markus Slopianka <markus.s@kdemail.net>
+           2009-2010, Panagiotis Papadopoulos <pano_90@gmx.net>
+           2009-2010, Seng Sutha <sutha@khmeros.info>
+           2009-2011, 2012, 2014, Jean Cayron <jean.cayron@gmail.com> <jean.cayron@base.be> <jean.cayron@gmail.com>
+           2009-2011, Andrew Coles <andrew_coles@yahoo.co.uk>
+           2009-2011, Joan Maspons <joanmaspons@gmail.com>
+           2009-2011, Johannes Obermayr <johannesobermayr@gmx.de>
+           2009-2011, Petros Vidalis <p_vidalis@hotmail.com>
+           2009-2011, Slobodan Terzić <githzerai06@gmail.com>
+           2009-2012, 2014, 2017, 2019, Alexander Potashev <aspotashev@gmail.com>
+           2009-2012, Yasen Pramatarov <yasen@lindeas.com>
+           2009-2014, 2016, 2018, 2020, 2022-2023, Frederik Schwarzer <schwarzer@kde.org>
+           2009-2014, 2018-2022, 2024, Tommi Nieminen <translator@legisign.org>
+           2009-2014, Javier Viñal <fjvinal@gmail.com>
+           2009-2015, 2018-2020, André Marcelo Alvarenga <alvarenga@kde.org>
+           2010, 2020-2023, Iñigo Salvador Azurmendi <xalba@ni.eus>
+           2010, Alain Portal <alain.portal@free.fr>
+           2010, Antoon Tolboom <atolboo@gmail.com>
+           2010, Işıl Poyraz <isil@pardus.org.tr>
+           2010, Maciej <maciekw5@gmail.com>
+           2010, Marko Dimjasevic <marko@dimjasevic.net>
+           2010, Ozan Çağlayan <ozan@pardus.org.tr>
+           2010, Rajesh Ranjan <rajesh672@gmail.com>
+           2010, Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>
+           2010, Taiki Komoda <kom@kde.gr.jp>
+           2010, Vaclav Divok <vaclav.divok@gmail.com>
+           2010-2011, Anne-Marie Mahfouf <annma@kde.org>
+           2010-2011, Aracele Torres <araceletorres@gmail.com>
+           2010-2011, Dalibor Djuric <daliborddjuric@gmail.com> <dalibor.djuric@mozilla-srbija.org>
+           2010-2011, Daniel E. Moctezuma <democtezuma@gmail.com>
+           2010-2011, Lukáš Tinkl <ltinkl@redhat.com>
+           2010-2011, Tomas Straupis <tomasstraupis@gmail.com>
+           2010-2011, Yuri Efremov <yur.arh@gmail.com>
+           2010-2012, 2020-2021, Kristóf Kiszel <ulysses@kubuntu.org> <kiszel.kristof@gmail.com>
+           2010-2012, Fumiaki Okushi <okushi@kde.gr.jp>
+           2010-2012, Marcus Vinícius de Andrade Gama <marcus.gama@gmail.com>
+           2010-2012, Mohamad Reza Mirdamadi <mohi@ubuntu.ir>
+           2010-2021, Stefan Asserhall <stefan.asserhall@bredband.net>
+           2010-2023, Vít Pelčák <vit@pelcak.org>
+           2011, Andreev Sergei <seajey.serg@gmail.com>
+           2011, Arve Eriksson <031299870@telia.com>
+           2011, Cheng-Chia Tseng <pswo10680@gmail.com>
+           2011, Cristian Oneț <onet.cristian@gmail.com>
+           2011, H. İbrahim Güngör <ibrahim@pardus.org.tr>
+           2011, Kjetil Kilhavn <kjetil@kilhavn.no>
+           2011, Pavel Punegov <pavelpngv@gmail.com>
+           2011, Remigijus Jarmalavičius <remigijus@jarmalavicius.lt>
+           2011, Sahran <sahran.ug@gmail.com>
+           2011-2012, 2014, 2017-2021, Stelios <sstavra@gmail.com>
+           2011-2012, Dimitrios Glentadakis <dglent@gmail.com>
+           2011-2016, 2018-2023, Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+           2011-2016, Lasse Liehu <lasse.liehu@gmail.com>
+           2012, Jiri Grönroos <jiri.gronroos+kde@iki.fi>
+           2012, Johnny A. Solbu <johnny@solbu.net>
+           2012, Ronald Stroethoff <stroet43@zonnet.nl>
+           2012, Sophea <sophea@khmeros.info>
+           2012, Xosé <xosecalvo@gmail.com>
+           2012, Yasuhiko Kamata <belphegor@belbel.or.jp>
+           2012-2013, 2015, 2019, 2023-2024, Adrián Chaves Fernández <adriyetichaves@gmail.com> <adrian@chaves.io>
+           2012-2013, 2020-2024, Xavier Besnard <xavier.besnard@kde.org>
+           2012-2013, Einars Sprugis <einars8@gmail.com>
+           2012-2013, Tomáš Chvátal <tomas.chvatal@gmail.com>
+           2012-2014, Balázs Úr <urbalazs@gmail.com>
+           2012-2014, Frédérick ANGELIQUE <ti_orion@hotmail.fr>
+           2012-2015, 2017, 2020-2022, Giovanni Sora <g.sora@tiscali.it> <g.sora@kheper.it>
+           2012-2016, Andrej Mernik <andrejm@ubuntu.si>
+           2012-2017, 2019, 2022, Roman Paholík <wizzardsk@gmail.com>
+           2013, Chetan Khona <chetan@kompkin.com>
+           2013, Kris Zadra <x-men@mixbox.pl>
+           2013, Liudas Ališauskas <liudas@akmc.lt> <liudas@aksioma.lt>
+           2013, zeugma <sunder67@hotmail.com>
+           2013-2015, 2017, Volkan Gezer <volkangezer@gmail.com>
+           2013-2022, wantoyo <wantoyo@yahoo.com>
+           2014, 2016-2023, Antoni Bella Pérez <antonibella5@yahoo.com>
+           2014, Dimitris Kardarakos <dimkard@gmail.com>
+           2014-2015, 2023, Ferdinand Galko <galko.ferdinand@gmail.com>
+           2014-2021, 2023, Steve Allewell <steve.allewell@gmail.com>
+           2014-2021, 2023-2024, Eloy Cuadra <ecuadra@eloihr.net>
+           2015, Myriam Schweingruber <myriam@kde.org>
+           2015, Safa Alfulaij <safa1996alfulaij@gmail.com>
+           2015, Sergio Ahumada <sahumada@texla.cl>
+           2018-2020, Simon Depiets <sdepiets@gmail.com>
+           2018-2020, pan93412 <pan93412@gmail.com>
+           2019, Victor Ibragimov <victor.ibragimov@gmail.com>
+           2019, scootergrisen
+           2019-2020, Matej Mrenica <matejm98mthw@gmail.com>
+           2019-2020, 이정희 <daemul72@gmail.com>
+           2019-2021, Matjaž Jeran <matjaz.jeran@amis.net>
+           2020, Alexander Yavorsky <kekcuha@gmail.com>
+           2020, Dušan Kazik <prescott66@gmail.com>
+           2021, Thiago Masato Costa Sueto <herzenschein@gmail.com>
+           2022, Frank Steinmetzger <dev-kde@felsenfleischer.de>
+           2022-2024, Emir SARI <emir_sari@icloud.com>
+           2022-2024, Mincho Kondarev <mkondarev@yahoo.de>
+           2023, Oliver Kellogg <okellogg@users.sourceforge.net>
+           2023-2024, Kisaragi Hiu <mail@kisaragi-hiu.com>
+License: GPL-2+
+
+Files: po/uk/amarok.po
+       poqm/ca/amarokcollectionscanner_qt.po
+       poqm/ca@valencia/amarokcollectionscanner_qt.po
+       poqm/uk/amarokcollectionscanner_qt.po
+Copyright: 2004-2008, Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>
+           2008-2021, 2024, Yuri Chornoivan <yurchor@ukr.net>
+           2009, 2010, Joan Maspons <joanmaspons@gmail.com>
+           2009-2011, 2013-2015, 2018, 2020, Josep M. Ferrer <txemaq@gmail.com>
+           2020, Antoni Bella Pérez <antonibella5@yahoo.com>
+License: LGPL-2.1+3+KDEeV
+
+Files: debian/*
+Copyright: 2004-2007, Adeodato Simó <dato@net.com.org.es>
+           2007-2012, Modestas Vainius <modax@debian.org>
+           2016-2018, 2021-2024, Pino Toscano <pino@debian.org>
+License: GPL-2+
+
+License: CC0-1.0
+ On Debian systems, the complete text of the CC0 1.0 Universal License
+ can be found in "/usr/share/common-licenses/CC0-1.0".
+
+License: BSD-2-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-3-clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. The name of the author may not be used to endorse or promote products
+    derived from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR
+ IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES
+ OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.
+ IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT,
+ INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT
+ NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+ THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person
+ obtaining a copy of this software and associated documentation
+ files (the "Software"), to deal in the Software without
+ restriction, including without limitation the rights to use,
+ copy, modify, merge, publish, distribute, sublicense, and/or
+ sell copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+ OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+ HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+ OTHER DEALINGS IN THE SOFTWARE.
+
+License: GFDL-NIV-1.2+
+ On Debian systems, the complete text of the GNU Free Documentation License
+ version 1.2 can be found in "/usr/share/common-licenses/GFDL-1.2".
+
+License: GPL-2
+ On Debian systems, the complete text of the GNU General Public License
+ version 2 can be found in "/usr/share/common-licenses/GPL-2".
+
+License: GPL-2+
+ On Debian systems, the complete text of the GNU General Public License
+ version 2 can be found in "/usr/share/common-licenses/GPL-2".
+
+License: GPL-3+
+ On Debian systems, the complete text of the GNU Library General Public License
+ version 3 can be found in "/usr/share/common-licenses/GPL-3".
+
+License: GPL-2+3+KDEeV
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License as
+ published by the Free Software Foundation; either version 2 of
+ the License or (at your option) version 3 or any later version
+ accepted by the membership of KDE e.V. (or its successor approved
+ by the membership of KDE e.V.), which shall act as a proxy
+ defined in Section 14 of version 3 of the license.
+ .
+ On Debian systems, the complete texts of the GNU General Public Licenses can
+ be found in "/usr/share/common-licenses/GPL-2" and
+ "/usr/share/common-licenses/GPL-3".
+
+License: LGPL-2.1+
+ On Debian systems, the complete text of the GNU Lesser General Public License
+ version 2.1 can be found in "/usr/share/common-licenses/LGPL-2.1".
+
+License: LGPL-2.1+3+KDEeV
+ This file is distributed under the license LGPL version 2.1 or
+ version 3 or later versions approved by the membership of KDE e.V.
+ .
+ On Debian systems, the complete texts of the GNU Lesser General Public Licenses
+ can be found in "/usr/share/common-licenses/LGPL-2.1" and
+ "/usr/share/common-licenses/LGPL-3".

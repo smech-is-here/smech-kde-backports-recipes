@@ -1,0 +1,10 @@
+# private library
+kdf: package-name-doesnt-match-sonames libkdfprivate*
+# private library
+kdf: no-symbols-control-file
+# kdf doesn’t have command line arguments
+kdf: no-manual-page [usr/bin/kdf]
+# kwikdisk doesn’t have command line arguments
+kdf: no-manual-page [usr/bin/kwikdisk]
+# normal for kcm modules
+kdf: desktop-command-not-in-package systemsettings [usr/share/applications/kcm_kdf.desktop]

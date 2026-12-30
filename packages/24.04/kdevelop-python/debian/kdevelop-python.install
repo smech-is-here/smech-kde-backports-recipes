@@ -1,0 +1,6 @@
+usr/lib/*/libkdevpythoncompletion.so
+usr/lib/*/libkdevpythonduchain.so
+usr/lib/*/libkdevpythonparser.so
+usr/lib/*/qt6/plugins/kdevplatform/${env:KDEV_PLUGIN_VERSION}/kdevpdb.so
+usr/lib/*/qt6/plugins/kdevplatform/${env:KDEV_PLUGIN_VERSION}/kdevpythonlanguagesupport.so
+usr/share/metainfo/org.kde.kdev-python.metainfo.xml

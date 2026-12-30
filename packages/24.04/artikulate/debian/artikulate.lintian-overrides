@@ -1,0 +1,8 @@
+# private libraries
+artikulate: package-name-doesnt-match-sonames
+# private library
+artikulate: no-symbols-control-file
+
+# GUI programs with command line arguments
+artikulate: no-manual-page [usr/bin/artikulate]
+artikulate: no-manual-page [usr/bin/artikulate_editor]

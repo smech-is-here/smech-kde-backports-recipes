@@ -1,0 +1,7 @@
+Source: gpgmepp
+Version: 2.0.0-2~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gpgmepp/2.0.0-2~bpo24.04.1/gpgmepp_2.0.0-2~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gpgmepp/2.0.0-2~bpo24.04.1/gpgmepp_2.0.0-2~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gpgmepp/2.0.0-2~bpo24.04.1/gpgmepp_2.0.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/gpgmepp/2.0.0-2~bpo24.04.1/gpgmepp_2.0.0.orig.tar.xz.asc

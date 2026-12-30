@@ -1,0 +1,4 @@
+# private library
+kget: package-name-doesnt-match-sonames libkgetcore6
+# private library
+kget: no-symbols-control-file

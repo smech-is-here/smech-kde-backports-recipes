@@ -1,0 +1,31 @@
+#!/usr/bin/make -f
+export DEB_BUILD_OPTIONS += nocheck
+# -*- makefile -*-
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+# Uncomment this to turn on verbose mode.
+#export DH_VERBOSE=1
+export DPKG_GENSYMBOLS_CHECK_LEVEL=4
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure --builddirectory=build-qt5 -- LIBDIR=/usr/lib/$(DEB_HOST_MULTIARCH) QT_MAJOR_VERSION=5 ..
+	dh_auto_configure --builddirectory=build-qt6 --buildsystem=qmake6 -- LIBDIR=/usr/lib/$(DEB_HOST_MULTIARCH) QT_MAJOR_VERSION=6 ..
+
+override_dh_auto_build:
+	dh_auto_build --builddirectory=build-qt5
+	dh_auto_build --builddirectory=build-qt6 --buildsystem=qmake6
+
+override_dh_auto_install:
+	dh_auto_install --builddirectory=build-qt5
+	dh_auto_install --builddirectory=build-qt6
+	find debian/tmp -name jquery.js -exec ln -sfv /usr/share/javascript/jquery/jquery.js {} \;
+	# test stuff
+	rm debian/tmp/usr/bin/accountstest
+
+override_dh_auto_test:
+	@echo backport: test suite skipped
+

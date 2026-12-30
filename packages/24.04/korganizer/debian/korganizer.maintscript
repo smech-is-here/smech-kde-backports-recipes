@@ -1,0 +1,4 @@
+rm_conffile /etc/xdg/korganizer.categories 4:20.04.1-2~
+rm_conffile /etc/xdg/korganizer.knsrc 4:20.04.1-2~
+rm_conffile /etc/xdg/korganizer.renamecategories 4:20.04.1-2~
+rm_conffile /etc/xdg/autostart/org.kde.korgac.desktop 4:22.04.2-3~

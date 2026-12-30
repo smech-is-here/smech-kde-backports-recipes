@@ -1,0 +1,7 @@
+Source: libqaccessibilityclient
+Version: 0.6.0-4ubuntu1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libqaccessibilityclient/0.6.0-4ubuntu1~bpo24.04.1/libqaccessibilityclient_0.6.0-4ubuntu1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libqaccessibilityclient/0.6.0-4ubuntu1~bpo24.04.1/libqaccessibilityclient_0.6.0-4ubuntu1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libqaccessibilityclient/0.6.0-4ubuntu1~bpo24.04.1/libqaccessibilityclient_0.6.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/libqaccessibilityclient/0.6.0-4ubuntu1~bpo24.04.1/libqaccessibilityclient_0.6.0.orig.tar.xz.asc

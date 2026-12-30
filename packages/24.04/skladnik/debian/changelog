@@ -1,0 +1,287 @@
+skladnik (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:25:15 +0000
+
+skladnik (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 14:03:18 +0000
+
+skladnik (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:33:31 +0000
+
+skladnik (25.12.1-1ubuntu2) resolute; urgency=medium
+
+  * No-change rebuild for kf6-kio 6.22.1.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 22 Jan 2026 23:15:11 +0000
+
+skladnik (25.12.1-1ubuntu1) resolute; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - debian/control: Order entries per Debian Qt/KDE normal conventions.
+    - Build with dh-sequence-kf6
+    - Add debian/.gitattributes for changelog merge driver.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 19 Jan 2026 09:45:07 +0000
+
+skladnik (25.12.1-1) unstable; urgency=medium
+
+  * New upstream release
+  * Remove upstreamed patch
+  * Remove Rules-Requires-Root
+  * Remove priority optional
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 18 Jan 2026 13:35:33 +0100
+
+skladnik (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:19:59 +0000
+
+skladnik (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:39:31 +0000
+
+skladnik (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:19:16 +0000
+
+skladnik (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 08:04:33 +0000
+
+skladnik (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 15:30:38 +0000
+
+skladnik (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:59:55 +0100
+
+skladnik (25.08.1-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 03 Oct 2025 14:31:45 +0200
+
+skladnik (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 07:14:45 +0100
+
+skladnik (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 12:01:52 +0100
+
+skladnik (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 18:04:32 +0100
+
+skladnik (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:29:31 +0100
+
+skladnik (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:58:56 +0100
+
+skladnik (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 12:04:50 +0100
+
+skladnik (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:20:33 +0100
+
+skladnik (25.04.0-2) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.2, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Fri, 25 Apr 2025 22:27:27 +0200
+
+skladnik (25.04.0-1) unstable; urgency=medium
+
+  * New upstream release
+  * Remove upstreamed patch
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sun, 20 Apr 2025 12:22:14 +0200
+
+skladnik (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 20:06:59 +0100
+
+skladnik (24.12.3-1ubuntu1) plucky; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Drop patches.
+    - debian/control: Order entries per Debian Qt/KDE normal conventions.
+    - Build with dh-sequence-kf6
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 11 Mar 2025 13:15:17 +0000
+
+skladnik (24.12.3-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 07 Mar 2025 15:34:39 +0100
+
+skladnik (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:52:12 +0000
+
+skladnik (24.12.2-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 28 Feb 2025 18:28:37 +0100
+
+skladnik (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 14:24:59 +0000
+
+skladnik (24.12.1-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 15 Jan 2025 17:22:38 +0100
+
+skladnik (24.12.1-0ubuntu2) plucky; urgency=medium
+
+  * Build with dh-sequence-kf6.
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 14 Jan 2025 10:08:13 +0000
+
+skladnik (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 14:41:53 +0000
+
+skladnik (24.12.0-2) unstable; urgency=medium
+
+  * Set the english homepage url (Closes: #1082708)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Sat, 28 Dec 2024 14:32:58 +0100
+
+skladnik (24.12.0-1) unstable; urgency=medium
+
+  * New upstream release
+  * Fix d/watch
+  * Remove upstreamed patch
+  * Update the toolbar patch
+  * Update the mouse release patch
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Mon, 23 Dec 2024 10:26:37 +0100
+
+skladnik (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:26:40 +0000
+
+skladnik (24.11.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (RC) release (24.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 29 Nov 2024 14:17:28 +0000
+
+skladnik (24.11.80-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (beta) release (24.11.80)
+  * Drop included patches.
+  * debian/control: Order entries per Debian Qt/KDE normal conventions.
+  * Update watch and upstream signing key for KDE Gear release.
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 28 Nov 2024 09:20:27 +0000
+
+skladnik (0.5.2-2) unstable; urgency=medium
+
+  * Upload from experimental to unstable
+  * Keep the patches from unstable
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 20 Dec 2024 21:49:11 +0100
+
+skladnik (0.5.1-5) unstable; urgency=medium
+
+  * Patch to fix the wrong movement when ending a drag action
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Thu, 19 Dec 2024 07:48:58 +0100
+
+skladnik (0.5.2-1) experimental; urgency=low
+
+  * New upstream version
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Tue, 24 Sep 2024 16:32:17 +0200
+
+skladnik (0.5.1-4) unstable; urgency=low
+
+  * Patch to add toolbar, to play on touchscreens
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Fri, 23 Aug 2024 14:56:27 +0200
+
+skladnik (0.5.1-3) unstable; urgency=low
+
+  * Change description to include touchscreens
+  * Team maintained, add myself as uploader
+  * Add Vcs-Browser and Vcs-Git fields to control
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 15 May 2024 07:35:18 +0200
+
+skladnik (0.5.1-2) unstable; urgency=low
+
+  * Fix typo in manpage
+  * Manpage is forwarded upstream
+  * Patched to make it playable on touchscreens
+  * Add copyright information of .po files
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 10 Apr 2024 19:11:38 +0200
+
+skladnik (0.5.1-1) unstable; urgency=low
+
+  * Initial release. (Closes: #1067183)
+
+ -- Salvo 'LtWorf' Tomaselli <ltworf@debian.org>  Wed, 20 Mar 2024 16:45:30 +0100

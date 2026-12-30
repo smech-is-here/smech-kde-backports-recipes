@@ -1,0 +1,4 @@
+usr/include/KPim6/Libkleo/
+usr/lib/*/cmake/KPim6Libkleo/
+usr/lib/*/libKPim6Libkleo.so
+usr/share/KPim6Libkleo/find-modules/

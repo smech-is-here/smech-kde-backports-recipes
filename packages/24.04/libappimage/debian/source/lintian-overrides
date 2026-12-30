@@ -1,0 +1,4 @@
+# The files are in source, false positive likely very-long-line as these are test files/binaries.
+libappimage source: source-is-missing [*]
+# Same for prebuilt binaries
+libappimage source: source-contains-prebuilt-binary [*]

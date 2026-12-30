@@ -1,0 +1,2 @@
+-qmlFiles
+	src/apps/behaim/*.qml

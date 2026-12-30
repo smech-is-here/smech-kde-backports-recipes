@@ -1,0 +1,18 @@
+Description: Add provides/modalias to AppStream metadata
+ This will allow programs like Isenkram to detect that wacomtablet
+ can be used to manage relevant hardware.
+Author: Petter Reinholdtsen <pere@hungry.com>
+Forwarded: https://invent.kde.org/plasma/wacomtablet/-/merge_requests/46
+Last-Update: 2025-10-16
+---
+This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
+--- a/src/kcmodule/org.kde.wacomtablet.metainfo.xml
++++ b/src/kcmodule/org.kde.wacomtablet.metainfo.xml
+@@ -181,4 +181,7 @@
+     <release version="6.6.2" date="2026-03-03"/>
+     <release version="6.6.1" date="2026-02-24"/>
+   </releases>
++  <provides>
++    <modalias>lkmodule:wacom</modalias>
++  </provides>
+ </component>

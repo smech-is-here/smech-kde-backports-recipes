@@ -1,0 +1,6 @@
+Source: cervisia
+Version: 4:25.04.3-0ubuntu2~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/cervisia/4:25.04.3-0ubuntu2~bpo24.04.2/cervisia_25.04.3-0ubuntu2~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/cervisia/4:25.04.3-0ubuntu2~bpo24.04.2/cervisia_25.04.3-0ubuntu2~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/cervisia/4:25.04.3-0ubuntu2~bpo24.04.2/cervisia_25.04.3.orig.tar.xz

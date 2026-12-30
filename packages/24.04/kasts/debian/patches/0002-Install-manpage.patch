@@ -1,0 +1,23 @@
+From d5f41ffd734c7b1101d3b91ae13e803688df0a17 Mon Sep 17 00:00:00 2001
+From: Salvo 'LtWorf' Tomaselli <ltworf@debian.org>
+Date: Sat, 12 Aug 2023 08:48:08 +0200
+Subject: Install manpage
+
+---
+ CMakeLists.txt | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 4c82584..7521f45 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -116,6 +116,7 @@ install(FILES kasts.svg DESTINATION ${KDE_INSTALL_FULL_ICONDIR}/hicolor/scalable
+ install(FILES icons/kasts-tray-dark.svg DESTINATION ${KDE_INSTALL_FULL_ICONDIR}/hicolor/scalable/apps)
+ install(FILES icons/kasts-tray-light.svg DESTINATION ${KDE_INSTALL_FULL_ICONDIR}/hicolor/scalable/apps)
+ install(FILES icons/media-playback-cloud.svg DESTINATION ${KDE_INSTALL_FULL_ICONDIR}/hicolor/scalable/actions)
++install(FILES man/kasts.1 DESTINATION ${KDE_INSTALL_MANDIR}/man1)
+
+ add_subdirectory(src)
+
+--
+2.40.1

@@ -1,0 +1,71 @@
+Source: libkdcraw
+Section: kde
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Scarlett Moore <sgmoore@debian.org>,
+Build-Depends: cmake (>= 3.16.0~),
+               debhelper-compat (= 13),
+               extra-cmake-modules (>= 6.0.0~),
+               libraw-dev (>= 0.18),
+               libx11-dev,
+               libxkbcommon-dev,
+               pkg-kde-tools,
+               pkgconf,
+               qt6-base-dev (>= 6.5.0+dfsg~),
+               qtbase5-dev (>= 5.15.0~),
+Standards-Version: 4.7.3
+Homepage: https://invent.kde.org/graphics/libkdcraw
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libkdcraw
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/libkdcraw
+Description: RAW picture decoding library
+ Libkdcraw is a Qt interface to the libraw library used to decode
+ RAW picture files.
+
+Package: libkf5kdcraw-dev
+Section: libdevel
+Architecture: any
+Depends: libkf5kdcraw5 (= ${binary:Version}),
+         ${misc:Depends},
+Description: ${source:Synopsis} -- development files
+ ${source:Extended-Description}
+ .
+ This package contains the development files and the documentation.
+ The library documentation is available in the kdcraw.h header file.
+
+Package: libkf5kdcraw5
+Section: libs
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: ${source:Synopsis}
+ ${source:Extended-Description}
+ .
+ This library is used by kipi-plugins, digiKam, kphotoalbum, and krita.
+ .
+ This package contains the shared library.
+
+Package: libkdcrawqt6-dev
+Section: libdevel
+Architecture: any
+Depends: libkdcrawqt6-5 (= ${binary:Version}),
+         ${misc:Depends},
+Description: RAW picture decoding library qt6 -- development files
+ Libkdcraw is a Qt6 interface to the libraw library used to decode
+ RAW picture files.
+ .
+ This package contains the development files and the documentation.
+ The library documentation is available in the kdcraw.h header file.
+
+Package: libkdcrawqt6-5
+Section: libs
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: RAW picture decoding library qt6
+ Libkdcraw is a Qt6 interface to the libraw library used to decode
+ RAW picture files.
+ .
+ This library is used by kipi-plugins, digiKam, kphotoalbum, and krita.
+ .
+ This package contains the shared library.

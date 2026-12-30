@@ -1,0 +1,22 @@
+Author: Pino Toscano <pino@debian.org>
+Description: Do not use Group_Statistics.xsl as test data
+ It is a buggy template, and it was removed upstream; will not be there anymore
+ in 4.1.5+.
+ .
+ See https://invent.kde.org/office/tellico/-/commit/6f765a81c2007cdd2deecb8293be8cb185e1a5b2
+Bug: https://bugs.kde.org/show_bug.cgi?id=511207
+Last-Update: 2025-12-17
+Forwarded: not-needed
+
+--- a/src/tests/htmlexportertest.cpp
++++ b/src/tests/htmlexportertest.cpp
+@@ -301,6 +301,9 @@ void HtmlExporterTest::testTemplatesTidy
+   QDir reportDir(QFINDTESTDATA(QStringLiteral("../../xslt/report-templates/Column_View.xsl")));
+   reportDir.cdUp();
+   foreach(const QString& file, reportDir.entryList({"*.xsl"}, QDir::Files)) {
++    if(file == QLatin1String("Group_Statistics.xsl")) {
++      continue;
++    }
+     const QString test1 = file + QLatin1String(":ted");
+     const QString test2 = file + QLatin1String(":moody");
+     QTest::newRow(test1.toUtf8().constData()) << file << ted;

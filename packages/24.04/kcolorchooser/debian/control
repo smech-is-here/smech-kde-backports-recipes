@@ -1,0 +1,35 @@
+Source: kcolorchooser
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>,
+           Norbert Preining <norbert@preining.info>,
+           Sune Vuorela <sune@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.1.0~),
+               libkf6coreaddons-dev (>= 6.1.0~),
+               libkf6i18n-dev (>= 6.1.0~),
+               libkf6xmlgui-dev (>= 6.1.0~),
+               qt6-base-dev (>= 6.5.0~),
+Standards-Version: 4.7.0
+Homepage: https://apps.kde.org/kcolorchooser
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kcolorchooser
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/kcolorchooser
+Rules-Requires-Root: no
+
+Package: kcolorchooser
+Section: graphics
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: color chooser and palette editor
+ KColorChooser is a color palette tool, used to mix colors and create custom
+ color palettes.  Using the dropper, it can obtain the color of any pixel on
+ the screen.
+ .
+ A number of common color palettes are included, such as the standard Web colors
+ and the Oxygen color scheme.
+ .
+ This package is part of the KDE graphics module.

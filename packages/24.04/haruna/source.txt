@@ -1,0 +1,6 @@
+Source: haruna
+Version: 1.7.1-1ubuntu3~bpo24.04.2
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/haruna/1.7.1-1ubuntu3~bpo24.04.2/haruna_1.7.1-1ubuntu3~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/haruna/1.7.1-1ubuntu3~bpo24.04.2/haruna_1.7.1-1ubuntu3~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/haruna/1.7.1-1ubuntu3~bpo24.04.2/haruna_1.7.1.orig.tar.xz

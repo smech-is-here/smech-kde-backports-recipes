@@ -1,0 +1,10 @@
+# false positives
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/allheaders.mbox.enterprise.html]
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/allheaders.mbox.fancy.html]
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/example/allheaders.mbox.html]
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/example_fancy/allheaders.mbox.html]
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/example_fancy/headertest.mbox.html]
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/example/headertest.mbox.html]
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/headertest.mbox.brief.html]
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/headertest.mbox.enterprise.html]
+kdepim-addons source: source-is-missing [plugins/messageviewerheaderplugins/autotests/data/headertest.mbox.fancy.html]

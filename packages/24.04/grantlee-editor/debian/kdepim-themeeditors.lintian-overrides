@@ -1,0 +1,4 @@
+# private library
+kdepim-themeeditors: package-name-doesnt-match-sonames libgrantleethemeeditor6
+# private library
+kdepim-themeeditors: no-symbols-control-file

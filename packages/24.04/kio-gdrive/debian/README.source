@@ -1,0 +1,13 @@
+If bin:kio-drive had runtime detection of kaccounts | qt5keychain then
+kaccount-integration could be a Recommends; however, at this time
+kio-gdrive compiled with kaccounts does not appear to function without
+kaccounts-integration, so kaccounts-integration has been promoted to a
+Depends.  Furthermore, because src:kio-drive prefers building against
+libkaccounts-dev and qt5keychain-dev is not used, qt5keychain-dev has
+been dropped as a Build-Depends.
+
+If runtime detection is implemented, then qt5cheychain-dev should be
+restored as a Build-Depends and the question of demoting
+kaccounts-integration to a Recommends should be revisited.
+
+ -- Nicholas D Steeves <nsteeves@gmail.com>, Mon,  9 Apr 2018 14:51:56 -0400

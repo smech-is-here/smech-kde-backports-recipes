@@ -1,0 +1,65 @@
+From: Debian/Kubuntu Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Date: Tue, 10 May 2016 22:16:14 +0200
+Subject: remove_sh_extensions
+Last-Updated: 2024-09-17
+
+---
+ kmail/plugins/common/avscripts/CMakeLists.txt | 10 +++++++++-
+ kmail/plugins/common/kmail.antivirusrc        |  8 ++++----
+ 2 files changed, 13 insertions(+), 5 deletions(-)
+
+--- a/kmail/plugins/common/avscripts/CMakeLists.txt
++++ b/kmail/plugins/common/avscripts/CMakeLists.txt
+@@ -1,5 +1,13 @@
+ # SPDX-FileCopyrightText: 2015-2024 Laurent Montel <montel@kde.org>
+ # SPDX-License-Identifier: BSD-3-Clause
+ if(UNIX)
+-  install(PROGRAMS kmail_clamav.sh kmail_sav.sh kmail_fprot.sh kmail_antivir.sh  DESTINATION ${KDE_INSTALL_BINDIR})
++  configure_file(kmail_clamav.sh  ${CMAKE_CURRENT_BINARY_DIR}/kmail_clamav  COPYONLY)
++  configure_file(kmail_sav.sh     ${CMAKE_CURRENT_BINARY_DIR}/kmail_sav     COPYONLY)
++  configure_file(kmail_fprot.sh   ${CMAKE_CURRENT_BINARY_DIR}/kmail_fprot   COPYONLY)
++  configure_file(kmail_antivir.sh ${CMAKE_CURRENT_BINARY_DIR}/kmail_antivir COPYONLY)
++  install(PROGRAMS ${CMAKE_CURRENT_BINARY_DIR}/kmail_clamav
++                   ${CMAKE_CURRENT_BINARY_DIR}/kmail_sav
++                   ${CMAKE_CURRENT_BINARY_DIR}/kmail_fprot
++                   ${CMAKE_CURRENT_BINARY_DIR}/kmail_antivir
++          DESTINATION ${KDE_INSTALL_BINDIR})
+ endif()
+--- a/kmail/plugins/common/kmail.antivirusrc
++++ b/kmail/plugins/common/kmail.antivirusrc
+@@ -8,7 +8,7 @@ VisibleName=Clam Anti-Virus
+ Executable=clamscan -V
+ URL=https://clamav.sf.net
+ PipeFilterName=Clam Anti-Virus Check
+-PipeCmdDetect=kmail_clamav.sh
++PipeCmdDetect=kmail_clamav
+ DetectionHeader=X-Virus-Flag
+ DetectionPattern=yes
+ UseRegExp=0
+@@ -20,7 +20,7 @@ VisibleName=Sophos AntiVirus
+ Executable=sweep -v
+ URL=https://www.sophos.com
+ PipeFilterName=Sophos Anti-Virus Check
+-PipeCmdDetect=kmail_sav.sh
++PipeCmdDetect=kmail_sav
+ DetectionHeader=X-Virus-Flag
+ DetectionPattern=yes
+ UseRegExp=0
+@@ -32,7 +32,7 @@ VisibleName=F-Prot AntiVirus
+ Executable=f-prot -verno
+ URL=http://www.f-prot.com
+ PipeFilterName=F-Prot Anti-Virus Check
+-PipeCmdDetect=kmail_fprot.sh
++PipeCmdDetect=kmail_fprot
+ DetectionHeader=X-Virus-Flag
+ DetectionPattern=yes
+ UseRegExp=0
+@@ -44,7 +44,7 @@ VisibleName=H+BEDV AntiVir
+ Executable=antivir --version
+ URL=https://www.antivir.com
+ PipeFilterName=AntiVir Anti-Virus Check
+-PipeCmdDetect=kmail_antivir.sh
++PipeCmdDetect=kmail_antivir
+ DetectionHeader=X-Virus-Flag
+ DetectionPattern=yes
+ UseRegExp=0

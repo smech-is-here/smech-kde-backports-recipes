@@ -1,0 +1,6 @@
+usr/include/libsignon-glib/*.h
+usr/lib/*/libsignon-glib.so
+usr/lib/*/pkgconfig/libsignon-glib.pc
+usr/share/gir-1.0/Signon-2.0.gir
+usr/share/vala/vapi/libsignon-glib.deps
+usr/share/vala/vapi/libsignon-glib.vapi

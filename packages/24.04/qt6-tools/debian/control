@@ -1,0 +1,255 @@
+Source: qt6-tools
+Section: libs
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Patrick Franz <deltaone@debian.org>,
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-pkgkde-symbolshelper,
+ clang-20 [amd64 arm64 armel armhf hurd-amd64 hurd-i386 i386 loong64 mips64el powerpc ppc64 ppc64el riscv64 s390x sparc64 x32],
+ cmake (>= 3.24~),
+ libclang-20-dev [amd64 arm64 armel armhf hurd-amd64 hurd-i386 i386 loong64 mips64el powerpc ppc64 ppc64el riscv64 s390x sparc64 x32],
+ libcups2-dev,
+ libcurl4-openssl-dev | libcurl4-dev,
+ libedit-dev,
+ libgl-dev,
+ libssl-dev,
+ libvulkan-dev [linux-any],
+ libxcb-xkb-dev,
+ libzstd-dev (>= 1.3),
+ llvm-20 [amd64 arm64 armel armhf hurd-amd64 hurd-i386 i386 loong64 mips64el powerpc ppc64 ppc64el riscv64 s390x sparc64 x32],
+ llvm-20-dev [amd64 arm64 armel armhf hurd-amd64 hurd-i386 i386 loong64 mips64el powerpc ppc64 ppc64el riscv64 s390x sparc64 x32],
+ ninja-build,
+ pkg-kde-tools,
+ pkgconf,
+ qt6-base-dev (>= 6.10.2+dfsg~),
+ qt6-base-private-dev (>= 6.10.2+dfsg~),
+ qt6-declarative-dev (>= 6.10.2+dfsg~),
+ qt6-declarative-private-dev (>= 6.10.2+dfsg~)
+Standards-Version: 4.7.3
+Homepage: https://www.qt.io/developers/
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/qt6/qt6-tools
+Vcs-Git: https://salsa.debian.org/qt-kde-team/qt6/qt6-tools.git
+
+Package: libqt6designer6
+Architecture: any
+Multi-Arch: same
+Provides: qt6-designer-private-abi (= 6.10.2),
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Designer library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtDesigner library provides classes that allow you to create your own
+ custom widget plugins for Qt Designer, and classes that enable you to access
+ Qt Designer's components.
+
+Package: libqt6designercomponents6
+Architecture: any
+Multi-Arch: same
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Designer Components library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package includes components for the Qt 6 Designer library.
+
+Package: libqt6help6
+Architecture: any
+Multi-Arch: same
+Provides: qt6-help-private-abi (= 6.10.2),
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Help library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The QtHelp library provides classes for integrating online documentation in
+ applications.
+
+Package: libqt6uitools6
+Architecture: any
+Multi-Arch: same
+Provides: qt6-uitools-private-abi (= 6.10.2),
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 UI tools library
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ The package provides classes to handle forms created with Qt Designer.
+
+Package: assistant-qt6
+Architecture: any
+Multi-Arch: foreign
+Section: devel
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Assistant
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt Assistant is a tool for viewing on-line documentation in Qt help file
+ format.
+
+Package: designer-qt6
+Architecture: any
+Multi-Arch: foreign
+Section: devel
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Designer
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt Designer is the Qt tool for designing and building graphical user
+ interfaces (GUIs) with Qt Widgets.
+
+Package: designer-qt6-plugins
+Architecture: any
+Multi-Arch: same
+Section: devel
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Breaks: designer-qt6 (<< 6.6.1-2~),
+Replaces: designer-qt6 (<< 6.6.1-2~),
+Description: Qt 6 Designer - plugins
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt Designer is the Qt tool for designing and building graphical user
+ interfaces (GUIs) with Qt Widgets.
+ .
+ This package contains various plugins to be used with the Qt Designer.
+
+Package: linguist-qt6
+Architecture: any
+Multi-Arch: foreign
+Section: devel
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 Linguist
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ Qt Linguist is a tool for adding translations to Qt applications.
+
+Package: qdbus-qt6
+Architecture: any
+Multi-Arch: foreign
+Section: utils
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Breaks: qt6-tools-dev-tools (<< 6.3.1-2~),
+Replaces: qt6-tools-dev-tools (<< 6.3.1-2~),
+Description: Qt 6 D-Bus application
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ qdbus is a tool for listing D-Bus services and its properties.
+
+Package: qdoc-qt6
+Architecture: amd64 arm64 armel armhf hurd-amd64 hurd-i386 i386 loong64 mips64el powerpc ppc64 ppc64el riscv64 s390x sparc64 x32
+Multi-Arch: foreign
+Section: utils
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Breaks: qt6-documentation-tools (<< 6.7.2-5~),
+Replaces: qt6-documentation-tools (<< 6.7.2-5~),
+Description: Qt 6 qdoc tool
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains qdoc, a command-line tool for generating HTML
+ documentation from .cpp and .qdoc files.
+
+Package: qt6-documentation-tools
+Architecture: any
+Multi-Arch: foreign
+Section: utils
+Depends: libqt6sql6-sqlite,
+         qdoc-qt6 (= ${binary:Version}) [amd64 arm64 armel armhf hurd-amd64 hurd-i386 i386 loong64 mips64el powerpc ppc64 ppc64el riscv64 s390x sparc64 x32],
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: Qt 6 documentation tools
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains tools like qtattributionsscanner and qhelpgenerator.
+ .
+ qtattributionsscanner is a command-line tool that scans the source
+ code for qt_attribution.json file and outputs JSON or qdoc files
+ describing the copyright attributions for third party code.
+ .
+ qhelpgenerator is a command-line tool for packaging the HTML
+ documentation generated by qdoc into .qch files.
+
+Package: qt6-l10n-tools
+Architecture: any
+Multi-Arch: foreign
+Section: utils
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 translation tools
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains tools to create translation files.
+
+Package: qt6-tools-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends: libqt6designer6 (= ${binary:Version}),
+         libqt6designercomponents6 (= ${binary:Version}),
+         libqt6help6 (= ${binary:Version}),
+         libqt6uitools6 (= ${binary:Version}),
+         qt6-base-dev,
+         qt6-tools-dev-tools (= ${binary:Version}),
+         ${misc:Depends},
+Description: Qt 6 Tools - development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the header development files used for building Qt 6
+ applications.
+
+Package: qt6-tools-private-dev
+Architecture: any
+Multi-Arch: same
+Section: libdevel
+Depends: qt6-tools-dev (= ${binary:Version}), ${misc:Depends},
+Description: Qt 6 Tools - private development files
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains private header development files.
+ .
+ Use at your own risk.
+
+Package: qt6-tools-dev-tools
+Architecture: any
+Multi-Arch: foreign
+Section: devel
+Depends: assistant-qt6 (= ${binary:Version}),
+         designer-qt6 (= ${binary:Version}),
+         linguist-qt6 (= ${binary:Version}),
+         qdbus-qt6 (= ${binary:Version}),
+         qt6-documentation-tools (= ${binary:Version}),
+         qt6-l10n-tools (= ${binary:Version}),
+         ${misc:Depends},
+         ${shlibs:Depends},
+Description: Qt 6 development tools
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains a set of applications to browse the documentation,
+ translate applications, generate help files and other stuff that
+ helps in Qt development. These tools are among others:
+  * pixeltool
+  * qdbusviewer
+
+Package: qt6-tools-examples
+Architecture: any
+Multi-Arch: same
+Section: misc
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Description: Qt 6 tools examples
+ Qt is a cross-platform C++ application framework. Qt's primary feature
+ is its rich set of widgets that provide standard GUI functionality.
+ .
+ This package contains the examples for the Qt tools submodule.

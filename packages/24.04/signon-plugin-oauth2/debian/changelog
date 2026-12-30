@@ -1,0 +1,110 @@
+signon-plugin-oauth2 (0.25+git20231015.fab69886-3build1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:25:11 +0000
+
+signon-plugin-oauth2 (0.25+git20231015.fab69886-3build1) resolute; urgency=medium
+
+  * No-change mass rebuild for Ubuntu 26.04 (LP: #2132257)
+
+ -- Sebastien Bacher <seb128@debian.org>  Thu, 29 Jan 2026 22:20:51 +0100
+
+signon-plugin-oauth2 (0.25+git20231015.fab69886-3) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Aurélien COUDERC ]
+  * Build with hardening=+all build hardening flag.
+  * Release to unstable.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sun, 24 Nov 2024 01:28:14 +0100
+
+signon-plugin-oauth2 (0.25+git20231015.fab69886-2) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Patrick Franz ]
+  * Ensure to depend on the Qt 6 version of signon-plugins-dev.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 10 Jul 2024 18:27:01 +0200
+
+signon-plugin-oauth2 (0.25+git20231015.fab69886-1) experimental; urgency=medium
+
+  * Team upload.
+
+  [ Patrick Franz ]
+  * Import KDE recommended fork of upstream project for the Qt6 port
+    (https://gitlab.com/nicolasfella/signon-plugin-oauth2/-/tree/qt6).
+  * Remove patches that have been applied upstream.
+  * Update build-deps and deps with the info from cmake.
+  * Bump Standards-Version to 4.7.0 (no changes needed).
+  * Adjust the name in the Maintainer-field.
+
+ -- Patrick Franz <deltaone@debian.org>  Wed, 10 Jul 2024 00:32:01 +0200
+
+signon-plugin-oauth2 (0.25-2) unstable; urgency=medium
+
+  * Team upload.
+  * Replace the patch disable-werror.diff with the upstream commit
+    2bf858a8c92aadaf75ce8213ea037fe7db544ae8; patch
+    upstream_build-stop-using-Werror.patch.
+  * Tighten the signon-plugin-oauth2 dependency in signon-plugin-oauth2-dev.
+  * Improve packages descriptions.
+  * Mark signon-plugin-oauth2 to enhance signond.
+
+ -- Pino Toscano <pino@debian.org>  Wed, 06 Jan 2021 09:03:13 +0100
+
+signon-plugin-oauth2 (0.25-1) unstable; urgency=medium
+
+  * Team upload.
+
+  [ Diane Trout ]
+  * New upstream release.
+  * Update watch file for new gitlab url format
+
+  [ Rohan Garg ]
+  * Drop unused-variable.patch, applied upstream
+
+  [ Pino Toscano ]
+  * New upstream release.
+  * Update watch file.
+  * Remove commented bits of -dbg packages, now obsolete by dbgsym packages.
+  * Remove the unwanted files after dh_auto_install, instead of right before
+    dh_install.
+  * Switch Vcs-* fields to salsa.debian.org.
+  * Add the configuration for the CI on salsa.
+  * Update the patches:
+    - dont-install-examples.patch: drop, as the examples are no more built by
+      default
+    - hardening.patch: refresh
+  * Do not build with -Werror; patch disable-werror.diff. (Closes: #964690)
+  * Bump the debhelper compatibility to 13:
+    - switch the debhelper build dependency to debhelper-compat 13
+    - remove debian/compat
+    - stop passing --list-missing to dh_install, as the default now is
+      --fail-missing
+  * Add Rules-Requires-Root: no.
+  * Bump Standards-Version to 4.5.1, no changes required.
+  * Drop patch hardening.patch, hopefully all the required flags are respected
+    now.
+  * Set upstream metadata fields: Bug-Database, Bug-Submit, Repository,
+    Repository-Browse.
+  * Remove the dh_auto_test override, as now the tests are executed now.
+  * Remove the unused libqt5xmlpatterns5-dev build dependency.
+  * Do not pass PREFIX=/usr to qmake, as it is already passed by debhelper.
+  * Switch from /usr/share/dpkg/default.mk to /usr/share/dpkg/architecture.mk,
+    as we need bits only from the latter.
+  * Remove the dh_auto_clean override, as it seems not needed now.
+
+  [ Helmut Grohne ]
+  * Let dh_auto_configure pass cross tools to qmake. (see #881761)
+
+ -- Pino Toscano <pino@debian.org>  Fri, 01 Jan 2021 00:35:11 +0100
+
+signon-plugin-oauth2 (0.22-1) unstable; urgency=low
+
+  * Initial release
+
+ -- Diane Trout <diane@debian.org>  Fri, 06 Nov 2015 22:34:08 -0800

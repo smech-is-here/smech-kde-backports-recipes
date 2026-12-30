@@ -1,0 +1,220 @@
+kweathercore (25.12.3-0ubuntu1~bpo24.04.2) noble; urgency=medium
+
+  * Backport to noble from resolute for the smech-kde PPA. Maintainer
+    changed to Smech; no other source changes.
+
+ -- Smech <smech@smech.xyz>  Sat, 05 Dec 2026 14:14:23 +0000
+
+kweathercore (25.12.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Mar 2026 13:59:50 +0000
+
+kweathercore (25.12.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Feb 2026 12:30:14 +0000
+
+kweathercore (25.12.1-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 08 Jan 2026 11:15:24 +0000
+
+kweathercore (25.12.0-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Dec 2025 12:33:59 +0000
+
+kweathercore (25.11.90-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (RC) release (25.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 28 Nov 2025 14:14:34 +0000
+
+kweathercore (25.11.80-0ubuntu1) resolute; urgency=medium
+
+  * New upstream (beta) release (25.11.80)
+  * Update symbols.
+
+ -- Rik Mills <rikmills@kde.org>  Sun, 16 Nov 2025 05:56:15 +0000
+
+kweathercore (25.08.3-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Nov 2025 12:18:50 +0000
+
+kweathercore (25.08.2-0ubuntu1) resolute; urgency=medium
+
+  * New upstream release (25.08.2)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 17 Oct 2025 11:55:05 +0100
+
+kweathercore (25.08.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.1)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 11 Sep 2025 06:57:56 +0100
+
+kweathercore (25.08.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.08.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 14 Aug 2025 11:29:10 +0100
+
+kweathercore (25.07.90-0ubuntu1) questing; urgency=medium
+
+  * New upstream (RC) release (25.07.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 25 Jul 2025 17:58:11 +0100
+
+kweathercore (25.07.80-0ubuntu1) questing; urgency=medium
+
+  * New upstream (beta) release (25.07.80)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 12 Jul 2025 18:23:25 +0100
+
+kweathercore (25.04.3-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 03 Jul 2025 07:53:53 +0100
+
+kweathercore (25.04.2-1ubuntu1) questing; urgency=medium
+
+  * Merge from Debian unstable. Remaining changes:
+    - Kubuntu Vcs and maintainer fields.
+    - Ship the qml module package.
+    - Do not run tests at build time.
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 10 Jun 2025 08:43:18 +0100
+
+kweathercore (25.04.2-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.1).
+    - Harden the CAP polygon parser against creative input.
+    - Fix: Add virtual destructor for ReplyPrivate.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Mon, 09 Jun 2025 23:00:38 +0200
+
+kweathercore (25.04.2-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 05 Jun 2025 11:58:20 +0100
+
+kweathercore (25.04.1-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.1)
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 07 May 2025 22:16:06 +0100
+
+kweathercore (25.04.0-1) unstable; urgency=medium
+
+  [ Aurélien COUDERC ]
+  * New upstream release (25.04.0).
+  * Update build-deps and deps with the info from cmake.
+  * Don’t ship the QML module for trixie since it’s too late to
+    introduce a new binary package at this stage.
+  * Update symbols from build for 25.04.0.
+  * Bump Standards-Version to 4.7.2, no change required.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Sat, 26 Apr 2025 01:01:37 +0200
+
+kweathercore (25.04.0-0ubuntu1) questing; urgency=medium
+
+  * New upstream release (25.04.0)
+  * New qml module package qml6-module-org-kde-weathercore.
+  * Disable tests at build time.
+  * Make -dev package depend on qml module.
+
+ -- Rik Mills <rikmills@kde.org>  Wed, 30 Apr 2025 20:00:42 +0100
+
+kweathercore (24.12.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Mar 2025 08:49:11 +0000
+
+kweathercore (24.12.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.2)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 06 Feb 2025 10:03:06 +0000
+
+kweathercore (24.12.1-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.1)
+
+ -- Rik Mills <rikmills@kde.org>  Sat, 11 Jan 2025 06:15:17 +0000
+
+kweathercore (24.12.0-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Add upstream bugzilla metadata.
+
+  [ Aurélien COUDERC ]
+  * New upstream release (24.12.0).
+  * Update build-deps and deps with the info from cmake.
+  * Added myself to the uploaders.
+
+ -- Aurélien COUDERC <coucouf@debian.org>  Wed, 25 Dec 2024 21:51:59 +0100
+
+kweathercore (24.12.0-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.12.0)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 12 Dec 2024 17:21:56 +0000
+
+kweathercore (24.11.90-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (RC) release (24.11.90)
+
+ -- Rik Mills <rikmills@kde.org>  Fri, 29 Nov 2024 14:15:07 +0000
+
+kweathercore (24.11.80-0ubuntu1) plucky; urgency=medium
+
+  * New upstream (beta) release (24.11.80)
+
+ -- Rik Mills <rikmills@kde.org>  Tue, 19 Nov 2024 20:52:21 +0000
+
+kweathercore (24.08.3-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.08.3)
+
+ -- Rik Mills <rikmills@kde.org>  Thu, 07 Nov 2024 11:47:05 +0000
+
+kweathercore (24.08.2-0ubuntu1) plucky; urgency=medium
+
+  * New upstream release (24.08.2)
+  * Kubuntu Vcs and maintainer fields.
+
+ -- Rik Mills <rikmills@kde.org>  Mon, 04 Nov 2024 08:55:57 +0000
+
+kweathercore (24.08.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Add the configuration for the CI on salsa.
+  * Ship the examples in libkweathercore-dev rather than in
+    libkweathercore-data, as they are more for development:
+    - use dh_installexamples to install them, rather than hardcoding the full
+      installation path in the install file
+    - add proper breaks/replaces, as libkweathercore-data shipped the examples
+      in the path that belongs to libkweathercore-dev
+  * Stop shipping README.md in libkweathercore-data (in the path that belongs
+    to libkweathercore-dev), as it does not provide a lot of offline content.
+
+ -- Pino Toscano <pino@debian.org>  Fri, 13 Sep 2024 09:45:20 +0200
+
+kweathercore (24.08.0-1) unstable; urgency=medium
+
+  [ Sandro Knauß ]
+  * Initial release to Debian (Closes: #1081171).
+
+ -- Sandro Knauß <hefee@debian.org>  Mon, 09 Sep 2024 01:15:43 +0200

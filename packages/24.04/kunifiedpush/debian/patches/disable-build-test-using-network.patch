@@ -1,0 +1,10 @@
+--- a/autotests/connectortest.cpp
++++ b/autotests/connectortest.cpp
+@@ -51,6 +51,7 @@
+ 
+     void testWithDistributor()
+     {
++        QSKIP("no network in debian builds");
+         using namespace KUnifiedPush;
+         std::unique_ptr<Connector> con;
+         std::unique_ptr<QSignalSpy> stateSpy;

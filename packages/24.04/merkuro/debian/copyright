@@ -1,0 +1,562 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Kalendar
+Source: https://invent.kde.org/pim/kalendar
+Upstream-Contact: Claudio Cambra <claudio.cambra@gmail.com>
+
+Files: *
+Copyright: 2022-2024, Carl Schwan <carl@carlschwan.eu>
+           2021-2023, Claudio Cambra <claudio.cambra@gmail.com>
+           2023, Vanshpreet S Kohli <vskohli1718@gmail.com>
+           2021, Volker Krause <vkrause@kde.org>
+License: LGPL-2.1+
+
+Files: .gitlab/merge_request_templates/template.md
+       src/calendar/autotests/calutilstest.cpp
+       src/calendar/autotests/filtertest.cpp
+       src/calendar/autotests/incidenceoccurrencemodeltest.cpp
+       src/calendar/autotests/todosortfilterproxymodeltest.cpp
+       src/calendar/calendarconfig.kcfg
+       src/calendar/calendarplugin.cpp
+       src/calendar/calendarplugin.h
+       src/calendar/datetimestate.cpp
+       src/calendar/datetimestate.h
+       src/calendar/filter.cpp
+       src/calendar/filter.h
+       src/calendar/models/hourlyincidencemodel.cpp
+       src/calendar/models/hourlyincidencemodel.h
+       src/calendar/models/incidenceoccurrencemodel.cpp
+       src/calendar/models/incidenceoccurrencemodel.h
+       src/calendar/models/multidayincidencemodel.cpp
+       src/calendar/models/multidayincidencemodel.h
+       src/calendar/qml/Controls/CheckableCollectionNavigationView.qml
+       src/calendar/qml/Controls/ColoredCheckbox.qml
+       src/calendar/qml/Controls/DatePopupSingleton.qml
+       src/calendar/qml/Controls/IncidenceInfoContents.qml
+       src/calendar/qml/Controls/IncidenceInfoPopup.qml
+       src/calendar/qml/Controls/KBMNavigationMouseArea.qml
+       src/calendar/qml/Controls/MainDrawerToggleButton.qml
+       src/calendar/qml/Controls/Tag.qml
+       src/calendar/qml/Controls/TitleDateButton.qml
+       src/calendar/qml/Delegates/RelatedIncidenceDelegate.qml
+       src/calendar/qml/Delegates/ViewTitleDelegate.qml
+       src/calendar/qml/Drawers/IncidenceInfoDrawer.qml
+       src/calendar/qml/Drawers/MainDrawer.qml
+       src/calendar/qml/Settings/ConfigurationsView.qml
+       src/calendar/qml/Settings/ViewSettingsPage.qml
+       src/components/qml/ColoredCheckbox.qml
+       src/components/qml/NativeEditMenu.qml
+       src/components/sortedcollectionproxymodel.cpp
+       src/components/sortedcollectionproxymodel.h
+       src/contacts/attributes/attributeregistrar.cpp
+       src/contacts/attributes/contactmetadataattribute.cpp
+       src/contacts/attributes/contactmetadataattribute_p.h
+       src/contacts/contactconfig.kcfg
+       src/contacts/contacteditorbackend.cpp
+       src/contacts/contacteditorbackend.h
+       src/contacts/contactgroupeditor.cpp
+       src/contacts/contactgroupeditor.h
+       src/contacts/contactgroupmodel.cpp
+       src/contacts/contactgroupmodel.h
+       src/contacts/contactmanager.cpp
+       src/contacts/contactmetadata.cpp
+       src/contacts/contactmetadata.h
+       src/contacts/contactplugin.cpp
+       src/contacts/contactplugin.h
+       src/contacts/qml/private/contact_editor/AddressBookEditorCard.qml
+       src/contacts/qml/private/contact_editor/BusinessEditorCard.qml
+       src/contacts/qml/private/contact_editor/ContactEditorPage.qml
+       src/contacts/qml/private/contact_editor/ContactGroupEditorPage.qml
+       src/contacts/qml/private/contact_editor/EmailEditorCard.qml
+       src/contacts/qml/private/contact_editor/InstantMessengerEditorCard.qml
+       src/contacts/qml/private/contact_editor/PersonalInfoEditorCard.qml
+       src/contacts/qml/private/contact_editor/PhoneEditorCard.qml
+       src/contacts/qml/private/contact_editor/PhotoEditor.qml
+       src/contacts/qml/private/PhoneNumberDialog.qml
+       src/contacts/qml/Settings.qml
+       src/mail/errors.h
+       src/mail/mailclient.cpp
+       src/mail/mailclient.h
+       src/mail/mailconfig.kcfg
+       src/mail/mailkernel.h
+       src/mail/mailmanager.cpp
+       src/mail/mailmanager.h
+       src/mail/messagehandler.cpp
+       src/mail/messagehandler.h
+       src/mail/messagestatus.cpp
+       src/mail/messagestatus.h
+       src/mail/qml/desktopactions/OpenMbox.qml
+       src/mail/qml/mailboxselector/MailBoxListPage.qml
+       src/mail/qml/mailboxselector/MailBoxList.qml
+       src/mail/qml/mailboxselector/MailBoxListSidebar.qml
+       src/mail/qml/MailSidebar.qml
+       src/mail/settings/Settings.qml
+       src/quick/agentconfiguration.cpp
+       src/quick/collectioncomboboxmodel.cpp
+       src/quick/collectioncomboboxmodel.h
+       src/quick/collection.cpp
+       src/quick/collection.h
+       src/quick/collectionpickermodel.cpp
+       src/quick/collectionpickermodel.h
+       src/quick/mimetypes.cpp
+       src/quick/mimetypes.h
+       src/quick/progressmodel.cpp
+       src/quick/progressmodel.h
+       src/quick/qml/CollectionComboBox.qml
+       src/quick/qml/MobileCollectionComboBox.qml
+       src/quick/qml/ProgressStatusBar.qml
+Copyright: 2023, Aakarsh MJ <mj.akarsh@gmail.com>
+           2009, Allen Winter <winter@kde.org>
+           2003-2005, Andreas Gungl <a.gungl@gmx.de>
+           1998, Barry D Benowitz <b.benowitz@telesciences.com>
+           2023, Carl Schwan <carl.schwan@gnupg.com>
+           2021-2024, Carl Schwan <carl@carlschwan.eu>
+           2020-2021, Carl Schwan <carlschwan@kde.org>
+           2021, Carson Black <uhhadd@gmail.com>
+           2018, Christian Mollekopf <mollekopf@kolabsys.com>
+           2021-2022, Claudio Cambra <claudio.cambra@gmail.com>
+           2023-2024, Claudio Cambra <claudio.cambra@kde.org>
+           2009, Constantin Berzan <exit3219@gmail.com>
+           2001, Cornelius Schumacher <schumacher@kde.org>
+           2022, Devin Lin <devin@kde.org>
+           2021, Felipe Kinoshita <kinofhek@gmail.com>
+           2023, Joshua Goins <josh@redstrate.com>
+           2010, Klarälvdalens Datakonsult AB, a KDAB Group company <info@kdab.com>
+           2024, Laurent Montel <montel@kde.org>
+           2010, Leo Franchi <lfranchi@kde.org>
+           2021, Mikel Johnson <mikel5764@gmail.com>
+           2019-2021, Nicolas Fella <nicolas.fella@gmx.de>
+           2019, Simon Redman <simon@ergotech.com>
+           2007-2009, Tobias Koenig <tokoe@kde.org>
+License: LGPL-2.0+
+
+Files: CMakeLists.txt
+       flake.nix
+       icons/CMakeLists.txt
+       src/calendar/autotests/CMakeLists.txt
+       src/calendar/CMakeLists.txt
+       src/CMakeLists.txt
+       src/components/CMakeLists.txt
+       src/contacts/applet/CMakeLists.txt
+       src/contacts/applet/Messages.sh
+       src/contacts/applet/package/metadata.json
+       src/contacts/autotests/addressmodeltest.cpp
+       src/contacts/autotests/CMakeLists.txt
+       src/contacts/autotests/emailmodeltest.cpp
+       src/contacts/autotests/imppmodeltest.cpp
+       src/contacts/autotests/phonemodeltest.cpp
+       src/contacts/CMakeLists.txt
+       src/mail/CMakeLists.txt
+       src/mail/settings/CMakeLists.txt
+       src/quick/CMakeLists.txt
+Copyright: 2023, Aakarsh MJ <mj.akarsh@gmail.com>
+           2023, Anant Verma <vermainfinite@gmail.com>
+           2020-2024, Carl Schwan <carl@carlschwan.eu>
+           2022, Claudio Cambra <claudio.cambra@gmail.com>
+           2023, Joshua Goins <josh@redstrate.com>
+License: BSD-2
+
+Files: cmake/modules/add_gpg_crypto_test.cmake
+       cmake/modules/FindGpgme.cmake
+       cmake/modules/generate_crypto_test_wrapper.cmake
+       cmake/modules/kdepim_add_gpg_crypto_test.cmake
+       cmake/modules/kdepim_generate_crypto_test_wrapper.cmake
+       CMakePresets.json
+Copyright: 2006, Alexander Neundorf <neundorf@kde.org>
+           2021, Laurent Montel <montel@kde.org>
+           2013, Sandro Knauß <mail@sandroknauss.de>
+License: BSD-3
+
+Files: .gitignore
+       .gitlab-ci.yml
+       .kde-ci.yml
+       README.md
+       src/calendar/autotests/unittestenv/config.xml
+       src/calendar/autotests/unittestenv/xdgconfig/akonadi-firstrunrc
+       src/calendar/autotests/unittestenv/xdgconfig/akonadi_ical_resource_0rc
+       src/calendar/autotests/unittestenv/xdgconfig/emaildefaults
+       src/calendar/autotests/unittestenv/xdgconfig/emailidentities
+       src/calendar/autotests/unittestenv/xdgconfig/mailtransports
+       src/calendar/autotests/unittestenv/xdglocal/std0.ics
+       src/calendar/org.kde.merkuro.calendar.desktop
+       src/calendar/org.kde.merkuro.calendar.metainfo.xml
+       src/calendar/resources.qrc
+       src/contacts/org.kde.merkuro.contact.desktop
+       src/contacts/org.kde.merkuro.contact.metainfo.xml
+       src/mail/org.kde.merkuro.mail.desktop
+       src/mail/org.kde.merkuro.mail.metainfo.xml
+       src/mail/resources.qrc
+       src/Messages.sh
+       src/org.kde.merkuro.metainfo.xml
+Copyright: 2021, Carl Schwan <carl@carlschwan.eu>
+           2021, Claudio Cambra <claudio.cambra@gmail.com>
+           2021, Claudio Cambra <claudio.cambra@kde.org>
+           2020-2023, Laurent Montel <montel@kde.org>
+           None
+           2020, Tobias Fella <fella@posteo.de>
+License: CC0-1.0
+
+Files: logo.png
+       org.kde.merkuro.svg
+Copyright: 2021 Áron Kovács <aronkvh@gmail.com>
+License: LGPL-2.0+
+
+Files: src/calendar/calendarmanager.cpp
+Copyright: 2021, Carl Schwan <carlschwan@kde.org>
+           2021, Claudio Cambra <claudio.cambra@gmail.com>
+           2003-2004, Cornelius Schumacher <schumacher@kde.org>
+           2010-2021, Laurent Montel <montel@kde.org>
+           2003-2004, Reinhold Kainhofer <reinhold@kainhofer.com>
+           2009, Sebastian Sauer <sebsauer@kdab.net>
+           2012, Sérgio Martins <iamsergio@gmail.com>
+License: GPL-2-or-later-with-Qt-exception
+
+Files: src/calendar/qml/BottomToolBar.qml
+       src/mail/contactimageprovider.h
+Copyright: 2021-2022, Carl Schwan <carl@carlschwan.eu>
+           2020-2021, Devin Lin <espidev@gmail.com>
+           2021, Felipe Kinoshita <kinofhek@gmail.com>
+           2020, Han Young <hanyoung@protonmail.com>
+License: GPL-3
+
+Files: src/calendar/calendarconfig.kcfgc
+       src/calendar/qml/CalendarUtils/CalendarUiUtils.qml
+       src/calendar/qml/IncidenceEditorManager.qml
+       src/calendar/qml/Location/LocationMap.qml
+       src/calendar/qml/main.qml
+       src/calendar/qml/Menus/GlobalMenuBar.qml
+       src/calendar/qml/Menus/MenuBar.qml
+       src/components/qml/BaseApplication.qml
+       src/components/qml/NativeWindowMenu.qml
+       src/components/qml/SettingsMenu.qml
+       src/contacts/applet/package/contents/config/main.xml
+       src/contacts/contactconfig.kcfgc
+       src/contacts/qml/GlobalMenuBar.qml
+       src/contacts/qml/MenuBar.qml
+       src/mail/contactimageprovider.cpp
+       src/mail/mailconfig.kcfgc
+       src/mail/mailmodel.cpp
+       src/mail/mailmodel.h
+       src/mail/qml/app/GlobalMenuBar.qml
+       src/mail/qml/app/MenuBar.qml
+Copyright: 2022, Carl Schwan <carl@carlschwan.eu>
+           2021-2024, Carl Schwan <carlschwan@kde.org>
+           2021, Carson Black <uhhadd@gmail.com>
+           2021-2022, Claudio Cambra <claudio.cambra@gmail.com>
+           2024, Laurent Montel <montel@kde.org>
+           2021, Simon Schmeisser <s.schmeisser@gmx.net>
+License: GPL-3+
+
+Files: src/calendar/qml/Bars/DayLabelsBar.qml
+       src/calendar/qml/Bars/FilterHeaderBar.qml
+       src/calendar/qml/CalendarUtils/dateutils.js
+       src/calendar/qml/Controls/CalendarItemTapHandler.qml
+       src/calendar/qml/Controls/IncidenceMouseArea.qml
+       src/calendar/qml/Controls/TodoCheckBox.qml
+       src/calendar/qml/Delegates/DayGridViewIncidenceDelegate.qml
+       src/calendar/qml/Delegates/IncidenceDelegateBackground.qml
+       src/calendar/qml/Dialogs/CollectionPickerPage.qml
+       src/calendar/qml/MainViews/BasicInternalHourlyView.qml
+       src/calendar/qml/MainViews/BasicMonthGridView.qml
+       src/calendar/qml/MainViews/BasicMonthListView.qml
+       src/calendar/qml/MainViews/DayGridView.qml
+       src/calendar/qml/MainViews/HourlyView.qml
+       src/calendar/qml/MainViews/MonthView.qml
+       src/calendar/qml/MainViews/ScheduleView.qml
+       src/calendar/qml/MainViews/SwipeableInternalHourlyView.qml
+       src/calendar/qml/MainViews/SwipeableMonthGridView.qml
+       src/calendar/qml/MainViews/SwipeableMonthListView.qml
+       src/calendar/qml/MainViews/TodoTreeView.qml
+       src/calendar/qml/MainViews/TodoView.qml
+       src/calendar/qml/Menus/CalendarItemMenu.qml
+       src/calendar/qml/Settings/SourceSettingsPage.qml
+       src/components/colorproxymodel.cpp
+       src/components/colorproxymodel.h
+       src/contacts/applet/package/contents/ui/QrCodePage.qml
+       src/contacts/contactcollectionmodel.cpp
+       src/contacts/contactcollectionmodel.h
+       src/contacts/globalcontactmodel.cpp
+       src/contacts/globalcontactmodel.h
+       src/contacts/qml/AddressBookCollectionHandler.qml
+       src/contacts/qml/private/AddressBookMenu.qml
+       src/contacts/qml/private/QrCodePage.qml
+       src/mail/identity/identitycryptographybackend.cpp
+       src/mail/identity/identitycryptographybackend.h
+       src/mail/identity/identitycryptographyeditorbackendfactory.cpp
+       src/mail/identity/identitycryptographyeditorbackendfactory.h
+       src/mail/identity/identitykeylistmodel.cpp
+       src/mail/identity/identitykeylistmodel.h
+       src/mail/mailkernel.cpp
+       src/mail/messageloader.cpp
+       src/mail/messageloader.h
+       src/mail/qml/actions/DeleteFolderAction.qml
+       src/mail/qml/actions/MailItemMenu.qml
+       src/mail/qml/actions/NewFolderAction.qml
+       src/mail/qml/mailpartview/ICalPart.qml
+       src/mail/qml/private/AttachmentDelegate.qml
+       src/mail/qml/private/MailDelegate.qml
+       src/mail/settings/AccountSettingsPage.qml
+       src/quick/qml/AgentConfigurationForm.qml
+Copyright: 2023, Aakarsh MJ <mj.akarsh@gmail.com>
+           2022, Carl Schwan <car@carlschwan.eu>
+           2021-2023, Carl Schwan <carl@carlschwan.eu>
+           2021, Carl Schwan <carlschwan@kde.org>
+           2018-2019, Christian Mollekopf, <mollekopf@kolabsys.com>
+           2021-2022, Claudio Cambra <claudio.cambra@gmail.com>
+           2023-2024, Claudio Cambra <claudio.cambra@kde.org>
+           2018, Daniel Vrátil <dvratil@kde.org>
+           2022, Devin Lin <devin@kde.org>
+           2023, g10 Code GmbH
+           2015, Martin Gräßlin <mgraesslin@kde.org>
+           2016, Michael Bohlender <michael.bohlender@kdemail.net>
+           2007-2009, Tobias Koenig <tokoe@kde.org>
+License: GPL-2+
+
+Files: src/contacts/applet/package/contents/ui/Header.qml
+       src/contacts/qml/ContactListItem.qml
+       src/contacts/qml/private/ContactsPage.qml
+       src/contacts/qml/private/Header.qml
+Copyright: 2021, Claudio Cambra <claudio.cambra@gmail.com>
+           2019, Fabian Riethmayer <fabian@web2.0-apps.de>
+           2019, Jonah Brüchert <jbb@kaidan.im>
+           2017-2019, Kaidan Developers and Contributors
+           2019, Linus Jahn <lnj@kaidan.im>
+           2015, Martin Klapetek <mklapetek@kde.org>
+License: GPL-2 OR GPL-3 OR LicenseRef-KDE-Accepted-GPL
+
+Files: src/calendar/calendarapplication.cpp
+       src/calendar/calendarapplication.h
+       src/calendar/importer.cpp
+       src/calendar/importer.h
+       src/calendar/qml/Controls/ImportHandler.qml
+       src/calendar/qml/Settings/FreeBusySettingsPage.qml
+       src/components/qml/EditMenu.qml
+       src/components/qml/FileMenu.qml
+       src/components/qml/HelpMenu.qml
+       src/components/qml/NativeFileMenu.qml
+       src/components/qml/NativeHelpMenu.qml
+       src/components/qml/WindowMenu.qml
+       src/contacts/qml/ContactChooserPage.qml
+       src/contacts/qml/ContactView.qml
+       src/contacts/qml/Main.qml
+       src/contacts/qml/private/ContactGroupPage.qml
+       src/contacts/qml/private/ContactPage.qml
+       src/contacts/qml/private/DeleteContactAction.qml
+       src/contacts/qml/Sidebar.qml
+       src/mail/mailapplication.cpp
+       src/mail/qml/app/Main.qml
+Copyright: 2012, Aleix Pol Gonzalez <aleixpol@blue-systems.com>
+           2021-2023, Carl Schwan <carl@carlschwan.eu>
+           2021-2023, Carl Schwan <carlschwan@kde.org>
+           2021, Claudio Cambra <claudio.cambra@gmail.com>
+           2017, Matthieu Gallien <matthieu_gallien@yahoo.fr>
+License: LGPL-3
+
+Files: src/calendar/autotests/remindersmodeltest.cpp
+       src/contacts/applet/package/contents/ui/CompactRepresentation.qml
+       src/contacts/applet/package/contents/ui/ContactPage.qml
+       src/contacts/applet/package/contents/ui/ContactsPage.qml
+       src/contacts/applet/package/contents/ui/main.qml
+       src/mail/mailheadermodel.cpp
+       src/mail/mailheadermodel.h
+       src/mail/qml/ConversationViewer.qml
+       src/mail/qml/FolderView.qml
+       src/mail/qml/MailComposer.qml
+Copyright: 2023, Aakarsh MJ <mj.akarsh@gmail.com>
+           2022, Carl Schwan <car@carlschwan.eu>
+           2023, Carl Schwan <carl@carlschwan.eu>
+           2021, Carl Schwan <carlschwan@kde.org>
+           2014-2015, David Rosca <nowrep@gmail.com>
+           2022, Devin Lin <espidev@gmail.com>
+           2016, Michael Bohlender <michael.bohlender@kdemail.net>
+License: LGPL-2.1 OR LGPL-3 OR LicenseRef-KDE-Accepted-LGPL
+
+Files: debian/*
+Copyright: 2022-2024 Patrick Franz <deltaone@debian.org>
+License: LGPL-2.1+
+
+License: LGPL-2.1+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2.1 of the License, or (at your option) any later version.
+ .
+ On Debian systems, the complete text of the GNU Lesser General
+ Public License version 2.1 can be found in "/usr/share/common-licenses/LGPL-2.1".
+
+License: BSD-2
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ .
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY APPLE, INC. ``AS IS'' AND ANY
+ EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+ PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL APPLE, INC. OR
+ CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+ EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+ PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+ OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: LGPL-2.0+
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Library General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ On Debian systems, the complete text of the GNU Library General
+ Public License version 2 can be found in "/usr/share/common-licenses/LGPL-2".
+
+License: CC0-1.0
+ CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE LEGAL
+ SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN ATTORNEY-CLIENT
+ RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS INFORMATION ON AN "AS-IS" BASIS.
+ CREATIVE COMMONS MAKES NO WARRANTIES REGARDING THE USE OF THIS DOCUMENT OR
+ THE INFORMATION OR WORKS PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR
+ DAMAGES RESULTING FROM THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+ PROVIDED HEREUNDER.
+ .
+ On Debian systems, the complete text of the CC0 1.0 Universal license
+ can be found in "/usr/share/common-licenses/CC0-1.0".
+
+License: BSD-3
+ You may use this file under the terms of the BSD license as follows:
+ .
+ "Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are
+ met:
+   * Redistributions of source code must retain the above copyright
+     notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in
+     the documentation and/or other materials provided with the
+     distribution.
+   * Neither the name of The Qt Company Ltd nor the names of its
+     contributors may be used to endorse or promote products derived
+     from this software without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+
+License: GPL-2-or-later-with-Qt-exception
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ On Debian GNU/Linux systems, the complete text of the GNU General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2'.
+ .
+ As a special exception, the copyright holder(s) give permission to link
+ this program with the Qt Library (commercial or non-commercial edition),
+ and distribute the resulting executable, without including the source
+ code for the Qt library in the source distribution.
+
+License: GPL-3
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License version 3 as
+ published by the Free Software Foundation.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ version 3 can be found in /usr/share/common-licenses/GPL-3.
+
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify it under
+ the terms of the GNU General Public License as published by the Free Software
+ Foundation, either version 3 of the License, or (at your option) any later
+ version.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ version 3 can be found in /usr/share/common-licenses/GPL-3.
+
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ On Debian GNU/Linux systems, the complete text of the GNU General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ On Debian GNU/Linux systems, the complete text of the GNU General
+ Public License version 2 can be found in
+ `/usr/share/common-licenses/GPL-2'.
+
+License: LicenseRef-KDE-Accepted-GPL
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU General Public License as
+ published by the Free Software Foundation; either version 3 of
+ the license or (at your option) at any later version that is
+ accepted by the membership of KDE e.V. (or its successor
+ approved by the membership of KDE e.V.), which shall act as a
+ proxy as defined in Section 14 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU General Public License for more details.
+
+License: LGPL-3
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU Lesser General Public License version 3
+ as published by the Free Software Foundation.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU Lesser General Public
+ License version 3 can be found in /usr/share/common-licenses/LGPL-3.
+
+License: LGPL-2.1
+ This program is free software; you can redistribute it and/or modify it
+ under the terms of the GNU Library General Public License as published by the
+ Free Software Foundation; version 2.1 of the License.
+ On Debian systems, the complete text of version 2.1 of the GNU Library
+ General Public License can be found in '/usr/share/common-licenses/LGPL-2.1'.
+
+License: LicenseRef-KDE-Accepted-LGPL
+ This library is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 3 of the license or (at your option) any later version
+ that is accepted by the membership of KDE e.V. (or its successor
+ approved by the membership of KDE e.V.), which shall act as a
+ proxy as defined in Section 6 of version 3 of the license.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ GNU General Public License for more details.
+

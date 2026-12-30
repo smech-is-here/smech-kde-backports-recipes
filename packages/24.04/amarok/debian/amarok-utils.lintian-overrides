@@ -1,0 +1,2 @@
+amarok-utils: package-name-doesnt-match-sonames libamarokshared1
+amarok-utils: no-symbols-control-file

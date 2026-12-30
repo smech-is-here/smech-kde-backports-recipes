@@ -1,0 +1,18 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+	dh_auto_configure -Skf6 -- -DBUILD_WITH_QT6=ON
+
+override_dh_auto_test:
+	xvfb-run -a dh_auto_test
+
+execute_after_dh_auto_install:
+	# drop translations of unbuilt components
+	rm debian/tmp/usr/share/locale/*/LC_MESSAGES/umbrello_kdevphp5.mo
+	find debian/tmp/usr/share/locale/*/LC_MESSAGES -type d -empty -delete
+	find debian/tmp/usr/share/locale/* -type d -empty -delete

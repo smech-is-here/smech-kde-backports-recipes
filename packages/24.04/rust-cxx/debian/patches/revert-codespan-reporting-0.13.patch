@@ -1,0 +1,17 @@
+Description: Revert changes requiring codespan-reporting 0.13
+Author: Michał Sawicz <michal.sawicz@canonical.com>
+Forwarded: not-needed
+Last-Update: 2025-12-16
+---
+This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
+Index: cxx/tests/cpp_ui_tests.rs
+===================================================================
+--- cxx.orig/tests/cpp_ui_tests.rs
++++ cxx/tests/cpp_ui_tests.rs
+@@ -24,5 +24,5 @@ fn test_unique_ptr_of_incomplete_foward_
+         "},
+     );
+     let err_msg = test.compile().expect_single_error();
+-    assert!(err_msg.contains("definition of `::ForwardDeclaredType` is required"));
++    assert!(err_msg.contains("definition of ForwardDeclaredType is required"));
+ }

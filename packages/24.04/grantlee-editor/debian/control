@@ -1,0 +1,43 @@
+Source: grantlee-editor
+Section: kde
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+XSBC-Original-Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Michael Meskes <meskes@debian.org>,
+           Sandro Knauß <hefee@debian.org>,
+           Sune Vuorela <sune@debian.org>,
+           Patrick Franz <deltaone@debian.org>,
+Build-Depends: cmake (>= 3.16~),
+               debhelper-compat (= 13),
+               dh-sequence-kf6,
+               extra-cmake-modules (>= 6.6.0~),
+               gettext,
+               libakonadicontact-dev (>= 4:25.12.3~),
+               libgrantleetheme-dev (>= 25.12.3~),
+               libkf6archive-dev (>= 6.6.0~),
+               libkf6crash-dev (>= 6.6.0~),
+               libkf6dbusaddons-dev (>= 6.6.0~),
+               libkf6doctools-dev (>= 6.6.0~),
+               libkf6syntaxhighlighting-dev (>= 6.6.0~),
+               libkf6xmlgui-dev (>= 6.6.0~),
+               libkimap-dev (>= 25.12.3~),
+               libkmime-dev (>= 25.12.3~),
+               libktextaddons-dev (>= 1.5.4~),
+               libpimcommon-dev (>= 4:25.12.3~),
+               messagelib-dev (>= 4:25.12.3~),
+               pkgconf,
+               qt6-base-dev (>= 6.7.0~),
+               qt6-webengine-dev (>= 6.7.0~),
+Standards-Version: 4.7.0
+Homepage: https://invent.kde.org/pim/grantlee-editor
+Vcs-Browser: https://code.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/grantlee-editor
+Vcs-Git: https://git.launchpad.net/~kubuntu-packagers/kubuntu-packaging/+git/grantlee-editor
+Rules-Requires-Root: no
+
+Package: kdepim-themeeditors
+Architecture: amd64 amd64v3 arm64 armhf i386
+Depends: ${misc:Depends}, ${shlibs:Depends},
+Suggests: kaddressbook, kmail,
+Description: Theme Editors for KDE PIM applications
+ KDE PIM Theme Editors allow you to create and edit various KDE themes for
+ KDE PIM software such as KMail and KAddressBook.

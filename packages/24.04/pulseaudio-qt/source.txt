@@ -1,0 +1,7 @@
+Source: pulseaudio-qt
+Version: 1.7.0-1build1~bpo24.04.1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pulseaudio-qt/1.7.0-1build1~bpo24.04.1/pulseaudio-qt_1.7.0-1build1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pulseaudio-qt/1.7.0-1build1~bpo24.04.1/pulseaudio-qt_1.7.0-1build1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pulseaudio-qt/1.7.0-1build1~bpo24.04.1/pulseaudio-qt_1.7.0.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/pulseaudio-qt/1.7.0-1build1~bpo24.04.1/pulseaudio-qt_1.7.0.orig.tar.xz.asc
