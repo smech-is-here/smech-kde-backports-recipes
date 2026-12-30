@@ -1,3 +1,9 @@
+kwin (4:6.6.7-0ubuntu0.1~bpo24.04.4) noble; urgency=medium
+
+  * Screencast: build against PipeWire 1.0.5, without explicit sync.
+
+ -- Smech <smech@smech.xyz>  Wed, 30 Dec 2026 16:23:17 +0200
+
 kwin (4:6.6.7-0ubuntu0.1~bpo24.04.3) noble; urgency=medium
 
   * Build with GCC 14 for std::ranges::to; accept noble's PipeWire 1.0.5

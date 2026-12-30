@@ -1,0 +1,86 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Smech <smech@smech.xyz>
+Date: Dec, 30 2026 14:23:15 +0200
+Subject: [PATCH] <short summary of the patch>
+
+TODO: Put a short summary on the line above and replace this paragraph
+with a longer explanation of this change. Complete the meta-information
+with other relevant fields (see below for details). To make it easier, the
+information below has been extracted from the changelog. Adjust it or drop
+it.
+
+---
+The information above should follow the Patch Tagging Guidelines, please
+checkout https://dep.debian.net/deps/dep3/ to learn about the format. Here
+are templates for supplementary fields that you might want to add:
+
+Origin: (upstream|backport|vendor|other), (<patch-url>|commit:<commit-id>)
+Bug: <upstream-bugtracker-url>
+Bug-<Vendor>: <vendor-bugtracker-url>
+Forwarded: (no|not-needed|<patch-forwarded-url>)
+Applied-Upstream: <version>, (<commit-url>|commit:<commid-id>)
+Reviewed-By: <name and email of someone who approved/reviewed the patch>
+
+--- /dev/null
++++ kwin-6.6.7/src/plugins/screencast/pipewire_compat.h
+@@ -0,0 +1,31 @@
++/*
++    SPDX-FileCopyrightText: 2026 Smech <smech@smech.xyz>
++    SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
++*/
++#pragma once
++
++// Ubuntu 24.04 has PipeWire 1.0.5, which has no explicit sync. Declare what the
++// screencast code names; it is never negotiated, so those paths stay unused.
++#include <pipewire/version.h>
++#include <spa/buffer/buffer.h>
++#include <spa/buffer/meta.h>
++#include <spa/param/buffers.h>
++#include <spa/pod/builder.h>
++
++#if !PW_CHECK_VERSION(1, 2, 0)
++// 1.0.5's spa/pod/dynamic.h mixes designated and plain initializers, which C++ rejects.
++#undef SPA_VERSION_POD_BUILDER_CALLBACKS
++#define SPA_VERSION_POD_BUILDER_CALLBACKS .version = 0
++
++inline constexpr uint32_t SPA_META_SyncTimeline = 9;
++inline constexpr uint32_t SPA_DATA_SyncObj = 5;
++inline constexpr uint32_t SPA_PARAM_BUFFERS_metaType = 7;
++
++struct spa_meta_sync_timeline
++{
++    uint32_t flags;
++    uint32_t padding;
++    uint64_t acquire_point;
++    uint64_t release_point;
++};
++#endif
+--- kwin-6.6.7.orig/src/plugins/screencast/screencastbuffer.cpp
++++ kwin-6.6.7/src/plugins/screencast/screencastbuffer.cpp
+@@ -5,6 +5,7 @@
+ */
+ 
+ #include "screencastbuffer.h"
++#include "pipewire_compat.h"
+ #include "compositor.h"
+ #include "core/drmdevice.h"
+ #include "core/shmgraphicsbufferallocator.h"
+--- kwin-6.6.7.orig/src/plugins/screencast/screencaststream.cpp
++++ kwin-6.6.7/src/plugins/screencast/screencaststream.cpp
+@@ -31,6 +31,7 @@
+ #include <QPainter>
+ 
+ #include <libdrm/drm_fourcc.h>
++#include "pipewire_compat.h"
+ #include <spa/buffer/meta.h>
+ #include <spa/pod/dynamic.h>
+ 
+@@ -917,7 +918,7 @@ std::optional<ScreenCastDmaBufTexturePar
+         .height = attrs->height,
+         .format = attrs->format,
+         .modifier = attrs->modifier,
+-        .supportsSyncObj = backend->drmDevice()->supportsSyncObjTimelines(),
++        .supportsSyncObj = PW_CHECK_VERSION(1, 2, 0) && backend->drmDevice()->supportsSyncObjTimelines(),
+     };
+ }
+ 

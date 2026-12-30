@@ -10,7 +10,7 @@ override_dh_bugfiles:
 
 execute_after_dh_install-indep:
 	# Copy errmsg.sys files from mariadb-server-core package
-	debian/copy-errmsg-files.py /usr/share/mariadb debian/amarok-common/usr/share/amarok/mysqle
+	debian/copy-errmsg-files.py /usr/share/mysql debian/amarok-common/usr/share/amarok/mysqle
 
 execute_after_dh_auto_install:
 	# Remove development stuff
