@@ -1,0 +1,54 @@
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --all-features
+Features: test-name=rust-hashbrown:@
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features --features allocator-api2
+Features: test-name=librust-hashbrown-dev:allocator-api2
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable, flaky
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets
+Features: test-name=librust-hashbrown-dev:default
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features --features default-hasher
+Features: test-name=librust-hashbrown-dev:default-hasher
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features --features equivalent
+Features: test-name=librust-hashbrown-dev:equivalent
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable, flaky
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features --features inline-more
+Features: test-name=librust-hashbrown-dev:inline-more
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable, flaky
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features --features raw-entry
+Features: test-name=librust-hashbrown-dev:raw-entry
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable, flaky
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features --features rayon
+Features: test-name=librust-hashbrown-dev:rayon
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable, flaky
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features --features rustc-internal-api
+Features: test-name=librust-hashbrown-dev:rustc-internal-api
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable, flaky
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features --features serde
+Features: test-name=librust-hashbrown-dev:serde
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable, flaky
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test hashbrown 0.16.1 --all-targets --no-default-features
+Features: test-name=librust-hashbrown-dev:
+Depends: dh-cargo (>= 31), rustc (>= 1.65.0), librust-bumpalo-3+allocator-api2-dev (>= 3.13.0-~~), librust-bumpalo-3+default-dev (>= 3.13.0-~~), librust-fnv-1+default-dev (>= 1.0.7-~~), librust-lazy-static-1+default-dev (>= 1.4-~~), librust-libc-0.2+default-dev (>= 0.2.155-~~), librust-rand+default-dev (<< 0.10-~~), librust-rand+default-dev (>= 0.8.5-~~), librust-rand+small-rng-dev (<< 0.10-~~), librust-rand+small-rng-dev (>= 0.8.5-~~), librust-rayon-1+default-dev (>= 1.2-~~), librust-serde-test-1+default-dev, @
+Restrictions: allow-stderr, skip-not-installable, flaky

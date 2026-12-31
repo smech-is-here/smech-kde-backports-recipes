@@ -1,0 +1,6 @@
+Source: rust-codespan-reporting
+Version: 0.12.0-2
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-codespan-reporting/0.12.0-2/rust-codespan-reporting_0.12.0-2.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-codespan-reporting/0.12.0-2/rust-codespan-reporting_0.12.0.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-codespan-reporting/0.12.0-2/rust-codespan-reporting_0.12.0-2.debian.tar.xz

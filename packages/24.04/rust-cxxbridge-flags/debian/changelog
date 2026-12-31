@@ -1,0 +1,52 @@
+rust-cxxbridge-flags (1.0.192-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble.
+
+ -- Smech <smech@smech.xyz>  Thu, 31 Dec 2026 10:04:22 +0200
+
+rust-cxxbridge-flags (1.0.192-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-flags 1.0.192 from crates.io using debcargo 2.7.11
+
+ -- Michał Sawicz <michal.sawicz@canonical.com>  Sun, 21 Dec 2025 18:58:10 +0100
+
+rust-cxxbridge-flags (1.0.141-1) unstable; urgency=medium
+
+  * Package cxxbridge-flags 1.0.141 from crates.io using debcargo 2.7.7
+  * Set collapse_features = true
+
+ -- Matthias Geiger <werdahias@debian.org>  Wed, 05 Mar 2025 20:13:39 +0100
+
+rust-cxxbridge-flags (1.0.130-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-flags 1.0.130 from crates.io using debcargo 2.7.6
+
+ -- Peter Michael Green <plugwash@debian.org>  Sun, 09 Feb 2025 19:33:21 +0000
+
+rust-cxxbridge-flags (1.0.87-1) unstable; urgency=medium
+
+  * Package cxxbridge-flags 1.0.87 from crates.io using debcargo 2.6.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Tue, 24 Jan 2023 18:57:09 +0100
+
+rust-cxxbridge-flags (1.0.86-1) unstable; urgency=medium
+
+  * Package cxxbridge-flags 1.0.86 from crates.io using debcargo 2.6.0
+  * Removed inactive uploader; added myself as uploader
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Wed, 11 Jan 2023 18:51:17 +0100
+
+rust-cxxbridge-flags (1.0.73-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-flags 1.0.73 from crates.io using debcargo 2.5.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Sun, 09 Oct 2022 12:46:17 -0400
+
+rust-cxxbridge-flags (1.0.62-1) unstable; urgency=medium
+
+  * Package cxxbridge-flags 1.0.62 from crates.io using debcargo 2.5.0
+
+ -- Nikos Tsipinakis <nikos@tsipinakis.com>  Sat, 08 Jan 2022 10:52:46 +0100

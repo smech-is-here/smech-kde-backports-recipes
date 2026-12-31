@@ -1,0 +1,6 @@
+Source: rust-rayon-core
+Version: 1.13.0-1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-rayon-core/1.13.0-1/rust-rayon-core_1.13.0-1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-rayon-core/1.13.0-1/rust-rayon-core_1.13.0.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-rayon-core/1.13.0-1/rust-rayon-core_1.13.0-1.debian.tar.xz

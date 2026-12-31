@@ -1,0 +1,7 @@
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -98,3 +98,3 @@ default-features = false
+ 
+-[dependencies.borsh]
++[disabled.dependencies.borsh]
+ version = "1.2"

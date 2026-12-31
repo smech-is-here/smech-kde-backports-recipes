@@ -1,0 +1,17 @@
+overlay = "."
+uploaders = [
+  "Ximin Luo <infinity0@debian.org>",
+  "Wolfgang Silbermayr <wolfgang@silbermayr.at>",
+]
+
+collapse_features = true
+
+[packages.lib]
+breaks = ["librust-swc-common-dev (<< 14.0.2+35.0.0~ds-6~)"]
+
+[packages."lib+unstable"]
+test_is_broken = true
+
+[packages."lib+@"]
+test_is_broken = true
+

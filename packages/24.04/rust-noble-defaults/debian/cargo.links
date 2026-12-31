@@ -1,0 +1,6 @@
+usr/lib/rust-1.85/bin/cargo usr/bin/cargo
+usr/lib/rust-1.85/share/cargo/bin/cargo usr/share/cargo/bin/cargo
+usr/lib/rust-1.85/share/cargo/scripts/audit-vendor-source usr/share/cargo/scripts/audit-vendor-source
+usr/lib/rust-1.85/share/cargo/scripts/debian-cargo-vendor usr/share/cargo/scripts/debian-cargo-vendor
+usr/lib/rust-1.85/share/cargo/scripts/guess-crate-copyright usr/share/cargo/scripts/guess-crate-copyright
+usr/lib/rust-1.85/share/cargo/scripts/prune-checksums usr/share/cargo/scripts/prune-checksums

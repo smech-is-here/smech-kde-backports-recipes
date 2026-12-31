@@ -1,0 +1,12 @@
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -85,3 +85,3 @@ path = "tests/tests.rs"
+ 
+-[[bench]]
++[[disabled.bench]]
+ name = "bench"
+@@ -89,3 +89,3 @@ path = "benches/bench.rs"
+ 
+-[[bench]]
++[[disabled.bench]]
+ name = "faststring"

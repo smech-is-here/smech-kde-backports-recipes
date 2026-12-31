@@ -1,0 +1,6 @@
+Version: 5
+
+Source: https://qa.debian.org/cgi-bin/fakeupstream.cgi?upstream=crates.io/serde_derive
+Matching-Pattern:  .*/crates/serde_derive/@ANY_VERSION@/download
+Filenamemangle: s/.*\/(.*)\/download/serde_derive-$1\.tar\.gz/g
+Uversionmangle: s/(\d)[_\.\-\+]?((RC|rc|pre|dev|beta|alpha)\.?\d*)$/$1~$2/

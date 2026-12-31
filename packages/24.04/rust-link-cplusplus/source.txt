@@ -1,0 +1,6 @@
+Source: rust-link-cplusplus
+Version: 1.0.10-1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-link-cplusplus/1.0.10-1/rust-link-cplusplus_1.0.10-1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-link-cplusplus/1.0.10-1/rust-link-cplusplus_1.0.10.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-link-cplusplus/1.0.10-1/rust-link-cplusplus_1.0.10-1.debian.tar.xz

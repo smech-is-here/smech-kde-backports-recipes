@@ -1,0 +1,6 @@
+Source: rust-proc-macro2
+Version: 1.0.101-1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-proc-macro2/1.0.101-1/rust-proc-macro2_1.0.101-1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-proc-macro2/1.0.101-1/rust-proc-macro2_1.0.101.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-proc-macro2/1.0.101-1/rust-proc-macro2_1.0.101-1.debian.tar.xz

@@ -1,0 +1,6 @@
+Source: rust-indexmap
+Version: 2.13.0-1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-indexmap/2.13.0-1/rust-indexmap_2.13.0-1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-indexmap/2.13.0-1/rust-indexmap_2.13.0.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-indexmap/2.13.0-1/rust-indexmap_2.13.0-1.debian.tar.xz

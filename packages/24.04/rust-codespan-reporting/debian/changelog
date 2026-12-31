@@ -1,0 +1,44 @@
+rust-codespan-reporting (0.12.0-2~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble.
+
+ -- Smech <smech@smech.xyz>  Thu, 31 Dec 2026 10:04:11 +0200
+
+rust-codespan-reporting (0.12.0-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package codespan-reporting 0.12.0 from crates.io using debcargo 2.7.10
+  * Upload to unstable
+
+ -- Nadzeya Hutsko <nadzya.info@gmail.com>  Fri, 10 Oct 2025 15:02:17 +0200
+
+rust-codespan-reporting (0.12.0-1) experimental; urgency=medium
+
+  * Team upload.
+  * Package codespan-reporting 0.12.0 from crates.io using debcargo 2.7.10
+    Closes #1116244
+  * d/patches:
+    - refresh disable-peg-calculator-example.diff patch
+    - relax unindent dependency
+    - fix tests failure when --no-default-features flag is used
+
+ -- Nadzeya Hutsko <nadzya.info@gmail.com>  Wed, 08 Oct 2025 21:36:11 +0200
+
+rust-codespan-reporting (0.11.1-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package codespan-reporting 0.11.1 from crates.io using debcargo 2.6.0
+  * Stop pointlessly patching version of insta dev-dependency.
+  * Disable "peg_calculator" example as it needs rustyline and peg.
+
+  [ Matthias Geiger ]
+  * Patched out dev-dependencies on rustyline and peg.
+  * Package codespan-reporting 0.11.1 from crates.io using debcargo 2.6.0
+
+ -- Peter Michael Green <plugwash@debian.org>  Thu, 29 Dec 2022 23:30:32 +0000
+
+rust-codespan-reporting (0.11.1-1) unstable; urgency=medium
+
+  * Package codespan-reporting 0.11.1 from crates.io using debcargo 2.5.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Sat, 27 Aug 2022 11:34:50 +0200

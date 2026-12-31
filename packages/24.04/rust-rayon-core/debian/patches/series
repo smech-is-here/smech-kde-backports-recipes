@@ -1,0 +1,3 @@
+reduce-thread-number-on-32bit.patch
+disable-wasm.patch
+downgrade-rand.patch

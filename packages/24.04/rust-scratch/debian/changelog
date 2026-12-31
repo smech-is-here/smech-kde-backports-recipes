@@ -1,0 +1,31 @@
+rust-scratch (1.0.9-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble.
+
+ -- Smech <smech@smech.xyz>  Thu, 31 Dec 2026 10:05:36 +0200
+
+rust-scratch (1.0.9-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package scratch 1.0.9 from crates.io using debcargo 2.7.11
+
+ -- Matthias Geiger <werdahias@debian.org>  Sat, 10 Jan 2026 15:45:31 +0100
+
+rust-scratch (1.0.7-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package scratch 1.0.7 from crates.io using debcargo 2.7.6
+
+ -- Peter Michael Green <plugwash@debian.org>  Sun, 09 Feb 2025 17:56:18 +0000
+
+rust-scratch (1.0.3-1) unstable; urgency=medium
+
+  * Package scratch 1.0.3 from crates.io using debcargo 2.6.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Tue, 17 Jan 2023 15:13:59 +0100
+
+rust-scratch (1.0.2-1) unstable; urgency=medium
+
+  * Package scratch 1.0.2 from crates.io using debcargo 2.5.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Sat, 27 Aug 2022 12:03:27 +0200

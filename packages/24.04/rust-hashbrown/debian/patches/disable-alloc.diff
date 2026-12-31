@@ -1,0 +1,13 @@
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -67,7 +67,6 @@ raw-entry = []
+ rustc-dep-of-std = [
+     "nightly",
+     "core",
+-    "alloc",
+     "rustc-internal-api",
+ ]
+ rustc-internal-api = []
+@@ -119,1 +119,1 @@
+-[dependencies.alloc]
++[disabled.dependencies.alloc]

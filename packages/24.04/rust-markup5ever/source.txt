@@ -1,0 +1,6 @@
+Source: rust-markup5ever
+Version: 0.12.1-1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-markup5ever/0.12.1-1/rust-markup5ever_0.12.1-1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-markup5ever/0.12.1-1/rust-markup5ever_0.12.1.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-markup5ever/0.12.1-1/rust-markup5ever_0.12.1-1.debian.tar.xz

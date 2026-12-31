@@ -1,0 +1,35 @@
+rust-cxxbridge-cmd (1.0.192-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble.
+
+ -- Smech <smech@smech.xyz>  Thu, 31 Dec 2026 10:04:16 +0200
+
+rust-cxxbridge-cmd (1.0.192-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-cmd 1.0.192 from crates.io using debcargo 2.7.11
+  * Drop relax-deps.patch, incorporated below
+  * Add revert-codespan-reporting-0.13.patch to retain 0.12 compatibility
+
+ -- Michał Sawicz <michal.sawicz@canonical.com>  Sun, 21 Dec 2025 18:58:58 +0100
+
+rust-cxxbridge-cmd (1.0.141-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-cmd 1.0.141 from crates.io using debcargo 2.7.10
+  * Relax codespan-reporting to 0.12
+
+ -- Nadzeya Hutsko <nadzya.info@gmail.com>  Fri, 10 Oct 2025 15:13:04 +0200
+
+rust-cxxbridge-cmd (1.0.141-1) unstable; urgency=medium
+
+  * Package cxxbridge-cmd 1.0.141 from crates.io using debcargo 2.7.7
+
+ -- Matthias Geiger <werdahias@debian.org>  Wed, 05 Mar 2025 20:10:55 +0100
+
+rust-cxxbridge-cmd (1.0.137-1) unstable; urgency=medium
+
+  * Package cxxbridge-cmd 1.0.137 from crates.io using debcargo 2.7.6
+  * Initial release (Closes: #1094025) 
+
+ -- Matthias Geiger <werdahias@debian.org>  Fri, 24 Jan 2025 22:27:41 +0100

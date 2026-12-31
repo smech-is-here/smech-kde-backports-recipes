@@ -1,0 +1,10 @@
+--- rust-hashbrown-0.16.1.orig/tests/serde.rs
++++ rust-hashbrown-0.16.1/tests/serde.rs
+@@ -17,6 +17,7 @@ fn map_serde_tokens_empty() {
+ }
+ 
+ #[test]
++#[cfg(not(target_arch="s390x"))]
+ fn map_serde_tokens() {
+     let mut map = FnvHashMap::default();
+     map.insert('b', 20);

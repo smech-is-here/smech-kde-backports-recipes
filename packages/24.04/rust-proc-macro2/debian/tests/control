@@ -1,0 +1,29 @@
+Test-Command: /usr/share/cargo/bin/cargo-auto-test proc-macro2 1.0.101 --all-targets --all-features
+Features: test-name=rust-proc-macro2:@
+Depends: dh-cargo (>= 31), rustc (>= 1.56), librust-flate2-1+default-dev, librust-quote-1-dev, librust-rayon-1+default-dev, librust-rustversion-1+default-dev, librust-tar-0.4+default-dev, @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test proc-macro2 1.0.101 --all-targets
+Features: test-name=librust-proc-macro2-dev:default
+Depends: dh-cargo (>= 31), rustc (>= 1.56), librust-flate2-1+default-dev, librust-quote-1-dev, librust-rayon-1+default-dev, librust-rustversion-1+default-dev, librust-tar-0.4+default-dev, @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test proc-macro2 1.0.101 --all-targets --no-default-features --features nightly
+Features: test-name=librust-proc-macro2-dev:nightly
+Depends: dh-cargo (>= 31), rustc (>= 1.56), librust-flate2-1+default-dev, librust-quote-1-dev, librust-rayon-1+default-dev, librust-rustversion-1+default-dev, librust-tar-0.4+default-dev, @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test proc-macro2 1.0.101 --all-targets --no-default-features --features proc-macro
+Features: test-name=librust-proc-macro2-dev:proc-macro
+Depends: dh-cargo (>= 31), rustc (>= 1.56), librust-flate2-1+default-dev, librust-quote-1-dev, librust-rayon-1+default-dev, librust-rustversion-1+default-dev, librust-tar-0.4+default-dev, @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test proc-macro2 1.0.101 --all-targets --no-default-features --features span-locations
+Features: test-name=librust-proc-macro2-dev:span-locations
+Depends: dh-cargo (>= 31), rustc (>= 1.56), librust-flate2-1+default-dev, librust-quote-1-dev, librust-rayon-1+default-dev, librust-rustversion-1+default-dev, librust-tar-0.4+default-dev, @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test proc-macro2 1.0.101 --all-targets --no-default-features
+Features: test-name=librust-proc-macro2-dev:
+Depends: dh-cargo (>= 31), rustc (>= 1.56), librust-flate2-1+default-dev, librust-quote-1-dev, librust-rayon-1+default-dev, librust-rustversion-1+default-dev, librust-tar-0.4+default-dev, @
+Restrictions: allow-stderr, skip-not-installable

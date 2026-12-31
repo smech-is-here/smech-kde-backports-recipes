@@ -1,0 +1,7 @@
+usr/lib/rust-1.85/bin/rustc usr/bin/rustc
+usr/lib/rust-1.85/bin/rustdoc usr/bin/rustdoc
+usr/bin/rust-1.85-lld usr/bin/rust-lld
+usr/bin/rust-1.85-clang usr/bin/rust-clang
+usr/bin/rust-1.85-llvm-dwp usr/bin/rust-llvm-dwp
+usr/share/rustc-1.85/architecture.mk usr/share/rustc/architecture.mk
+usr/share/rustc-1.85/bin/wasi-node usr/share/rustc/bin/wasi-node

@@ -1,0 +1,6 @@
+Source: rust-foldhash
+Version: 0.2.0-2
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-foldhash/0.2.0-2/rust-foldhash_0.2.0-2.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-foldhash/0.2.0-2/rust-foldhash_0.2.0.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-foldhash/0.2.0-2/rust-foldhash_0.2.0-2.debian.tar.xz

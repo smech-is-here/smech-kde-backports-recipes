@@ -1,0 +1,4 @@
+no-benches.patch
+fix-tests-no-default-features.patch
+disable-borsh.patch
+disable-quickcheck.patch

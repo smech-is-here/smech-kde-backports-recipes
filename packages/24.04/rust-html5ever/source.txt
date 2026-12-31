@@ -1,0 +1,6 @@
+Source: rust-html5ever
+Version: 0.27.0-1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-html5ever/0.27.0-1/rust-html5ever_0.27.0-1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-html5ever/0.27.0-1/rust-html5ever_0.27.0.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-html5ever/0.27.0-1/rust-html5ever_0.27.0-1.debian.tar.xz

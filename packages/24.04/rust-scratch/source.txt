@@ -1,0 +1,6 @@
+Source: rust-scratch
+Version: 1.0.9-1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-scratch/1.0.9-1/rust-scratch_1.0.9-1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-scratch/1.0.9-1/rust-scratch_1.0.9.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-scratch/1.0.9-1/rust-scratch_1.0.9-1.debian.tar.xz

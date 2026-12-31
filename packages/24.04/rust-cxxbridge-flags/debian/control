@@ -1,0 +1,44 @@
+Source: rust-cxxbridge-flags
+Section: rust
+Priority: optional
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.82) <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:
+ Matthias Geiger <werdahias@debian.org>
+Standards-Version: 4.7.2
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/cxxbridge-flags]
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/cxxbridge-flags
+Homepage: https://github.com/dtolnay/cxx
+X-Cargo-Crate: cxxbridge-flags
+
+Package: librust-cxxbridge-flags-dev
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends}
+Provides:
+ librust-cxxbridge-flags+c++14-dev (= ${binary:Version}),
+ librust-cxxbridge-flags+c++17-dev (= ${binary:Version}),
+ librust-cxxbridge-flags+c++20-dev (= ${binary:Version}),
+ librust-cxxbridge-flags+default-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1+c++14-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1+c++17-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1+c++20-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1+default-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0+c++14-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0+c++17-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0+c++20-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0+default-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0.192-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0.192+c++14-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0.192+c++17-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0.192+c++20-dev (= ${binary:Version}),
+ librust-cxxbridge-flags-1.0.192+default-dev (= ${binary:Version})
+Description: Compiler configuration of the `cxx` crate (implementation detail) - Rust source code
+ Source code for Debianized Rust crate "cxxbridge-flags"

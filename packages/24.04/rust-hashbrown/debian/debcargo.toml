@@ -1,0 +1,17 @@
+overlay = "."
+uploaders = ["Ximin Luo <infinity0@debian.org>"]
+collapse_features = true
+
+# tests fail without default features
+[packages.lib]
+test_is_broken = true
+
+[packages."lib+@"]
+test_is_broken = false
+
+[packages."lib+default"]
+test_is_broken = false
+
+[packages."lib+default-hasher"]
+test_is_broken = false
+

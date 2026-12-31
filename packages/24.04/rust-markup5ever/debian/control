@@ -1,0 +1,45 @@
+Source: rust-markup5ever
+Section: rust
+Priority: optional
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo,
+ cargo:native <!nocheck>,
+ rustc:native <!nocheck>,
+ libstd-rust-dev <!nocheck>,
+ librust-log-0.4+default-dev <!nocheck>,
+ librust-phf-0.11+default-dev <!nocheck>,
+ librust-phf-codegen-0.11+default-dev <!nocheck>,
+ librust-string-cache-0.8+default-dev <!nocheck>,
+ librust-string-cache-codegen-0.5+default-dev (>= 0.5.1-~~) <!nocheck>,
+ librust-tendril-0.4+default-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:
+ kpcyrd <git@rxv.cc>
+Standards-Version: 4.7.0
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/markup5ever]
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/markup5ever
+Homepage: https://github.com/servo/html5ever
+X-Cargo-Crate: markup5ever
+Rules-Requires-Root: no
+
+Package: librust-markup5ever-dev
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends},
+ librust-log-0.4+default-dev,
+ librust-phf-0.11+default-dev,
+ librust-phf-codegen-0.11+default-dev,
+ librust-string-cache-0.8+default-dev,
+ librust-string-cache-codegen-0.5+default-dev (>= 0.5.1-~~),
+ librust-tendril-0.4+default-dev
+Provides:
+ librust-markup5ever+default-dev (= ${binary:Version}),
+ librust-markup5ever-0-dev (= ${binary:Version}),
+ librust-markup5ever-0+default-dev (= ${binary:Version}),
+ librust-markup5ever-0.12-dev (= ${binary:Version}),
+ librust-markup5ever-0.12+default-dev (= ${binary:Version}),
+ librust-markup5ever-0.12.1-dev (= ${binary:Version}),
+ librust-markup5ever-0.12.1+default-dev (= ${binary:Version})
+Description: Common code for xml5ever and html5ever - Rust source code
+ Source code for Debianized Rust crate "markup5ever"

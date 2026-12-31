@@ -1,0 +1,6 @@
+Source: rust-hashbrown
+Version: 0.16.1-2
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-hashbrown/0.16.1-2/rust-hashbrown_0.16.1-2.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-hashbrown/0.16.1-2/rust-hashbrown_0.16.1.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-hashbrown/0.16.1-2/rust-hashbrown_0.16.1-2.debian.tar.xz

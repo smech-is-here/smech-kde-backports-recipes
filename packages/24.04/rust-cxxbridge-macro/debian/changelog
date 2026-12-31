@@ -1,0 +1,81 @@
+rust-cxxbridge-macro (1.0.192-1~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble.
+
+ -- Smech <smech@smech.xyz>  Thu, 31 Dec 2026 10:04:27 +0200
+
+rust-cxxbridge-macro (1.0.192-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-macro 1.0.192 from crates.io using debcargo 2.7.11
+  * Drop remove-experimental-feature.patch, not applicable
+
+ -- Michał Sawicz <michal.sawicz@canonical.com>  Sun, 21 Dec 2025 18:57:12 +0100
+
+rust-cxxbridge-macro (1.0.141-2) unstable; urgency=medium
+
+  * Team upload
+  * Package cxxbridge-macro 1.0.141 from crates.io using debcargo 2.7.11
+  * Backport patch to disable unused experimental feature to allow
+    removing rust-memmap dependency, etc.
+
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Thu, 2 Oct 2025 21:23:25 -0400
+
+rust-cxxbridge-macro (1.0.141-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-macro 1.0.141 from crates.io using debcargo 2.7.7
+
+ -- Matthias Geiger <werdahias@debian.org>  Wed, 05 Mar 2025 20:11:55 +0100
+
+rust-cxxbridge-macro (1.0.130-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-macro 1.0.130 from crates.io using debcargo 2.7.6
+  * Update relax-deps.diff for new upstream.
+
+ -- Peter Michael Green <plugwash@debian.org>  Sun, 09 Feb 2025 19:39:09 +0000
+
+rust-cxxbridge-macro (1.0.87-2) unstable; urgency=medium
+
+  * Package cxxbridge-macro 1.0.87 from crates.io using debcargo 2.6.1
+  * Test-depend on g++
+  * Updated my mail address in debcargo.toml
+  * Marked experimental-enum-variants-from-header feature as broken
+
+ -- Matthias Geiger <werdahias@riseup.net>  Wed, 05 Jun 2024 18:30:46 +0200
+
+rust-cxxbridge-macro (1.0.87-1) unstable; urgency=medium
+
+  * Package cxxbridge-macro 1.0.87 from crates.io using debcargo 2.6.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Tue, 24 Jan 2023 18:56:20 +0100
+
+rust-cxxbridge-macro (1.0.86-1) unstable; urgency=medium
+
+  * Package cxxbridge-macro 1.0.86 from crates.io using debcargo 2.6.0
+  * Removed inactive uploader; added myself as uploader
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Wed, 11 Jan 2023 18:50:42 +0100
+
+rust-cxxbridge-macro (1.0.73-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package cxxbridge-macro 1.0.73 from crates.io using debcargo 2.5.0
+
+ -- Matthias Geiger <matthias.geiger1024@tutanota.de>  Sun, 28 Aug 2022 19:11:13 +0200
+
+rust-cxxbridge-macro (1.0.62-2) unstable; urgency=medium
+
+  * Team upload.
+  * Source upload
+  * Package cxxbridge-macro 1.0.62 from crates.io using debcargo 2.5.0
+
+ -- Sylvestre Ledru <sylvestre@debian.org>  Sat, 21 May 2022 20:19:38 +0200
+
+rust-cxxbridge-macro (1.0.62-1) unstable; urgency=medium
+
+  * Source upload
+  * Package cxxbridge-macro 1.0.62 from crates.io using debcargo 2.5.0
+
+ -- Nikos Tsipinakis <nikos@tsipinakis.com>  Sun, 06 Feb 2022 21:15:20 +0100

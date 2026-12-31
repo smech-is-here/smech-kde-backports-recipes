@@ -1,0 +1,28 @@
+Source: rust-noble-defaults
+Section: rust
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: rustc
+Architecture: any
+Multi-Arch: allowed
+Depends: ${misc:Depends}, rustc-1.85 (>= 1.85.1), libstd-rust-dev (= ${binary:Version}), gcc, libc-dev, binutils (>= 2.26)
+Description: default Rust compiler (1.85)
+ Links /usr/bin/rustc to the rustc-1.85 package.
+
+Package: cargo
+Architecture: any
+Multi-Arch: allowed
+Depends: ${misc:Depends}, cargo-1.85 (>= 1.85.1), rustc (= ${binary:Version})
+Description: default Rust package manager (1.85)
+ Links /usr/bin/cargo and Debian's cargo wrapper to the cargo-1.85 package.
+
+Package: libstd-rust-dev
+Architecture: any
+Multi-Arch: same
+Depends: ${misc:Depends}, libstd-rust-1.85-dev (>= 1.85.1)
+Description: default Rust standard library (1.85)
+ Depends on the Rust standard library of the default compiler.

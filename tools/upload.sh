@@ -44,7 +44,11 @@ for dir in "$@"; do
         native=0
         case ${old#*:} in *-*) ;; *) native=1 ;; esac
         orig=-sd
-        if [ $native = 1 ] || [ "$(upstream "$old")" = "$(upstream "$new")" ]; then
+        if [ $native = 1 ] && ! grep -q '^ https:' "$root/$dir/source.txt"; then
+            # A new native package: debian/ is all there is.
+            mkdir tree
+            cp -a "$root/$dir/debian" tree/debian
+        elif [ $native = 1 ] || [ "$(upstream "$old")" = "$(upstream "$new")" ]; then
             sed -n 's/^ \(https:.*\)$/\1/p' "$root/$dir/source.txt" | while read -r url; do
                 file=${url##*/}
                 curl -fsSL --retry 5 -o "${file//%2B/+}" "$url"

@@ -1,0 +1,27 @@
+rust-serde-core (1.0.228-2~bpo24.04.1) noble; urgency=medium
+
+  * Backport to noble.
+
+ -- Smech <smech@smech.xyz>  Thu, 31 Dec 2026 10:05:46 +0200
+
+rust-serde-core (1.0.228-2) unstable; urgency=medium
+
+  * Team upload.
+  * Package serde_core 1.0.228 from crates.io using debcargo 2.7.11
+  * Upload to unstable.
+
+ -- Peter Michael Green <plugwash@debian.org>  Thu, 27 Nov 2025 13:06:10 +0000
+
+rust-serde-core (1.0.228-1) experimental; urgency=medium
+
+  * Team upload.
+  * Package serde_core 1.0.228 from crates.io using debcargo 2.7.11
+  * Rename relax-deps patch to fix-tests
+
+ -- James McCoy <jamessan@debian.org>  Fri, 14 Nov 2025 06:54:56 -0500
+
+rust-serde-core (1.0.226-1) unstable; urgency=medium
+
+  * Package serde_core 1.0.226 from crates.io using debcargo 2.7.10
+
+ -- Alexander Kjäll <alexander.kjall@gmail.com>  Sun, 21 Sep 2025 18:04:22 +0200

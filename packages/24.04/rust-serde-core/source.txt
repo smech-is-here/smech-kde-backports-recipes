@@ -1,0 +1,6 @@
+Source: rust-serde-core
+Version: 1.0.228-2
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-serde-core/1.0.228-2/rust-serde-core_1.0.228-2.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-serde-core/1.0.228-2/rust-serde-core_1.0.228.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-serde-core/1.0.228-2/rust-serde-core_1.0.228-2.debian.tar.xz

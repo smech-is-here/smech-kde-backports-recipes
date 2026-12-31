@@ -1,0 +1,40 @@
+Source: rust-foldhash
+Section: rust
+Priority: optional
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
+ rustc:native (>= 1.60) <!nocheck>,
+ libstd-rust-dev <!nocheck>
+Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
+Uploaders:
+ Santo Cariotti <santo@dcariotti.me>
+Standards-Version: 4.7.2
+Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/foldhash]
+Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/foldhash
+Homepage: https://github.com/orlp/foldhash
+X-Cargo-Crate: foldhash
+
+Package: librust-foldhash-dev
+Architecture: any
+Multi-Arch: same
+Depends:
+ ${misc:Depends}
+Provides:
+ librust-foldhash+default-dev (= ${binary:Version}),
+ librust-foldhash+nightly-dev (= ${binary:Version}),
+ librust-foldhash+std-dev (= ${binary:Version}),
+ librust-foldhash-0-dev (= ${binary:Version}),
+ librust-foldhash-0+default-dev (= ${binary:Version}),
+ librust-foldhash-0+nightly-dev (= ${binary:Version}),
+ librust-foldhash-0+std-dev (= ${binary:Version}),
+ librust-foldhash-0.2-dev (= ${binary:Version}),
+ librust-foldhash-0.2+default-dev (= ${binary:Version}),
+ librust-foldhash-0.2+nightly-dev (= ${binary:Version}),
+ librust-foldhash-0.2+std-dev (= ${binary:Version}),
+ librust-foldhash-0.2.0-dev (= ${binary:Version}),
+ librust-foldhash-0.2.0+default-dev (= ${binary:Version}),
+ librust-foldhash-0.2.0+nightly-dev (= ${binary:Version}),
+ librust-foldhash-0.2.0+std-dev (= ${binary:Version})
+Description: Fast, non-cryptographic, minimally DoS-resistant hashing algorithm - Rust source code
+ Source code for Debianized Rust crate "foldhash"
