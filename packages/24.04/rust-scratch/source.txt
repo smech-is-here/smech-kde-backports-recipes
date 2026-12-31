@@ -1,6 +1,6 @@
 Source: rust-scratch
-Version: 1.0.9-1
+Version: 1.0.9-1~bpo24.04.2
 Files:
- https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-scratch/1.0.9-1/rust-scratch_1.0.9-1.dsc
- https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-scratch/1.0.9-1/rust-scratch_1.0.9.orig.tar.gz
- https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-scratch/1.0.9-1/rust-scratch_1.0.9-1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-scratch/1.0.9-1~bpo24.04.2/rust-scratch_1.0.9-1~bpo24.04.2.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-scratch/1.0.9-1~bpo24.04.2/rust-scratch_1.0.9-1~bpo24.04.2.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-scratch/1.0.9-1~bpo24.04.2/rust-scratch_1.0.9.orig.tar.gz

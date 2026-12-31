@@ -1,6 +1,6 @@
 Source: rust-cxxbridge-macro
-Version: 1.0.192-1
+Version: 1.0.192-1~bpo24.04.1
 Files:
- https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-cxxbridge-macro/1.0.192-1/rust-cxxbridge-macro_1.0.192-1.dsc
- https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-cxxbridge-macro/1.0.192-1/rust-cxxbridge-macro_1.0.192.orig.tar.gz
- https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-cxxbridge-macro/1.0.192-1/rust-cxxbridge-macro_1.0.192-1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-cxxbridge-macro/1.0.192-1~bpo24.04.1/rust-cxxbridge-macro_1.0.192-1~bpo24.04.1.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-cxxbridge-macro/1.0.192-1~bpo24.04.1/rust-cxxbridge-macro_1.0.192-1~bpo24.04.1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-cxxbridge-macro/1.0.192-1~bpo24.04.1/rust-cxxbridge-macro_1.0.192.orig.tar.gz

@@ -1,2 +1,5 @@
 Source: rust-noble-defaults
-Version: 0
+Version: 1.85.1+smech1
+Files:
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-noble-defaults/1.85.1+smech1/rust-noble-defaults_1.85.1+smech1.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/rust-noble-defaults/1.85.1+smech1/rust-noble-defaults_1.85.1+smech1.tar.xz

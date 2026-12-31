@@ -1,6 +1,6 @@
 Source: clazy
-Version: 1.17-2~bpo24.04.2
+Version: 1.17-2~bpo24.04.3
 Files:
- https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/clazy/1.17-2~bpo24.04.2/clazy_1.17-2~bpo24.04.2.debian.tar.xz
- https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/clazy/1.17-2~bpo24.04.2/clazy_1.17-2~bpo24.04.2.dsc
- https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/clazy/1.17-2~bpo24.04.2/clazy_1.17.orig.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/clazy/1.17-2~bpo24.04.3/clazy_1.17-2~bpo24.04.3.debian.tar.xz
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/clazy/1.17-2~bpo24.04.3/clazy_1.17-2~bpo24.04.3.dsc
+ https://launchpad.net/~smech-loves-linux/+archive/ubuntu/smech-kde/+sourcefiles/clazy/1.17-2~bpo24.04.3/clazy_1.17.orig.tar.xz
