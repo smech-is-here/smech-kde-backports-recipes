@@ -1,0 +1,6 @@
+Source: rust-unicode-width
+Version: 0.2.2-1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-unicode-width/0.2.2-1/rust-unicode-width_0.2.2-1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-unicode-width/0.2.2-1/rust-unicode-width_0.2.2.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/rust-unicode-width/0.2.2-1/rust-unicode-width_0.2.2-1.debian.tar.xz

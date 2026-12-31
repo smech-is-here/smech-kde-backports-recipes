@@ -1,0 +1,24 @@
+Test-Command: /usr/share/cargo/bin/cargo-auto-test unicode-width 0.2.2 --all-targets --all-features
+Features: test-name=rust-unicode-width:@
+Depends: dh-cargo (>= 31), rustc (>= 1.66), @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test unicode-width 0.2.2 --all-targets --no-default-features --features cjk
+Features: test-name=librust-unicode-width-dev:cjk
+Depends: dh-cargo (>= 31), rustc (>= 1.66), @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test unicode-width 0.2.2 --all-targets
+Features: test-name=librust-unicode-width-dev:default
+Depends: dh-cargo (>= 31), rustc (>= 1.66), @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test unicode-width 0.2.2 --all-targets --no-default-features --features no_std
+Features: test-name=librust-unicode-width-dev:no_std
+Depends: dh-cargo (>= 31), rustc (>= 1.66), @
+Restrictions: allow-stderr, skip-not-installable
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test unicode-width 0.2.2 --all-targets --no-default-features
+Features: test-name=librust-unicode-width-dev:
+Depends: dh-cargo (>= 31), rustc (>= 1.66), @
+Restrictions: allow-stderr, skip-not-installable
