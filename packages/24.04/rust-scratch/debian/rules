@@ -2,5 +2,7 @@
 %:
 	dh $@ --buildsystem cargo
 
+# Doc tests are skipped on noble: the examples call File::lock, which needs
+# Rust 1.89, and noble's default is 1.85. The library itself does not use it.
 override_dh_auto_test:
-	dh_auto_test -- test --all
+	dh_auto_test -- test --all --lib --bins --tests
