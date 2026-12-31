@@ -1,3 +1,10 @@
+clazy (1.17-2~bpo24.04.3) noble; urgency=medium
+
+  * Build with clang and LLVM 19 from noble-updates, under their versioned
+    package names.
+
+ -- Smech <smech@smech.xyz>  Thu, 31 Dec 2026 09:57:31 +0200
+
 clazy (1.17-2~bpo24.04.2) noble; urgency=medium
 
   * Backport to noble from resolute for the smech-kde PPA. Maintainer

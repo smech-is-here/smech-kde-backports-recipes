@@ -1,0 +1,23 @@
+Source: pyqt6-sip
+Section: python
+Maintainer: Debian Python Team <team+python@tracker.debian.org>
+Uploaders: Dmitry Shachnev <mitya57@debian.org>
+Build-Depends: debhelper-compat (= 13),
+               dh-python,
+               pybuild-plugin-pyproject,
+               python3-all-dev,
+               python3-setuptools
+Standards-Version: 4.7.3
+Homepage: https://github.com/Python-SIP/sip
+Vcs-Git: https://salsa.debian.org/python-team/packages/pyqt6-sip.git
+Vcs-Browser: https://salsa.debian.org/python-team/packages/pyqt6-sip
+
+Package: python3-pyqt6.sip
+Architecture: any
+Depends: ${misc:Depends}, ${python3:Depends}, ${shlibs:Depends}
+Description: runtime module for Python extensions using SIP
+ SIP is a collection of tools that makes it very easy to create Python bindings
+ for C and C++ libraries.
+ .
+ PyQt6.sip is a runtime module, it is used by PyQt6 and other Python extension
+ modules built with SIP.

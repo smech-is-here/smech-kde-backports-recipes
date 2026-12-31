@@ -1,5 +1,8 @@
 #!/usr/bin/make -f
 
+# noble's unversioned clang is 18; use the 19 from noble-updates.
+export PATH := /usr/lib/llvm-19/bin:$(PATH)
+
 EMPTY :=
 SPACE := $(EMPTY) $(EMPTY)
 DOLLAR := $

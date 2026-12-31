@@ -1,0 +1,6 @@
+Source: pyqt6-sip
+Version: 13.11.0-1build1
+Files:
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/pyqt6-sip/13.11.0-1build1/pyqt6-sip_13.11.0-1build1.dsc
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/pyqt6-sip/13.11.0-1build1/pyqt6-sip_13.11.0.orig.tar.gz
+ https://launchpad.net/ubuntu/+archive/primary/+sourcefiles/pyqt6-sip/13.11.0-1build1/pyqt6-sip_13.11.0-1build1.debian.tar.xz
